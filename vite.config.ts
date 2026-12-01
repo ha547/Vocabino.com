@@ -5,7 +5,7 @@ import { defineConfig } from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/Vocabino.com/',
+    base: '/',
 
     plugins: [
       react(),
@@ -26,3 +26,4 @@ export default defineConfig(() => {
     },
   };
 });
+
