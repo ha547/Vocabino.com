@@ -10,7 +10,7 @@
         "preview": "vite preview",
         "clean": "rm -rf dist server.js",
         "lint": "tsc --noEmit",
-        "build:worker": "vite build",
+        "build:worker": "node scripts/patch-iconv-lite.cjs && vite build",
         "dev:worker": "wrangler dev",
         "deploy:worker": "wrangler deploy"
     },
