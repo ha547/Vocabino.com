@@ -31,6 +31,71 @@ export default function App() {
   useEffect(() => {
     setProgress(loadProgress());
   }, []);
+  useEffect(() => {
+    if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
+
+    let hasStarted = false;
+    let fallbackTimer: number | undefined;
+
+    const speakWelcome = (fromUserGesture = false) => {
+      if (hasStarted) return;
+      const synth = window.speechSynthesis;
+      if (!fromUserGesture && synth.speaking) return;
+
+      const utterance = new SpeechSynthesisUtterance("Welcome to Vocabino dot com.");
+      utterance.lang = "en-US";
+      utterance.rate = 0.92;
+      utterance.pitch = 1.12;
+      utterance.volume = 1;
+
+      const voices = synth.getVoices();
+      const englishVoices = voices.filter(voice => /^en(-|_)/i.test(voice.lang));
+      const preferredFemale = englishVoices.find(voice =>
+        /female|samantha|victoria|zira|aria|jenny|susan|karen|ava|google us english/i.test(voice.name)
+      );
+      const preferredEnglish = englishVoices.find(voice => /natural|neural|premium/i.test(voice.name));
+      const selectedVoice = preferredFemale || preferredEnglish || englishVoices[0];
+      if (selectedVoice) {
+        utterance.voice = selectedVoice;
+        utterance.lang = selectedVoice.lang;
+      }
+
+      utterance.onstart = () => { hasStarted = true; };
+      utterance.onend = () => { hasStarted = true; cleanup(); };
+      utterance.onerror = event => {
+        if (event.error !== "not-allowed" && event.error !== "interrupted") {
+          console.warn("Vocabino welcome voice could not play:", event.error);
+        }
+      };
+
+      try {
+        synth.cancel();
+        synth.speak(utterance);
+      } catch (error) {
+        console.info("Welcome voice will wait for the first user interaction.", error);
+      }
+    };
+
+    const onFirstInteraction = () => {
+      if (!hasStarted) speakWelcome(true);
+      cleanup();
+    };
+
+    function cleanup() {
+      window.removeEventListener("pointerdown", onFirstInteraction);
+      window.removeEventListener("keydown", onFirstInteraction);
+      window.removeEventListener("touchstart", onFirstInteraction);
+      if (fallbackTimer !== undefined) window.clearTimeout(fallbackTimer);
+    }
+
+    // Try immediately; browsers that block autoplay will play it after the first tap/click.
+    fallbackTimer = window.setTimeout(() => speakWelcome(false), 650);
+    window.addEventListener("pointerdown", onFirstInteraction, { once: true });
+    window.addEventListener("keydown", onFirstInteraction, { once: true });
+    window.addEventListener("touchstart", onFirstInteraction, { once: true, passive: true });
+
+    return cleanup;
+  }, []);
 
   const handleRefreshProgress = () => {
     setProgress(loadProgress());
