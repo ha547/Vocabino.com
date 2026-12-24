@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import { ReadingTest } from "../types/ielts";
 import { getReadingBand, isAnswerCorrect, normalizeAnswer } from "../utils/ieltsScoring";
 import { saveAttempt } from "../utils/storage";
@@ -20,6 +20,7 @@ export const ReadingRunner: React.FC<ReadingRunnerProps> = ({ test, onBack, onCo
     } catch {}
     return {};
   });
+  const userAnswersRef = useRef(userAnswers);
   const [flagged, setFlagged] = useState<Record<number, boolean>>({});
   const [secondsRemaining, setSecondsRemaining] = useState<number>(60 * 60);
   const [isTimerRunning, setIsTimerRunning] = useState<boolean>(true);
@@ -59,6 +60,7 @@ export const ReadingRunner: React.FC<ReadingRunnerProps> = ({ test, onBack, onCo
     if (isSubmitted) return;
     setUserAnswers(prev => {
       const next = { ...prev, [qIndex]: val };
+      userAnswersRef.current = next;
       try {
         localStorage.setItem(`ielts_reading_draft_${test.id}`, JSON.stringify(next));
       } catch {}
@@ -73,7 +75,7 @@ export const ReadingRunner: React.FC<ReadingRunnerProps> = ({ test, onBack, onCo
   const calculateScore = () => {
     let score = 0;
     test.questions.forEach((q, idx) => {
-      const userVal = userAnswers[idx];
+      const userVal = userAnswersRef.current[idx];
       if (isAnswerCorrect(userVal, q.answer)) {
         score++;
       }
@@ -204,6 +206,8 @@ export const ReadingRunner: React.FC<ReadingRunnerProps> = ({ test, onBack, onCo
                 onClick={() => {
                   setIsSubmitted(false);
                   setUserAnswers({});
+                  userAnswersRef.current = {};
+                  localStorage.removeItem(`ielts_reading_draft_${test.id}`);
                   setSecondsRemaining(60 * 60);
                   setIsTimerRunning(true);
                 }}
@@ -227,7 +231,7 @@ export const ReadingRunner: React.FC<ReadingRunnerProps> = ({ test, onBack, onCo
                 Reading Test Complete
               </span>
               <h3 className="mt-1 text-2xl font-black text-slate-900">
-                Official Result: <span className="text-emerald-700">{score} / 40</span> • Estimated Band <span className="text-blue-700">{band}</span>
+                Practice Result: <span className="text-emerald-700">{score} / 40</span> • Estimated Band <span className="text-blue-700">{band}</span>
               </h3>
               <p className="mt-1 text-xs text-slate-600">
                 Review your answers below. Correct items are marked in green, while errors highlight the expected answer.
