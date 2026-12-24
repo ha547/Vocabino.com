@@ -22,6 +22,7 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
     } catch {}
     return {};
   });
+  const userAnswersRef = useRef(userAnswers);
   const [flagged, setFlagged] = useState<Record<string, boolean>>({});
   const [secondsRemaining, setSecondsRemaining] = useState<number>(30 * 60);
   const [isTimerRunning, setIsTimerRunning] = useState<boolean>(true);
@@ -66,6 +67,7 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
     if (isSubmitted) return;
     setUserAnswers(prev => {
       const next = { ...prev, [qKey]: val };
+      userAnswersRef.current = next;
       try {
         localStorage.setItem(`ielts_listening_draft_${test.id}`, JSON.stringify(next));
       } catch {}
@@ -82,7 +84,7 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
     test.parts.forEach((p, pIdx) => {
       p.questions.forEach((q, qIdx) => {
         const key = `p${pIdx}-q${qIdx}`;
-        const userVal = userAnswers[key];
+        const userVal = userAnswersRef.current[key];
         if (isAnswerCorrect(userVal, q.answer)) {
           score++;
         }
@@ -194,6 +196,8 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
                 onClick={() => {
                   setIsSubmitted(false);
                   setUserAnswers({});
+                  userAnswersRef.current = {};
+                  localStorage.removeItem(`ielts_listening_draft_${test.id}`);
                   setSecondsRemaining(30 * 60);
                   setIsTimerRunning(true);
                 }}
@@ -217,7 +221,7 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
                 Listening Test Evaluated
               </span>
               <h3 className="mt-1 text-2xl font-black text-slate-900">
-                Official Result: <span className="text-emerald-700">{score} / 40</span> • Estimated Band <span className="text-cyan-800">{band}</span>
+                Practice Result: <span className="text-emerald-700">{score} / 40</span> • Estimated Band <span className="text-cyan-800">{band}</span>
               </h3>
               <p className="mt-1 text-xs text-slate-600">
                 Review your answers below. Correct answers are indicated in green, and full audio transcripts are unlocked for review.
