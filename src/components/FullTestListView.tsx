@@ -42,7 +42,7 @@ export const FullTestListView: React.FC<FullTestListViewProps> = ({
               </span>
             </div>
             <h1 className="text-2xl sm:text-3xl font-black tracking-tight text-white">
-              20 Complete IELTS Academic Practice Tests
+              {fullIeltsTests.length} Complete IELTS Academic Practice Tests
             </h1>
             <p className="mt-2 text-sm text-slate-300 max-w-2xl leading-relaxed">
               Use a timed practice environment. Each complete examination integrates all 4 skills in sequence: 
