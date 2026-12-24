@@ -17,7 +17,7 @@ concurrency:
 
 jobs:
   quality:
-    name: Type, scoring, data and frontend checks
+    name: Type, scoring, data and production build
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -42,10 +42,10 @@ jobs:
       - name: IELTS data integrity
         run: npm run test:data
 
-      - name: Build Cloudflare frontend
-        run: npm run build:worker
+      - name: Build production application
+        run: npm run build
 
-      - name: Verify frontend output
+      - name: Verify production output
         run: |
           test -f dist/index.html
-          test -d dist/assets
+          test -f dist/server.cjs
