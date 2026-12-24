@@ -68,10 +68,10 @@ export const FullTestListView: React.FC<FullTestListViewProps> = ({
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
         {fullIeltsTests.map((test) => {
           // Check completed sections for this test ID
-          const isReadingDone = !!progress.attempts[`reading_${test.readingId}`];
-          const isListeningDone = !!progress.attempts[`listening_${test.listeningId}`];
-          const isWritingDone = !!progress.attempts[`writing_${test.writingId}`];
-          const isSpeakingDone = !!progress.attempts[`speaking_${test.speakingId}`];
+          const isReadingDone = !!(progress.attempts[`reading-${test.readingId}`] || progress.attempts[`reading_${test.readingId}`]);
+          const isListeningDone = !!(progress.attempts[`listening-${test.listeningId}`] || progress.attempts[`listening_${test.listeningId}`]);
+          const isWritingDone = !!(progress.attempts[`writing-${test.writingId}`] || progress.attempts[`writing_${test.writingId}`]);
+          const isSpeakingDone = !!(progress.attempts[`speaking-${test.speakingId}`] || progress.attempts[`speaking_${test.speakingId}`]);
 
           const completedCount = [isReadingDone, isListeningDone, isWritingDone, isSpeakingDone].filter(Boolean).length;
           const isFullyComplete = completedCount === 4;
