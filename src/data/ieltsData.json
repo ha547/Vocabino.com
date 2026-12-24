@@ -8308,6 +8308,296 @@
           ]
         }
       ]
+    },
+    {
+      "id": 7,
+      "title": "IELTS Listening Practice Test 7",
+      "parts": [
+        {
+          "part": 1,
+          "script": "Part 1. You will hear a telephone conversation between Sophie Grant and an administrator at the Westbridge Community Music Rooms. Sophie wants to reserve a rehearsal room for a small choir.\n[pause]\nAdministrator: Westbridge Music Rooms. How can I help?\nSophie: Hello. I am calling to ask about hiring a room for our choir rehearsals.\nAdministrator: Certainly. Are you looking for a regular weekly booking or a one-off session?\nSophie: A regular booking, please. We usually have eight singers, plus our accompanist.\nAdministrator: So, nine people altogether. Which evening would you prefer?\nSophie: Wednesday would be ideal. We have been meeting on Fridays, but several members have changed their work shifts.\nAdministrator: We have a room available on Wednesday evenings from the fourth of September. Would you like the six-thirty slot or the eight o'clock slot?\nSophie: Six-thirty, please. We need about ninety minutes.\nAdministrator: The room is available until eight, so that will work. Could I have your full name?\nSophie: Sophie Grant. Grant is G-R-A-N-T.\nAdministrator: Thank you. And the name of the choir?\nSophie: The Riverside Voices.\nAdministrator: I have that. Our smaller room holds up to ten people and has an upright piano. The weekly hire charge is twenty-four pounds.\nSophie: Does that include the piano?\nAdministrator: Yes. There is no extra charge for using it. We can also provide folding music stands, but please bring your own sheet music.\nSophie: That's fine. Is there somewhere to leave coats and bags?\nAdministrator: There is a lockable cupboard just inside the room. You will need to collect the key from reception and return it before leaving.\nSophie: How do we confirm the booking?\nAdministrator: We ask for a twelve-pound deposit for the first week. You can pay by bank transfer, and the remaining amount is due at the end of each month.\nSophie: Could you send the details by email?\nAdministrator: Of course. I will send the agreement and payment instructions this afternoon.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "Customer's full name: Sophie ______",
+              "answer": "Grant"
+            },
+            {
+              "type": "completion",
+              "q": "Name of the choir: Riverside ______",
+              "answer": "Voices"
+            },
+            {
+              "type": "completion",
+              "q": "Number of people attending, including the accompanist: ______",
+              "answer": "9 | nine"
+            },
+            {
+              "type": "completion",
+              "q": "Preferred rehearsal day: ______",
+              "answer": "Wednesday"
+            },
+            {
+              "type": "completion",
+              "q": "First available booking date: 4th of ______",
+              "answer": "September"
+            },
+            {
+              "type": "completion",
+              "q": "Chosen starting time: ______",
+              "answer": "six-thirty | six thirty"
+            },
+            {
+              "type": "completion",
+              "q": "The rehearsal should last approximately ______ minutes.",
+              "answer": "90 | ninety"
+            },
+            {
+              "type": "completion",
+              "q": "The room contains an upright ______.",
+              "answer": "piano"
+            },
+            {
+              "type": "completion",
+              "q": "The cupboard key must be collected from ______.",
+              "answer": "reception"
+            },
+            {
+              "type": "completion",
+              "q": "The deposit can be paid by bank ______.",
+              "answer": "transfer"
+            }
+          ]
+        },
+        {
+          "part": 2,
+          "script": "Part 2. You will hear an organiser giving visitors information about the annual Lantern Festival at Bellford Park.\n[pause]\nGood afternoon, everyone. I am Martin Shaw, the festival coordinator. We are delighted that you have joined us for Bellford's Lantern Festival. I will explain the layout and a few practical arrangements before the evening programme begins.\nThe main entrance is on Willow Avenue. If you have already collected a ticket online, please use the green lane on the right, where staff will scan the booking code. Visitors who need to purchase a ticket should use the left-hand lane. Children under five may enter free, but they still need a wristband from the ticket desk.\nThe craft workshops are taking place in the glass pavilion near the northern pond. These sessions are suitable for families, and all materials are supplied. The lantern-making workshop is particularly popular, so visitors should collect a numbered pass from the pavilion door. The final workshop begins at five forty-five.\nAt six fifteen, the community orchestra will perform on the bandstand beside the rose garden. Please do not stand in the narrow path leading to the bandstand, as it must remain clear for emergency access. Seating is limited, but visitors may bring a small folding chair.\nFood stalls are grouped along the western path. They accept both cash and card payments. Drinking-water refill points are located beside the public toilets and near the children's play area. Please use the marked recycling stations for empty bottles and food packaging.\nThe lantern procession will assemble at the stone fountain at seven thirty. It will follow the lakeside route and finish at the main lawn, where the closing display will take place. For safety, children must remain with their accompanying adults throughout the procession.\nIf the weather becomes unsuitable, the outdoor programme will pause and announcements will be made from the information tent. Lost property should be reported there as well. Thank you, and enjoy the festival.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "Where is the festival's main entrance?",
+              "options": [
+                "On Willow Avenue",
+                "Beside the rose garden",
+                "At the northern pond",
+                "Near the main lawn"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "mcq",
+              "q": "Which lane should visitors with online tickets use?",
+              "options": [
+                "The left-hand lane",
+                "The green lane on the right",
+                "The lane beside the food stalls",
+                "The lane near the fountain"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "Where are the craft workshops being held?",
+              "options": [
+                "In the information tent",
+                "At the bandstand",
+                "In the glass pavilion",
+                "Beside the main entrance"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "What must visitors do to join the lantern-making workshop?",
+              "options": [
+                "Bring their own materials",
+                "Register at the bandstand",
+                "Collect a numbered pass",
+                "Pay an additional fee"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "Why must the path beside the bandstand remain clear?",
+              "options": [
+                "It is used for emergency access",
+                "It leads to the food stalls",
+                "It is reserved for performers' vehicles",
+                "It is part of the procession route"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "completion",
+              "q": "The community orchestra begins at ______.",
+              "answer": "6:15 | 6.15 | six fifteen"
+            },
+            {
+              "type": "completion",
+              "q": "Food stalls are located along the ______ path.",
+              "answer": "western"
+            },
+            {
+              "type": "completion",
+              "q": "Water refill points are beside the toilets and the children's ______ area.",
+              "answer": "play"
+            },
+            {
+              "type": "completion",
+              "q": "The procession gathers at the stone ______.",
+              "answer": "fountain"
+            },
+            {
+              "type": "completion",
+              "q": "The closing display takes place on the main ______.",
+              "answer": "lawn"
+            }
+          ]
+        },
+        {
+          "part": 3,
+          "script": "Part 3. You will hear two university students, Noah and Elena, discussing a research assignment about the use of public signs in a city transport interchange with their lecturer.\n[pause]\nLecturer: You have both reviewed the comments from the transport authority. What is the main question your study will address?\nElena: We want to understand whether passengers can find platforms and services quickly using the signs currently installed in the interchange.\nNoah: We are especially interested in people who do not use the station regularly. Experienced commuters may already know where to go, even when the signs are unclear.\nLecturer: How will you collect information?\nElena: We will ask volunteers to complete a short route-finding task. They will be given a destination and asked to explain which signs they followed.\nNoah: We considered recording their movements on video, but the authority would need additional privacy approval. Instead, we will use observation sheets and ask participants to mark their route on a printed plan.\nLecturer: How many participants can you recruit?\nElena: We have permission to recruit forty-eight people. Half will be regular passengers and half will be occasional users.\nLecturer: Have you identified any problems in the current sign system?\nNoah: Yes. The platform numbers are large, but the arrows are sometimes positioned too far from the information they refer to. People may follow an arrow before noticing the small label beside it.\nElena: We also found that the signs use abbreviations for local destinations. Visitors unfamiliar with the area may not recognise them.\nLecturer: What improvement will you test?\nElena: We will prepare a prototype with destination names written in full and arrows placed directly beside the relevant text. We will compare the time needed to complete the task using the existing and revised signs.\nLecturer: How will you analyse the results?\nNoah: I will calculate the average completion time for each group. Elena will code the comments into themes, such as unclear wording or poor sign placement.\nLecturer: When is the report due?\nElena: The final report must be submitted on the twenty-second of March. We will give a short presentation to the transport authority the following week.\nLecturer: Good. Remember to discuss the limits of a small volunteer sample.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "What is the main aim of the students' research?",
+              "options": [
+                "Assessing passenger satisfaction with ticket prices",
+                "Evaluating how effectively passengers use station signs",
+                "Comparing different types of train services",
+                "Measuring noise levels in the interchange"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "Why are occasional passengers particularly important to the study?",
+              "options": [
+                "They travel at quieter times",
+                "They are more familiar with the station layout",
+                "They may not already know where to go",
+                "They are responsible for maintaining the signs"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "Why did the students decide not to record participants on video?",
+              "options": [
+                "The cameras were too expensive",
+                "The transport authority required extra privacy approval",
+                "The station lighting was inadequate",
+                "Participants refused to complete the route task"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "What problem have the students noticed about some arrows?",
+              "options": [
+                "They are printed in the wrong colour",
+                "They point towards closed platforms",
+                "They are separated from the information they refer to",
+                "They are too large to fit on the signs"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "What will the revised sign prototype change?",
+              "options": [
+                "It will remove platform numbers",
+                "It will use full destination names and reposition arrows",
+                "It will replace written signs with maps",
+                "It will use different colours for each passenger group"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "completion",
+              "q": "The study will include ______ participants in total.",
+              "answer": "48 | forty-eight"
+            },
+            {
+              "type": "completion",
+              "q": "Half the participants will be regular passengers and half will be ______ users.",
+              "answer": "occasional"
+            },
+            {
+              "type": "completion",
+              "q": "Participants will mark their route on a printed ______.",
+              "answer": "plan"
+            },
+            {
+              "type": "completion",
+              "q": "Noah will calculate the average completion ______.",
+              "answer": "time"
+            },
+            {
+              "type": "completion",
+              "q": "The final report is due on the 22nd of ______.",
+              "answer": "March"
+            }
+          ]
+        },
+        {
+          "part": 4,
+          "script": "Part 4. You will hear part of a lecture about how glaciers are monitored using satellite remote sensing.\n[pause]\nGlaciers are large bodies of ice that move slowly under their own weight. They are important indicators of environmental change because their size and movement respond to variations in temperature and snowfall. Monitoring them over long periods helps scientists understand changes in mountain water supplies and the contribution of melting ice to sea-level rise.\nIn the past, researchers often relied on field surveys. Teams travelled to glaciers, measured the position of the ice margin and recorded the depth of snow at selected points. These observations remain valuable, but remote mountain locations can be difficult and dangerous to reach, especially during winter.\nSatellite remote sensing allows scientists to observe extensive areas without visiting every site. Optical sensors record reflected sunlight and can produce detailed images of glacier surfaces. However, cloud cover may prevent a clear view, and darkness limits observations in some seasons.\nRadar instruments offer a different advantage. They send microwave signals towards the Earth's surface and measure the energy returned to the satellite. Because radar can operate through cloud and does not depend on sunlight, it is particularly useful in regions with frequent poor weather. Researchers can compare images taken at different dates to estimate changes in glacier boundaries and surface movement.\nOne challenge is distinguishing ice from nearby snowfields and seasonal snow. A single image may be misleading, so scientists combine several observations with information about local terrain. They also use elevation models to calculate changes in surface height. When the ice becomes thinner, the measured elevation generally decreases, although the interpretation must account for snowfall and other seasonal effects.\nSatellite measurements do not replace fieldwork completely. Researchers still visit selected glaciers to check instrument estimates and collect direct measurements. This process is called ground validation. The strongest monitoring programmes combine satellite coverage, field observations and long-term records from weather stations.\nThe aim is not simply to produce maps. Reliable measurements help communities and planners assess future water availability, identify hazards from unstable ice and make better decisions about infrastructure in mountain regions.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "Glaciers move slowly under their own ______.",
+              "answer": "weight"
+            },
+            {
+              "type": "completion",
+              "q": "Glacier size responds to temperature and ______.",
+              "answer": "snowfall"
+            },
+            {
+              "type": "completion",
+              "q": "Traditional field teams measured the position of the ice ______.",
+              "answer": "margin"
+            },
+            {
+              "type": "completion",
+              "q": "Optical satellite sensors record reflected ______.",
+              "answer": "sunlight"
+            },
+            {
+              "type": "completion",
+              "q": "Cloud cover can prevent optical sensors from obtaining a clear ______.",
+              "answer": "view"
+            },
+            {
+              "type": "completion",
+              "q": "Radar instruments send ______ signals towards the Earth's surface.",
+              "answer": "microwave"
+            },
+            {
+              "type": "completion",
+              "q": "Radar observations do not depend on ______.",
+              "answer": "sunlight"
+            },
+            {
+              "type": "completion",
+              "q": "Scientists use elevation models to measure changes in surface ______.",
+              "answer": "height"
+            },
+            {
+              "type": "completion",
+              "q": "Checking satellite estimates with direct measurements is called ground ______.",
+              "answer": "validation"
+            },
+            {
+              "type": "completion",
+              "q": "Weather stations provide valuable long-term ______.",
+              "answer": "records"
+            }
+          ]
+        }
+      ]
     }
   ],
   "writing": [
