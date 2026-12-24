@@ -1147,4 +1147,288 @@ export const readingTests: ReadingTest[] = [
     }
   ]
 }
+  ,
+{
+  "id": 5,
+  "title": "Academic Reading Practice Test 5 • Coral Reef Restoration, Public Libraries & Battery Recycling",
+  "passages": [
+    "[A] Coral reefs are among the most biologically diverse marine environments, yet many have been damaged by rising sea temperatures, pollution and destructive fishing practices. When corals experience prolonged heat stress, they may expel the microscopic algae living in their tissues. This process, known as bleaching, removes an important source of energy and can eventually lead to coral death if stressful conditions continue. Local restoration projects cannot reverse global warming, but they may help damaged reef areas recover and preserve habitats while wider environmental measures are pursued.\n\n[B] One restoration technique involves growing small coral fragments in underwater nurseries. Fragments are attached to frames or suspended structures where currents provide nutrients and water movement. Once they reach a suitable size, divers transfer them to carefully selected sites on the reef. The choice of location matters: strong waves can dislodge newly attached corals, while excessive sediment can cover their surfaces and interfere with feeding. Project teams therefore assess depth, water clarity and the condition of the surrounding reef before transplantation.\n\n[C] Another approach uses naturally broken fragments collected after storms. This can reduce the need to remove healthy colonies, although the supply of suitable material is unpredictable. Some programmes also experiment with growing corals from larvae produced during spawning events. Larvae can settle on prepared surfaces, creating genetically varied groups. However, successful settlement depends on water conditions and the presence of suitable surfaces, and the young corals may be vulnerable to predators.\n\n[D] Restoration teams increasingly monitor more than the survival of transplanted corals. They record growth, reproductive activity, fish abundance and the return of other organisms. A project that produces a high number of surviving fragments may still have limited ecological value if the surrounding habitat remains degraded. Long-term monitoring can reveal whether restored patches become functioning parts of the reef rather than isolated clusters of coral.\n\n[E] Community participation is also important. Local fishers can identify changes in reef conditions and help protect restoration sites from damaging activities. Tourism operators may contribute funding or explain the purpose of temporary access restrictions to visitors. Nevertheless, projects need realistic goals and transparent reporting. Restoration is labour-intensive, and it should complement, rather than replace, measures that reduce pollution, protect coastal ecosystems and limit greenhouse-gas emissions.",
+    "[A] Public libraries have changed considerably since their earliest institutional forms. In several ancient societies, collections of written records were maintained by temples, rulers or scholars, but access was often restricted to officials and selected readers. The modern idea of a library serving a broad public developed gradually, influenced by changes in education, printing, civic organisation and beliefs about access to knowledge.\n\n[B] The expansion of printing reduced the cost of producing books and increased the number of texts available to readers. Yet affordability did not automatically create equal access. In industrial cities, long working hours, crowded housing and limited schooling meant that many people had little opportunity to use private collections. Subscription libraries offered access to members who could pay, while charitable and municipal initiatives began to provide reading rooms and lending services to wider groups.\n\n[C] The establishment of public libraries was often linked to local campaigns. Reformers argued that access to books could support literacy, independent learning and informed participation in civic life. Some employers and philanthropists funded libraries, but municipal authorities increasingly accepted responsibility for maintaining them. Public funding created a more stable service, although decisions about location, opening hours and the selection of books continued to reflect political and social priorities.\n\n[D] During the twentieth century, libraries expanded beyond lending printed volumes. They provided reference services, newspapers, children's activities and spaces for public meetings. Trained librarians helped readers locate reliable information and navigate growing collections. Later, computers and internet access became important services, particularly for people who did not have suitable equipment at home. The library's role therefore broadened from storing books to helping people use information in different forms.\n\n[E] Digital collections have created new opportunities but have not made physical libraries unnecessary. Online catalogues can connect users to resources held in distant institutions, while electronic books allow readers to borrow without travelling. However, licensing restrictions may limit how many people can use a digital title at once, and not every user has a reliable connection or the confidence to work independently online. Many libraries now combine digital provision with quiet study areas, practical assistance and community programmes. Their continuing value lies partly in offering a trusted public place where access to information is supported by human guidance.",
+    "[A] Rechargeable batteries are central to portable electronics and electric transport, but their environmental impact depends partly on what happens when they reach the end of their useful life. A discarded battery may contain valuable metals as well as materials that require careful handling. Recycling can recover some of these resources, reduce demand for newly mined materials and limit the amount of waste sent to disposal facilities. However, batteries vary in chemistry and design, so a single recycling process is not suitable for every product.\n\n[B] Collection is the first challenge. Batteries may be built into devices that consumers do not know how to open, or they may be discarded with ordinary household rubbish. Damaged units can create fire risks if they are crushed or exposed to unsuitable conditions. Collection systems therefore need clear labelling, convenient drop-off points and safe storage procedures. Retailers, local authorities and manufacturers may all have a role in informing consumers about where used batteries should be taken.\n\n[C] At a recycling facility, workers first identify and sort batteries by chemistry and condition. Some processes use mechanical treatment to separate casings and components, while others rely on chemical solutions to recover particular metals. Hydrometallurgical methods dissolve selected materials in liquid solutions, after which metals can be separated and purified. Pyrometallurgical methods use high temperatures to extract certain metals, but they may require additional treatment to recover substances that remain in slag or gases.\n\n[D] The efficiency of recycling is influenced by product design. Batteries that are difficult to disassemble can increase labour costs and make material recovery more complicated. Manufacturers can help by reducing unnecessary adhesives, providing clear information about chemical composition and designing packs that can be separated safely. Standardised labelling may also improve sorting, although different battery formats and rapid changes in technology continue to complicate the process.\n\n[E] Recycling alone cannot meet every demand for battery materials. Some metals are lost during processing, and the volume of used batteries may remain too small to supply expanding industries for many years. Reuse can delay recycling: a battery that no longer provides enough range for a vehicle may still be suitable for stationary energy storage, provided its condition is assessed carefully. A circular battery system therefore combines longer product life, repair, second-life applications, responsible collection and effective material recovery."
+  ],
+  "questions": [
+    {
+      "type": "tfng",
+      "q": "Coral bleaching can occur when corals expel algae living in their tissues.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "tfng",
+      "q": "The passage claims that local reef restoration can reverse global warming.",
+      "answer": "FALSE"
+    },
+    {
+      "type": "tfng",
+      "q": "Underwater nurseries may use frames to support growing coral fragments.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "tfng",
+      "q": "Strong waves can cause newly attached corals to become dislodged.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "tfng",
+      "q": "The supply of naturally broken coral fragments is predictable throughout the year.",
+      "answer": "FALSE"
+    },
+    {
+      "type": "tfng",
+      "q": "Larval restoration can produce groups with genetic variation.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "tfng",
+      "q": "All restoration programmes use only coral fragments collected after storms.",
+      "answer": "FALSE"
+    },
+    {
+      "type": "mcq",
+      "q": "Why do project teams assess water clarity before transplanting coral?",
+      "options": [
+        "Sediment can interfere with coral feeding",
+        "Clear water prevents all predators",
+        "It determines the age of the reef",
+        "It removes the need for monitoring"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "What does the passage suggest about measuring restoration success?",
+      "options": [
+        "Count only the fragments initially attached",
+        "Assess ecological indicators as well as coral survival",
+        "Measure the number of visiting tourists",
+        "Compare the price of nursery equipment"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "How may local fishers contribute to restoration?",
+      "options": [
+        "By identifying reef changes and helping protect sites",
+        "By replacing all scientific monitoring",
+        "By collecting healthy colonies for sale",
+        "By deciding global emissions policy"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "What is the main purpose of the final paragraph?",
+      "options": [
+        "To argue that tourism should be prohibited",
+        "To describe how community involvement can support realistic restoration",
+        "To explain the chemistry of coral bleaching",
+        "To compare the cost of different diving equipment"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "completion",
+      "q": "Bleaching can remove an important source of energy when corals expel microscopic ______.",
+      "answer": "algae"
+    },
+    {
+      "type": "completion",
+      "q": "Nursery frames allow water movement and the delivery of ______.",
+      "answer": "nutrients"
+    },
+    {
+      "type": "completion",
+      "q": "Teams may record fish abundance and coral ______ activity.",
+      "answer": "reproductive"
+    },
+    {
+      "type": "tfng",
+      "q": "Ancient collections of written records were always open to every member of society.",
+      "answer": "FALSE"
+    },
+    {
+      "type": "tfng",
+      "q": "The spread of printing increased the number of texts available to readers.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "tfng",
+      "q": "Subscription libraries generally required members to pay for access.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "tfng",
+      "q": "The passage identifies municipal authorities as the only original supporters of public libraries.",
+      "answer": "FALSE"
+    },
+    {
+      "type": "tfng",
+      "q": "Public funding helped make library services more stable.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "tfng",
+      "q": "The responsibilities of libraries remained limited to lending printed books throughout the twentieth century.",
+      "answer": "FALSE"
+    },
+    {
+      "type": "tfng",
+      "q": "Digital collections have removed the need for all physical library buildings.",
+      "answer": "FALSE"
+    },
+    {
+      "type": "mcq",
+      "q": "What restricted many industrial workers from using private book collections?",
+      "options": [
+        "A lack of interest in reading",
+        "Long working hours and limited schooling",
+        "A shortage of printing presses",
+        "A ban on municipal lending"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Why did reformers support public libraries?",
+      "options": [
+        "To replace schools with reading rooms",
+        "To encourage literacy and informed civic participation",
+        "To limit the circulation of newspapers",
+        "To make all books privately owned"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "What is one limitation of electronic book lending mentioned in the passage?",
+      "options": [
+        "Digital books cannot be searched",
+        "Licences may restrict simultaneous users",
+        "Readers must always visit the library",
+        "Online catalogues cannot list distant collections"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "What continuing value do libraries offer?",
+      "options": [
+        "A trusted place with human guidance and access to information",
+        "A guarantee that every digital title is free",
+        "A replacement for all forms of education",
+        "A service limited to people with home computers"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "completion",
+      "q": "Subscription libraries offered access to members who could ______.",
+      "answer": "pay"
+    },
+    {
+      "type": "completion",
+      "q": "Trained librarians helped readers locate reliable ______.",
+      "answer": "information"
+    },
+    {
+      "type": "completion",
+      "q": "Digital collections may be limited by licensing ______.",
+      "answer": "restrictions"
+    },
+    {
+      "type": "tfng",
+      "q": "All rechargeable batteries can be processed using the same recycling method.",
+      "answer": "FALSE"
+    },
+    {
+      "type": "tfng",
+      "q": "Damaged batteries can present fire risks during collection and storage.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "tfng",
+      "q": "Hydrometallurgical methods use liquid solutions to recover selected materials.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "tfng",
+      "q": "Pyrometallurgical processes always recover every substance without further treatment.",
+      "answer": "FALSE"
+    },
+    {
+      "type": "tfng",
+      "q": "Product design can affect the cost and complexity of battery recycling.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "tfng",
+      "q": "The passage states that recycled materials already meet all future battery-industry demand.",
+      "answer": "FALSE"
+    },
+    {
+      "type": "mcq",
+      "q": "Why are clear labels and convenient collection points important?",
+      "options": [
+        "They encourage safe disposal and sorting",
+        "They make batteries last indefinitely",
+        "They remove the need for chemistry checks",
+        "They prevent all battery damage"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "What is a characteristic of hydrometallurgical recycling?",
+      "options": [
+        "It uses high temperatures only",
+        "It dissolves selected materials in liquid solutions",
+        "It avoids separating metals",
+        "It stores batteries for later reuse"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "How can manufacturers make recycling easier?",
+      "options": [
+        "Use more permanent adhesives",
+        "Avoid publishing chemical information",
+        "Design battery packs for safer disassembly",
+        "Make every battery a different shape"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "What does the passage mean by a second-life application?",
+      "options": [
+        "Using a battery for another purpose after vehicle use",
+        "Selling a new battery at a discount",
+        "Recycling a battery before it is used",
+        "Keeping a damaged battery in storage"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "completion",
+      "q": "Recycling can reduce demand for newly ______ materials.",
+      "answer": "mined"
+    },
+    {
+      "type": "completion",
+      "q": "High-temperature recycling may leave some substances in slag or ______.",
+      "answer": "gases"
+    }
+  ]
+}
 ];
