@@ -10628,6 +10628,296 @@
           ]
         }
       ]
+    },
+    {
+      "id": 15,
+      "title": "IELTS Listening Practice Test 15",
+      "parts": [
+        {
+          "part": 1,
+          "script": "Part 1. You will hear a telephone conversation at Lakeside Outdoor Centre. [pause] Employee: Lakeside Outdoor Centre, bookings desk. Caller: I'd like to reserve equipment for a weekend camping trip beginning 12 July. Employee: How many people? Caller: Four adults. Employee: A four-person tent is available for twenty-eight pounds for the weekend. Sleeping bags are six pounds each. A portable stove costs nine pounds, and a cooking set costs four pounds. Caller: I'll take the tent, four sleeping bags and the stove. Employee: Do you need walking poles? Caller: No. Employee: Your name and contact number? Caller: Daniel Price, 07700 412 638. Employee: Collection is from the equipment office after three on Friday. Return everything by ten on Monday morning. Caller: Is a deposit required? Employee: Yes, fifty pounds, refundable. Pay by card when you collect the equipment. Caller: Could you email the confirmation? Employee: Of course.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "The customer is arranging equipment for a ______ trip.",
+              "answer": "camping"
+            },
+            {
+              "type": "completion",
+              "q": "The weekend begins on 12 ______.",
+              "answer": "July"
+            },
+            {
+              "type": "completion",
+              "q": "There will be four ______ on the trip.",
+              "answer": "adults"
+            },
+            {
+              "type": "completion",
+              "q": "The four-person tent costs ______ pounds.",
+              "answer": "twenty-eight | 28"
+            },
+            {
+              "type": "completion",
+              "q": "Each sleeping bag costs ______ pounds to hire.",
+              "answer": "six | 6"
+            },
+            {
+              "type": "completion",
+              "q": "The portable stove costs ______ pounds.",
+              "answer": "nine | 9"
+            },
+            {
+              "type": "completion",
+              "q": "The customer's surname is ______.",
+              "answer": "Price"
+            },
+            {
+              "type": "completion",
+              "q": "Equipment collection is after three on ______.",
+              "answer": "Friday"
+            },
+            {
+              "type": "completion",
+              "q": "All equipment must be returned by ten on ______ morning.",
+              "answer": "Monday"
+            },
+            {
+              "type": "completion",
+              "q": "The refundable deposit is ______ pounds.",
+              "answer": "fifty | 50"
+            }
+          ]
+        },
+        {
+          "part": 2,
+          "script": "Part 2. A guide introduces the Riverside Craft Market. [pause] Welcome to the first Riverside Craft Market, held in the renovated railway warehouse, not the outdoor square. There are thirty-two stalls offering handmade furniture, ceramics, textiles and locally produced food. The pottery demonstration takes place at eleven thirty in Workshop Room B. Visitors wishing to try it should collect a ticket from the information desk before ten thirty. Children can join a free paper-making session in the family area. It runs from midday until two, and materials are provided. The café is on the upper floor, reached by the staircase beside the main entrance. The lift is out of service. The nearest car park is the public one on Mill Lane. Bicycle racks are beside the eastern entrance. All stalls accept card payments, and a cash point is outside the warehouse. A quiet room is next to the first-aid office. The winner of the best stall award will be announced at three fifteen near the main stage.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "Where is the craft market being held?",
+              "options": [
+                "In the outdoor square",
+                "In the railway warehouse",
+                "At the town library",
+                "In the sports centre"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "What time does the pottery demonstration begin?",
+              "options": [
+                "Ten thirty",
+                "Eleven",
+                "Eleven thirty",
+                "Midday"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "Where should visitors collect a ticket for the pottery activity?",
+              "options": [
+                "At the café",
+                "In Workshop Room B",
+                "At the information desk",
+                "Near the main stage"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "What is provided for the paper-making session?",
+              "options": [
+                "Protective clothing",
+                "All materials",
+                "A printed certificate",
+                "Refreshments"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "Where can visitors park their cars?",
+              "options": [
+                "Beside the eastern entrance",
+                "On Mill Lane",
+                "Behind the café",
+                "In the outdoor square"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "completion",
+              "q": "There are ______ stalls at the market.",
+              "answer": "thirty-two | 32"
+            },
+            {
+              "type": "completion",
+              "q": "The paper-making session is in the ______ area.",
+              "answer": "family"
+            },
+            {
+              "type": "completion",
+              "q": "The café is on the ______ floor.",
+              "answer": "upper"
+            },
+            {
+              "type": "completion",
+              "q": "Bicycle racks are beside the ______ entrance.",
+              "answer": "eastern"
+            },
+            {
+              "type": "completion",
+              "q": "The best stall award will be announced at three ______.",
+              "answer": "fifteen"
+            }
+          ]
+        },
+        {
+          "part": 3,
+          "script": "Part 3. Postgraduate students Mei and Oliver discuss a study of public-library use. [pause] Mei: People still visit libraries for printed books, but many also use them as quiet workspaces. Oliver: Did age groups differ? Mei: Younger respondents mentioned digital study resources more often, while older respondents emphasised newspapers and community activities. Oliver: We should not generalise too much. Our survey was distributed mainly through the university mailing list. Mei: Yes, students are over-represented. We must state that limitation. Oliver: Could we interview people who do not attend university? Mei: The deadline is close, but we can conduct four short interviews at the central library this week. Oliver: We should compare weekday and weekend use. Saturday is the busiest day, although we don't know why. Mei: The interviews might explain that. I'll revise the questionnaire analysis and write the limitations section. Oliver: I'll prepare two graphs showing weekday and weekend differences. Mei: Our presentation is on 6 May. Slides must reach the tutor by 2 May. Oliver: I'll finish the graphs by the end of next week.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "What is one reason people continue to visit public libraries?",
+              "options": [
+                "To borrow printed books",
+                "To use sports facilities",
+                "To attend language examinations",
+                "To purchase newspapers"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "mcq",
+              "q": "What did younger respondents mention more frequently?",
+              "options": [
+                "Community activities",
+                "Digital study resources",
+                "Printed newspapers",
+                "Local history groups"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "What is the main limitation of the survey?",
+              "options": [
+                "It included too few questions",
+                "It was distributed mainly through a university mailing list",
+                "It only covered weekend visitors",
+                "It was conducted in one month"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "How many additional interviews do the students plan to conduct?",
+              "options": [
+                "Two",
+                "Three",
+                "Four",
+                "Six"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "Which day has the highest number of library visitors?",
+              "options": [
+                "Monday",
+                "Wednesday",
+                "Friday",
+                "Saturday"
+              ],
+              "answer": 3
+            },
+            {
+              "type": "completion",
+              "q": "Older respondents emphasised newspapers and community ______.",
+              "answer": "activities"
+            },
+            {
+              "type": "completion",
+              "q": "The extra interviews will take place at the central ______.",
+              "answer": "library"
+            },
+            {
+              "type": "completion",
+              "q": "Mei will write the limitations ______.",
+              "answer": "section"
+            },
+            {
+              "type": "completion",
+              "q": "Oliver will prepare two ______.",
+              "answer": "graphs"
+            },
+            {
+              "type": "completion",
+              "q": "The students must send their slides by 2 ______.",
+              "answer": "May"
+            }
+          ]
+        },
+        {
+          "part": 4,
+          "script": "Part 4. A lecture explains how urban trees help manage rainfall. [pause] Trees provide shade, but also play a role in rainfall management. When rain reaches a canopy, some water is held temporarily on leaves and branches. This is called interception. It may later evaporate or drip slowly to the ground. Roots influence water movement through soil. By creating channels and maintaining soil structure, roots can increase the amount of water entering the ground rather than flowing across the surface. This is infiltration. In areas with large paved surfaces, rainfall can move quickly into drains and overwhelm them during intense storms. Trees can reduce the speed and volume of runoff, though they cannot prevent all flooding. The effectiveness of planting depends on species selection: trees differ in canopy size, root structure and tolerance of local conditions. Soil quality matters too. Compacted soil restricts root growth and reduces infiltration, so sites may need preparation. Young trees require regular watering during dry periods, and damaged branches should be inspected after severe weather. Planners increasingly combine tree planting with rain gardens and permeable pavements. These measures slow water movement and improve neighbourhood resilience. Long-term survival and suitable locations are more meaningful measures of success than simply counting trees.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "Water held temporarily on leaves and branches is called ______.",
+              "answer": "interception"
+            },
+            {
+              "type": "completion",
+              "q": "Tree roots can help maintain soil ______.",
+              "answer": "structure"
+            },
+            {
+              "type": "completion",
+              "q": "The movement of water into the ground is known as ______.",
+              "answer": "infiltration"
+            },
+            {
+              "type": "completion",
+              "q": "Large paved surfaces can send rainfall rapidly into ______.",
+              "answer": "drains"
+            },
+            {
+              "type": "completion",
+              "q": "Trees can reduce the speed and volume of surface ______.",
+              "answer": "runoff"
+            },
+            {
+              "type": "completion",
+              "q": "Tree species differ in canopy size and root ______.",
+              "answer": "structure"
+            },
+            {
+              "type": "completion",
+              "q": "Compacted soil restricts root ______.",
+              "answer": "growth"
+            },
+            {
+              "type": "completion",
+              "q": "Young trees need regular watering during dry ______.",
+              "answer": "periods"
+            },
+            {
+              "type": "completion",
+              "q": "Urban planners may combine trees with rain gardens and permeable ______.",
+              "answer": "pavements"
+            },
+            {
+              "type": "completion",
+              "q": "Long-term tree ______ is a meaningful measure of success.",
+              "answer": "survival"
+            }
+          ]
+        }
+      ]
     }
   ],
   "writing": [
