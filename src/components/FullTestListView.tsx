@@ -38,16 +38,16 @@ export const FullTestListView: React.FC<FullTestListViewProps> = ({
                 Full 4-Skill Academic Battery
               </span>
               <span className="text-xs text-slate-300 font-medium">
-                20 Full Cambridge & British Council Simulation Tests
+                20 Original IELTS-style Academic Practice Tests
               </span>
             </div>
             <h1 className="text-2xl sm:text-3xl font-black tracking-tight text-white">
-              20 Complete IELTS Academic Examinations
+              20 Complete IELTS Academic Practice Tests
             </h1>
             <p className="mt-2 text-sm text-slate-300 max-w-2xl leading-relaxed">
               Experience the authentic timed test environment. Each complete examination integrates all 4 skills in sequence: 
               <strong> 40 Listening questions, 40 Reading questions, Writing Tasks 1 & 2, and 3-part Speaking interview</strong>. 
-              At the conclusion, upload your candidate photo to issue your officially verified Test Report Form (TRF).
+              At the conclusion, you can download a Vocabino practice report. It is not an official IELTS Test Report Form (TRF).
             </p>
           </div>
 
