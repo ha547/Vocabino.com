@@ -345,7 +345,7 @@ export const AutonomousExaminerRoom: React.FC<AutonomousExaminerRoomProps> = ({
       });
     } catch (e) {
       console.warn("Evaluation fetch warning:", e);
-      setStatusMessage("This answer could not be evaluated. Please retry when the connection is restored.");
+      setStatusMessage("This response could not be evaluated and has not received a band score.");
       onQuestionEvaluated(activePart === 3 ? 3 : 1, qIndex, {
         transcript: candidateTranscript,
         analysis: null,
