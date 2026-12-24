@@ -1,10 +1,13 @@
 {
   "name": "Vocabino",
-  "description": "Official IELTS Academic Examination & Assessment Platform by Vocabino Institute with 80 standard tests, 20 full 4-skill simulations, 110+ masterclass stories, YouTube video lecture streaming, and verifiable official Test Report Form (TRF) certificates.",
+  "description": "Independent IELTS Academic practice platform by Vocabino. Includes practice activities for Reading, Listening, Writing and Speaking, full mock practice sessions, study guides and automated learning feedback. Vocabino reports are local practice summaries, not official IELTS Test Report Forms.",
   "requestFramePermissions": [
     "microphone"
   ],
   "majorCapabilities": [
-    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+    "Independent IELTS-style practice",
+    "Automated writing and speaking feedback",
+    "Local browser-based progress tracking",
+    "Promotions-only advertising when configured"
   ]
 }
