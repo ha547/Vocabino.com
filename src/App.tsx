@@ -97,6 +97,7 @@ export default function App() {
     }
   };
 
+  const totalPracticeActivities = ieltsDatabase.reading.length + ieltsDatabase.listening.length + ieltsDatabase.writing.length + ieltsDatabase.speaking.length;
   const completedCount = Object.keys(progress.completed).length;
 
   const canGoBack = Boolean(activeTest || activeFullTest || currentTab !== "dashboard");
@@ -134,7 +135,7 @@ export default function App() {
           window.scrollTo({ top: 0, behavior: "smooth" });
         }}
         completedCount={completedCount}
-        totalTests={80}
+        totalTests={totalPracticeActivities}
         onResetProgress={handleResetAllProgress}
         canGoBack={canGoBack}
         onBack={handleUniversalBack}
