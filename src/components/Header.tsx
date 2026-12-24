@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { TestSection } from "../types/ielts";
 import { stopAllActiveMedia } from "../utils/audioControl";
-import { LingofiLogo } from "./LingofiLogo";
+import { VocabinoLogo } from "./LingofiLogo";
 import { CreatorProfileModal } from "./CreatorProfileModal";
 import { 
   BookOpen, 
@@ -126,7 +126,7 @@ export const Header: React.FC<HeaderProps> = ({
               onClick={() => handleNavClick("dashboard")}
               className="flex items-center gap-3 text-left transition-opacity hover:opacity-90 focus:outline-hidden cursor-pointer"
             >
-              <LingofiLogo size="md" />
+              <VocabinoLogo size="md" />
               <div className="hidden xl:block">
                 <span className="text-[11px] text-slate-500 font-medium">
                   IELTS Academic Practice & Preparation
@@ -418,7 +418,7 @@ export const Header: React.FC<HeaderProps> = ({
             className="flex items-center text-left cursor-pointer active:opacity-80 shrink-0"
             title="Vocabino Institute Home"
           >
-            <LingofiLogo size="sm" className="shrink-0" />
+            <VocabinoLogo size="sm" className="shrink-0" />
           </button>
         </div>
 
@@ -633,7 +633,7 @@ export const Header: React.FC<HeaderProps> = ({
             {/* Top Navigation Bar inside Full-Screen Menu */}
             <div className="flex items-center justify-between border-b border-slate-800 bg-slate-900/90 px-4 sm:px-6 py-4">
               <div className="flex items-center gap-2">
-                <LingofiLogo size="md" variant="white" />
+                <VocabinoLogo size="md" variant="white" />
                 <span className="hidden sm:inline-block text-[11px] font-bold text-slate-400 border-l border-slate-700 pl-2 ml-2">
                   Full Screen Portal
                 </span>
