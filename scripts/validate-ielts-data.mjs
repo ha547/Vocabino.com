@@ -8,7 +8,7 @@ const fail = (message) => {
 const assert = (condition, message) => {
   if (!condition) fail(message);
 };
-const normalize = (value) => String(value ?? "").toLowerCase().replace(/\\s+/g, " ").trim();
+const normalize = (value) => String(value ?? "").toLowerCase().replace(/\s+/g, " ").trim();
 
 const readingSource = await readFile("src/data/readingTestsData.ts", "utf8");
 const readingStart = readingSource.indexOf("= [", readingSource.indexOf("export const readingTests")) + 2;
