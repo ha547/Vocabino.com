@@ -23,7 +23,9 @@ test("Listening practice band boundaries", () => {
 });
 
 test("answer normalization removes punctuation and currency symbols", () => {
-  assert.equal(normalizeAnswer(" £25.00! "), "2500");
+  assert.equal(normalizeAnswer(" £25.00! "), "25.00");
+  assert.equal(isAnswerCorrect("25.00", "25 pounds"), true);
+  assert.equal(isAnswerCorrect("25abc", "25 pounds"), false);
 });
 
 test("MCQ answer keys compare numeric option indexes", () => {
