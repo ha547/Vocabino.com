@@ -163,7 +163,7 @@ app.post("/api/analyze-writing", async (req, res) => {
 
     const prompt = `You are a certified IELTS Academic Writing Senior Examiner.
 
-Evaluate this candidate response according to the official IELTS 9-band descriptors with PRECISE half-band differentiation.
+Evaluate this candidate response using publicly available IELTS band descriptors with PRECISE half-band differentiation.
 
 CRITICAL SCORING RULES:
 
@@ -583,7 +583,7 @@ app.post("/api/transcribe-and-evaluate-audio", async (req, res) => {
     ) {
       const prompt = `You are an AI speaking-feedback assistant. You are not an IELTS examiner and must not claim certification or official status.
 
-Evaluate this candidate's spoken response according to official IELTS Speaking criteria.
+Evaluate this candidate's spoken response using publicly available IELTS Speaking assessment criteria.
 
 CRITICAL SCORING RULES:
 
