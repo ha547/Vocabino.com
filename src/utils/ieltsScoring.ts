@@ -129,7 +129,11 @@ export function isAnswerCorrect(userAnswer: string | number | undefined, expecte
   if (userAnswer === undefined || userAnswer === null) return false;
 
   if (typeof expectedAnswer === "number") {
-    return String(userAnswer).trim() !== "" && Number(userAnswer) === expectedAnswer;
+    const normalized = normalizeAnswer(userAnswer).replace(/-/g, " ").trim();
+    return normalized !== "" && (
+      Number(normalized) === expectedAnswer ||
+      parseComparableNumber(normalized) === expectedAnswer
+    );
   }
 
   const normalizedUser = normalizeAnswer(userAnswer).replace(/-/g, " ").replace(/\s+/g, " ").trim();
