@@ -41,11 +41,6 @@ interface CertificateTRFProps {
   initialCandidateDetails?: {
     candidateName?: string;
     candidateId?: string;
-    dob?: string;
-    sex?: "M" | "F";
-    countryOrigin?: string;
-    firstLanguage?: string;
-    photoUrl?: string;
     scores?: {
       listening?: number;
       reading?: number;
@@ -63,7 +58,6 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
   initialCandidateDetails 
 }) => {
   const certificateRef = useRef<HTMLDivElement>(null);
-  const fileInputRef = useRef<HTMLInputElement>(null);
   const [isGeneratingImage, setIsGeneratingImage] = useState(false);
   const [downloadSuccess, setDownloadSuccess] = useState(false);
   const [isEditOpen, setIsEditOpen] = useState(false);
@@ -187,12 +181,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
   // Candidate Details state
   const [candidateName, setCandidateName] = useState(initialCandidateDetails?.candidateName || "");
   const [candidateId, setCandidateId] = useState(initialCandidateDetails?.candidateId || "");
-  const [dob, setDob] = useState(initialCandidateDetails?.dob || "");
-  const [sex, setSex] = useState<"M" | "F">(initialCandidateDetails?.sex || "M");
-  const [countryOrigin, setCountryOrigin] = useState(initialCandidateDetails?.countryOrigin || "");
-  const [nationality, setNationality] = useState("");
-  const [firstLanguage, setFirstLanguage] = useState(initialCandidateDetails?.firstLanguage || "");
-  const [centreNumber, setCentreNumber] = useState("VBP");
+  const centreNumber = "VBP";
   const [testDate, setTestDate] = useState(() => {
     const d = new Date();
     const months = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
@@ -200,7 +189,6 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
   });
   // Practice report reference is supplied by the candidate and should not contain sensitive identifiers
 
-  const [candidatePhoto, setCandidatePhoto] = useState<string | null>(initialCandidateDetails?.photoUrl || null);
 
   // Calculate an estimated practice band using the IELTS rounding convention
   const calculateOverall = (): number => {
@@ -239,15 +227,9 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
     registerIssuedCertificate({
       candidateName,
       candidateId,
-      dob,
-      sex,
-      countryOrigin,
-      nationality,
-      firstLanguage,
       centreNumber,
       testDate,
       candidateNumber,
-      photoUrl: candidatePhoto || undefined,
       scores: {
         listening: listeningBand,
         reading: readingBand,
@@ -259,15 +241,9 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
   }, [
     candidateName,
     candidateId,
-    dob,
-    sex,
-    countryOrigin,
-    nationality,
-    firstLanguage,
     centreNumber,
     testDate,
     candidateNumber,
-    candidatePhoto,
     listeningBand,
     readingBand,
     writingBand,
@@ -276,24 +252,6 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
     isAllCompleted,
     trfNumber,
   ]);
-
-  // Handle Photo Upload
-  const handlePhotoUpload = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const file = e.target.files?.[0];
-    if (file) {
-      if (file.size > 8 * 1024 * 1024) {
-        alert("Please upload an image smaller than 8MB.");
-        return;
-      }
-      const reader = new FileReader();
-      reader.onload = event => {
-        if (event.target?.result) {
-          setCandidatePhoto(event.target.result as string);
-        }
-      };
-      reader.readAsDataURL(file);
-    }
-  };
 
   // Auto-sync indicator (read-only verification)
   const isScoreLocked = true;
@@ -516,15 +474,6 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
   return (
     <div className="flex flex-col gap-6">
       <div role="note" className="rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed text-blue-950"><strong>Important:</strong> This is a Vocabino-generated practice report based on platform activity. It is not an official IELTS Test Report Form and is not issued, endorsed or verified by IELTS, IDP, the British Council or Cambridge.</div>
-      {/* Hidden File Input for Photo Upload */}
-      <input
-        type="file"
-        ref={fileInputRef}
-        onChange={handlePhotoUpload}
-        accept="image/png, image/jpeg, image/webp"
-        className="hidden"
-      />
-
       {/* Practice report reference information */}
       <div className="rounded-2xl border-2 border-amber-400 bg-amber-50 p-4 shadow-xs flex items-start gap-3.5">
         <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-amber-200 text-amber-900">
@@ -647,9 +596,9 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
           >
             <div className="flex flex-wrap items-center justify-between pb-3 border-b border-slate-200 gap-2">
               <div>
-                <h3 className="text-sm font-bold text-slate-800">Learner details and optional profile image</h3>
+                <h3 className="text-sm font-bold text-slate-800">Optional learner details</h3>
                 <p className="text-xs text-slate-500">
-                  Add optional learner details and a profile image to your Vocabino practice report.
+                  Add a display name or a non-sensitive reference if you wish.
                 </p>
               </div>
               <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-bold">
@@ -658,142 +607,14 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
               </div>
             </div>
 
-            <div className="mt-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-              {/* Photo upload field */}
-              <div className="sm:col-span-2 lg:col-span-1 rounded-xl border border-dashed border-slate-300 bg-white p-3 flex flex-col items-center justify-center text-center">
-                <div className="relative h-24 w-20 rounded-lg overflow-hidden border border-slate-300 bg-slate-100 flex items-center justify-center shadow-xs">
-                  {candidatePhoto ? (
-                    <img src={candidatePhoto} alt="Candidate" className="h-full w-full object-cover" />
-                  ) : (
-                    <User className="h-10 w-10 text-slate-400" />
-                  )}
-                </div>
-                <button
-                  type="button"
-                  onClick={() => fileInputRef.current?.click()}
-                  className="mt-2.5 flex items-center gap-1.5 rounded-lg bg-slate-900 px-3 py-1.5 text-[11px] font-bold text-white hover:bg-slate-800 cursor-pointer"
-                >
-                  <Upload className="h-3 w-3" />
-                  {candidatePhoto ? "Change Photo" : "Upload Profile Photo"}
-                </button>
-                <span className="text-[10px] text-slate-400 mt-1">JPG or PNG (max 8MB)</span>
-              </div>
-
-              <div>
-                <label className="text-[11px] font-bold text-slate-600 uppercase">Candidate Full Name</label>
-                <input
-                  type="text"
-                  value={candidateName}
-                  onChange={e => setCandidateName(e.target.value.toUpperCase())}
-                  className="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-900 focus:border-red-500 focus:outline-none"
-                />
-              </div>
-
-              <div>
-                <label className="text-[11px] font-bold text-slate-600 uppercase">Optional Candidate Reference</label>
-                <input
-                  type="text"
-                  value={candidateId}
-                  onChange={e => setCandidateId(e.target.value.toUpperCase())}
-                  placeholder="e.g. P98421049B"
-                  className="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-900 focus:border-red-500 focus:outline-none"
-                />
-                <span className="text-[10px] text-slate-400 mt-0.5 block">
-                  Use a non-sensitive reference only. Do not enter a passport number or government ID.
-                </span>
-              </div>
-
-              <div>
-                <label className="text-[11px] font-bold text-slate-600 uppercase">Date of Birth (DD/MM/YYYY)</label>
-                <input
-                  type="text"
-                  value={dob}
-                  onChange={e => setDob(e.target.value)}
-                  className="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-900 focus:border-red-500 focus:outline-none"
-                />
-              </div>
-
-              <div>
-                <label className="text-[11px] font-bold text-slate-600 uppercase">Sex</label>
-                <select
-                  value={sex}
-                  onChange={e => setSex(e.target.value as "M" | "F")}
-                  className="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-900 focus:border-red-500 focus:outline-none"
-                >
-                  <option value="M">Male (M)</option>
-                  <option value="F">Female (F)</option>
-                </select>
-              </div>
-
-              <div>
-                <label className="text-[11px] font-bold text-slate-600 uppercase">Country of Origin</label>
-                <input
-                  type="text"
-                  value={countryOrigin}
-                  onChange={e => setCountryOrigin(e.target.value.toUpperCase())}
-                  className="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-900 focus:border-red-500 focus:outline-none"
-                />
-              </div>
-
-              <div>
-                <label className="text-[11px] font-bold text-slate-600 uppercase">First Language</label>
-                <input
-                  type="text"
-                  value={firstLanguage}
-                  onChange={e => setFirstLanguage(e.target.value.toUpperCase())}
-                  className="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-900 focus:border-red-500 focus:outline-none"
-                />
-              </div>
-
-              <div>
-                <label className="text-[11px] font-bold text-slate-600 uppercase">Practice Date</label>
-                <input
-                  type="text"
-                  value={testDate}
-                  onChange={e => setTestDate(e.target.value.toUpperCase())}
-                  className="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-900 focus:border-red-500 focus:outline-none"
-                />
-              </div>
-
-              {/* Read-only saved practice scores */}
-              <div className="sm:col-span-2 lg:col-span-4 mt-2 rounded-xl border border-slate-200 bg-white p-4 shadow-2xs">
-                <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-3 border-b border-slate-100 gap-2">
-                  <div className="flex items-center gap-2">
-                    <Lock className="h-4 w-4 text-red-600" />
-                    <div>
-                      <span className="text-xs font-bold text-slate-900">Vocabino Practice Record: Highest Recorded Attempt</span>
-                      <p className="text-[11px] text-slate-500">Manual score editing is strictly disabled. Scores are securely recorded from your highest-scoring test attempts.</p>
-                    </div>
-                  </div>
-                  <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-[11px] font-mono font-bold">
-                    <span>Overall Band:</span>
-                    <strong className="text-red-700">{calculateOverall().toFixed(1)}</strong>
-                  </div>
-                </div>
-
-                <div className="mt-3 grid grid-cols-2 sm:grid-cols-4 gap-3">
-                  {activeSkills.map(s => (
-                    <div key={s.id} className="rounded-lg border border-emerald-200 bg-emerald-50/50 p-2.5">
-                      <div className="flex items-center justify-between">
-                        <span className="text-[10px] font-extrabold uppercase tracking-wide text-slate-700 block">{s.label}</span>
-                        <span className="text-[9px] font-bold text-emerald-700 bg-emerald-100 px-1.5 py-0.2 rounded-sm">Recorded</span>
-                      </div>
-                      <div className="mt-1 flex items-baseline gap-1.5">
-                        <span className="text-lg font-black text-slate-900">{s.band.toFixed(1)}</span>
-                        <span className="text-[10px] font-bold text-slate-400">/ 9.0</span>
-                      </div>
-                      <span className="text-[10px] text-slate-500 font-medium block truncate mt-0.5">
-                        Coordinated Test Score
-                      </span>
-                    </div>
-                  ))}
-                  {activeSkills.length < 4 && (
-                    <div className="col-span-2 sm:col-span-4 rounded-lg border border-dashed border-slate-200 bg-slate-50 p-2.5 text-[11px] text-slate-600">
-                      <strong>Note:</strong> Unattempted modules are not shown on your certificate. Taking any examination test will immediately coordinate and record its score here.
-                    </div>
-                  )}
-                </div>
-              </div>
+            <div className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <label className="text-[11px] font-bold text-slate-600 uppercase">Optional learner name
+                <input type="text" value={candidateName} onChange={e => setCandidateName(e.target.value)} className="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-medium text-slate-900 focus:border-blue-600 focus:outline-none" />
+              </label>
+              <label className="text-[11px] font-bold text-slate-600 uppercase">Optional learner reference
+                <input type="text" value={candidateId} onChange={e => setCandidateId(e.target.value)} placeholder="A reference you choose" className="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-medium text-slate-900 focus:border-blue-600 focus:outline-none" />
+                <span className="mt-1 block text-[10px] font-normal normal-case text-slate-500">Do not enter a passport number, government ID or other sensitive identifier.</span>
+              </label>
             </div>
 
             <div className="mt-4 pt-3 border-t border-slate-200 flex items-center justify-between">
@@ -869,13 +690,6 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
               <p className="mt-1 text-xs text-blue-900">{isAllCompleted ? "This estimate is calculated from four recorded practice attempts. It is not an official IELTS band score." : "Complete all four skills to calculate a combined practice estimate."}</p>
             </div>
           </section>
-
-          {candidatePhoto && (
-            <div className="flex items-center gap-3 border-t border-slate-200 pt-4">
-              <img src={candidatePhoto} alt="Learner supplied profile" className="h-14 w-14 rounded-full object-cover" />
-              <p className="text-xs text-slate-500">Optional profile image supplied by the learner. It is not an identity check.</p>
-            </div>
-          )}
 
           <footer className="border-t border-slate-200 pt-4 text-xs leading-6 text-slate-600">
             <strong>Important:</strong> Vocabino is an independent preparation resource. This downloadable practice summary is generated from activity stored in your browser. It is not issued, endorsed, authenticated or verified by IELTS, the British Council, IDP or Cambridge University Press &amp; Assessment. Do not use it as proof of an IELTS result.
