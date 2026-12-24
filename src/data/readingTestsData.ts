@@ -1,4 +1,4 @@
-// Three curated IELTS-style Academic Reading practice sets with original passages and answer keys.
+// Original IELTS-style Academic Reading practice sets with passages and answer keys.
 import { ReadingTest } from "../types/ielts";
 
 export const readingTests: ReadingTest[] = [
@@ -862,857 +862,1125 @@ export const readingTests: ReadingTest[] = [
         "answer": "representative"
       }
     ]
+  },
+  {
+    "id": 4,
+    "title": "Academic Reading Practice Test 4 • Urban Heat Adaptation, Endangered Languages & Radio Astronomy",
+    "passages": [
+      "[A] Cities are often several degrees warmer than their surrounding countryside, a phenomenon commonly called the urban heat-island effect. Buildings and roads absorb solar energy during the day and release it slowly after sunset. Dark surfaces, limited vegetation and waste heat from vehicles and air-conditioning systems can intensify the effect. The consequences are not distributed evenly: residents in densely built districts with little tree cover may face greater exposure than people living near parks or water.\n\n[B] One response is to increase urban shade. Trees cool streets through both shading and evapotranspiration, the process by which water moves from soil through plants and evaporates from leaves. However, planting programmes require careful selection. Species must tolerate local conditions, provide an adequate canopy and avoid damaging underground pipes or overhead cables. Young trees also need watering and protection until their roots are established. A city that counts only the number of trees planted may therefore overestimate the success of its programme.\n\n[C] Reflective roofs offer another intervention. A light-coloured roof absorbs less solar radiation than a dark one, reducing the heat transferred into the building. Some cities provide grants to encourage property owners to install reflective coatings, although the performance of a coating can decline as dust accumulates. Green roofs, by contrast, support vegetation in a layer of engineered growing medium. They can retain rainwater and provide habitat, but their installation may require structural assessment because saturated soil adds weight.\n\n[D] Researchers increasingly argue that no single measure is sufficient. A shaded street may still be uncomfortable if nearby buildings prevent air movement, while a reflective roof does little for pedestrians waiting at an unshaded bus stop. Effective plans combine surface changes, vegetation, building design and public facilities. They also identify vulnerable groups, including older people and outdoor workers, and provide accessible cooling spaces during heat alerts.\n\n[E] Evaluation is essential. Temperature sensors should be placed at different heights and in contrasting neighbourhoods, with measurements taken at comparable times. Satellite images can reveal broad surface-temperature patterns, but they do not directly measure the conditions experienced by a person walking at street level. Combining remote sensing with local observations and residents' reports gives planners a more complete picture. Long-term monitoring can show whether an intervention remains effective as trees mature, materials weather and the climate changes.",
+      "[A] Around the world, thousands of languages are used by communities of very different sizes. A language may become endangered when children no longer learn it as their first language, even if older speakers continue to use it regularly. The causes are rarely simple. Migration, schooling in a dominant language, economic pressure and the belief that a local language offers few employment opportunities can all influence family decisions.\n\n[B] Documentation projects often begin by recording conversations with fluent speakers. Researchers may also collect songs, stories, place names and specialist vocabulary relating to local environments. Audio recordings preserve pronunciation and rhythm, while video can capture gestures and the physical context of communication. Yet recording alone does not ensure that a language will remain in everyday use. Archives are valuable resources, but they cannot replace the social relationships through which children acquire language.\n\n[C] Community-led teaching can strengthen those relationships. Some programmes pair older speakers with young learners in informal settings such as kitchens, gardens and workshops. Others develop classes for parents who want to use the language at home. The most effective approach depends on local priorities: a community with many fluent adults may focus on family transmission, whereas a community with very few speakers may first need intensive learning materials and trained teachers.\n\n[D] Digital technology has expanded the range of available tools. Online dictionaries allow users to search for words, listen to pronunciation and contribute examples. Messaging groups can connect speakers who live far apart, and keyboard software makes it easier to write in languages that use unfamiliar characters. Nevertheless, access to reliable internet and suitable devices is uneven. Digital projects also need clear decisions about who controls recordings and whether sensitive cultural material may be shared publicly.\n\n[E] Linguistic revitalisation is therefore not simply a technical exercise. It involves decisions about identity, education, privacy and the distribution of resources. Outside researchers can provide training and equipment, but community members should determine the goals and conditions of a project. Progress may be measured not only by the number of archived words, but by whether young people use the language with relatives, create new songs or choose it for ordinary conversation.",
+      "[A] Radio astronomy studies objects in space by detecting radio waves rather than visible light. These waves can pass through clouds of cosmic dust that obscure optical observations, allowing astronomers to investigate regions where stars are forming. Radio observations also reveal emissions from energetic particles moving through magnetic fields and from clouds of cold gas that may be difficult to detect by other means.\n\n[B] A radio telescope does not always resemble the familiar single dish. Some observatories connect many antennas across a wide area and combine their signals using a technique called interferometry. The resulting instrument can achieve the resolving power of a much larger telescope, although its performance depends on accurate timing and the precise measurement of distances between antennas. The method is especially useful when astronomers need to distinguish fine structures in a distant object.\n\n[C] The collected signals are extremely weak. Engineers use sensitive receivers and carefully designed electronics to amplify them without adding excessive noise. Observatories are often placed far from major population centres because mobile networks, radar systems and household devices can produce interference. Even in remote locations, researchers must identify and remove unwanted signals during data processing. This task has become more demanding as wireless communication has expanded.\n\n[D] Radio astronomy also requires substantial computing resources. A modern array may generate more data in a short period than a research team can inspect manually. Software calibrates the measurements, corrects for atmospheric and instrumental effects, and combines observations into images. Algorithms can identify patterns, but astronomers still need to assess whether an apparent signal is genuine or an artefact introduced by processing.\n\n[E] International cooperation is increasingly important. Different observatories can observe the same object at different frequencies, and combining their findings helps scientists build a fuller account of its physical properties. Shared standards make it easier to compare measurements, while open data policies allow independent teams to test published conclusions. The challenge is to balance broad access with the cost of maintaining facilities and processing large datasets."
+    ],
+    "questions": [
+      {
+        "type": "tfng",
+        "q": "Urban heat islands can remain warmer than nearby rural areas after sunset.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "The urban heat-island effect is caused exclusively by vehicle emissions.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Evapotranspiration involves water evaporating from plant leaves.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "All tree species are equally suitable for planting beside city roads.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "The success of a tree-planting programme can be judged accurately by counting newly planted trees alone.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Dust may reduce the performance of reflective roof coatings.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Green roofs can add weight to a building when their growing medium is saturated.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "Why might a city combine satellite images with street-level observations?",
+        "options": [
+          "Satellite images directly measure personal comfort",
+          "The methods provide different kinds of temperature information",
+          "Street observations are always more accurate than sensors",
+          "Satellite images can identify every vulnerable resident"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "mcq",
+        "q": "Which factor should be considered when selecting trees for a street?",
+        "options": [
+          "Whether their roots may interfere with infrastructure",
+          "Whether they lose all their leaves in summer",
+          "Whether they can grow without any maintenance",
+          "Whether they prevent all movement of air"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What limitation of reflective roofs is mentioned?",
+        "options": [
+          "They cannot be installed on existing buildings",
+          "Their coatings may become less effective as dust collects",
+          "They always increase indoor temperatures",
+          "They require large quantities of drinking water"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "mcq",
+        "q": "According to the passage, effective heat plans should:",
+        "options": [
+          "Focus only on reducing vehicle use",
+          "Replace all parks with reflective surfaces",
+          "Combine several measures and consider vulnerable groups",
+          "Measure temperatures only from satellites"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "completion",
+        "q": "The urban heat-island effect can be intensified by waste heat from vehicles and ______ systems.",
+        "answer": "air-conditioning"
+      },
+      {
+        "type": "completion",
+        "q": "Trees cool streets partly through a process known as ______.",
+        "answer": "evapotranspiration"
+      },
+      {
+        "type": "completion",
+        "q": "Green roofs use an engineered layer of growing ______.",
+        "answer": "medium"
+      },
+      {
+        "type": "tfng",
+        "q": "A language can be endangered even while older members of a community still speak it.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Economic pressure may influence parents to favour a dominant language.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Audio recordings can preserve pronunciation and rhythm.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "The passage states that video recordings are always more useful than audio recordings.",
+        "answer": "NOT GIVEN"
+      },
+      {
+        "type": "tfng",
+        "q": "An archive can fully replace the everyday interaction through which children learn a language.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "All endangered-language communities should adopt an identical teaching programme.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Digital dictionaries can include spoken examples of words.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "What is one limitation of relying on recordings to preserve a language?",
+        "options": [
+          "They cannot store pronunciation",
+          "They do not by themselves maintain everyday use",
+          "They prevent older speakers from teaching",
+          "They are unsuitable for collecting stories"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "mcq",
+        "q": "Which approach may suit a community with many fluent adult speakers?",
+        "options": [
+          "Concentrating only on external archives",
+          "Stopping family use until a dictionary is complete",
+          "Encouraging transmission between generations at home",
+          "Replacing local teaching with automated translation"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "mcq",
+        "q": "Why might a digital language project be difficult to access?",
+        "options": [
+          "Internet and device availability is uneven",
+          "Online dictionaries cannot store vocabulary",
+          "Messaging groups work only in cities",
+          "Digital keyboards cannot represent local characters"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Who should decide the goals and conditions of a revitalisation project?",
+        "options": [
+          "International technology companies",
+          "Outside researchers alone",
+          "The community members involved",
+          "The largest school in the capital"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "completion",
+        "q": "Researchers may collect specialist vocabulary relating to local ______.",
+        "answer": "environments"
+      },
+      {
+        "type": "completion",
+        "q": "Some programmes pair older speakers with young ______.",
+        "answer": "learners"
+      },
+      {
+        "type": "completion",
+        "q": "Digital projects need clear decisions about who controls ______.",
+        "answer": "recordings"
+      },
+      {
+        "type": "tfng",
+        "q": "Radio waves can reveal regions hidden from optical telescopes by cosmic dust.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Interferometry combines signals from multiple antennas.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "The resolving power of an antenna array is unrelated to the distances between its antennas.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Radio observatories are often located away from sources of electronic interference.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "The passage claims that all unwanted radio signals can be prevented before they reach a telescope.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Software processing removes the need for astronomers to evaluate possible artefacts.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "What is one advantage of radio observations described in the passage?",
+        "options": [
+          "They can pass through clouds of cosmic dust",
+          "They require no electronic equipment",
+          "They always produce visible-colour images",
+          "They are unaffected by magnetic fields"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What is required for an antenna array to perform effectively?",
+        "options": [
+          "Identical weather at every antenna",
+          "Accurate timing and distance measurements",
+          "A single receiver placed in a city",
+          "The absence of all computing systems"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "mcq",
+        "q": "Why are radio observatories often placed in remote locations?",
+        "options": [
+          "To reduce interference from communication equipment",
+          "To make cosmic objects physically closer",
+          "To avoid collecting weak signals",
+          "To eliminate the need for data processing"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What do algorithms do during radio astronomy data processing?",
+        "options": [
+          "Replace all observations with simulations",
+          "Calibrate and combine measurements into images",
+          "Guarantee that every detected signal is genuine",
+          "Prevent international teams from sharing results"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "completion",
+        "q": "Radio telescopes detect emissions from energetic particles moving through magnetic ______.",
+        "answer": "fields"
+      },
+      {
+        "type": "completion",
+        "q": "The technique that combines signals from several antennas is called ______.",
+        "answer": "interferometry"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Academic Reading Practice Test 5 • Coral Reef Restoration, Public Libraries & Battery Recycling",
+    "passages": [
+      "[A] Coral reefs are among the most biologically diverse marine environments, yet many have been damaged by rising sea temperatures, pollution and destructive fishing practices. When corals experience prolonged heat stress, they may expel the microscopic algae living in their tissues. This process, known as bleaching, removes an important source of energy and can eventually lead to coral death if stressful conditions continue. Local restoration projects cannot reverse global warming, but they may help damaged reef areas recover and preserve habitats while wider environmental measures are pursued.\n\n[B] One restoration technique involves growing small coral fragments in underwater nurseries. Fragments are attached to frames or suspended structures where currents provide nutrients and water movement. Once they reach a suitable size, divers transfer them to carefully selected sites on the reef. The choice of location matters: strong waves can dislodge newly attached corals, while excessive sediment can cover their surfaces and interfere with feeding. Project teams therefore assess depth, water clarity and the condition of the surrounding reef before transplantation.\n\n[C] Another approach uses naturally broken fragments collected after storms. This can reduce the need to remove healthy colonies, although the supply of suitable material is unpredictable. Some programmes also experiment with growing corals from larvae produced during spawning events. Larvae can settle on prepared surfaces, creating genetically varied groups. However, successful settlement depends on water conditions and the presence of suitable surfaces, and the young corals may be vulnerable to predators.\n\n[D] Restoration teams increasingly monitor more than the survival of transplanted corals. They record growth, reproductive activity, fish abundance and the return of other organisms. A project that produces a high number of surviving fragments may still have limited ecological value if the surrounding habitat remains degraded. Long-term monitoring can reveal whether restored patches become functioning parts of the reef rather than isolated clusters of coral.\n\n[E] Community participation is also important. Local fishers can identify changes in reef conditions and help protect restoration sites from damaging activities. Tourism operators may contribute funding or explain the purpose of temporary access restrictions to visitors. Nevertheless, projects need realistic goals and transparent reporting. Restoration is labour-intensive, and it should complement, rather than replace, measures that reduce pollution, protect coastal ecosystems and limit greenhouse-gas emissions.",
+      "[A] Public libraries have changed considerably since their earliest institutional forms. In several ancient societies, collections of written records were maintained by temples, rulers or scholars, but access was often restricted to officials and selected readers. The modern idea of a library serving a broad public developed gradually, influenced by changes in education, printing, civic organisation and beliefs about access to knowledge.\n\n[B] The expansion of printing reduced the cost of producing books and increased the number of texts available to readers. Yet affordability did not automatically create equal access. In industrial cities, long working hours, crowded housing and limited schooling meant that many people had little opportunity to use private collections. Subscription libraries offered access to members who could pay, while charitable and municipal initiatives began to provide reading rooms and lending services to wider groups.\n\n[C] The establishment of public libraries was often linked to local campaigns. Reformers argued that access to books could support literacy, independent learning and informed participation in civic life. Some employers and philanthropists funded libraries, but municipal authorities increasingly accepted responsibility for maintaining them. Public funding created a more stable service, although decisions about location, opening hours and the selection of books continued to reflect political and social priorities.\n\n[D] During the twentieth century, libraries expanded beyond lending printed volumes. They provided reference services, newspapers, children's activities and spaces for public meetings. Trained librarians helped readers locate reliable information and navigate growing collections. Later, computers and internet access became important services, particularly for people who did not have suitable equipment at home. The library's role therefore broadened from storing books to helping people use information in different forms.\n\n[E] Digital collections have created new opportunities but have not made physical libraries unnecessary. Online catalogues can connect users to resources held in distant institutions, while electronic books allow readers to borrow without travelling. However, licensing restrictions may limit how many people can use a digital title at once, and not every user has a reliable connection or the confidence to work independently online. Many libraries now combine digital provision with quiet study areas, practical assistance and community programmes. Their continuing value lies partly in offering a trusted public place where access to information is supported by human guidance.",
+      "[A] Rechargeable batteries are central to portable electronics and electric transport, but their environmental impact depends partly on what happens when they reach the end of their useful life. A discarded battery may contain valuable metals as well as materials that require careful handling. Recycling can recover some of these resources, reduce demand for newly mined materials and limit the amount of waste sent to disposal facilities. However, batteries vary in chemistry and design, so a single recycling process is not suitable for every product.\n\n[B] Collection is the first challenge. Batteries may be built into devices that consumers do not know how to open, or they may be discarded with ordinary household rubbish. Damaged units can create fire risks if they are crushed or exposed to unsuitable conditions. Collection systems therefore need clear labelling, convenient drop-off points and safe storage procedures. Retailers, local authorities and manufacturers may all have a role in informing consumers about where used batteries should be taken.\n\n[C] At a recycling facility, workers first identify and sort batteries by chemistry and condition. Some processes use mechanical treatment to separate casings and components, while others rely on chemical solutions to recover particular metals. Hydrometallurgical methods dissolve selected materials in liquid solutions, after which metals can be separated and purified. Pyrometallurgical methods use high temperatures to extract certain metals, but they may require additional treatment to recover substances that remain in slag or gases.\n\n[D] The efficiency of recycling is influenced by product design. Batteries that are difficult to disassemble can increase labour costs and make material recovery more complicated. Manufacturers can help by reducing unnecessary adhesives, providing clear information about chemical composition and designing packs that can be separated safely. Standardised labelling may also improve sorting, although different battery formats and rapid changes in technology continue to complicate the process.\n\n[E] Recycling alone cannot meet every demand for battery materials. Some metals are lost during processing, and the volume of used batteries may remain too small to supply expanding industries for many years. Reuse can delay recycling: a battery that no longer provides enough range for a vehicle may still be suitable for stationary energy storage, provided its condition is assessed carefully. A circular battery system therefore combines longer product life, repair, second-life applications, responsible collection and effective material recovery."
+    ],
+    "questions": [
+      {
+        "type": "tfng",
+        "q": "Coral bleaching can occur when corals expel algae living in their tissues.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "The passage claims that local reef restoration can reverse global warming.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Underwater nurseries may use frames to support growing coral fragments.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Strong waves can cause newly attached corals to become dislodged.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "The supply of naturally broken coral fragments is predictable throughout the year.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Larval restoration can produce groups with genetic variation.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "All restoration programmes use only coral fragments collected after storms.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "Why do project teams assess water clarity before transplanting coral?",
+        "options": [
+          "Sediment can interfere with coral feeding",
+          "Clear water prevents all predators",
+          "It determines the age of the reef",
+          "It removes the need for monitoring"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What does the passage suggest about measuring restoration success?",
+        "options": [
+          "Count only the fragments initially attached",
+          "Assess ecological indicators as well as coral survival",
+          "Measure the number of visiting tourists",
+          "Compare the price of nursery equipment"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "mcq",
+        "q": "How may local fishers contribute to restoration?",
+        "options": [
+          "By identifying reef changes and helping protect sites",
+          "By replacing all scientific monitoring",
+          "By collecting healthy colonies for sale",
+          "By deciding global emissions policy"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What is the main purpose of the final paragraph?",
+        "options": [
+          "To argue that tourism should be prohibited",
+          "To describe how community involvement can support realistic restoration",
+          "To explain the chemistry of coral bleaching",
+          "To compare the cost of different diving equipment"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "completion",
+        "q": "Bleaching can remove an important source of energy when corals expel microscopic ______.",
+        "answer": "algae"
+      },
+      {
+        "type": "completion",
+        "q": "Nursery frames allow water movement and the delivery of ______.",
+        "answer": "nutrients"
+      },
+      {
+        "type": "completion",
+        "q": "Teams may record fish abundance and coral ______ activity.",
+        "answer": "reproductive"
+      },
+      {
+        "type": "tfng",
+        "q": "Ancient collections of written records were always open to every member of society.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "The spread of printing increased the number of texts available to readers.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Subscription libraries generally required members to pay for access.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "The passage identifies municipal authorities as the only original supporters of public libraries.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Public funding helped make library services more stable.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "The responsibilities of libraries remained limited to lending printed books throughout the twentieth century.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Digital collections have removed the need for all physical library buildings.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "What restricted many industrial workers from using private book collections?",
+        "options": [
+          "A lack of interest in reading",
+          "Long working hours and limited schooling",
+          "A shortage of printing presses",
+          "A ban on municipal lending"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "mcq",
+        "q": "Why did reformers support public libraries?",
+        "options": [
+          "To replace schools with reading rooms",
+          "To encourage literacy and informed civic participation",
+          "To limit the circulation of newspapers",
+          "To make all books privately owned"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "mcq",
+        "q": "What is one limitation of electronic book lending mentioned in the passage?",
+        "options": [
+          "Digital books cannot be searched",
+          "Licences may restrict simultaneous users",
+          "Readers must always visit the library",
+          "Online catalogues cannot list distant collections"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "mcq",
+        "q": "What continuing value do libraries offer?",
+        "options": [
+          "A trusted place with human guidance and access to information",
+          "A guarantee that every digital title is free",
+          "A replacement for all forms of education",
+          "A service limited to people with home computers"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "Subscription libraries offered access to members who could ______.",
+        "answer": "pay"
+      },
+      {
+        "type": "completion",
+        "q": "Trained librarians helped readers locate reliable ______.",
+        "answer": "information"
+      },
+      {
+        "type": "completion",
+        "q": "Digital collections may be limited by licensing ______.",
+        "answer": "restrictions"
+      },
+      {
+        "type": "tfng",
+        "q": "All rechargeable batteries can be processed using the same recycling method.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Damaged batteries can present fire risks during collection and storage.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Hydrometallurgical methods use liquid solutions to recover selected materials.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Pyrometallurgical processes always recover every substance without further treatment.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Product design can affect the cost and complexity of battery recycling.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "The passage states that recycled materials already meet all future battery-industry demand.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "Why are clear labels and convenient collection points important?",
+        "options": [
+          "They encourage safe disposal and sorting",
+          "They make batteries last indefinitely",
+          "They remove the need for chemistry checks",
+          "They prevent all battery damage"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What is a characteristic of hydrometallurgical recycling?",
+        "options": [
+          "It uses high temperatures only",
+          "It dissolves selected materials in liquid solutions",
+          "It avoids separating metals",
+          "It stores batteries for later reuse"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "mcq",
+        "q": "How can manufacturers make recycling easier?",
+        "options": [
+          "Use more permanent adhesives",
+          "Avoid publishing chemical information",
+          "Design battery packs for safer disassembly",
+          "Make every battery a different shape"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "mcq",
+        "q": "What does the passage mean by a second-life application?",
+        "options": [
+          "Using a battery for another purpose after vehicle use",
+          "Selling a new battery at a discount",
+          "Recycling a battery before it is used",
+          "Keeping a damaged battery in storage"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "Recycling can reduce demand for newly ______ materials.",
+        "answer": "mined"
+      },
+      {
+        "type": "completion",
+        "q": "High-temperature recycling may leave some substances in slag or ______.",
+        "answer": "gases"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Academic Reading Practice Test 6 • Archaeological Mapping, Pollinator Navigation & Desalination",
+    "passages": [
+      "[A] Archaeologists have traditionally relied on excavation to reveal remains of past settlements. Excavation provides detailed evidence about buildings, tools and everyday activities, but it is destructive: once a layer has been removed, its original position cannot be reconstructed exactly. Researchers increasingly combine limited excavation with non-invasive survey methods that help identify promising locations before digging begins.\n\n[B] Aerial photography can identify features difficult to see from the ground. Differences in crop growth may reveal buried walls or ditches, while shadows can make low earthworks visible at particular times of day. Laser scanning from aircraft enables teams to map ground surfaces beneath some types of vegetation. The technique records reflected laser pulses and produces detailed elevation models, although dense canopy and difficult terrain can still affect data quality.\n\n[C] Geophysical methods provide another source of information. Ground-penetrating radar sends electromagnetic pulses into soil and records reflections from boundaries between materials. Magnetometry measures small variations in the Earth's magnetic field that may be caused by fired structures, pits or ditches. Each technique has strengths and limitations. Radar performance depends on soil conditions, while magnetic surveys may be affected by modern metal objects, fences and buried services.\n\n[D] Survey results are not direct pictures of the past. A strong radar reflection may indicate a buried feature, but it does not automatically reveal whether that feature is a wall, a natural deposit or a modern disturbance. Archaeologists compare different data sources, examine patterns and sometimes excavate a small sample to test an interpretation. Recording uncertainty is important because later researchers may have improved instruments or different analytical methods.\n\n[E] Digital maps also raise questions about long-term preservation. Survey data may be stored in formats that become difficult to open as software changes. Research teams therefore document equipment settings, coordinate systems and processing decisions, and keep copies in more than one secure location. Sharing data supports comparison between sites, but sensitive information about vulnerable archaeological locations may need controlled access to reduce the risk of looting.",
+      "[A] Many insects use visual information to navigate between feeding sites and their nests. Foraging bees learn the position of landmarks and can use patterns in the sky to maintain a direction of travel. Their navigation is not simply a matter of following a scent trail: it involves combining several sources of information and updating a route as the environment changes.\n\n[B] The sun provides a useful directional reference, but it moves across the sky during the day. Bees compensate with an internal timekeeping mechanism that helps them interpret its changing position. On overcast days, some species use patterns of polarised light, which remain detectable even when the solar disc is hidden. These cues are processed alongside visual landmarks such as trees, buildings and distinctive landscape shapes.\n\n[C] Experiments show that bees can learn routes through artificial environments. Researchers may move a landmark or alter a visual pattern and observe whether insects adjust their flight paths. Such studies suggest that bees form memories of spatial relationships among features rather than memorising only a sequence of turns. However, how far results from controlled laboratory settings apply to complex natural landscapes remains an active research question.\n\n[D] Navigation changes with experience. Young foragers may make orientation flights near the nest, gradually learning the appearance of the surrounding area. Experienced bees can travel farther and return using familiar routes, but unexpected obstacles or changed landmarks may cause temporary confusion. Some species also communicate food locations through movements indicating direction and distance, allowing nest-mates to search more efficiently.\n\n[E] Understanding insect navigation has practical implications. Habitat corridors and flower-rich patches may be more useful when connected by recognisable features, while uniform landscapes can make orientation harder. Artificial lighting at night may disrupt the behaviour of some insects, although effects vary by species. Conservation planners need to consider not only the amount of habitat available but also how easily insects move between feeding and nesting areas.",
+      "[A] Desalination removes dissolved salts from seawater or brackish water to produce water suitable for particular uses. It can provide an additional supply for coastal regions where rainfall is unreliable, but it is not a universal solution to water scarcity. Plants require energy, specialised equipment and regular maintenance, and their environmental effects depend on how intake water and concentrated waste are managed.\n\n[B] Two broad approaches are widely used. Thermal desalination heats saline water so fresh water evaporates and is later condensed, leaving most dissolved salts behind. Reverse osmosis uses pressure to force water through a semi-permeable membrane that restricts the passage of salts. Reverse-osmosis systems have become common because they can use less energy than many traditional thermal processes, although performance depends on membrane condition and incoming water quality.\n\n[C] Before water enters a desalination plant, it usually passes through pre-treatment stages. Screens remove larger debris, while filtration reduces suspended particles that could damage equipment or block membranes. Operators may adjust chemical conditions to control scaling and biological growth. Even with careful preparation, membranes gradually become fouled and require cleaning or replacement, adding to operating costs.\n\n[D] The concentrated brine left after desalination presents a separate challenge. If discharged without suitable controls, it can increase salinity near the release point and affect marine organisms. Some facilities dilute brine or release it through engineered outlets designed to improve mixing. The environmental outcome depends on local currents, water depth, discharge design and the sensitivity of nearby habitats. Monitoring is needed because conditions can change over time.\n\n[E] Researchers are exploring ways to improve desalination efficiency. Renewable electricity can reduce emissions associated with energy use, while energy-recovery devices capture pressure from the concentrated stream in reverse-osmosis systems. Some projects investigate extracting useful minerals from brine, but commercial viability varies and recovery can require additional processing. Demand management, leakage reduction and wastewater reuse remain important because producing more water does not remove the need to use it efficiently."
+    ],
+    "questions": [
+      {
+        "type": "tfng",
+        "q": "Excavation can permanently alter the position of archaeological layers.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Non-invasive surveys are used only after every excavation has been completed.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Crop growth differences can sometimes indicate buried archaeological features.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Laser scanning can produce detailed models of ground elevation.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Dense vegetation has no effect on the quality of airborne laser data.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Ground-penetrating radar records reflections from boundaries between materials.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Magnetometry is never affected by modern objects.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "Why do archaeologists combine several survey methods?",
+        "options": [
+          "Each method reveals different evidence and has limitations",
+          "All methods produce identical results",
+          "They eliminate the need to interpret findings",
+          "They guarantee every buried object is located"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What may archaeologists do to test an interpretation of survey data?",
+        "options": [
+          "Remove all vegetation",
+          "Excavate a small sample",
+          "Discard original measurements",
+          "Replace the survey with photographs"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "mcq",
+        "q": "Why might access to some archaeological data be restricted?",
+        "options": [
+          "To reduce looting risks at vulnerable sites",
+          "To prevent comparison between sites",
+          "Because digital maps cannot be copied",
+          "To avoid recording equipment settings"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What is the main point of paragraph D?",
+        "options": [
+          "Survey results require interpretation and may remain uncertain",
+          "Radar always identifies the exact age of a wall",
+          "Excavation is no longer used",
+          "Magnetic surveys are always more reliable"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "Aerial shadows can reveal low ______ at certain times of day.",
+        "answer": "earthworks"
+      },
+      {
+        "type": "completion",
+        "q": "Magnetometry measures variations in the Earth's magnetic ______.",
+        "answer": "field"
+      },
+      {
+        "type": "completion",
+        "q": "Survey teams should record equipment settings and coordinate ______.",
+        "answer": "systems"
+      },
+      {
+        "type": "tfng",
+        "q": "Bees can use information from the sky as well as landmarks to navigate.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "The sun's position remains fixed throughout the day.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Some bees can detect polarised light when the sun is obscured by clouds.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "The passage says that scent trails are the only information bees use.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Experiments may involve changing the position of a visual landmark.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Research has conclusively shown that laboratory findings apply to every natural environment.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Young foragers may learn their surroundings during flights near the nest.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "How do bees compensate for the sun's movement?",
+        "options": [
+          "By using an internal timekeeping mechanism",
+          "By remaining inside the nest",
+          "By following only other insects",
+          "By avoiding all visual landmarks"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What do route-learning experiments suggest about bee memory?",
+        "options": [
+          "Bees remember relationships among spatial features",
+          "Bees cannot recognise artificial objects",
+          "Bees use no directional information",
+          "Bees memorise only flower colours"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What may make navigation more difficult for insects?",
+        "options": [
+          "Connected flower-rich habitat",
+          "Recognisable landmarks",
+          "Uniform landscapes with few distinctive features",
+          "A range of feeding sites"
+        ],
+        "answer": 2
+      },
+      {
+        "type": "mcq",
+        "q": "What is one practical implication of navigation research?",
+        "options": [
+          "Habitat planning should consider movement between feeding and nesting areas",
+          "All artificial lights should be placed inside nests",
+          "Conservation should focus only on total habitat area",
+          "Landmarks should be removed from parks"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "Bees use patterns in the sky to maintain a ______ of travel.",
+        "answer": "direction"
+      },
+      {
+        "type": "completion",
+        "q": "Some species detect patterns of polarised ______.",
+        "answer": "light"
+      },
+      {
+        "type": "completion",
+        "q": "Experienced bees can return using familiar ______.",
+        "answer": "routes"
+      },
+      {
+        "type": "tfng",
+        "q": "Desalination can remove dissolved salts from seawater.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "The passage describes desalination as a complete solution to every water shortage.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Thermal desalination involves evaporation followed by condensation.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Reverse osmosis uses a semi-permeable membrane.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Pre-treatment may reduce particles that could block membranes.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "Why is reverse osmosis widely used?",
+        "options": [
+          "It can use less energy than many traditional thermal processes",
+          "It requires no pressure",
+          "It removes the need for pre-treatment",
+          "It produces no concentrated waste"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What is one possible effect of uncontrolled brine discharge?",
+        "options": [
+          "Lower salinity in all surrounding water",
+          "Increased salinity near the release point",
+          "Permanent removal of marine currents",
+          "An immediate increase in rainfall"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "mcq",
+        "q": "Which factor affects the environmental impact of brine release?",
+        "options": [
+          "Local currents and nearby habitat sensitivity",
+          "The colour of plant buildings",
+          "The number of visitors",
+          "The distance to an airport"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What do energy-recovery devices do in some reverse-osmosis systems?",
+        "options": [
+          "Capture pressure from the concentrated stream",
+          "Heat seawater using sunlight only",
+          "Remove all minerals from brine",
+          "Replace the need for membranes"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "Screens remove larger ______ before water enters the plant.",
+        "answer": "debris"
+      },
+      {
+        "type": "completion",
+        "q": "Membranes may gradually become ______ during operation.",
+        "answer": "fouled"
+      },
+      {
+        "type": "completion",
+        "q": "Producing more water does not remove the need to use it ______.",
+        "answer": "efficiently"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Academic Reading Practice Test 7 • Underground Wayfinding, Seed Banks & Artificial Light",
+    "passages": [
+      "[A] Urban railway stations are not simply points where passengers board trains. Their design shapes how visitors understand a city, move through public space and make decisions under time pressure. Older systems often prioritised structural efficiency, leaving signs and passenger information to be added after platforms and corridors had been constructed. This sometimes created interchanges in which exits were poorly distinguished and connecting routes changed direction without warning.\n\n[B] Contemporary planners study the entire passenger journey, from the pavement outside to the platform and final exit. Clear sightlines allow people to see a staircase, information board or platform entrance before reaching a decision point. Complete openness is rarely possible because columns, ventilation equipment and fire-safety partitions interrupt views. Signs are therefore most useful when placed before a turn or junction, rather than after a passenger has already passed it.\n\n[C] Colour can reinforce written information. A network may assign a distinct colour to each line, while floor bands direct passengers towards particular platforms. The system must remain consistent: if a colour changes meaning between stations, passengers may lose confidence in it. Designers test proposed schemes with regular commuters and occasional visitors, including people who do not speak the local language fluently. Materials and lighting are also selected to make signs legible without creating glare.\n\n[D] Accessibility involves more than installing a ramp or lift. Tactile paving warns passengers with limited vision that they are approaching a platform edge, and audible announcements provide information when displays cannot be read. A lift must connect to a route that passengers can actually use. If it is outside the paid area or requires staff assistance, it may create a practical barrier. Maintenance is equally important: a broken lift can remove the only step-free route through a station.\n\n[E] After a station opens, researchers observe passenger movement. They record hesitation, wrong turns and places where crowds obstruct others. These observations are not conclusive by themselves; a crowd may result from a delayed train rather than a narrow corridor. Planners combine observation with interviews, passenger counts and operational records before recommending changes. A redesign is then assessed to determine whether it has improved movement without creating new difficulties elsewhere.",
+      "[A] Seed banks conserve plant diversity by collecting and storing seeds for future research, agriculture and habitat restoration. Their collections may include traditional crop varieties that are no longer widely cultivated and wild relatives of familiar food plants. These relatives can contain traits that become valuable when crops face new pests, diseases or climatic conditions. A seed collection is therefore both a safeguard and a resource for future breeding.\n\n[B] Collection teams gather samples from several populations across a species' range. Plants growing at different elevations, in distinct soils or under contrasting rainfall may have developed different characteristics. Collectors record the location, habitat, date and condition of each sample. They also obtain permission where required and avoid taking so much material that a small wild population is put at risk.\n\n[C] At the bank, seeds are cleaned and inspected. Staff remove debris and identify samples affected by insects, mould or immaturity. Moisture content is measured, and many seeds are dried under controlled conditions before being sealed in labelled containers. Low temperatures slow the chemical processes associated with ageing, but storage does not make seeds permanent. Some species tolerate drying and freezing, while others are damaged by those treatments and need alternative methods.\n\n[D] Stored collections are tested at intervals. A sample is placed in conditions that encourage germination, and the proportion producing healthy seedlings provides an estimate of viability. If viability falls below a set threshold, staff may regenerate the collection by growing plants and gathering a new generation of seeds. Care is needed because selecting only the earliest or strongest plants could unintentionally alter the genetic composition of the stored material.\n\n[E] Seed banks cannot replace conservation in natural habitats. Wild populations continue to adapt to pests, climate and ecological relationships that storage cannot reproduce. Institutions therefore work alongside protected areas, community seed networks and farmers who maintain traditional varieties. Access rules also vary: some institutions distribute material for non-commercial research, while others require agreements about permitted use and the sharing of benefits from commercial products.",
+      "[A] Artificial lighting has changed the night-time environment in towns and rural areas. Street lamps, illuminated buildings and advertising displays improve visibility for people, but excessive or poorly directed light can affect wildlife that relies on darkness or natural celestial cues. Ecologists use the term light pollution for unwanted artificial illumination. Its effects depend not only on brightness but also on colour, direction, duration and the surrounding habitat.\n\n[B] Some migrating birds travel at night and use celestial cues to maintain their course. Bright structures may attract or disorient them, especially when fog or low cloud makes the sky difficult to see. Birds can circle illuminated buildings, expend energy or collide with glass. The degree of risk varies between species and locations, so monitoring projects record the conditions in which incidents occur rather than assuming every building has the same effect.\n\n[C] Nocturnal insects can also be drawn away from feeding and breeding areas by lamps. Repeated attraction may expose them to predators and reduce time available for reproduction. Some species respond particularly strongly to short-wavelength light, prompting trials of warmer-coloured lamps. However, colour alone is not a complete solution: the intensity of a lamp and the direction in which it emits light are also important.\n\n[D] Plants use day length as a seasonal signal. Artificial illumination that continues through the night may change the darkness perceived by nearby vegetation, potentially affecting flowering, leaf development or dormancy. Responses differ between species and depend on exposure timing. Temperature, water availability and other environmental signals also influence plant development, so researchers avoid attributing every seasonal change to nearby lighting.\n\n[E] Measures to reduce disruption include directing lamps downwards, fitting shields, using timers and installing motion sensors. In sensitive habitats, planners may create darker corridors that connect areas used by wildlife. Authorities assess these changes over several seasons, considering weather, traffic and land-use changes. A short-term decline in insects near a lamp, for example, might be caused by cold weather rather than the lighting itself."
+    ],
+    "questions": [
+      {
+        "type": "tfng",
+        "q": "Older railway stations always planned the complete passenger journey before construction.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Signs placed before a junction can help passengers make decisions in time.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "The passage says structural columns are never used in modern stations.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "A colour system can become confusing if its meaning changes between stations.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "A broken lift may remove the only step-free route through a station.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Passenger crowding always proves that a corridor is too narrow.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "What problem occurred in some older interchanges?",
+        "options": [
+          "Poorly distinguished exits and confusing connecting routes",
+          "Too many step-free lifts",
+          "Excessive use of tactile paving",
+          "A lack of train platforms"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Why are sightlines useful?",
+        "options": [
+          "They let passengers anticipate features before reaching a decision point",
+          "They eliminate the need for emergency exits",
+          "They reduce the length of railway tracks",
+          "They prevent trains from being delayed"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What evidence do planners combine before recommending station changes?",
+        "options": [
+          "Observations, interviews, passenger counts and operational records",
+          "Only the opinions of station architects",
+          "Only ticket sales from one day",
+          "The age of the station building"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "Floor bands may direct passengers towards particular ______.",
+        "answer": "platforms"
+      },
+      {
+        "type": "completion",
+        "q": "Tactile paving warns passengers about the platform ______.",
+        "answer": "edge"
+      },
+      {
+        "type": "completion",
+        "q": "A lift that is out of service may remove a step-free ______.",
+        "answer": "route"
+      },
+      {
+        "type": "tfng",
+        "q": "Seed banks may store traditional crop varieties that are no longer widely cultivated.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Collectors take samples from only one location to ensure genetic uniformity.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Collection records can include habitat and date information.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "All seeds tolerate drying and freezing equally well.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Germination tests help estimate the viability of stored seeds.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Seed banks can fully reproduce the ecological relationships found in wild habitats.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Some institutions set conditions on how distributed samples may be used.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "Why might wild relatives of crops be valuable?",
+        "options": [
+          "They may contain traits useful against future agricultural challenges",
+          "They always produce larger seeds",
+          "They do not require any storage",
+          "They prevent all crop diseases"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What is measured before many seeds are dried?",
+        "options": [
+          "Moisture content",
+          "Leaf length",
+          "Soil acidity at the bank",
+          "The height of the parent plant"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What can happen if only the strongest plants reproduce during regeneration?",
+        "options": [
+          "The collection's genetic composition may change unintentionally",
+          "All seeds become permanently dormant",
+          "The collection no longer needs testing",
+          "The original species becomes extinct immediately"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Which approach complements seed storage?",
+        "options": [
+          "Protecting natural habitats and supporting community seed networks",
+          "Replacing all farmers with laboratories",
+          "Stopping all plant breeding",
+          "Keeping every collection inaccessible"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "Collectors record the location, habitat, date and condition of each ______.",
+        "answer": "sample"
+      },
+      {
+        "type": "completion",
+        "q": "Low temperatures slow chemical processes associated with seed ______.",
+        "answer": "ageing"
+      },
+      {
+        "type": "completion",
+        "q": "The ability of stored seeds to germinate is described as ______.",
+        "answer": "viability"
+      },
+      {
+        "type": "completion",
+        "q": "Some agreements require the sharing of commercial ______.",
+        "answer": "benefits"
+      },
+      {
+        "type": "tfng",
+        "q": "The effects of artificial light depend on more than brightness alone.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Every bird species is affected identically by illuminated buildings.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Some nocturnal insects may be drawn away from feeding areas by lamps.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Artificial light can alter the seasonal darkness perceived by some plants.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "The passage recommends removing all lighting from every settlement.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Monitoring over several seasons can help distinguish lighting effects from weather.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "Why can bright structures affect migrating birds?",
+        "options": [
+          "They may interfere with navigation and attract or disorient birds",
+          "They prevent birds from sensing temperature",
+          "They remove all food from the landscape",
+          "They make night-time flight physically impossible"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Which measure is suggested to reduce unnecessary illumination?",
+        "options": [
+          "Using shields and directing lamps downwards",
+          "Increasing brightness throughout the night",
+          "Pointing lamps towards nearby wetlands",
+          "Removing all street signs"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What is the purpose of a darker wildlife corridor?",
+        "options": [
+          "To connect habitat areas while limiting artificial illumination",
+          "To separate wildlife from all vegetation",
+          "To provide a route for vehicles",
+          "To increase the number of advertising displays"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "Some insects are particularly responsive to short-______ light.",
+        "answer": "wavelength"
+      },
+      {
+        "type": "completion",
+        "q": "Plants use day length as a seasonal ______.",
+        "answer": "signal"
+      },
+      {
+        "type": "completion",
+        "q": "Motion ______ can help control when lamps operate.",
+        "answer": "sensors"
+      },
+      {
+        "type": "completion",
+        "q": "A short-term decline in insects might be caused by cold ______.",
+        "answer": "weather"
+      }
+    ]
   }
-  ,
-{
-  "id": 4,
-  "title": "Academic Reading Practice Test 4 • Urban Heat Adaptation, Endangered Languages & Radio Astronomy",
-  "passages": [
-    "[A] Cities are often several degrees warmer than their surrounding countryside, a phenomenon commonly called the urban heat-island effect. Buildings and roads absorb solar energy during the day and release it slowly after sunset. Dark surfaces, limited vegetation and waste heat from vehicles and air-conditioning systems can intensify the effect. The consequences are not distributed evenly: residents in densely built districts with little tree cover may face greater exposure than people living near parks or water.\n\n[B] One response is to increase urban shade. Trees cool streets through both shading and evapotranspiration, the process by which water moves from soil through plants and evaporates from leaves. However, planting programmes require careful selection. Species must tolerate local conditions, provide an adequate canopy and avoid damaging underground pipes or overhead cables. Young trees also need watering and protection until their roots are established. A city that counts only the number of trees planted may therefore overestimate the success of its programme.\n\n[C] Reflective roofs offer another intervention. A light-coloured roof absorbs less solar radiation than a dark one, reducing the heat transferred into the building. Some cities provide grants to encourage property owners to install reflective coatings, although the performance of a coating can decline as dust accumulates. Green roofs, by contrast, support vegetation in a layer of engineered growing medium. They can retain rainwater and provide habitat, but their installation may require structural assessment because saturated soil adds weight.\n\n[D] Researchers increasingly argue that no single measure is sufficient. A shaded street may still be uncomfortable if nearby buildings prevent air movement, while a reflective roof does little for pedestrians waiting at an unshaded bus stop. Effective plans combine surface changes, vegetation, building design and public facilities. They also identify vulnerable groups, including older people and outdoor workers, and provide accessible cooling spaces during heat alerts.\n\n[E] Evaluation is essential. Temperature sensors should be placed at different heights and in contrasting neighbourhoods, with measurements taken at comparable times. Satellite images can reveal broad surface-temperature patterns, but they do not directly measure the conditions experienced by a person walking at street level. Combining remote sensing with local observations and residents' reports gives planners a more complete picture. Long-term monitoring can show whether an intervention remains effective as trees mature, materials weather and the climate changes.",
-    "[A] Around the world, thousands of languages are used by communities of very different sizes. A language may become endangered when children no longer learn it as their first language, even if older speakers continue to use it regularly. The causes are rarely simple. Migration, schooling in a dominant language, economic pressure and the belief that a local language offers few employment opportunities can all influence family decisions.\n\n[B] Documentation projects often begin by recording conversations with fluent speakers. Researchers may also collect songs, stories, place names and specialist vocabulary relating to local environments. Audio recordings preserve pronunciation and rhythm, while video can capture gestures and the physical context of communication. Yet recording alone does not ensure that a language will remain in everyday use. Archives are valuable resources, but they cannot replace the social relationships through which children acquire language.\n\n[C] Community-led teaching can strengthen those relationships. Some programmes pair older speakers with young learners in informal settings such as kitchens, gardens and workshops. Others develop classes for parents who want to use the language at home. The most effective approach depends on local priorities: a community with many fluent adults may focus on family transmission, whereas a community with very few speakers may first need intensive learning materials and trained teachers.\n\n[D] Digital technology has expanded the range of available tools. Online dictionaries allow users to search for words, listen to pronunciation and contribute examples. Messaging groups can connect speakers who live far apart, and keyboard software makes it easier to write in languages that use unfamiliar characters. Nevertheless, access to reliable internet and suitable devices is uneven. Digital projects also need clear decisions about who controls recordings and whether sensitive cultural material may be shared publicly.\n\n[E] Linguistic revitalisation is therefore not simply a technical exercise. It involves decisions about identity, education, privacy and the distribution of resources. Outside researchers can provide training and equipment, but community members should determine the goals and conditions of a project. Progress may be measured not only by the number of archived words, but by whether young people use the language with relatives, create new songs or choose it for ordinary conversation.",
-    "[A] Radio astronomy studies objects in space by detecting radio waves rather than visible light. These waves can pass through clouds of cosmic dust that obscure optical observations, allowing astronomers to investigate regions where stars are forming. Radio observations also reveal emissions from energetic particles moving through magnetic fields and from clouds of cold gas that may be difficult to detect by other means.\n\n[B] A radio telescope does not always resemble the familiar single dish. Some observatories connect many antennas across a wide area and combine their signals using a technique called interferometry. The resulting instrument can achieve the resolving power of a much larger telescope, although its performance depends on accurate timing and the precise measurement of distances between antennas. The method is especially useful when astronomers need to distinguish fine structures in a distant object.\n\n[C] The collected signals are extremely weak. Engineers use sensitive receivers and carefully designed electronics to amplify them without adding excessive noise. Observatories are often placed far from major population centres because mobile networks, radar systems and household devices can produce interference. Even in remote locations, researchers must identify and remove unwanted signals during data processing. This task has become more demanding as wireless communication has expanded.\n\n[D] Radio astronomy also requires substantial computing resources. A modern array may generate more data in a short period than a research team can inspect manually. Software calibrates the measurements, corrects for atmospheric and instrumental effects, and combines observations into images. Algorithms can identify patterns, but astronomers still need to assess whether an apparent signal is genuine or an artefact introduced by processing.\n\n[E] International cooperation is increasingly important. Different observatories can observe the same object at different frequencies, and combining their findings helps scientists build a fuller account of its physical properties. Shared standards make it easier to compare measurements, while open data policies allow independent teams to test published conclusions. The challenge is to balance broad access with the cost of maintaining facilities and processing large datasets."
-  ],
-  "questions": [
-    {
-      "type": "tfng",
-      "q": "Urban heat islands can remain warmer than nearby rural areas after sunset.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "tfng",
-      "q": "The urban heat-island effect is caused exclusively by vehicle emissions.",
-      "answer": "FALSE"
-    },
-    {
-      "type": "tfng",
-      "q": "Evapotranspiration involves water evaporating from plant leaves.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "tfng",
-      "q": "All tree species are equally suitable for planting beside city roads.",
-      "answer": "FALSE"
-    },
-    {
-      "type": "tfng",
-      "q": "The success of a tree-planting programme can be judged accurately by counting newly planted trees alone.",
-      "answer": "FALSE"
-    },
-    {
-      "type": "tfng",
-      "q": "Dust may reduce the performance of reflective roof coatings.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "tfng",
-      "q": "Green roofs can add weight to a building when their growing medium is saturated.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "mcq",
-      "q": "Why might a city combine satellite images with street-level observations?",
-      "options": [
-        "Satellite images directly measure personal comfort",
-        "The methods provide different kinds of temperature information",
-        "Street observations are always more accurate than sensors",
-        "Satellite images can identify every vulnerable resident"
-      ],
-      "answer": 1
-    },
-    {
-      "type": "mcq",
-      "q": "Which factor should be considered when selecting trees for a street?",
-      "options": [
-        "Whether their roots may interfere with infrastructure",
-        "Whether they lose all their leaves in summer",
-        "Whether they can grow without any maintenance",
-        "Whether they prevent all movement of air"
-      ],
-      "answer": 0
-    },
-    {
-      "type": "mcq",
-      "q": "What limitation of reflective roofs is mentioned?",
-      "options": [
-        "They cannot be installed on existing buildings",
-        "Their coatings may become less effective as dust collects",
-        "They always increase indoor temperatures",
-        "They require large quantities of drinking water"
-      ],
-      "answer": 1
-    },
-    {
-      "type": "mcq",
-      "q": "According to the passage, effective heat plans should:",
-      "options": [
-        "Focus only on reducing vehicle use",
-        "Replace all parks with reflective surfaces",
-        "Combine several measures and consider vulnerable groups",
-        "Measure temperatures only from satellites"
-      ],
-      "answer": 2
-    },
-    {
-      "type": "completion",
-      "q": "The urban heat-island effect can be intensified by waste heat from vehicles and ______ systems.",
-      "answer": "air-conditioning"
-    },
-    {
-      "type": "completion",
-      "q": "Trees cool streets partly through a process known as ______.",
-      "answer": "evapotranspiration"
-    },
-    {
-      "type": "completion",
-      "q": "Green roofs use an engineered layer of growing ______.",
-      "answer": "medium"
-    },
-    {
-      "type": "tfng",
-      "q": "A language can be endangered even while older members of a community still speak it.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "tfng",
-      "q": "Economic pressure may influence parents to favour a dominant language.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "tfng",
-      "q": "Audio recordings can preserve pronunciation and rhythm.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "tfng",
-      "q": "The passage states that video recordings are always more useful than audio recordings.",
-      "answer": "NOT GIVEN"
-    },
-    {
-      "type": "tfng",
-      "q": "An archive can fully replace the everyday interaction through which children learn a language.",
-      "answer": "FALSE"
-    },
-    {
-      "type": "tfng",
-      "q": "All endangered-language communities should adopt an identical teaching programme.",
-      "answer": "FALSE"
-    },
-    {
-      "type": "tfng",
-      "q": "Digital dictionaries can include spoken examples of words.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "mcq",
-      "q": "What is one limitation of relying on recordings to preserve a language?",
-      "options": [
-        "They cannot store pronunciation",
-        "They do not by themselves maintain everyday use",
-        "They prevent older speakers from teaching",
-        "They are unsuitable for collecting stories"
-      ],
-      "answer": 1
-    },
-    {
-      "type": "mcq",
-      "q": "Which approach may suit a community with many fluent adult speakers?",
-      "options": [
-        "Concentrating only on external archives",
-        "Stopping family use until a dictionary is complete",
-        "Encouraging transmission between generations at home",
-        "Replacing local teaching with automated translation"
-      ],
-      "answer": 2
-    },
-    {
-      "type": "mcq",
-      "q": "Why might a digital language project be difficult to access?",
-      "options": [
-        "Internet and device availability is uneven",
-        "Online dictionaries cannot store vocabulary",
-        "Messaging groups work only in cities",
-        "Digital keyboards cannot represent local characters"
-      ],
-      "answer": 0
-    },
-    {
-      "type": "mcq",
-      "q": "Who should decide the goals and conditions of a revitalisation project?",
-      "options": [
-        "International technology companies",
-        "Outside researchers alone",
-        "The community members involved",
-        "The largest school in the capital"
-      ],
-      "answer": 2
-    },
-    {
-      "type": "completion",
-      "q": "Researchers may collect specialist vocabulary relating to local ______.",
-      "answer": "environments"
-    },
-    {
-      "type": "completion",
-      "q": "Some programmes pair older speakers with young ______.",
-      "answer": "learners"
-    },
-    {
-      "type": "completion",
-      "q": "Digital projects need clear decisions about who controls ______.",
-      "answer": "recordings"
-    },
-    {
-      "type": "tfng",
-      "q": "Radio waves can reveal regions hidden from optical telescopes by cosmic dust.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "tfng",
-      "q": "Interferometry combines signals from multiple antennas.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "tfng",
-      "q": "The resolving power of an antenna array is unrelated to the distances between its antennas.",
-      "answer": "FALSE"
-    },
-    {
-      "type": "tfng",
-      "q": "Radio observatories are often located away from sources of electronic interference.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "tfng",
-      "q": "The passage claims that all unwanted radio signals can be prevented before they reach a telescope.",
-      "answer": "FALSE"
-    },
-    {
-      "type": "tfng",
-      "q": "Software processing removes the need for astronomers to evaluate possible artefacts.",
-      "answer": "FALSE"
-    },
-    {
-      "type": "mcq",
-      "q": "What is one advantage of radio observations described in the passage?",
-      "options": [
-        "They can pass through clouds of cosmic dust",
-        "They require no electronic equipment",
-        "They always produce visible-colour images",
-        "They are unaffected by magnetic fields"
-      ],
-      "answer": 0
-    },
-    {
-      "type": "mcq",
-      "q": "What is required for an antenna array to perform effectively?",
-      "options": [
-        "Identical weather at every antenna",
-        "Accurate timing and distance measurements",
-        "A single receiver placed in a city",
-        "The absence of all computing systems"
-      ],
-      "answer": 1
-    },
-    {
-      "type": "mcq",
-      "q": "Why are radio observatories often placed in remote locations?",
-      "options": [
-        "To reduce interference from communication equipment",
-        "To make cosmic objects physically closer",
-        "To avoid collecting weak signals",
-        "To eliminate the need for data processing"
-      ],
-      "answer": 0
-    },
-    {
-      "type": "mcq",
-      "q": "What do algorithms do during radio astronomy data processing?",
-      "options": [
-        "Replace all observations with simulations",
-        "Calibrate and combine measurements into images",
-        "Guarantee that every detected signal is genuine",
-        "Prevent international teams from sharing results"
-      ],
-      "answer": 1
-    },
-    {
-      "type": "completion",
-      "q": "Radio telescopes detect emissions from energetic particles moving through magnetic ______.",
-      "answer": "fields"
-    },
-    {
-      "type": "completion",
-      "q": "The technique that combines signals from several antennas is called ______.",
-      "answer": "interferometry"
-    }
-  ]
-}
-  ,
-{
-  "id": 5,
-  "title": "Academic Reading Practice Test 5 • Coral Reef Restoration, Public Libraries & Battery Recycling",
-  "passages": [
-    "[A] Coral reefs are among the most biologically diverse marine environments, yet many have been damaged by rising sea temperatures, pollution and destructive fishing practices. When corals experience prolonged heat stress, they may expel the microscopic algae living in their tissues. This process, known as bleaching, removes an important source of energy and can eventually lead to coral death if stressful conditions continue. Local restoration projects cannot reverse global warming, but they may help damaged reef areas recover and preserve habitats while wider environmental measures are pursued.\n\n[B] One restoration technique involves growing small coral fragments in underwater nurseries. Fragments are attached to frames or suspended structures where currents provide nutrients and water movement. Once they reach a suitable size, divers transfer them to carefully selected sites on the reef. The choice of location matters: strong waves can dislodge newly attached corals, while excessive sediment can cover their surfaces and interfere with feeding. Project teams therefore assess depth, water clarity and the condition of the surrounding reef before transplantation.\n\n[C] Another approach uses naturally broken fragments collected after storms. This can reduce the need to remove healthy colonies, although the supply of suitable material is unpredictable. Some programmes also experiment with growing corals from larvae produced during spawning events. Larvae can settle on prepared surfaces, creating genetically varied groups. However, successful settlement depends on water conditions and the presence of suitable surfaces, and the young corals may be vulnerable to predators.\n\n[D] Restoration teams increasingly monitor more than the survival of transplanted corals. They record growth, reproductive activity, fish abundance and the return of other organisms. A project that produces a high number of surviving fragments may still have limited ecological value if the surrounding habitat remains degraded. Long-term monitoring can reveal whether restored patches become functioning parts of the reef rather than isolated clusters of coral.\n\n[E] Community participation is also important. Local fishers can identify changes in reef conditions and help protect restoration sites from damaging activities. Tourism operators may contribute funding or explain the purpose of temporary access restrictions to visitors. Nevertheless, projects need realistic goals and transparent reporting. Restoration is labour-intensive, and it should complement, rather than replace, measures that reduce pollution, protect coastal ecosystems and limit greenhouse-gas emissions.",
-    "[A] Public libraries have changed considerably since their earliest institutional forms. In several ancient societies, collections of written records were maintained by temples, rulers or scholars, but access was often restricted to officials and selected readers. The modern idea of a library serving a broad public developed gradually, influenced by changes in education, printing, civic organisation and beliefs about access to knowledge.\n\n[B] The expansion of printing reduced the cost of producing books and increased the number of texts available to readers. Yet affordability did not automatically create equal access. In industrial cities, long working hours, crowded housing and limited schooling meant that many people had little opportunity to use private collections. Subscription libraries offered access to members who could pay, while charitable and municipal initiatives began to provide reading rooms and lending services to wider groups.\n\n[C] The establishment of public libraries was often linked to local campaigns. Reformers argued that access to books could support literacy, independent learning and informed participation in civic life. Some employers and philanthropists funded libraries, but municipal authorities increasingly accepted responsibility for maintaining them. Public funding created a more stable service, although decisions about location, opening hours and the selection of books continued to reflect political and social priorities.\n\n[D] During the twentieth century, libraries expanded beyond lending printed volumes. They provided reference services, newspapers, children's activities and spaces for public meetings. Trained librarians helped readers locate reliable information and navigate growing collections. Later, computers and internet access became important services, particularly for people who did not have suitable equipment at home. The library's role therefore broadened from storing books to helping people use information in different forms.\n\n[E] Digital collections have created new opportunities but have not made physical libraries unnecessary. Online catalogues can connect users to resources held in distant institutions, while electronic books allow readers to borrow without travelling. However, licensing restrictions may limit how many people can use a digital title at once, and not every user has a reliable connection or the confidence to work independently online. Many libraries now combine digital provision with quiet study areas, practical assistance and community programmes. Their continuing value lies partly in offering a trusted public place where access to information is supported by human guidance.",
-    "[A] Rechargeable batteries are central to portable electronics and electric transport, but their environmental impact depends partly on what happens when they reach the end of their useful life. A discarded battery may contain valuable metals as well as materials that require careful handling. Recycling can recover some of these resources, reduce demand for newly mined materials and limit the amount of waste sent to disposal facilities. However, batteries vary in chemistry and design, so a single recycling process is not suitable for every product.\n\n[B] Collection is the first challenge. Batteries may be built into devices that consumers do not know how to open, or they may be discarded with ordinary household rubbish. Damaged units can create fire risks if they are crushed or exposed to unsuitable conditions. Collection systems therefore need clear labelling, convenient drop-off points and safe storage procedures. Retailers, local authorities and manufacturers may all have a role in informing consumers about where used batteries should be taken.\n\n[C] At a recycling facility, workers first identify and sort batteries by chemistry and condition. Some processes use mechanical treatment to separate casings and components, while others rely on chemical solutions to recover particular metals. Hydrometallurgical methods dissolve selected materials in liquid solutions, after which metals can be separated and purified. Pyrometallurgical methods use high temperatures to extract certain metals, but they may require additional treatment to recover substances that remain in slag or gases.\n\n[D] The efficiency of recycling is influenced by product design. Batteries that are difficult to disassemble can increase labour costs and make material recovery more complicated. Manufacturers can help by reducing unnecessary adhesives, providing clear information about chemical composition and designing packs that can be separated safely. Standardised labelling may also improve sorting, although different battery formats and rapid changes in technology continue to complicate the process.\n\n[E] Recycling alone cannot meet every demand for battery materials. Some metals are lost during processing, and the volume of used batteries may remain too small to supply expanding industries for many years. Reuse can delay recycling: a battery that no longer provides enough range for a vehicle may still be suitable for stationary energy storage, provided its condition is assessed carefully. A circular battery system therefore combines longer product life, repair, second-life applications, responsible collection and effective material recovery."
-  ],
-  "questions": [
-    {
-      "type": "tfng",
-      "q": "Coral bleaching can occur when corals expel algae living in their tissues.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "tfng",
-      "q": "The passage claims that local reef restoration can reverse global warming.",
-      "answer": "FALSE"
-    },
-    {
-      "type": "tfng",
-      "q": "Underwater nurseries may use frames to support growing coral fragments.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "tfng",
-      "q": "Strong waves can cause newly attached corals to become dislodged.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "tfng",
-      "q": "The supply of naturally broken coral fragments is predictable throughout the year.",
-      "answer": "FALSE"
-    },
-    {
-      "type": "tfng",
-      "q": "Larval restoration can produce groups with genetic variation.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "tfng",
-      "q": "All restoration programmes use only coral fragments collected after storms.",
-      "answer": "FALSE"
-    },
-    {
-      "type": "mcq",
-      "q": "Why do project teams assess water clarity before transplanting coral?",
-      "options": [
-        "Sediment can interfere with coral feeding",
-        "Clear water prevents all predators",
-        "It determines the age of the reef",
-        "It removes the need for monitoring"
-      ],
-      "answer": 0
-    },
-    {
-      "type": "mcq",
-      "q": "What does the passage suggest about measuring restoration success?",
-      "options": [
-        "Count only the fragments initially attached",
-        "Assess ecological indicators as well as coral survival",
-        "Measure the number of visiting tourists",
-        "Compare the price of nursery equipment"
-      ],
-      "answer": 1
-    },
-    {
-      "type": "mcq",
-      "q": "How may local fishers contribute to restoration?",
-      "options": [
-        "By identifying reef changes and helping protect sites",
-        "By replacing all scientific monitoring",
-        "By collecting healthy colonies for sale",
-        "By deciding global emissions policy"
-      ],
-      "answer": 0
-    },
-    {
-      "type": "mcq",
-      "q": "What is the main purpose of the final paragraph?",
-      "options": [
-        "To argue that tourism should be prohibited",
-        "To describe how community involvement can support realistic restoration",
-        "To explain the chemistry of coral bleaching",
-        "To compare the cost of different diving equipment"
-      ],
-      "answer": 1
-    },
-    {
-      "type": "completion",
-      "q": "Bleaching can remove an important source of energy when corals expel microscopic ______.",
-      "answer": "algae"
-    },
-    {
-      "type": "completion",
-      "q": "Nursery frames allow water movement and the delivery of ______.",
-      "answer": "nutrients"
-    },
-    {
-      "type": "completion",
-      "q": "Teams may record fish abundance and coral ______ activity.",
-      "answer": "reproductive"
-    },
-    {
-      "type": "tfng",
-      "q": "Ancient collections of written records were always open to every member of society.",
-      "answer": "FALSE"
-    },
-    {
-      "type": "tfng",
-      "q": "The spread of printing increased the number of texts available to readers.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "tfng",
-      "q": "Subscription libraries generally required members to pay for access.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "tfng",
-      "q": "The passage identifies municipal authorities as the only original supporters of public libraries.",
-      "answer": "FALSE"
-    },
-    {
-      "type": "tfng",
-      "q": "Public funding helped make library services more stable.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "tfng",
-      "q": "The responsibilities of libraries remained limited to lending printed books throughout the twentieth century.",
-      "answer": "FALSE"
-    },
-    {
-      "type": "tfng",
-      "q": "Digital collections have removed the need for all physical library buildings.",
-      "answer": "FALSE"
-    },
-    {
-      "type": "mcq",
-      "q": "What restricted many industrial workers from using private book collections?",
-      "options": [
-        "A lack of interest in reading",
-        "Long working hours and limited schooling",
-        "A shortage of printing presses",
-        "A ban on municipal lending"
-      ],
-      "answer": 1
-    },
-    {
-      "type": "mcq",
-      "q": "Why did reformers support public libraries?",
-      "options": [
-        "To replace schools with reading rooms",
-        "To encourage literacy and informed civic participation",
-        "To limit the circulation of newspapers",
-        "To make all books privately owned"
-      ],
-      "answer": 1
-    },
-    {
-      "type": "mcq",
-      "q": "What is one limitation of electronic book lending mentioned in the passage?",
-      "options": [
-        "Digital books cannot be searched",
-        "Licences may restrict simultaneous users",
-        "Readers must always visit the library",
-        "Online catalogues cannot list distant collections"
-      ],
-      "answer": 1
-    },
-    {
-      "type": "mcq",
-      "q": "What continuing value do libraries offer?",
-      "options": [
-        "A trusted place with human guidance and access to information",
-        "A guarantee that every digital title is free",
-        "A replacement for all forms of education",
-        "A service limited to people with home computers"
-      ],
-      "answer": 0
-    },
-    {
-      "type": "completion",
-      "q": "Subscription libraries offered access to members who could ______.",
-      "answer": "pay"
-    },
-    {
-      "type": "completion",
-      "q": "Trained librarians helped readers locate reliable ______.",
-      "answer": "information"
-    },
-    {
-      "type": "completion",
-      "q": "Digital collections may be limited by licensing ______.",
-      "answer": "restrictions"
-    },
-    {
-      "type": "tfng",
-      "q": "All rechargeable batteries can be processed using the same recycling method.",
-      "answer": "FALSE"
-    },
-    {
-      "type": "tfng",
-      "q": "Damaged batteries can present fire risks during collection and storage.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "tfng",
-      "q": "Hydrometallurgical methods use liquid solutions to recover selected materials.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "tfng",
-      "q": "Pyrometallurgical processes always recover every substance without further treatment.",
-      "answer": "FALSE"
-    },
-    {
-      "type": "tfng",
-      "q": "Product design can affect the cost and complexity of battery recycling.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "tfng",
-      "q": "The passage states that recycled materials already meet all future battery-industry demand.",
-      "answer": "FALSE"
-    },
-    {
-      "type": "mcq",
-      "q": "Why are clear labels and convenient collection points important?",
-      "options": [
-        "They encourage safe disposal and sorting",
-        "They make batteries last indefinitely",
-        "They remove the need for chemistry checks",
-        "They prevent all battery damage"
-      ],
-      "answer": 0
-    },
-    {
-      "type": "mcq",
-      "q": "What is a characteristic of hydrometallurgical recycling?",
-      "options": [
-        "It uses high temperatures only",
-        "It dissolves selected materials in liquid solutions",
-        "It avoids separating metals",
-        "It stores batteries for later reuse"
-      ],
-      "answer": 1
-    },
-    {
-      "type": "mcq",
-      "q": "How can manufacturers make recycling easier?",
-      "options": [
-        "Use more permanent adhesives",
-        "Avoid publishing chemical information",
-        "Design battery packs for safer disassembly",
-        "Make every battery a different shape"
-      ],
-      "answer": 2
-    },
-    {
-      "type": "mcq",
-      "q": "What does the passage mean by a second-life application?",
-      "options": [
-        "Using a battery for another purpose after vehicle use",
-        "Selling a new battery at a discount",
-        "Recycling a battery before it is used",
-        "Keeping a damaged battery in storage"
-      ],
-      "answer": 0
-    },
-    {
-      "type": "completion",
-      "q": "Recycling can reduce demand for newly ______ materials.",
-      "answer": "mined"
-    },
-    {
-      "type": "completion",
-      "q": "High-temperature recycling may leave some substances in slag or ______.",
-      "answer": "gases"
-    }
-  ]
-}
-  ,
-{
-  "id": 6,
-  "title": "Academic Reading Practice Test 6 • Archaeological Mapping, Pollinator Navigation & Desalination",
-  "passages": [
-    "[A] Archaeologists have traditionally relied on excavation to reveal remains of past settlements. Excavation provides detailed evidence about buildings, tools and everyday activities, but it is destructive: once a layer has been removed, its original position cannot be reconstructed exactly. Researchers increasingly combine limited excavation with non-invasive survey methods that help identify promising locations before digging begins.\n\n[B] Aerial photography can identify features difficult to see from the ground. Differences in crop growth may reveal buried walls or ditches, while shadows can make low earthworks visible at particular times of day. Laser scanning from aircraft enables teams to map ground surfaces beneath some types of vegetation. The technique records reflected laser pulses and produces detailed elevation models, although dense canopy and difficult terrain can still affect data quality.\n\n[C] Geophysical methods provide another source of information. Ground-penetrating radar sends electromagnetic pulses into soil and records reflections from boundaries between materials. Magnetometry measures small variations in the Earth's magnetic field that may be caused by fired structures, pits or ditches. Each technique has strengths and limitations. Radar performance depends on soil conditions, while magnetic surveys may be affected by modern metal objects, fences and buried services.\n\n[D] Survey results are not direct pictures of the past. A strong radar reflection may indicate a buried feature, but it does not automatically reveal whether that feature is a wall, a natural deposit or a modern disturbance. Archaeologists compare different data sources, examine patterns and sometimes excavate a small sample to test an interpretation. Recording uncertainty is important because later researchers may have improved instruments or different analytical methods.\n\n[E] Digital maps also raise questions about long-term preservation. Survey data may be stored in formats that become difficult to open as software changes. Research teams therefore document equipment settings, coordinate systems and processing decisions, and keep copies in more than one secure location. Sharing data supports comparison between sites, but sensitive information about vulnerable archaeological locations may need controlled access to reduce the risk of looting.",
-    "[A] Many insects use visual information to navigate between feeding sites and their nests. Foraging bees learn the position of landmarks and can use patterns in the sky to maintain a direction of travel. Their navigation is not simply a matter of following a scent trail: it involves combining several sources of information and updating a route as the environment changes.\n\n[B] The sun provides a useful directional reference, but it moves across the sky during the day. Bees compensate with an internal timekeeping mechanism that helps them interpret its changing position. On overcast days, some species use patterns of polarised light, which remain detectable even when the solar disc is hidden. These cues are processed alongside visual landmarks such as trees, buildings and distinctive landscape shapes.\n\n[C] Experiments show that bees can learn routes through artificial environments. Researchers may move a landmark or alter a visual pattern and observe whether insects adjust their flight paths. Such studies suggest that bees form memories of spatial relationships among features rather than memorising only a sequence of turns. However, how far results from controlled laboratory settings apply to complex natural landscapes remains an active research question.\n\n[D] Navigation changes with experience. Young foragers may make orientation flights near the nest, gradually learning the appearance of the surrounding area. Experienced bees can travel farther and return using familiar routes, but unexpected obstacles or changed landmarks may cause temporary confusion. Some species also communicate food locations through movements indicating direction and distance, allowing nest-mates to search more efficiently.\n\n[E] Understanding insect navigation has practical implications. Habitat corridors and flower-rich patches may be more useful when connected by recognisable features, while uniform landscapes can make orientation harder. Artificial lighting at night may disrupt the behaviour of some insects, although effects vary by species. Conservation planners need to consider not only the amount of habitat available but also how easily insects move between feeding and nesting areas.",
-    "[A] Desalination removes dissolved salts from seawater or brackish water to produce water suitable for particular uses. It can provide an additional supply for coastal regions where rainfall is unreliable, but it is not a universal solution to water scarcity. Plants require energy, specialised equipment and regular maintenance, and their environmental effects depend on how intake water and concentrated waste are managed.\n\n[B] Two broad approaches are widely used. Thermal desalination heats saline water so fresh water evaporates and is later condensed, leaving most dissolved salts behind. Reverse osmosis uses pressure to force water through a semi-permeable membrane that restricts the passage of salts. Reverse-osmosis systems have become common because they can use less energy than many traditional thermal processes, although performance depends on membrane condition and incoming water quality.\n\n[C] Before water enters a desalination plant, it usually passes through pre-treatment stages. Screens remove larger debris, while filtration reduces suspended particles that could damage equipment or block membranes. Operators may adjust chemical conditions to control scaling and biological growth. Even with careful preparation, membranes gradually become fouled and require cleaning or replacement, adding to operating costs.\n\n[D] The concentrated brine left after desalination presents a separate challenge. If discharged without suitable controls, it can increase salinity near the release point and affect marine organisms. Some facilities dilute brine or release it through engineered outlets designed to improve mixing. The environmental outcome depends on local currents, water depth, discharge design and the sensitivity of nearby habitats. Monitoring is needed because conditions can change over time.\n\n[E] Researchers are exploring ways to improve desalination efficiency. Renewable electricity can reduce emissions associated with energy use, while energy-recovery devices capture pressure from the concentrated stream in reverse-osmosis systems. Some projects investigate extracting useful minerals from brine, but commercial viability varies and recovery can require additional processing. Demand management, leakage reduction and wastewater reuse remain important because producing more water does not remove the need to use it efficiently."
-  ],
-  "questions": [
-    {
-      "type": "tfng",
-      "q": "Excavation can permanently alter the position of archaeological layers.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "tfng",
-      "q": "Non-invasive surveys are used only after every excavation has been completed.",
-      "answer": "FALSE"
-    },
-    {
-      "type": "tfng",
-      "q": "Crop growth differences can sometimes indicate buried archaeological features.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "tfng",
-      "q": "Laser scanning can produce detailed models of ground elevation.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "tfng",
-      "q": "Dense vegetation has no effect on the quality of airborne laser data.",
-      "answer": "FALSE"
-    },
-    {
-      "type": "tfng",
-      "q": "Ground-penetrating radar records reflections from boundaries between materials.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "tfng",
-      "q": "Magnetometry is never affected by modern objects.",
-      "answer": "FALSE"
-    },
-    {
-      "type": "mcq",
-      "q": "Why do archaeologists combine several survey methods?",
-      "options": [
-        "Each method reveals different evidence and has limitations",
-        "All methods produce identical results",
-        "They eliminate the need to interpret findings",
-        "They guarantee every buried object is located"
-      ],
-      "answer": 0
-    },
-    {
-      "type": "mcq",
-      "q": "What may archaeologists do to test an interpretation of survey data?",
-      "options": [
-        "Remove all vegetation",
-        "Excavate a small sample",
-        "Discard original measurements",
-        "Replace the survey with photographs"
-      ],
-      "answer": 1
-    },
-    {
-      "type": "mcq",
-      "q": "Why might access to some archaeological data be restricted?",
-      "options": [
-        "To reduce looting risks at vulnerable sites",
-        "To prevent comparison between sites",
-        "Because digital maps cannot be copied",
-        "To avoid recording equipment settings"
-      ],
-      "answer": 0
-    },
-    {
-      "type": "mcq",
-      "q": "What is the main point of paragraph D?",
-      "options": [
-        "Survey results require interpretation and may remain uncertain",
-        "Radar always identifies the exact age of a wall",
-        "Excavation is no longer used",
-        "Magnetic surveys are always more reliable"
-      ],
-      "answer": 0
-    },
-    {
-      "type": "completion",
-      "q": "Aerial shadows can reveal low ______ at certain times of day.",
-      "answer": "earthworks"
-    },
-    {
-      "type": "completion",
-      "q": "Magnetometry measures variations in the Earth's magnetic ______.",
-      "answer": "field"
-    },
-    {
-      "type": "completion",
-      "q": "Survey teams should record equipment settings and coordinate ______.",
-      "answer": "systems"
-    },
-    {
-      "type": "tfng",
-      "q": "Bees can use information from the sky as well as landmarks to navigate.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "tfng",
-      "q": "The sun's position remains fixed throughout the day.",
-      "answer": "FALSE"
-    },
-    {
-      "type": "tfng",
-      "q": "Some bees can detect polarised light when the sun is obscured by clouds.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "tfng",
-      "q": "The passage says that scent trails are the only information bees use.",
-      "answer": "FALSE"
-    },
-    {
-      "type": "tfng",
-      "q": "Experiments may involve changing the position of a visual landmark.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "tfng",
-      "q": "Research has conclusively shown that laboratory findings apply to every natural environment.",
-      "answer": "FALSE"
-    },
-    {
-      "type": "tfng",
-      "q": "Young foragers may learn their surroundings during flights near the nest.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "mcq",
-      "q": "How do bees compensate for the sun's movement?",
-      "options": [
-        "By using an internal timekeeping mechanism",
-        "By remaining inside the nest",
-        "By following only other insects",
-        "By avoiding all visual landmarks"
-      ],
-      "answer": 0
-    },
-    {
-      "type": "mcq",
-      "q": "What do route-learning experiments suggest about bee memory?",
-      "options": [
-        "Bees remember relationships among spatial features",
-        "Bees cannot recognise artificial objects",
-        "Bees use no directional information",
-        "Bees memorise only flower colours"
-      ],
-      "answer": 0
-    },
-    {
-      "type": "mcq",
-      "q": "What may make navigation more difficult for insects?",
-      "options": [
-        "Connected flower-rich habitat",
-        "Recognisable landmarks",
-        "Uniform landscapes with few distinctive features",
-        "A range of feeding sites"
-      ],
-      "answer": 2
-    },
-    {
-      "type": "mcq",
-      "q": "What is one practical implication of navigation research?",
-      "options": [
-        "Habitat planning should consider movement between feeding and nesting areas",
-        "All artificial lights should be placed inside nests",
-        "Conservation should focus only on total habitat area",
-        "Landmarks should be removed from parks"
-      ],
-      "answer": 0
-    },
-    {
-      "type": "completion",
-      "q": "Bees use patterns in the sky to maintain a ______ of travel.",
-      "answer": "direction"
-    },
-    {
-      "type": "completion",
-      "q": "Some species detect patterns of polarised ______.",
-      "answer": "light"
-    },
-    {
-      "type": "completion",
-      "q": "Experienced bees can return using familiar ______.",
-      "answer": "routes"
-    },
-    {
-      "type": "tfng",
-      "q": "Desalination can remove dissolved salts from seawater.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "tfng",
-      "q": "The passage describes desalination as a complete solution to every water shortage.",
-      "answer": "FALSE"
-    },
-    {
-      "type": "tfng",
-      "q": "Thermal desalination involves evaporation followed by condensation.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "tfng",
-      "q": "Reverse osmosis uses a semi-permeable membrane.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "tfng",
-      "q": "Pre-treatment may reduce particles that could block membranes.",
-      "answer": "TRUE"
-    },
-    {
-      "type": "mcq",
-      "q": "Why is reverse osmosis widely used?",
-      "options": [
-        "It can use less energy than many traditional thermal processes",
-        "It requires no pressure",
-        "It removes the need for pre-treatment",
-        "It produces no concentrated waste"
-      ],
-      "answer": 0
-    },
-    {
-      "type": "mcq",
-      "q": "What is one possible effect of uncontrolled brine discharge?",
-      "options": [
-        "Lower salinity in all surrounding water",
-        "Increased salinity near the release point",
-        "Permanent removal of marine currents",
-        "An immediate increase in rainfall"
-      ],
-      "answer": 1
-    },
-    {
-      "type": "mcq",
-      "q": "Which factor affects the environmental impact of brine release?",
-      "options": [
-        "Local currents and nearby habitat sensitivity",
-        "The colour of plant buildings",
-        "The number of visitors",
-        "The distance to an airport"
-      ],
-      "answer": 0
-    },
-    {
-      "type": "mcq",
-      "q": "What do energy-recovery devices do in some reverse-osmosis systems?",
-      "options": [
-        "Capture pressure from the concentrated stream",
-        "Heat seawater using sunlight only",
-        "Remove all minerals from brine",
-        "Replace the need for membranes"
-      ],
-      "answer": 0
-    },
-    {
-      "type": "completion",
-      "q": "Screens remove larger ______ before water enters the plant.",
-      "answer": "debris"
-    },
-    {
-      "type": "completion",
-      "q": "Membranes may gradually become ______ during operation.",
-      "answer": "fouled"
-    },
-    {
-      "type": "completion",
-      "q": "Producing more water does not remove the need to use it ______.",
-      "answer": "efficiently"
-    }
-  ]
-}
 ];
