@@ -91,14 +91,28 @@ export const AnswerReview: React.FC<Props> = ({ reading, listening, writing, spe
 
       <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
         <h3 className="mb-4 flex items-center gap-2 text-lg font-extrabold text-slate-900"><BookOpen className="h-5 w-5 text-blue-700" /> Reading — complete answer key</h3>
-        <ol className="space-y-2">
-          {reading.questions.map((q, idx) => (
-            <li key={idx} className="rounded-lg bg-slate-50 p-3 text-sm">
-              <p className="font-medium text-slate-700">{idx + 1}. {q.q}</p>
-              <p className="mt-1 font-bold text-blue-800">Answer: {answerText(q.answer, q.options)}</p>
-            </li>
-          ))}
-        </ol>
+        {[
+          { label: "Passage 1", start: 0, end: 14 },
+          { label: "Passage 2", start: 14, end: 28 },
+          { label: "Passage 3", start: 28, end: reading.questions.length },
+        ].map((passage) => (
+          <div key={passage.label} className="mb-5 last:mb-0">
+            <h4 className="mb-3 rounded-lg bg-blue-50 px-3 py-2 text-sm font-extrabold text-blue-900">
+              {passage.label} — answer key (Questions {passage.start + 1}–{Math.min(passage.end, reading.questions.length)})
+            </h4>
+            <ol className="space-y-2">
+              {reading.questions.slice(passage.start, passage.end).map((q, localIdx) => {
+                const idx = passage.start + localIdx;
+                return (
+                  <li key={idx} className="rounded-lg bg-slate-50 p-3 text-sm">
+                    <p className="font-medium text-slate-700">{idx + 1}. {q.q}</p>
+                    <p className="mt-1 font-bold text-blue-800">Answer: {answerText(q.answer, q.options)}</p>
+                  </li>
+                );
+              })}
+            </ol>
+          </div>
+        ))}
       </section>
 
       <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
