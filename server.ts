@@ -12,8 +12,45 @@ const GROQ_API_URL = "https://api.groq.com/openai/v1";
 const GROQ_MODEL = "llama-3.3-70b-versatile";
 const GROQ_WHISPER_MODEL = "whisper-large-v3";
 
-app.use(express.json({ limit: "15mb" }));
-app.use(express.urlencoded({ extended: true, limit: "15mb" }));
+app.use(express.json({ limit: "12mb", strict: true }));
+app.use(express.urlencoded({ extended: true, limit: "12mb", parameterLimit: 100 }));
+
+// Per-isolate emergency guard. Cloudflare WAF rate-limit rules should remain the
+// primary edge control because Worker isolates do not share this in-memory map.
+const apiRateBuckets = new Map<string, { windowStart: number; count: number }>();
+app.use("/api", (req, res, next) => {
+  if (req.method !== "POST") return next();
+  const clientIp = req.get("cf-connecting-ip") || req.ip || "unknown";
+  const key = `${clientIp}:${req.path}`;
+  const now = Date.now();
+  const bucket = apiRateBuckets.get(key);
+  if (!bucket || now - bucket.windowStart >= 60_000) {
+    apiRateBuckets.set(key, { windowStart: now, count: 1 });
+  } else if (bucket.count >= 30) {
+    res.setHeader("Retry-After", "60");
+    return res.status(429).json({ error: "Too many requests. Please wait one minute and try again." });
+  } else {
+    bucket.count += 1;
+  }
+  if (apiRateBuckets.size > 5000) {
+    for (const [bucketKey, value] of apiRateBuckets) {
+      if (now - value.windowStart >= 60_000) apiRateBuckets.delete(bucketKey);
+    }
+  }
+  next();
+});
+
+function isBoundedString(value: unknown, maxLength: number): value is string {
+  return typeof value === "string" && value.length <= maxLength;
+}
+
+function validDuration(value: unknown): boolean {
+  return typeof value === "number" && Number.isFinite(value) && value >= 0 && value <= 900;
+}
+
+function validSpeakingPart(value: unknown): boolean {
+  return value === 1 || value === 2 || value === 3;
+}
 
 // ---------------------------------------------------------
 // GROQ HELPERS
@@ -111,7 +148,14 @@ app.post("/api/analyze-writing", async (req, res) => {
       visualDescription,
     } = req.body;
 
-    const cleanAnswer = (answer || "").trim();
+    if ((task !== 1 && task !== 2) ||
+        !isBoundedString(question, 4000) ||
+        !isBoundedString(answer, 16000) ||
+        (visualDescription !== undefined && !isBoundedString(visualDescription, 6000))) {
+      return res.status(400).json({ error: "Invalid writing request. Check task, prompt and answer lengths." });
+    }
+
+    const cleanAnswer = answer.trim();
 
     const words = cleanAnswer
       .split(/\s+/)
@@ -295,7 +339,14 @@ app.post("/api/analyze-speaking", async (req, res) => {
       part = 2,
     } = req.body;
 
-    const cleanTranscript = (transcript || "").trim();
+    if (!isBoundedString(question, 4000) ||
+        !isBoundedString(transcript, 16000) ||
+        !validDuration(durationSeconds) ||
+        !validSpeakingPart(part)) {
+      return res.status(400).json({ error: "Invalid speaking request. Check prompt, transcript, duration and part." });
+    }
+
+    const cleanTranscript = transcript.trim();
 
     const words = cleanTranscript
       .split(/\s+/)
@@ -455,11 +506,21 @@ app.post("/api/transcribe-and-evaluate-audio", async (req, res) => {
       part = 2,
     } = req.body;
 
-    const cleanTranscript = (browserTranscript || "").trim();
+    if (!isBoundedString(question, 4000) ||
+        !isBoundedString(browserTranscript, 16000) ||
+        !validDuration(durationSeconds) ||
+        !validSpeakingPart(part) ||
+        !isBoundedString(mimeType, 100) ||
+        (audioBase64 !== undefined && !isBoundedString(audioBase64, 10_500_000))) {
+      return res.status(400).json({ error: "Invalid audio evaluation request or payload too large." });
+    }
+    const allowedAudioTypes = ["audio/webm", "audio/wav", "audio/mpeg", "audio/mp3", "audio/ogg", "audio/mp4"];
+    if (audioBase64 && !allowedAudioTypes.includes(mimeType.split(";")[0].toLowerCase())) {
+      return res.status(415).json({ error: "Unsupported audio format." });
+    }
 
-    const hasAudio =
-      !!audioBase64 &&
-      audioBase64.length > 800;
+    const cleanTranscript = browserTranscript.trim();
+    const hasAudio = typeof audioBase64 === "string" && audioBase64.length > 800;
 
     if (!hasAudio && !cleanTranscript) {
       const zeroResult = evaluateSpeakingWithBrain({
@@ -706,6 +767,18 @@ Return ONLY raw JSON.`;
         "Failed to process audio recording.",
     });
   }
+});
+
+// Return safe client errors for malformed or oversized request bodies.
+app.use((err: any, _req: any, res: any, _next: any) => {
+  if (err?.type === "entity.too.large") {
+    return res.status(413).json({ error: "Request payload is too large." });
+  }
+  if (err instanceof SyntaxError && "body" in err) {
+    return res.status(400).json({ error: "Request body must contain valid JSON." });
+  }
+  console.error("Unhandled API middleware error:", err);
+  return res.status(500).json({ error: "An unexpected server error occurred." });
 });
 
 // ---------------------------------------------------------
