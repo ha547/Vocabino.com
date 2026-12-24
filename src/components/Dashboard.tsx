@@ -246,7 +246,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
               </motion.button>
             </div>
 
-            {/* Live Trust & Community Statistics Bar */}
+            {/* Platform features summary */}
             <div className="pt-3 grid grid-cols-3 gap-3 border-t border-slate-200/80">
               <div>
                 <div className="flex items-center gap-1.5 text-slate-950 font-black text-xl sm:text-2xl tracking-tight">
