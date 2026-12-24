@@ -92,7 +92,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
       color: "border-slate-200 bg-white hover:border-slate-400 hover:shadow-md",
       badgeColor: "bg-slate-100 text-slate-800 border-slate-200",
       time: "60 mins • 3 passages • 40 Qs",
-      description: "Authentic academic research papers, TFNG, matching headings, and sentence completions with instant answer analysis.",
+      description: "Original academic-style reading passages, TFNG, matching headings, and sentence completions with instant answer analysis.",
       count: database.reading.length,
       highlight: "Split-view passage & question layout",
     },
@@ -290,10 +290,10 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 <div className="absolute bottom-3 left-4 right-4 text-white">
                   <div className="flex items-center gap-1.5 text-xs font-bold text-amber-300">
                     <CheckCircle2 className="h-3.5 w-3.5 text-emerald-400" />
-                    <span>Real Computer-Delivered IELTS Experience</span>
+                    <span>Computer-based practice interface</span>
                   </div>
                   <p className="text-[11px] text-slate-200 mt-0.5">
-                    IDP & British Council format • Vocabino Institute (vocabino.com)
+                    Independent practice interface • Vocabino
                   </p>
                 </div>
               </div>
@@ -470,77 +470,6 @@ export const Dashboard: React.FC<DashboardProps> = ({
         </div>
       </section>
 
-      {/* 5. VOCABINO INSTITUTE & OFFICIAL TRF SECURITY */}
-      <section className="overflow-hidden rounded-3xl border border-slate-200 bg-gradient-to-r from-slate-900 via-slate-900 to-blue-950 p-6 sm:p-8 shadow-md text-white">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
-          <div className="lg:col-span-8 space-y-3">
-            <div className="inline-flex items-center gap-2 rounded-full bg-amber-400/20 border border-amber-400/30 px-3 py-1 text-xs font-black text-amber-300 uppercase tracking-wider">
-              <ShieldCheck className="h-3.5 w-3.5 text-amber-400" />
-              <span>Vocabino IELTS Preparation</span>
-            </div>
-
-            <h3 className="text-2xl font-serif font-black text-white">
-              Practice reports and progress tracking
-            </h3>
-
-            <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-              Vocabino can summarise practice activity saved in this browser. Scores and automated feedback are estimates for study purposes only; they are not official IELTS results and cannot be used as proof of an IELTS score.
-            </p>
-
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
-              <div className="rounded-xl border border-slate-800 bg-slate-800/60 p-3">
-                <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 block">Integrity Mandate</span>
-                <p className="text-xs font-bold text-slate-200 mt-0.5">Practice activity summary</p>
-              </div>
-              <div className="rounded-xl border border-slate-800 bg-slate-800/60 p-3">
-                <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 block">Verification Protocol</span>
-                <p className="text-xs font-bold text-slate-200 mt-0.5">Local practice-record reference</p>
-              </div>
-              <div className="rounded-xl border border-slate-800 bg-slate-800/60 p-3">
-                <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 block">Framework Standards</span>
-                <p className="text-xs font-bold text-slate-200 mt-0.5">Independent learning resource</p>
-              </div>
-            </div>
-          </div>
-
-          <div className="lg:col-span-4 flex flex-col gap-3">
-            {onOpenCertificate && (
-              <motion.button
-                whileHover={{ scale: 1.03, y: -2 }}
-                whileTap={{ scale: 0.97 }}
-                onClick={onOpenCertificate}
-                className="flex items-center justify-center gap-2 rounded-2xl bg-amber-400 hover:bg-amber-300 px-6 py-3.5 text-xs sm:text-sm font-black text-slate-950 shadow-md transition-all cursor-pointer"
-              >
-                <Download className="h-4 w-4 text-slate-950" />
-                <span>View My Practice Report</span>
-              </motion.button>
-            )}
-
-            {onOpenVerificationPortal && (
-              <motion.button
-                whileHover={{ scale: 1.03, y: -2 }}
-                whileTap={{ scale: 0.97 }}
-                onClick={() => onOpenVerificationPortal()}
-                className="flex items-center justify-center gap-2 rounded-2xl border border-slate-700 bg-slate-800/80 px-6 py-3.5 text-xs sm:text-sm font-black text-slate-200 hover:bg-slate-700 hover:text-white transition-all cursor-pointer"
-              >
-                <Search className="h-4 w-4 text-amber-400" />
-                <span>Direct Verification Portal</span>
-              </motion.button>
-            )}
-
-            <motion.button
-              whileHover={{ scale: 1.03, y: -2 }}
-              whileTap={{ scale: 0.97 }}
-              onClick={handleOpenCreator}
-              className="flex items-center justify-center gap-2 rounded-2xl border border-amber-400/40 bg-amber-400/10 px-6 py-3.5 text-xs sm:text-sm font-black text-amber-300 hover:bg-amber-400/20 transition-all cursor-pointer"
-            >
-              <UserCheck className="h-4 w-4 text-amber-400" />
-              <span>About Creator: Hamid Ali</span>
-            </motion.button>
-          </div>
-        </div>
-      </section>
-
       {/* Vocabino practice reports: local learning records, not official IELTS documents */}
       <section className="rounded-3xl border border-blue-200 bg-blue-50 p-6 sm:p-8">
         <div className="grid grid-cols-1 gap-5 lg:grid-cols-12 lg:items-center">
@@ -548,20 +477,12 @@ export const Dashboard: React.FC<DashboardProps> = ({
             <p className="text-xs font-black uppercase tracking-wider text-blue-800">Your learning record</p>
             <h2 className="text-2xl font-black text-slate-950">Review your practice progress</h2>
             <p className="text-sm leading-7 text-slate-700">
-              Vocabino can create a downloadable summary from the practice activity saved in this browser. Any band estimate or automated feedback is for learning purposes only. It is not an IELTS Test Report Form, an official score, or a result verified by IELTS, the British Council, IDP or Cambridge.
+              Vocabino can create a downloadable summary from practice activity saved in this browser. Band estimates and automated feedback are learning aids only. This is not an IELTS Test Report Form, an official score, or a result verified by IELTS, the British Council, IDP or Cambridge.
             </p>
           </div>
           <div className="flex flex-col gap-3 lg:col-span-4">
-            {onOpenCertificate && (
-              <button onClick={onOpenCertificate} className="rounded-xl bg-blue-900 px-5 py-3 text-sm font-bold text-white hover:bg-blue-800">
-                View my practice report
-              </button>
-            )}
-            {onOpenVerificationPortal && (
-              <button onClick={() => onOpenVerificationPortal()} className="rounded-xl border border-blue-300 bg-white px-5 py-3 text-sm font-bold text-blue-900 hover:bg-blue-100">
-                Check a Vocabino practice record
-              </button>
-            )}
+            {onOpenCertificate && <button onClick={onOpenCertificate} className="rounded-xl bg-blue-900 px-5 py-3 text-sm font-bold text-white hover:bg-blue-800">View my practice report</button>}
+            {onOpenVerificationPortal && <button onClick={() => onOpenVerificationPortal()} className="rounded-xl border border-blue-300 bg-white px-5 py-3 text-sm font-bold text-blue-900 hover:bg-blue-100">Check a Vocabino practice record</button>}
           </div>
         </div>
       </section>
