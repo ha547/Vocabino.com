@@ -137,7 +137,8 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
               <button
                 key={step.id}
                 onClick={() => handleStepTransition(step.id)}
-                className={`flex items-center justify-center gap-2 rounded-xl py-2 px-3 text-xs font-bold transition cursor-pointer ${
+                disabled={step.id === "answer-review" && !(isListeningDone && isReadingDone && isWritingDone && isSpeakingDone)}
+                className={`flex items-center justify-center gap-2 rounded-xl py-2 px-3 text-xs font-bold transition cursor-pointer disabled:cursor-not-allowed disabled:opacity-40 ${
                   isActive
                     ? "bg-[#002d62] text-white shadow-xs"
                     : step.done
