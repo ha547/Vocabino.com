@@ -23,7 +23,7 @@ app.use("/api", (req, res, next) => {
   const bucket = apiRateBuckets.get(key);
   if (!bucket || now - bucket.windowStart >= 60_000) {
     apiRateBuckets.set(key, { windowStart: now, count: 1 });
-  } else if (bucket.count >= 30) {
+  } else if (bucket.count >= 60) {
     res.setHeader("Retry-After", "60");
     return res.status(429).json({ error: "Too many requests. Please wait one minute and try again." });
   } else {
