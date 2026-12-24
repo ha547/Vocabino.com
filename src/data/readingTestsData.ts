@@ -863,4 +863,288 @@ export const readingTests: ReadingTest[] = [
       }
     ]
   }
+  ,
+{
+  "id": 4,
+  "title": "Academic Reading Practice Test 4 • Urban Heat Adaptation, Endangered Languages & Radio Astronomy",
+  "passages": [
+    "[A] Cities are often several degrees warmer than their surrounding countryside, a phenomenon commonly called the urban heat-island effect. Buildings and roads absorb solar energy during the day and release it slowly after sunset. Dark surfaces, limited vegetation and waste heat from vehicles and air-conditioning systems can intensify the effect. The consequences are not distributed evenly: residents in densely built districts with little tree cover may face greater exposure than people living near parks or water.\n\n[B] One response is to increase urban shade. Trees cool streets through both shading and evapotranspiration, the process by which water moves from soil through plants and evaporates from leaves. However, planting programmes require careful selection. Species must tolerate local conditions, provide an adequate canopy and avoid damaging underground pipes or overhead cables. Young trees also need watering and protection until their roots are established. A city that counts only the number of trees planted may therefore overestimate the success of its programme.\n\n[C] Reflective roofs offer another intervention. A light-coloured roof absorbs less solar radiation than a dark one, reducing the heat transferred into the building. Some cities provide grants to encourage property owners to install reflective coatings, although the performance of a coating can decline as dust accumulates. Green roofs, by contrast, support vegetation in a layer of engineered growing medium. They can retain rainwater and provide habitat, but their installation may require structural assessment because saturated soil adds weight.\n\n[D] Researchers increasingly argue that no single measure is sufficient. A shaded street may still be uncomfortable if nearby buildings prevent air movement, while a reflective roof does little for pedestrians waiting at an unshaded bus stop. Effective plans combine surface changes, vegetation, building design and public facilities. They also identify vulnerable groups, including older people and outdoor workers, and provide accessible cooling spaces during heat alerts.\n\n[E] Evaluation is essential. Temperature sensors should be placed at different heights and in contrasting neighbourhoods, with measurements taken at comparable times. Satellite images can reveal broad surface-temperature patterns, but they do not directly measure the conditions experienced by a person walking at street level. Combining remote sensing with local observations and residents' reports gives planners a more complete picture. Long-term monitoring can show whether an intervention remains effective as trees mature, materials weather and the climate changes.",
+    "[A] Around the world, thousands of languages are used by communities of very different sizes. A language may become endangered when children no longer learn it as their first language, even if older speakers continue to use it regularly. The causes are rarely simple. Migration, schooling in a dominant language, economic pressure and the belief that a local language offers few employment opportunities can all influence family decisions.\n\n[B] Documentation projects often begin by recording conversations with fluent speakers. Researchers may also collect songs, stories, place names and specialist vocabulary relating to local environments. Audio recordings preserve pronunciation and rhythm, while video can capture gestures and the physical context of communication. Yet recording alone does not ensure that a language will remain in everyday use. Archives are valuable resources, but they cannot replace the social relationships through which children acquire language.\n\n[C] Community-led teaching can strengthen those relationships. Some programmes pair older speakers with young learners in informal settings such as kitchens, gardens and workshops. Others develop classes for parents who want to use the language at home. The most effective approach depends on local priorities: a community with many fluent adults may focus on family transmission, whereas a community with very few speakers may first need intensive learning materials and trained teachers.\n\n[D] Digital technology has expanded the range of available tools. Online dictionaries allow users to search for words, listen to pronunciation and contribute examples. Messaging groups can connect speakers who live far apart, and keyboard software makes it easier to write in languages that use unfamiliar characters. Nevertheless, access to reliable internet and suitable devices is uneven. Digital projects also need clear decisions about who controls recordings and whether sensitive cultural material may be shared publicly.\n\n[E] Linguistic revitalisation is therefore not simply a technical exercise. It involves decisions about identity, education, privacy and the distribution of resources. Outside researchers can provide training and equipment, but community members should determine the goals and conditions of a project. Progress may be measured not only by the number of archived words, but by whether young people use the language with relatives, create new songs or choose it for ordinary conversation.",
+    "[A] Radio astronomy studies objects in space by detecting radio waves rather than visible light. These waves can pass through clouds of cosmic dust that obscure optical observations, allowing astronomers to investigate regions where stars are forming. Radio observations also reveal emissions from energetic particles moving through magnetic fields and from clouds of cold gas that may be difficult to detect by other means.\n\n[B] A radio telescope does not always resemble the familiar single dish. Some observatories connect many antennas across a wide area and combine their signals using a technique called interferometry. The resulting instrument can achieve the resolving power of a much larger telescope, although its performance depends on accurate timing and the precise measurement of distances between antennas. The method is especially useful when astronomers need to distinguish fine structures in a distant object.\n\n[C] The collected signals are extremely weak. Engineers use sensitive receivers and carefully designed electronics to amplify them without adding excessive noise. Observatories are often placed far from major population centres because mobile networks, radar systems and household devices can produce interference. Even in remote locations, researchers must identify and remove unwanted signals during data processing. This task has become more demanding as wireless communication has expanded.\n\n[D] Radio astronomy also requires substantial computing resources. A modern array may generate more data in a short period than a research team can inspect manually. Software calibrates the measurements, corrects for atmospheric and instrumental effects, and combines observations into images. Algorithms can identify patterns, but astronomers still need to assess whether an apparent signal is genuine or an artefact introduced by processing.\n\n[E] International cooperation is increasingly important. Different observatories can observe the same object at different frequencies, and combining their findings helps scientists build a fuller account of its physical properties. Shared standards make it easier to compare measurements, while open data policies allow independent teams to test published conclusions. The challenge is to balance broad access with the cost of maintaining facilities and processing large datasets."
+  ],
+  "questions": [
+    {
+      "type": "tfng",
+      "q": "Urban heat islands can remain warmer than nearby rural areas after sunset.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "tfng",
+      "q": "The urban heat-island effect is caused exclusively by vehicle emissions.",
+      "answer": "FALSE"
+    },
+    {
+      "type": "tfng",
+      "q": "Evapotranspiration involves water evaporating from plant leaves.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "tfng",
+      "q": "All tree species are equally suitable for planting beside city roads.",
+      "answer": "FALSE"
+    },
+    {
+      "type": "tfng",
+      "q": "The success of a tree-planting programme can be judged accurately by counting newly planted trees alone.",
+      "answer": "FALSE"
+    },
+    {
+      "type": "tfng",
+      "q": "Dust may reduce the performance of reflective roof coatings.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "tfng",
+      "q": "Green roofs can add weight to a building when their growing medium is saturated.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "mcq",
+      "q": "Why might a city combine satellite images with street-level observations?",
+      "options": [
+        "Satellite images directly measure personal comfort",
+        "The methods provide different kinds of temperature information",
+        "Street observations are always more accurate than sensors",
+        "Satellite images can identify every vulnerable resident"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which factor should be considered when selecting trees for a street?",
+      "options": [
+        "Whether their roots may interfere with infrastructure",
+        "Whether they lose all their leaves in summer",
+        "Whether they can grow without any maintenance",
+        "Whether they prevent all movement of air"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "What limitation of reflective roofs is mentioned?",
+      "options": [
+        "They cannot be installed on existing buildings",
+        "Their coatings may become less effective as dust collects",
+        "They always increase indoor temperatures",
+        "They require large quantities of drinking water"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "According to the passage, effective heat plans should:",
+      "options": [
+        "Focus only on reducing vehicle use",
+        "Replace all parks with reflective surfaces",
+        "Combine several measures and consider vulnerable groups",
+        "Measure temperatures only from satellites"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "completion",
+      "q": "The urban heat-island effect can be intensified by waste heat from vehicles and ______ systems.",
+      "answer": "air-conditioning"
+    },
+    {
+      "type": "completion",
+      "q": "Trees cool streets partly through a process known as ______.",
+      "answer": "evapotranspiration"
+    },
+    {
+      "type": "completion",
+      "q": "Green roofs use an engineered layer of growing ______.",
+      "answer": "medium"
+    },
+    {
+      "type": "tfng",
+      "q": "A language can be endangered even while older members of a community still speak it.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "tfng",
+      "q": "Economic pressure may influence parents to favour a dominant language.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "tfng",
+      "q": "Audio recordings can preserve pronunciation and rhythm.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "tfng",
+      "q": "The passage states that video recordings are always more useful than audio recordings.",
+      "answer": "NOT GIVEN"
+    },
+    {
+      "type": "tfng",
+      "q": "An archive can fully replace the everyday interaction through which children learn a language.",
+      "answer": "FALSE"
+    },
+    {
+      "type": "tfng",
+      "q": "All endangered-language communities should adopt an identical teaching programme.",
+      "answer": "FALSE"
+    },
+    {
+      "type": "tfng",
+      "q": "Digital dictionaries can include spoken examples of words.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "mcq",
+      "q": "What is one limitation of relying on recordings to preserve a language?",
+      "options": [
+        "They cannot store pronunciation",
+        "They do not by themselves maintain everyday use",
+        "They prevent older speakers from teaching",
+        "They are unsuitable for collecting stories"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which approach may suit a community with many fluent adult speakers?",
+      "options": [
+        "Concentrating only on external archives",
+        "Stopping family use until a dictionary is complete",
+        "Encouraging transmission between generations at home",
+        "Replacing local teaching with automated translation"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Why might a digital language project be difficult to access?",
+      "options": [
+        "Internet and device availability is uneven",
+        "Online dictionaries cannot store vocabulary",
+        "Messaging groups work only in cities",
+        "Digital keyboards cannot represent local characters"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "Who should decide the goals and conditions of a revitalisation project?",
+      "options": [
+        "International technology companies",
+        "Outside researchers alone",
+        "The community members involved",
+        "The largest school in the capital"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "completion",
+      "q": "Researchers may collect specialist vocabulary relating to local ______.",
+      "answer": "environments"
+    },
+    {
+      "type": "completion",
+      "q": "Some programmes pair older speakers with young ______.",
+      "answer": "learners"
+    },
+    {
+      "type": "completion",
+      "q": "Digital projects need clear decisions about who controls ______.",
+      "answer": "recordings"
+    },
+    {
+      "type": "tfng",
+      "q": "Radio waves can reveal regions hidden from optical telescopes by cosmic dust.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "tfng",
+      "q": "Interferometry combines signals from multiple antennas.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "tfng",
+      "q": "The resolving power of an antenna array is unrelated to the distances between its antennas.",
+      "answer": "FALSE"
+    },
+    {
+      "type": "tfng",
+      "q": "Radio observatories are often located away from sources of electronic interference.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "tfng",
+      "q": "The passage claims that all unwanted radio signals can be prevented before they reach a telescope.",
+      "answer": "FALSE"
+    },
+    {
+      "type": "tfng",
+      "q": "Software processing removes the need for astronomers to evaluate possible artefacts.",
+      "answer": "FALSE"
+    },
+    {
+      "type": "mcq",
+      "q": "What is one advantage of radio observations described in the passage?",
+      "options": [
+        "They can pass through clouds of cosmic dust",
+        "They require no electronic equipment",
+        "They always produce visible-colour images",
+        "They are unaffected by magnetic fields"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "What is required for an antenna array to perform effectively?",
+      "options": [
+        "Identical weather at every antenna",
+        "Accurate timing and distance measurements",
+        "A single receiver placed in a city",
+        "The absence of all computing systems"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Why are radio observatories often placed in remote locations?",
+      "options": [
+        "To reduce interference from communication equipment",
+        "To make cosmic objects physically closer",
+        "To avoid collecting weak signals",
+        "To eliminate the need for data processing"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "What do algorithms do during radio astronomy data processing?",
+      "options": [
+        "Replace all observations with simulations",
+        "Calibrate and combine measurements into images",
+        "Guarantee that every detected signal is genuine",
+        "Prevent international teams from sharing results"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "completion",
+      "q": "Radio telescopes detect emissions from energetic particles moving through magnetic ______.",
+      "answer": "fields"
+    },
+    {
+      "type": "completion",
+      "q": "The technique that combines signals from several antennas is called ______.",
+      "answer": "interferometry"
+    }
+  ]
+}
 ];
