@@ -153,7 +153,7 @@ export const SectionListView: React.FC<SectionListViewProps> = ({
         </div>
       </div>
 
-      {/* Grid of 20 Tests */}
+      {/* Published practice sets */}
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {filtered.map(t => {
           const isDone = !!progress.completed[`${section}-${t.id}`];
