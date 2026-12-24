@@ -1,30 +1,21 @@
 # IELTS Practice Content Quality Notes
 
-## Automated structural audit
+## Published catalogue after editorial review
 
-The data bank currently contains:
+- Reading: 2 curated tests, 6 passages and 80 questions.
+- Listening: 2 newly authored tests, 8 parts and 80 questions. The previous generated catalogue was withdrawn because multiple sets repeated content and some lecture scripts contained factual or grammatical mismatches.
+- Writing: 20 distinct Task 1 prompts/visuals and 20 distinct Task 2 prompts.
+- Speaking: 20 complete sets, with 80 distinct Part 1 interview questions, 20 distinct Part 2 cue cards and 80 distinct Part 3 discussion questions.
+- Full simulations: 2 four-skill practice sequences.
 
-- Reading: 20 tests, 3 passages per test, 40 questions per test (60 passages / 800 questions).
-- Listening: 20 tests, 4 parts per test, 10 questions per part (800 questions).
-- Writing: 20 Task 1 / Task 2 sets with visual prompts.
-- Speaking: 20 sets with Parts 1, 2 and 3.
+## Validation
 
-The validator checks section IDs, required fields, question counts, answer-key presence, TRUE/FALSE/NOT GIVEN values, MCQ option indexes and full-mock catalogue size.
+Run `npm run test:data` to validate catalogue structure, answer keys, distinct speaking questions, distinct writing prompts and duplicate reading prompts. Run `npm test` for scoring utility tests. Run `npm run check` for lint, tests, data validation and production build.
 
-Run `npm run test:data` to repeat the structural audit. Run `npm test` for scoring utility tests. Run `npm run check` for the complete local release check.
+Listening scripts are independent practice scenarios. They are not official IELTS recordings; browser text-to-speech voice quality depends on the visitor's device and installed voices. Reading/listening band conversions and automated writing/speaking feedback are practice estimates, not official IELTS scores.
 
-## Editorial issues that remain
+Automated checks cannot prove every fact, answer rationale, difficulty level or ambiguity is correct. The content is not described as examiner-validated or official. Suspected errors should be reported for editorial review.
 
-- The current Reading bank contains 14 repeated question prompt texts across different tests. The validator reports these as warnings. They need human rewriting and passage-evidence review; wording changes should not be made automatically because that could invalidate answer keys.
-- Reading currently uses MCQ, TRUE/FALSE/NOT GIVEN and completion questions; the `short` type is not represented in this bank. Consider adding other IELTS-style task formats after authoring and reviewing the material.
-- Listening prompts use browser text-to-speech. The generated voice depends on the visitor's browser and installed voices; these are practice audio, not official IELTS recordings.
-- Reading and Listening band conversions are approximate practice estimates. They are not official IELTS scores.
-- Automated structural checks cannot establish factual accuracy, appropriate difficulty, ambiguity-free wording or whether every answer is supported by its passage/audio script. Human academic review is required before describing the bank as examiner-validated or official.
+## Advertising and affiliation
 
-## Advertising isolation
-
-The global AdSense loader has been removed from `index.html`. The dedicated Promotions page is the only location where the advertising loader can be enabled. No ad-slot ID was present in the repository, so the loader remains inactive until a valid slot ID is configured. Test runners do not load advertising code.
-
-## Affiliation
-
-These are independent IELTS-style practice resources; every item must be reviewed for originality, factual accuracy and answer-key support before publication. Vocabino is not presented as IELTS, IDP, British Council or Cambridge, and its practice reports are not official IELTS Test Report Forms.
+The global AdSense loader is not present in the test runner. The dedicated Promotions page is the only place where an advertising loader may be enabled; it remains inactive until a valid ad-slot ID is configured. These are independent IELTS-style resources. Vocabino is not IELTS, IDP, the British Council or Cambridge, and its practice reports are not official IELTS Test Report Forms.
