@@ -14,7 +14,6 @@ import { CertificateTRF } from "./components/CertificateTRF";
 import { FullTestListView } from "./components/FullTestListView";
 import { FullTestRunner } from "./components/FullTestRunner";
 import { CertificateVerificationPortal } from "./components/CertificateVerificationPortal";
-import { BlogStoriesView } from "./components/BlogStoriesView";
 import { IeltsVideoHub } from "./components/IeltsVideoHub";
 import { CreatorProfileView } from "./components/CreatorProfileView";
 import { PromotionsView } from "./components/PromotionsView";
@@ -225,11 +224,7 @@ export default function App() {
                   window.scrollTo({ top: 0, behavior: "smooth" });
                 }}
                 onOpenVerificationPortal={handleOpenVerificationPortal}
-                onOpenBlog={() => {
-                  setCurrentTab("blog");
-                  window.scrollTo({ top: 0, behavior: "smooth" });
-                }}
-                onOpenVideos={() => {
+                    onOpenVideos={() => {
                   setCurrentTab("videos");
                   window.scrollTo({ top: 0, behavior: "smooth" });
                 }}
@@ -251,10 +246,6 @@ export default function App() {
                   window.scrollTo({ top: 0, behavior: "smooth" });
                 }}
               />
-            )}
-
-            {currentTab === "blog" && (
-              <BlogStoriesView onNavigateToTest={handleNavigateFromContent} />
             )}
 
             {currentTab === "videos" && (
@@ -327,7 +318,6 @@ export default function App() {
             <button onClick={() => { setCurrentTab("listening"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Listening Lab (20)</button>
             <button onClick={() => { setCurrentTab("writing"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Writing Grader (20)</button>
             <button onClick={() => { setCurrentTab("speaking"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Speaking Coach (20)</button>
-            <button onClick={() => { setCurrentTab("blog"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-indigo-900 hover:underline cursor-pointer">Stories & Guides (110+)</button>
             <button onClick={() => { setCurrentTab("videos"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-red-600 hover:underline cursor-pointer">YouTube IELTS Trends Hub</button>
             <button onClick={() => { setCurrentTab("promotions"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-amber-700 hover:underline cursor-pointer">Promotions</button>
             <button onClick={() => { setCurrentTab("certificate"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Practice Report</button>
