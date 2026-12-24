@@ -9,9 +9,10 @@ interface ReadingRunnerProps {
   test: ReadingTest;
   onBack: () => void;
   onComplete: () => void;
+  isFullMock?: boolean;
 }
 
-export const ReadingRunner: React.FC<ReadingRunnerProps> = ({ test, onBack, onComplete }) => {
+export const ReadingRunner: React.FC<ReadingRunnerProps> = ({ test, onBack, onComplete, isFullMock = false }) => {
   const [activePassage, setActivePassage] = useState<number>(0);
   const [userAnswers, setUserAnswers] = useState<Record<number, string>>(() => {
     try {
@@ -127,7 +128,7 @@ export const ReadingRunner: React.FC<ReadingRunnerProps> = ({ test, onBack, onCo
       score,
       band,
     });
-    onComplete();
+    if (isFullMock) onComplete();
   };
 
   const score = isSubmitted ? calculateScore() : 0;
