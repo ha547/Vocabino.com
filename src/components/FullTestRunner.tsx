@@ -163,6 +163,7 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
         {currentStep === "listening" && (
           <ListeningRunner
             test={listeningTest}
+            isFullMock
             onBack={handleBack}
             onComplete={() => {
               stopAllActiveMedia();
@@ -175,6 +176,7 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
         {currentStep === "reading" && (
           <ReadingRunner
             test={readingTest}
+            isFullMock
             onBack={() => handleStepTransition("listening")}
             onComplete={() => {
               stopAllActiveMedia();
