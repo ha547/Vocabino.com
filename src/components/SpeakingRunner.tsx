@@ -970,7 +970,7 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
                       <div className="flex items-center gap-1.5">
                         <span className="text-xs font-semibold text-slate-500">Estimated Band:</span>
                         <span className="rounded-lg bg-red-600 px-3 py-1 text-sm font-black text-white">
-                          Band {aiAnalysis.estimatedBand || "6.5"}
+                          Band {aiAnalysis.estimatedBand || "Not scored"}
                         </span>
                       </div>
                     </div>
@@ -982,7 +982,7 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
                       <div className="flex items-center justify-between mb-1">
                         <span className="text-xs font-bold text-slate-800">Fluency & Coherence</span>
                         <span className="rounded bg-emerald-100 px-1.5 py-0.5 text-[10px] font-extrabold text-emerald-800">
-                          Band {aiAnalysis.fluencyScore?.band || "6.5"}
+                          Band {aiAnalysis.fluencyScore?.band || "—"}
                         </span>
                       </div>
                       <p className="text-xs text-slate-600 leading-relaxed">
@@ -995,7 +995,7 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
                       <div className="flex items-center justify-between mb-1">
                         <span className="text-xs font-bold text-slate-800">Lexical Resource</span>
                         <span className="rounded bg-emerald-100 px-1.5 py-0.5 text-[10px] font-extrabold text-emerald-800">
-                          Band {aiAnalysis.lexicalScore?.band || "6.5"}
+                          Band {aiAnalysis.lexicalScore?.band || "—"}
                         </span>
                       </div>
                       <p className="text-xs text-slate-600 leading-relaxed">
@@ -1008,7 +1008,7 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
                       <div className="flex items-center justify-between mb-1">
                         <span className="text-xs font-bold text-slate-800">Grammar & Accuracy</span>
                         <span className="rounded bg-emerald-100 px-1.5 py-0.5 text-[10px] font-extrabold text-emerald-800">
-                          Band {aiAnalysis.grammarScore?.band || "6.5"}
+                          Band {aiAnalysis.grammarScore?.band || "—"}
                         </span>
                       </div>
                       <p className="text-xs text-slate-600 leading-relaxed">
@@ -1021,7 +1021,7 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
                       <div className="flex items-center justify-between mb-1">
                         <span className="text-xs font-bold text-slate-800">Pronunciation & Rhythm</span>
                         <span className="rounded bg-emerald-100 px-1.5 py-0.5 text-[10px] font-extrabold text-emerald-800">
-                          Band {aiAnalysis.pronunciationScore?.band || "6.5"}
+                          Band {aiAnalysis.pronunciationScore?.band || "—"}
                         </span>
                       </div>
                       <p className="text-xs text-slate-600 leading-relaxed">
