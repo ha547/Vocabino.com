@@ -2253,5 +2253,282 @@ export const readingTests: ReadingTest[] = [
         "answer": "resource"
       }
     ]
+  },
+  {
+    "id": 9,
+    "title": "Academic Reading Practice Test 9 • Complete Streets, Digital Preservation & Groundwater",
+    "passages": [
+      "[A] Urban streets are increasingly understood as public spaces rather than corridors devoted exclusively to motor vehicles. They connect homes, workplaces, schools and shops, but also provide places for social activity and access to services. The complete-street approach asks planners to consider pedestrians, cyclists, public transport users and drivers when allocating limited road space. It does not prescribe one universal design; decisions should reflect the role of each street and the people who use it.\n\n[B] Reducing vehicle speeds is one common intervention. Raised crossings, narrower lanes and protected cycle tracks can make walking and cycling more comfortable. Such changes may discourage drivers from treating residential roads as shortcuts. Redesign must nevertheless retain access for emergency vehicles and deliveries, and consider people with limited mobility. An improvement that makes an essential journey impossible for some residents cannot be judged successful simply because it benefits others.\n\n[C] Planting can provide shade, absorb some rainfall and make streets more attractive. Benefits depend on appropriate species and ongoing care. Trees need adequate soil volume, and roots can damage paving when planting space is poorly designed. Some species require more water than local conditions can reliably provide. Underground pipes and cables may restrict planting locations, so landscape designers often consult drainage engineers and utility providers before work begins.\n\n[D] The location of improvements raises questions of fairness. Wealthier neighbourhoods may be better able to influence investment, while districts exposed to heavy traffic and limited public amenities can be overlooked. Authorities sometimes use pedestrian injury records, air-quality measurements and access to public transport to identify areas requiring attention. Residents can also explain which crossings feel dangerous and which destinations are difficult to reach.\n\n[E] Some cities test changes before building them permanently. Removable barriers, planters and painted markings can show how a layout affects traffic speeds, pedestrian numbers and nearby businesses. A trial may coincide with roadworks elsewhere, unusual weather or seasonal shopping patterns. Evaluators must consider these wider circumstances instead of assuming every observed change was caused by the trial.\n\n[F] A complete street need not accommodate every activity on every block. A school entrance, commercial centre and quiet residential lane have different requirements. Street design is most effective when coordinated with the transport network and neighbourhood character. This may require departments responsible for roads, public transport, drainage and public space to plan together.\n\nPlanning teams also need to explain proposed changes in language residents can understand. Public meetings, street observations and accessible feedback channels can reveal problems that technical drawings do not show. Consultation is not a substitute for engineering analysis, but it can identify local routines and barriers. The final design should be assessed after construction because travel behaviour may change over time. Maintenance budgets matter too: faded markings, damaged paving and blocked drains can undermine the original investment.\n\nPlanning teams also need to explain proposed changes in language residents can understand. Public meetings, street observations while accessible feedback channels can reveal problems that technical drawings do not show. Consultation is not a substitute for engineering analysis, but it can identify local routines while barriers. these final design should be assessed after construction because travel behaviour may change over time. Maintenance budgets matter too: faded markings, damaged paving while blocked drains can undermine these original investment.\n\nPlanning teams also need to explain proposed changes in language residents can understand. Public meetings, street observations and accessible feedback channels can reveal problems that technical drawings do not show. Consultation is not a substitute for engineering analysis, but it can identify local routines and barriers. The final design should be assessed after construction because travel behaviour may change over time. Maintenance budgets matter too: faded markings, damaged paving and blocked drains can undermine the original investment. Planning teams also need to explain proposed changes in language residents can understand. Public meetings, street observations and accessible feedback channels can reveal problems that technical drawings do not show. Consultation is not a substitute for engineering analysis, but it can identify local routines and barriers. The final design should be assessed after construction because travel behaviour may change over time. Maintenance budgets matter too: faded markings, damaged paving and blocked drains can undermine the original investment.",
+      "[A] Museums now collect digital material as well as physical objects. Holdings may include photographs, recorded interviews, websites, interactive artworks and documents created on computers. Such material provides evidence of cultural and social life, yet raises preservation problems unlike those associated with paper or stone. A digital object may become inaccessible even though its storage device remains undamaged.\n\n[B] Technological obsolescence is a major difficulty. A file can depend on a program, operating system or hardware component that is no longer supported. Keeping the original sequence of bits does not guarantee that content can still be interpreted. A video may rely on a codec that current software cannot read. Preservation teams therefore record information about file formats and technical dependencies as well as keeping copies.\n\n[C] Two strategies are commonly discussed: migration and emulation. Migration converts a file into a newer format likely to remain usable, but conversion can change its appearance or remove features. Emulation recreates an earlier computing environment so original software can operate. This may preserve aspects of an interactive work that migration would lose, although it requires specialist knowledge and detailed documentation. Institutions may combine the strategies because neither suits every object.\n\n[D] Reliable storage management is essential. Multiple copies should be held in separate locations so a local disaster or equipment failure does not destroy every version. Checksums help detect accidental changes by comparing a file's current digital fingerprint with a value recorded earlier. Regular checking matters because corruption can develop gradually and remain unnoticed until someone tries to use the file.\n\n[E] Access decisions involve more than technical capability. Copyright, privacy and cultural ownership can restrict sharing. Someone interviewed for a museum archive may have agreed to donate a recording for research without expecting it to be published openly online. Some communities have expectations about who may view particular cultural materials. Museums should document permissions and consult represented people when appropriate. Public access to every file is not automatically the most ethical choice.\n\n[F] The work can exceed the resources of a single institution. Smaller museums may lack specialist staff, while commercial storage services can change their terms or disappear. Partnerships, shared repositories and common standards can reduce costs and improve consistency. Even so, deciding what to preserve, who may access it and for how long remains an institutional and ethical responsibility.\n\nA preservation plan should identify which materials are most at risk and which dependencies must be documented first. Staff may need to prioritise unique recordings over easily replaced copies of widely distributed publications. Descriptive records are useful because a technically preserved file can still be difficult to discover without information about its creator, date and subject. Periodic review is necessary as software, legal conditions and institutional priorities change. Long-term preservation is therefore a continuing process rather than a single act of copying.\n\nA preservation plan should identify which materials are most at risk while which dependencies must be documented first. Staff may need to prioritise unique recordings over easily replaced copies of widely distributed publications. Descriptive records are useful because a technically preserved file can still be difficult to discover without information about its creator, date while subject. Periodic review is necessary as software, legal conditions while institutional priorities change. Long-term preservation is therefore a continuing process rather than a single act of copying.\n\nA preservation plan should identify which materials are most at risk and which dependencies must be documented first. Staff may need to prioritise unique recordings over easily replaced copies of widely distributed publications. Descriptive records are useful because a technically preserved file can still be difficult to discover without information about its creator, date and subject. Periodic review is necessary as software, legal conditions and institutional priorities change. Long-term preservation is therefore a continuing process rather than a single act of copying. A preservation plan should identify which materials are most at risk and which dependencies must be documented first. Staff may need to prioritise unique recordings over easily replaced copies of widely distributed publications. Descriptive records are useful because a technically preserved file can still be difficult to discover without information about its creator, date and subject. Periodic review is necessary as software, legal conditions and institutional priorities change. Long-term preservation is therefore a continuing process rather than a single act of copying.",
+      "[A] Groundwater is often treated as a dependable reserve because it is less visible than rivers and reservoirs. Rain and surface water can pass through soil and rock, replenishing underground stores known as aquifers. Recharge rates vary with rainfall, geology, land cover and the extent to which water infiltrates rather than flows away over the surface. Two aquifers in the same climate may therefore respond differently to extraction.\n\n[B] Pumping from a well lowers the water level nearby and creates a depression in the groundwater surface. If extraction is modest and recharge continues, the level may recover after pumping stops. When withdrawals exceed replenishment for long periods, the decline can spread across a wider area. Wells may become more expensive to operate, and shallow wells may cease producing water. Because effects develop gradually, communities may not recognise the problem until shortages occur.\n\n[C] Excessive withdrawal can affect rivers and wetlands as well as wells. In some landscapes, groundwater naturally feeds streams during dry periods. Pumping may reduce this contribution, a process known as capture. A river that appears separate from an aquifer can be connected to it through permeable layers underground. Assessing supplies requires scientists to understand how surface and underground systems interact, not merely count wells.\n\n[D] Coastal aquifers face an additional risk. Fresh groundwater may be in contact with seawater below or beside it. If freshwater pressure falls, saline water can move into areas previously suitable for drinking or irrigation. Once salinity increases, recovery may be slow and difficult. Reducing extraction can help, but the outcome depends on local geology and underground water movement.\n\n[E] Monitoring networks help managers observe these changes. Scientists measure water levels in observation wells and may test samples for salinity, nutrients and other substances. Satellite measurements can reveal broad changes in land elevation or water storage, but do not replace local tests of groundwater quality. Combining evidence gives a more complete picture than relying on a single indicator.\n\n[F] Aquifer management is difficult because underground boundaries rarely match administrative borders. Farmers, towns and industries may draw from the same resource while answering to different authorities. Agreements can set extraction limits, assign monitoring responsibilities and explain how restrictions will operate during drought. Such arrangements are more likely to succeed when users understand the evidence and participate in decisions.\n\nWater managers also need to distinguish short-term fluctuations from persistent decline. A measurement taken after an unusually wet season may give a misleading impression if longer records are ignored. Observation wells should be distributed across the aquifer, since a single location cannot represent every part of a complex underground system. Data sharing between neighbouring authorities can reveal cumulative pressure that would remain hidden if each group examined only its own wells. These practices support decisions about pumping limits, conservation and alternative supplies.\n\nWater managers also need to distinguish short-term fluctuations from persistent decline. A measurement taken after an unusually wet season may give a misleading impression if longer records are ignored. Observation wells should be distributed across these aquifer, since a single location cannot represent every part of a complex underground system. Data sharing between neighbouring authorities can reveal cumulative pressure that would remain hidden if each group examined only its own wells. These practices support decisions about pumping limits, conservation while alternative supplies.\n\nWater managers also need to distinguish short-term fluctuations from persistent decline. A measurement taken after an unusually wet season may give a misleading impression if longer records are ignored. Observation wells should be distributed across the aquifer, since a single location cannot represent every part of a complex underground system. Data sharing between neighbouring authorities can reveal cumulative pressure that would remain hidden if each group examined only its own wells. These practices support decisions about pumping limits, conservation and alternative supplies. Water managers also need to distinguish short-term fluctuations from persistent decline. A measurement taken after an unusually wet season may give a misleading impression if longer records are ignored. Observation wells should be distributed across the aquifer, since a single location cannot represent every part of a complex underground system. Data sharing between neighbouring authorities can reveal cumulative pressure that would remain hidden if each group examined only its own wells. These practices support decisions about pumping limits, conservation and alternative supplies."
+    ],
+    "questions": [
+      {
+        "type": "tfng",
+        "q": "Complete-street planning considers uses beyond moving private vehicles.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "The passage presents complete streets as one rigid design formula.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Raised crossings can make walking more comfortable.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Street redesign should ignore emergency access.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Underground utilities may restrict tree planting locations.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "All tree species require identical amounts of water.",
+        "answer": "NOT GIVEN"
+      },
+      {
+        "type": "mcq",
+        "q": "What is the central purpose of the complete-street approach?",
+        "options": [
+          "To consider different people and activities streets serve",
+          "To remove public transport",
+          "To increase private parking",
+          "To make all streets identical"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Why consult utility providers before planting?",
+        "options": [
+          "Underground services can limit planting locations",
+          "They select road-marking colours",
+          "Trees remove all drainage needs",
+          "Planting always closes shops"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Which evidence may help identify priority neighbourhoods?",
+        "options": [
+          "Pedestrian injury records and air quality",
+          "The age of every building",
+          "The number of private gardens",
+          "Distance to an airport"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "A complete street may provide space for buses, bicycles and ______.",
+        "answer": "pedestrians"
+      },
+      {
+        "type": "completion",
+        "q": "Tree roots need sufficient soil ______.",
+        "answer": "volume"
+      },
+      {
+        "type": "completion",
+        "q": "Temporary trials can use removable barriers and painted ______.",
+        "answer": "markings"
+      },
+      {
+        "type": "tfng",
+        "q": "Digital objects can become inaccessible while their storage devices remain intact.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Preserving original bits guarantees that a file can still be interpreted.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Technical information about formats can assist preservation.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Migration always preserves every feature of an interactive work.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Emulation recreates an earlier computing environment.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Checksums can help detect accidental changes to files.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "The passage recommends keeping every backup in one building.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "All interviewees expect recordings to be published online.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "Why might a digital file become unusable?",
+        "options": [
+          "The software or format needed to read it may no longer be supported",
+          "Its file name becomes short",
+          "It is converted into paper",
+          "The device becomes heavier"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What is one possible disadvantage of migration?",
+        "options": [
+          "Conversion may change appearance or remove features",
+          "It requires a computer to stay switched on",
+          "It prevents backup copies",
+          "It guarantees historical accuracy"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What can emulation help preserve?",
+        "options": [
+          "Original software operating in a recreated environment",
+          "The weight of a computer",
+          "A museum building's location",
+          "Legal ownership of every photograph"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Why store copies in separate locations?",
+        "options": [
+          "A local disaster should not destroy every copy",
+          "Separate locations prevent file comparison",
+          "It removes technical checks",
+          "It guarantees copyright clearance"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "A video may depend on a particular ______ that modern software cannot read.",
+        "answer": "codec"
+      },
+      {
+        "type": "completion",
+        "q": "Checksums compare a file's digital ______ with a recorded value.",
+        "answer": "fingerprint"
+      },
+      {
+        "type": "tfng",
+        "q": "Groundwater recharge is influenced by geology and land cover.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "All aquifers in the same climate recharge at the same rate.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Long-term excess withdrawals can lower groundwater levels.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Groundwater depletion is always immediately obvious.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Pumping can reduce groundwater that feeds some streams.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Every coastal aquifer becomes saline whenever any well is used.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Satellite measurements make local groundwater sampling unnecessary.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Aquifer boundaries may not match administrative borders.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "What determines how quickly an aquifer is replenished?",
+        "options": [
+          "Rainfall, geology and infiltration",
+          "Nearby road numbers alone",
+          "Building foundation depth",
+          "Surface soil colour"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What may happen when withdrawals exceed replenishment for years?",
+        "options": [
+          "Groundwater levels can decline across a wider area",
+          "All rivers immediately deepen",
+          "Recharge automatically doubles",
+          "Water quality must improve"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What does capture describe in the passage?",
+        "options": [
+          "Pumping that reduces water which would otherwise feed surface systems",
+          "Collecting roof rainwater",
+          "Cloud movement",
+          "Factory seawater filtration"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Why can saline intrusion occur in a coastal aquifer?",
+        "options": [
+          "Reduced freshwater pressure can allow seawater to move inland",
+          "Freshwater pressure always pushes salt oceanward",
+          "Coastal rocks prevent underground movement",
+          "Rainfall converts saltwater to groundwater"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "Water can replenish underground stores known as ______.",
+        "answer": "aquifers"
+      },
+      {
+        "type": "completion",
+        "q": "A depression in the groundwater surface forms around a pumping ______.",
+        "answer": "well"
+      }
+    ]
   }
 ];
