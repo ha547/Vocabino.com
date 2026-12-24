@@ -20,5 +20,15 @@
   },
   "observability": {
     "enabled": true
-  }
+  },
+  "routes": [
+    {
+      "pattern": "vocabino.com",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.vocabino.com",
+      "custom_domain": true
+    }
+  ]
 }
