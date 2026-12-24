@@ -854,7 +854,7 @@ export const readingTests: ReadingTest[] = [
           "Increase catalogue prices",
           "Avoid viability tests"
         ],
-        "answer": 1
+        "answer": 0
       },
       {
         "type": "completion",
