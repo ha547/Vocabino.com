@@ -28,6 +28,7 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
   const [isTimerRunning, setIsTimerRunning] = useState<boolean>(true);
   const [isSubmitted, setIsSubmitted] = useState<boolean>(false);
   const [playbackRate, setPlaybackRate] = useState<number>(1.0);
+  const pendingQuestionRef = useRef<number | null>(null);
 
   // Stop audio on unmount or tab switch
   useEffect(() => {
@@ -39,6 +40,14 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
   // When activePart changes, immediately stop any audio playing
   useEffect(() => {
     stopAllActiveMedia();
+  }, [activePart]);
+
+  // Wait until the selected part has rendered before scrolling to its question.
+  useEffect(() => {
+    if (pendingQuestionRef.current === null) return;
+    const questionIndex = pendingQuestionRef.current;
+    pendingQuestionRef.current = null;
+    document.getElementById(`lq-${questionIndex}`)?.scrollIntoView({ behavior: "smooth", block: "center" });
   }, [activePart]);
 
   // Timer effect
@@ -210,6 +219,25 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
           )}
         </div>
       </div>
+
+      {/* Live answer progress */}
+      {!isSubmitted && (
+        <section aria-label="Listening test progress" className="rounded-xl border border-slate-200 bg-white px-4 py-3 shadow-xs">
+          <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
+            <div className="flex items-center gap-2 text-xs font-bold text-slate-700">
+              <span>Listening progress</span>
+              <span className="rounded-full bg-cyan-50 px-2 py-0.5 text-cyan-900">{answeredCount}/40 answered</span>
+            </div>
+            <div className="flex items-center gap-3 text-[11px] font-semibold text-slate-500">
+              <span>{40 - answeredCount} remaining</span>
+              <span className="inline-flex items-center gap-1 text-amber-700"><Flag className="h-3 w-3" /> {Object.values(flagged).filter(Boolean).length} flagged</span>
+            </div>
+          </div>
+          <div className="h-2 overflow-hidden rounded-full bg-slate-100" role="progressbar" aria-valuemin={0} aria-valuemax={40} aria-valuenow={answeredCount} aria-label={`${answeredCount} of 40 questions answered`}>
+            <div className="h-full rounded-full bg-gradient-to-r from-cyan-600 to-blue-500 transition-all duration-300" style={{ width: `${(answeredCount / 40) * 100}%` }} />
+          </div>
+        </section>
+      )}
 
       {/* Submitted Result Banner */}
       {isSubmitted && (
@@ -583,10 +611,14 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
               <button
                 key={i}
                 onClick={() => {
-                  setActivePart(pIdx);
-                  const el = document.getElementById(`lq-${i}`);
-                  if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+                  if (pIdx === activePart) {
+                    document.getElementById(`lq-${i}`)?.scrollIntoView({ behavior: "smooth", block: "center" });
+                  } else {
+                    pendingQuestionRef.current = i;
+                    setActivePart(pIdx);
+                  }
                 }}
+                aria-label={`Go to question ${i + 1}${hasAnswer ? ", answered" : ", unanswered"}${isFlag ? ", flagged for review" : ""}`}
                 className={`h-7 rounded text-[11px] font-bold border transition-all ${btnStyle} ${
                   activePart === pIdx ? "ring-2 ring-cyan-300 ring-offset-1" : ""
                 }`}
