@@ -184,7 +184,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
         <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           {/* Left Column: Creator Identity & Narrative Badges */}
           <div className="lg:col-span-8 space-y-4">
-            {/* Top Official Badge */}
+            {/* Founder identity badge */}
             <div className="inline-flex flex-wrap items-center gap-2 rounded-full bg-amber-400/20 px-3.5 py-1 text-xs font-extrabold uppercase tracking-wider text-amber-300 border border-amber-400/30 backdrop-blur-xs">
               <Sparkles className="h-3.5 w-3.5 text-amber-300" />
               <span>Founder, Architect & Sole Owner</span>
@@ -223,7 +223,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
             {/* Vision Quote Box */}
             <div className="rounded-2xl bg-white/5 border border-white/10 p-4 sm:p-5 mt-4 backdrop-blur-xs">
               <p className="font-serif text-sm sm:text-base italic leading-relaxed text-slate-100">
-                &ldquo;By synthesizing English linguistics, pedagogical assessment standards, and modern web engineering, Vocabino provides an accessible, authentic computer-delivered testing environment for students worldwide.&rdquo;
+                &ldquo;By synthesizing English linguistics, pedagogical assessment standards, and modern web engineering, Vocabino provides an independent computer-delivered practice environment for English learners.&rdquo;
               </p>
               <div className="mt-2 text-xs font-bold text-amber-300">
                 — Hamid Ali, Founder & Author of <em>The Lost Happiness</em>
@@ -235,7 +235,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
           <div className="lg:col-span-4 flex flex-col items-center sm:items-start lg:items-center justify-center space-y-4">
             <div className="relative p-1 rounded-3xl bg-gradient-to-tr from-amber-400 via-yellow-200 to-blue-400 shadow-2xl w-full max-w-xs">
               <div className="rounded-[22px] bg-[#030e22] p-5 text-center flex flex-col items-center space-y-3">
-                {/* Official Portrait Photo on Profile */}
+                {/* Creator portrait */}
                 <div className="relative overflow-hidden rounded-2xl ring-4 ring-amber-400/40 shadow-xl w-44 h-56 sm:w-48 sm:h-60 bg-slate-900 flex items-center justify-center group">
                   <img
                     src={pic1Src}
@@ -250,7 +250,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
                     onClick={() =>
                       setActivePhotoModal({
                         src: pic1Src,
-                        title: "Hamid Ali — Official Portrait",
+                        title: "Hamid Ali — Creator Portrait",
                         caption:
                           "Founder, Lead Architect & Platform Owner of Vocabino Institute. Student of English Language & Literature at IIUI.",
                       })
@@ -345,7 +345,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
 
         {/* Two Photo Frames Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {/* PHOTO 1: Official Portrait */}
+          {/* PHOTO 1: Creator Portrait */}
           <div className="group relative rounded-3xl border border-slate-200 bg-white p-4 shadow-md transition-all hover:shadow-lg">
             <div className="relative overflow-hidden rounded-2xl bg-slate-900 min-h-[380px] sm:min-h-[440px] flex items-center justify-center">
               <img
