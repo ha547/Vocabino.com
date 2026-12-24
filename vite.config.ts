@@ -26,10 +26,12 @@ export default defineConfig(() => {
             if (id.endsWith('/src/data/readingTestsData.ts')) return 'data-reading';
             if (!id.includes('/node_modules/')) return;
             if (id.includes('/@google/genai/')) return 'vendor-google-genai';
-            if (/\/(html-to-image|html2canvas|html2canvas-pro|jspdf|dompurify)\//.test(id)) return 'vendor-certificates';
-            if (/\/(react|react-dom|scheduler|react-is)\//.test(id)) return 'vendor-react';
+            if (/\\/(html-to-image|html2canvas|html2canvas-pro|jspdf|dompurify)\\//.test(id)) return 'vendor-certificates';
+            if (/\\/(react|react-dom|scheduler|react-is)\\//.test(id)) return 'vendor-react';
             if (id.includes('/lucide-react/')) return 'vendor-icons';
-            if (id.includes('/motion/')) return 'vendor-motion';
+            // Keep motion and its transitive dependencies in the shared vendor
+            // chunk. Splitting motion separately created a circular chunk graph
+            // (vendor-motion <-> vendor), which can break browser module startup.
             return 'vendor';
           },
         },
@@ -44,4 +46,3 @@ export default defineConfig(() => {
     },
   };
 });
-
