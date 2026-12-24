@@ -190,7 +190,7 @@ export const SectionListView: React.FC<SectionListViewProps> = ({
               <div>
                 <div className="flex items-center justify-between mb-2">
                   <span className="rounded-md bg-slate-100 px-2 py-0.5 text-xs font-extrabold text-slate-700 uppercase tracking-wider">
-                    Test #{t.id}
+                    Test {t.id}
                   </span>
 
                   {isDone ? (
