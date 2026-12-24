@@ -1,8 +1,8 @@
-// Dynamic Cryptographic Pattern & Verification Engine for Lingofi TRF Certificates
+// Vocabino local practice-record reference helper
 // Follows an alternating odd/even alphanumeric sequence, embedded personal details,
 // encrypted 9-band score tokens, and mathematical accuracy parity.
 //
-// Privacy Constraint: Verification strictly reveals authenticity (REAL) and certified
+// Privacy Constraint: The local lookup checks reference format and entered practice values; it does not verify identity or official results.
 // 9-Band scores only — NO personal identity details are displayed to verifiers.
 
 export interface CandidateTrfDetails {
@@ -191,9 +191,9 @@ export function computeParityChecksum(dateSeq: string, personalEmbed: string, ba
 }
 
 /**
- * Generates the Official Dynamic Cryptographic TRF Number.
- * Format: LF-[DATE_SEQ]-[PERS_EMBED]-[BAND_CODE]-[PARITY]
- * e.g. LF-2609-A4N7-URSRU-K4M8
+ * Generates an internal Vocabino practice-record reference.
+ * Format: VBP-[DATE_SEQ]-[PERS_EMBED]-[BAND_CODE]-[PARITY]
+ * e.g. VBP-2609-A4N7-URSRU-K4M8
  */
 export function generateTrfSecurityCode(
   candidateName: string,
@@ -230,8 +230,8 @@ export function generateTrfSecurityCode(
   // 5. Parity Checksum (4 chars, alternating Letter-Digit-Letter-Digit)
   const parity = computeParityChecksum(dateSeq, personalEmbed, bandCode);
 
-  // Combine into official pattern
-  const trfNumber = `LF-${dateSeq}-${personalEmbed}-${bandCode}-${parity}`;
+  // Combine into the Vocabino practice-record reference
+  const trfNumber = `VBP-${dateSeq}-${personalEmbed}-${bandCode}-${parity}`;
 
   return {
     trfNumber,
@@ -242,7 +242,7 @@ export function generateTrfSecurityCode(
 }
 
 /**
- * Generates an institutional SHA-256 fingerprint for certificate digital records
+ * Generates a local checksum for a Vocabino practice record
  */
 export function generateCertificateFingerprint(trfNumber: string, _candidateName: string, overallBand: number): string {
   const payload = `${trfNumber}:${overallBand}:${SECRET_SALT}`;
@@ -294,7 +294,7 @@ export function registerIssuedCertificate(details: CandidateTrfDetails): IssuedC
     personalEmbed,
     sha256Fingerprint: fingerprint,
     issuedAt: new Date().toISOString(),
-    issuerAuthority: "Lingofi Central Assessment Authority - Global Examination Board",
+    issuerAuthority: "Vocabino local practice record",
     cefrLevel: getCefrFromBand(details.scores.overall),
   };
 
@@ -427,9 +427,9 @@ export interface VerificationResult {
 }
 
 /**
- * Validates a TRF code against the dynamic mathematical odd/even pattern
- * and confirms candidate personal details and flexible band scores (e.g. 8 or 8.0)
- * directly against the cryptographic pattern.
+ * Checks a Vocabino practice-record reference against its internal format
+ * and compares optional entered details and practice estimates
+ * with values encoded in the local reference.
  */
 export function verifyTrfCodePattern(
   trfCode: string,
@@ -438,14 +438,14 @@ export function verifyTrfCodePattern(
   const cleanCode = (typeof trfCode === "string" ? trfCode : String(trfCode || "")).trim().toUpperCase().replace(/[^A-Z0-9-]/g, "");
   const parts = cleanCode.split("-");
 
-  // Check structure: LF-[DATE_SEQ]-[PERS_EMBED]-[BAND_CODE]-[PARITY] (5 parts)
-  if (parts.length !== 5 || parts[0] !== "LF") {
+  // Check structure: VBP-[DATE_SEQ]-[PERS_EMBED]-[BAND_CODE]-[PARITY] (5 parts)
+  if (parts.length !== 5 || parts[0] !== "VBP") {
     return {
       isAuthentic: false,
       status: "INVALID",
       trfNumber: cleanCode,
       accuracyScore: 0,
-      auditMessage: "PATTERN MISMATCH: Code does not follow the authentic Lingofi cryptographic pattern sequence.",
+      auditMessage: "NO MATCH: Code does not follow the Vocabino practice-record reference format.",
       accuracyDetails: {
         patternConformity: false,
         oddEvenSequenceValid: false,
@@ -493,7 +493,7 @@ export function verifyTrfCodePattern(
     ? generateCertificateFingerprint(cleanCode, "CONFIDENTIAL", scores?.overall || 8.0)
     : undefined;
 
-  // 5. Cross-confirm Personal Details against Pattern Token
+  // 5. Compare optional learner details with the local reference token
   let personalConfirmation: VerificationResult["personalConfirmation"] = undefined;
   let personalDetailsMatch = true;
 
@@ -532,12 +532,12 @@ export function verifyTrfCodePattern(
       isMatch,
       status: isMatch ? "CONFIRMED" : "MISMATCH",
       details: isMatch
-        ? `CONFIRMED: Candidate identity (${claimName || "NAME"} / ${claimId || "ID"}) matches the cryptographic token [${personalEmbed}] embedded in the pattern.`
-        : `MISMATCH DETECTED: The entered candidate details (${claimName || "NAME"} / ${claimId || "ID"}) do not match the cryptographic token [${personalEmbed}] sealed in this certificate's pattern.`,
+        ? `MATCH: The entered learner details match the reference token [${personalEmbed}]. This does not confirm real-world identity.`
+        : `NO MATCH: The entered details do not match the reference token [${personalEmbed}].`,
     };
   }
 
-  // 6. Cross-confirm Claimed Band Scores (Supports "8", "8.0", "7.5", etc.)
+  // 6. Compare optional practice estimates (supports "8", "8.0", "7.5", etc.)
   let scoreConfirmation: VerificationResult["scoreConfirmation"] = undefined;
   let allScoresMatch = true;
 
@@ -601,26 +601,26 @@ export function verifyTrfCodePattern(
           speakingParsed: parsedS,
         },
         details: allMatch
-          ? `CONFIRMED: All claimed band scores match the authentic scores encoded in the cryptographic pattern (Decoded Overall Band: ${scores.overall.toFixed(1)}).`
-          : `MISMATCH DETECTED: Claimed scores do not match the authentic scores encrypted in the cryptographic pattern.`,
+          ? `MATCH: The entered practice estimates match the values encoded in this Vocabino reference (overall estimate: ${scores.overall.toFixed(1)}).`
+          : `NO MATCH: The entered practice estimates do not match the values encoded in the Vocabino reference.`,
       };
     }
   }
 
-  // Final authenticity determination:
-  // Requires pattern validity, personal details confirmation (if checked), and score confirmation (if checked)
+  // Final local reference-match determination:
+  // Requires a valid reference format and any optional entered details/estimates to match.
   const isAuthentic = isPatternAuthentic && personalDetailsMatch && allScoresMatch;
   const accuracyScore = isAuthentic ? 100 : isPatternAuthentic ? 50 : 0;
 
   let auditMessage = "";
   if (!isPatternAuthentic) {
-    auditMessage = "TAMPER DETECTED: Code failed mathematical accuracy parity or band score consistency.";
+    auditMessage = "NO MATCH: The reference failed internal format or consistency checks.";
   } else if (!personalDetailsMatch) {
-    auditMessage = "IDENTITY MISMATCH: Candidate personal details do not match the cryptographic token embedded in the pattern.";
+    auditMessage = "IDENTITY MISMATCH: Candidate personal details do not match the reference token encoded in the reference.";
   } else if (!allScoresMatch) {
-    auditMessage = "BAND MISMATCH: Claimed band score(s) contradict the certified scores decoded from the pattern.";
+    auditMessage = "PRACTICE ESTIMATE MISMATCH: The entered estimates differ from the values in this reference.";
   } else {
-    auditMessage = "100% ACCURACY CONFIRMED: Cryptographic pattern, candidate personal details, and certified band scores verified authentic (REAL).";
+    auditMessage = "REFERENCE MATCH: The entered details and practice estimates match this Vocabino reference. This is not proof of identity or an official IELTS result.";
   }
 
   return {
