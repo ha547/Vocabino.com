@@ -9758,6 +9758,296 @@
           ]
         }
       ]
+    },
+    {
+      "id": 12,
+      "title": "IELTS Listening Practice Test 12",
+      "parts": [
+        {
+          "part": 1,
+          "script": "Part 1. You will hear a conversation between a caller and a receptionist at Brookfield Veterinary Clinic. [pause] Receptionist: Brookfield Veterinary Clinic. How may I help? Caller: I'd like to register my cat and arrange a check-up. Receptionist: Certainly. What is your name? Caller: Martin Cole, C-O-L-E. Receptionist: And your cat's name? Caller: Jasper. He's a six-year-old tabby. Receptionist: Has Jasper visited us before? Caller: No, we have recently moved to the area. Receptionist: I can offer an appointment on Thursday 16 May at ten twenty in the morning. Caller: That would be good. How long should I allow? Receptionist: The consultation usually takes about twenty minutes. Please arrive ten minutes early to complete the registration form. Caller: Is there a fee? Receptionist: The standard check-up costs forty-eight pounds. Vaccinations are charged separately. Caller: Should I bring anything? Receptionist: Bring Jasper's previous medical records if you have them. Also, keep him in a secure carrier while travelling. Caller: Where are you located? Receptionist: We're at 7 Orchard Street, opposite the post office. There is limited parking behind the building. Caller: Can I pay by card? Receptionist: Yes, we accept card and cash. If you need to change the appointment, please telephone us at least one day beforehand.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "The caller's family name is ______.",
+              "answer": "Cole"
+            },
+            {
+              "type": "completion",
+              "q": "The cat is called ______.",
+              "answer": "Jasper"
+            },
+            {
+              "type": "completion",
+              "q": "Jasper is a six-year-old ______ cat.",
+              "answer": "tabby"
+            },
+            {
+              "type": "completion",
+              "q": "The appointment is on Thursday 16 ______.",
+              "answer": "May"
+            },
+            {
+              "type": "completion",
+              "q": "The appointment begins at ten ______.",
+              "answer": "twenty"
+            },
+            {
+              "type": "completion",
+              "q": "The consultation normally lasts about ______ minutes.",
+              "answer": "twenty | 20"
+            },
+            {
+              "type": "completion",
+              "q": "The standard check-up costs forty-eight ______.",
+              "answer": "pounds"
+            },
+            {
+              "type": "completion",
+              "q": "The owner should bring the cat's previous medical ______.",
+              "answer": "records"
+            },
+            {
+              "type": "completion",
+              "q": "The clinic is at 7 ______ Street.",
+              "answer": "Orchard"
+            },
+            {
+              "type": "completion",
+              "q": "Appointment changes should be made at least one day ______.",
+              "answer": "beforehand"
+            }
+          ]
+        },
+        {
+          "part": 2,
+          "script": "Part 2. You will hear an announcement about the annual Greenford Book Festival. [pause] Welcome to the Greenford Book Festival. This year's event takes place in the town library and the adjoining arts centre. The main entrance for visitors is through the library courtyard, where you can collect a programme and festival badge. The children's storytelling sessions are held in the Oak Room on the ground floor. Please note that the room has a maximum capacity of thirty people, so families should arrive early. Author talks take place in the arts centre auditorium. The first talk begins at ten thirty, and the final session starts at three fifteen. Visitors who have booked a signed book should collect a numbered ticket from the information desk before joining the signing queue. Refreshments are available in the courtyard café. It serves sandwiches until two and cakes until four thirty. There is a quiet reading space on the library's upper floor. Mobile phones should be switched to silent in this area. The second-hand book stall is located beside the main staircase, and all proceeds will support the local literacy charity. If you have lost an item, visit the festival office in Room  six. Finally, please use the public car park on Market Street, as the library spaces are reserved for staff and performers.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "Where is the festival's main visitor entrance?",
+              "options": [
+                "Through the library courtyard",
+                "Beside the car park",
+                "At the auditorium stage",
+                "Through Room Six"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "mcq",
+              "q": "Where are children's storytelling sessions held?",
+              "options": [
+                "The upper reading area",
+                "The Oak Room",
+                "The courtyard café",
+                "The festival office"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "What is the maximum capacity of the children's session room?",
+              "options": [
+                "20",
+                "25",
+                "30",
+                "35"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "What must visitors collect before joining a book-signing queue?",
+              "options": [
+                "A festival badge",
+                "A numbered ticket",
+                "A café receipt",
+                "A library card"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "Where should visitors go about a lost item?",
+              "options": [
+                "Room Six",
+                "The Oak Room",
+                "The book stall",
+                "The auditorium"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "completion",
+              "q": "The first author talk begins at ten ______.",
+              "answer": "thirty"
+            },
+            {
+              "type": "completion",
+              "q": "The final author session starts at three ______.",
+              "answer": "fifteen"
+            },
+            {
+              "type": "completion",
+              "q": "The café serves sandwiches until ______.",
+              "answer": "two"
+            },
+            {
+              "type": "completion",
+              "q": "The second-hand book stall is beside the main ______.",
+              "answer": "staircase"
+            },
+            {
+              "type": "completion",
+              "q": "Visitors are asked to park on ______ Street.",
+              "answer": "Market"
+            }
+          ]
+        },
+        {
+          "part": 3,
+          "script": "Part 3. You will hear two students, Chloe and Daniel, discussing a project about the effect of lighting on concentration in study areas. [pause] Chloe: We need to narrow down our project before we submit the proposal. Daniel: I think we should compare natural daylight with standard ceiling lights in two university study rooms. Chloe: We should also record how many people use each room, because crowding could affect concentration. Daniel: Good point. We can ask volunteers to complete a short concentration task and then rate how comfortable they felt. Chloe: How many volunteers do we need? Daniel: The supervisor recommends forty, but we should aim for fifty in case some results are incomplete. Chloe: We need permission from the facilities team to measure light levels. Daniel: I've already contacted them. They can lend us a digital meter, but we must return it to the equipment office every afternoon. Chloe: What about the questionnaire? Daniel: We should pilot it with four students first. That will help us check whether the wording is clear. Chloe: One limitation is that students may have different sleep patterns, which could influence their performance. Daniel: We can ask participants how many hours they slept, but we should not collect medical information. Chloe: Who will prepare the final graphs? Daniel: I'll analyse the task scores. You can summarise the comfort ratings. Chloe: The proposal is due on 2 February, and we can begin data collection in March if it is approved.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "What will the students compare?",
+              "options": [
+                "Natural daylight and ceiling lighting",
+                "Different types of computer screens",
+                "Noise levels in lecture theatres",
+                "Study habits at home and on campus"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "mcq",
+              "q": "Why will they record the number of people using each room?",
+              "options": [
+                "To estimate electricity costs",
+                "Because crowding may influence concentration",
+                "To identify university staff",
+                "Because room capacity is unknown"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "How many participants do they hope to recruit?",
+              "options": [
+                "Thirty",
+                "Forty",
+                "Fifty",
+                "Sixty"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "What equipment will the facilities team lend them?",
+              "options": [
+                "A sound recorder",
+                "A digital light meter",
+                "A video camera",
+                "A temperature sensor"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "What limitation does Chloe mention?",
+              "options": [
+                "Different sleep patterns may affect performance",
+                "The rooms have no windows",
+                "Students cannot use the task",
+                "The equipment is too expensive"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "completion",
+              "q": "Participants will complete a short concentration ______.",
+              "answer": "task"
+            },
+            {
+              "type": "completion",
+              "q": "The digital meter must be returned to the equipment ______.",
+              "answer": "office"
+            },
+            {
+              "type": "completion",
+              "q": "The questionnaire will first be tested with ______ students.",
+              "answer": "four | 4"
+            },
+            {
+              "type": "completion",
+              "q": "Daniel will analyse the task ______.",
+              "answer": "scores"
+            },
+            {
+              "type": "completion",
+              "q": "The project proposal is due on 2 ______.",
+              "answer": "February"
+            }
+          ]
+        },
+        {
+          "part": 4,
+          "script": "Part 4. You will hear a lecture about the history and conservation of traditional orchards. [pause] Traditional orchards are groups of fruit trees grown in open grassland, often with space for grazing animals or wild plants beneath them. They were once common around villages and farms, providing fruit for households and local markets. Unlike intensive commercial plantations, traditional orchards usually contain trees of different ages and varieties. This mixture can support a wider range of wildlife. Old trees develop cavities and loose bark that offer shelter for insects, birds and small mammals. The grassland beneath the trees may contain wildflowers, especially where it is cut or grazed at suitable times. Many traditional orchards have disappeared because land has been converted to housing or more intensive agriculture. Some remaining sites are neglected because owners lack the time or knowledge to prune and replace ageing trees. Conservation programmes encourage careful pruning, planting of local varieties and management of the grass beneath the canopy. Choosing suitable varieties is important because different fruits ripen at different times and some are better adapted to local conditions. New trees need protection from grazing animals until their trunks are strong enough. Researchers also record the age and condition of trees to identify orchards that need urgent care. Community groups can help by harvesting fruit, maintaining paths and organising educational visits. These activities keep the sites useful to local people while protecting their ecological value.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "Traditional orchards contain fruit trees growing in open ______.",
+              "answer": "grassland"
+            },
+            {
+              "type": "completion",
+              "q": "Orchards once supplied fruit to households and local ______.",
+              "answer": "markets"
+            },
+            {
+              "type": "completion",
+              "q": "Traditional sites often contain trees of different ages and ______.",
+              "answer": "varieties"
+            },
+            {
+              "type": "completion",
+              "q": "Old trees develop cavities and loose ______.",
+              "answer": "bark"
+            },
+            {
+              "type": "completion",
+              "q": "Tree cavities can provide shelter for insects, birds and small ______.",
+              "answer": "mammals"
+            },
+            {
+              "type": "completion",
+              "q": "Some orchards have been replaced by housing or intensive ______.",
+              "answer": "agriculture"
+            },
+            {
+              "type": "completion",
+              "q": "Conservation programmes encourage careful ______ of trees.",
+              "answer": "pruning"
+            },
+            {
+              "type": "completion",
+              "q": "Different fruit varieties ripen at different ______.",
+              "answer": "times"
+            },
+            {
+              "type": "completion",
+              "q": "Young trees need protection from grazing ______.",
+              "answer": "animals"
+            },
+            {
+              "type": "completion",
+              "q": "Community groups may help by harvesting ______.",
+              "answer": "fruit"
+            }
+          ]
+        }
+      ]
     }
   ],
   "writing": [
