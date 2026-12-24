@@ -712,7 +712,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
             <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-500/20 text-blue-300 border border-blue-400/30 font-black">
               01
             </div>
-            <h4 className="text-base font-bold text-white">Authentic Computer-Delivered UX</h4>
+            <h4 className="text-base font-bold text-white">Independent Computer-Delivered Practice</h4>
             <p className="text-xs text-slate-300 leading-relaxed">
               Provides an independent computer-delivered practice layout with dual-pane reading passages, audio controls, live word counters and timed sessions. It is not an official IELTS, IDP or British Council interface.
             </p>
@@ -736,7 +736,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
             </div>
             <h4 className="text-base font-bold text-white">Practice-record limitations</h4>
             <p className="text-xs text-slate-300 leading-relaxed">
-              Completed mock tests can generate a Vocabino practice report with a unique platform reference that can be checked through Vocabino's practice-record portal. It is not an official IELTS Test Report Form.
+              Completed mock tests can generate a local Vocabino practice summary. It is not an official IELTS Test Report Form and is not independently verified for third parties.
             </p>
           </div>
         </div>
