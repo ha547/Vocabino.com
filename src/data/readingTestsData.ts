@@ -1,6 +1,6 @@
-// 20 Full-Length Academic Reading Tests with 3 distinct passages each (60 distinct passages total)
-// and 40 authentic, non-repeating questions per test (800 questions total).
-// Generated to ensure strict diversity, non-repetition, and official IELTS academic standards.
+// 20 IELTS-style Academic Reading practice sets: 3 passages and 40 questions per set.
+// Automated structural checks run through scripts/validate-ielts-data.mjs.
+// Repeated prompts and answer-to-passage evidence still require editorial review.
 
 import { ReadingTest } from "../types/ielts";
 
