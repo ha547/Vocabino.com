@@ -30,7 +30,11 @@ checkIds(readingTests, "Reading", readingTests.length);
 checkIds(database.listening, "Listening", database.listening.length);
 checkIds(database.writing, "Writing", 20);
 checkIds(database.speaking, "Speaking", 20);
-assert((fullTestsSource.match(/id:\s*[123],/g) ?? []).length === 3, "Full mock catalogue must publish exactly three curated simulations.");
+assert(fullTestsSource.includes("allIds.map(id => {"), "Full mock catalogue must be generated from matching skill test IDs.");
+assert(fullTestsSource.includes("readingId: reading.id") && fullTestsSource.includes("listeningId: listening.id") && fullTestsSource.includes("writingId: writing.id") && fullTestsSource.includes("speakingId: speaking.id"), "Each full mock must pair the same numbered test from all four skills.");
+assert(database.listening.length === 20 && database.writing.length === 20 && database.speaking.length === 20 && readingTests.length === 20, "All four skill libraries must contain 20 tests before assembling 20 full mocks.");
+const expectedFullMockCount = new Set(readingTests.map(test => test.id)).size;
+assert(expectedFullMockCount === 20, `Full mock catalogue: expected 20 aligned test IDs, found ${expectedFullMockCount}.`);
 assert(!/Official Cambridge Simulation|Cambridge Academic Mock Examination/i.test(fullTestsSource), "Practice catalogue must not claim Cambridge affiliation.");
 
 
@@ -115,7 +119,7 @@ assert(speakingPart3.size === 80, "Speaking Part 3 discussion prompts must be di
 const repeatedReadingPrompts = [...promptCounts.values()].filter((count) => count > 1).length;
 console.log(`Reading: ${readingTests.length} curated tests, ${readingTests.reduce((n, item) => n + item.passages.length, 0)} passages, ${readingQuestionCount} questions.`);
 console.log(`Listening: ${database.listening.length}/20 tests, ${listeningQuestionCount} questions across four parts each.`);
-console.log(`Writing: ${database.writing.length} distinct Task 1 visuals and Task 2 prompts. Speaking: ${database.speaking.length} sets, 80 distinct Part 1 questions, 20 distinct cue cards and 80 distinct Part 3 prompts. Full mocks: 3.`);
+console.log(`Writing: ${database.writing.length} distinct Task 1 visuals and Task 2 prompts. Speaking: ${database.speaking.length} sets, 80 distinct Part 1 questions, 20 distinct cue cards and 80 distinct Part 3 prompts. Full mocks: ${expectedFullMockCount}.`);
 assert(repeatedReadingPrompts === 0, `Reading: ${repeatedReadingPrompts} duplicate question prompts remain in the published bank.`);
 if (process.exitCode) {
   console.error("IELTS data validation failed.");
