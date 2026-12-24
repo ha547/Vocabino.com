@@ -28,10 +28,11 @@ import {
   Newspaper,
   Flame,
   UserCheck,
-  User
+  User,
+  Megaphone
 } from "lucide-react";
 
-export type NavTab = "dashboard" | TestSection | "guide" | "certificate" | "fulltests" | "verify" | "blog" | "videos" | "creator";
+export type NavTab = "dashboard" | TestSection | "guide" | "certificate" | "fulltests" | "verify" | "blog" | "videos" | "creator" | "promotions";
 
 interface HeaderProps {
   currentTab: NavTab;
@@ -77,12 +78,12 @@ export const Header: React.FC<HeaderProps> = ({
             <span className="font-extrabold text-white">Vocabino Institute of Language & Testing</span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="hidden sm:inline text-slate-300">
-              Official IELTS Academic Examination Platform
+              IELTS Academic Practice Platform
             </span>
           </div>
 
           <div className="flex items-center gap-3 text-[11px]">
-            <span className="hidden md:inline text-slate-400">IDP & British Council Aligned</span>
+            <span className="hidden md:inline text-slate-400">Independent IELTS-style practice</span>
             <button
               onClick={() => handleNavClick("creator")}
               className={`rounded-full px-3 py-0.5 font-bold transition-colors inline-flex items-center gap-1.5 cursor-pointer ${
@@ -128,7 +129,7 @@ export const Header: React.FC<HeaderProps> = ({
               <LingofiLogo size="md" />
               <div className="hidden xl:block">
                 <span className="text-[11px] text-slate-500 font-medium">
-                  Official IELTS Examination & TRF Certification
+                  IELTS Academic Practice & Preparation
                 </span>
               </div>
             </button>
@@ -148,6 +149,18 @@ export const Header: React.FC<HeaderProps> = ({
             >
               <LayoutDashboard className="h-4 w-4" />
               Overview
+            </motion.button>
+
+            <motion.button
+              whileHover={{ scale: 1.04 }}
+              whileTap={{ scale: 0.96 }}
+              onClick={() => handleNavClick("promotions")}
+              className={`flex items-center gap-1.5 rounded-lg px-2.5 py-2 text-xs font-bold transition-all cursor-pointer ${
+                currentTab === "promotions" ? "bg-amber-100 text-amber-900" : "text-slate-600 hover:bg-amber-50 hover:text-amber-900"
+              }}`
+            >
+              <Megaphone className="h-4 w-4" />
+              Promotions
             </motion.button>
 
             {/* 20 Full IELTS Mock Tests */}
@@ -510,6 +523,17 @@ export const Header: React.FC<HeaderProps> = ({
         >
           <LayoutDashboard className="h-3.5 w-3.5" />
           Home
+        </motion.button>
+        <motion.button
+          whileHover={{ scale: 1.05 }}
+          whileTap={{ scale: 0.95 }}
+          onClick={() => handleNavClick("promotions")}
+          className={`flex shrink-0 items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-bold transition-all cursor-pointer ${
+            currentTab === "promotions" ? "bg-amber-600 text-white" : "bg-amber-50 text-amber-900 border border-amber-200"
+          }}`
+        >
+          <Megaphone className="h-3.5 w-3.5" />
+          Promotions
         </motion.button>
         <motion.button
           whileHover={{ scale: 1.05 }}
