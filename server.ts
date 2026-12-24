@@ -20,14 +20,15 @@ app.use("/api", (req, res, next) => {
   const clientIp = req.get("cf-connecting-ip") || req.ip || "unknown";
   const key = `${clientIp}:${req.path}`;
   const now = Date.now();
+  const requestWeight = req.path === "/transcribe-and-evaluate-audio" ? 2 : 1;
   const bucket = apiRateBuckets.get(key);
   if (!bucket || now - bucket.windowStart >= 60_000) {
-    apiRateBuckets.set(key, { windowStart: now, count: 1 });
-  } else if (bucket.count >= 60) {
+    apiRateBuckets.set(key, { windowStart: now, count: requestWeight });
+  } else if (bucket.count + requestWeight > 60) {
     res.setHeader("Retry-After", "60");
     return res.status(429).json({ error: "Too many requests. Please wait one minute and try again." });
   } else {
-    bucket.count += 1;
+    bucket.count += requestWeight;
   }
   if (apiRateBuckets.size > 5000) {
     for (const [bucketKey, value] of apiRateBuckets) {
