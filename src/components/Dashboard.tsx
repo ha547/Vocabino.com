@@ -41,7 +41,6 @@ interface DashboardProps {
   onOpenCertificate?: () => void;
   onSelectFullTests?: () => void;
   onOpenVerificationPortal?: () => void;
-  onOpenBlog?: () => void;
   onOpenVideos?: () => void;
   onOpenCreatorProfile?: () => void;
 }
@@ -54,7 +53,6 @@ export const Dashboard: React.FC<DashboardProps> = ({
   onOpenCertificate,
   onSelectFullTests,
   onOpenVerificationPortal,
-  onOpenBlog,
   onOpenVideos,
   onOpenCreatorProfile,
 }) => {
@@ -542,44 +540,8 @@ export const Dashboard: React.FC<DashboardProps> = ({
         </div>
       </section>
 
-      {/* 6. IELTS STORIES, BLOG MASTERCLASSES & YOUTUBE VIDEO HUB */}
-      <section className="grid grid-cols-1 md:grid-cols-2 gap-6">
-        {/* Stories & Blog Card */}
-        <div className="relative overflow-hidden rounded-3xl border border-indigo-200 bg-gradient-to-br from-indigo-900 via-slate-900 to-indigo-950 p-6 sm:p-7 text-white shadow-md flex flex-col justify-between space-y-4">
-          <div className="space-y-3">
-            <div className="inline-flex items-center gap-1.5 rounded-full bg-indigo-500/30 border border-indigo-400/40 px-3 py-1 text-[11px] font-black uppercase tracking-wider text-indigo-200">
-              <Newspaper className="h-3.5 w-3.5 text-indigo-300" />
-              <span>110+ In-Depth Articles & Case Studies</span>
-            </div>
-
-            <h3 className="text-xl sm:text-2xl font-black text-white leading-snug">
-              IELTS Learning Articles, Worked Examples & Explanations
-            </h3>
-
-            <p className="text-xs sm:text-sm text-indigo-200/90 leading-relaxed">
-              Explore IELTS learning articles, worked examples, writing guidance and curated C1/C2 academic vocabulary.
-            </p>
-          </div>
-
-          <div className="pt-2 flex items-center justify-between">
-            <span className="text-xs text-indigo-300 font-semibold">
-              SEO Optimized • Rich Visual Guides
-            </span>
-
-            {onOpenBlog && (
-              <motion.button
-                whileHover={{ scale: 1.05, y: -1 }}
-                whileTap={{ scale: 0.96 }}
-                onClick={onOpenBlog}
-                className="group inline-flex items-center gap-2 rounded-2xl bg-white px-5 py-3 text-xs font-black text-slate-950 shadow-md hover:bg-slate-100 active:scale-95 transition cursor-pointer"
-              >
-                <span>Read Masterclasses</span>
-                <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
-              </motion.button>
-            )}
-          </div>
-        </div>
-
+      {/* Public YouTube learning resources */}
+      <section className="grid grid-cols-1 gap-6">
         {/* YouTube Video Hub Card */}
         <div className="relative overflow-hidden rounded-3xl border border-slate-800 bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 p-6 sm:p-7 text-white shadow-md flex flex-col justify-between space-y-4">
           <div className="space-y-3">
