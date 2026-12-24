@@ -3361,5 +3361,294 @@ export const readingTests: ReadingTest[] = [
         "answer": 0
       }
     ]
+  },
+  {
+    "id": 13,
+    "title": "Academic Reading Practice Test 13 • Acoustic Architecture, Weather Forecasting & Urban Heat",
+    "passages": [
+      "For much of the twentieth century, the design of public buildings treated sound as a technical problem to be controlled after the architecture had been completed. Schools, hospitals and civic halls were often fitted with hard surfaces because these were durable and easy to clean. Yet such rooms could become acoustically uncomfortable. A teacher might raise their voice to overcome reverberation, while pupils at the back struggled to distinguish speech from the reflected sound arriving from walls and ceilings. In hospitals, alarms and conversations could combine into a continuous background that made rest difficult. Architects and acoustic researchers increasingly argued that sound should be considered at the earliest stages of design rather than corrected with panels once a building was occupied.\n\nReverberation is the persistence of sound after its source has stopped. It depends on the size and shape of a room, the materials covering its surfaces, and the frequencies being considered. A large stone hall may preserve low-frequency energy for several seconds, whereas a small room with curtains and upholstered furniture may absorb much of the sound quickly. Neither condition is automatically desirable. A concert hall may need enough reverberation to give orchestral music a sense of richness, but a lecture theatre generally requires shorter reverberation so that spoken words remain distinct. Acoustic design therefore begins by identifying what a room is expected to support.\n\nOne influential approach is to distribute sound-absorbing materials across several surfaces rather than covering a single wall completely. Ceiling rafts, perforated timber, fabric panels and carefully designed floor coverings can reduce reflections while retaining a lively atmosphere. Their effectiveness depends on frequency: a thin fabric may absorb high-frequency sounds but do little to control deep bass. Designers may combine porous materials with cavities or resonant devices that target lower frequencies. The arrangement must also respect practical requirements. In a swimming pool, for example, materials must tolerate moisture and cleaning, while a hospital corridor must remain safe for movement and emergency access.\n\nThe geometry of a room can be as important as its materials. Parallel hard walls may create flutter echoes, a rapid series of reflections that can make speech sound metallic. Curved surfaces can focus sound at particular locations, producing unexpected loud spots and quiet zones. Irregularly angled walls and diffusing elements scatter reflections in different directions. Diffusion does not simply make a room quieter; it can preserve acoustic energy while preventing it from arriving as a concentrated echo. This distinction matters in music spaces, where excessive absorption can make performances feel unnaturally dry.\n\nA growing body of research examines the relationship between acoustic conditions and cognitive effort. When speech is unclear, listeners must devote additional attention to reconstructing words, leaving fewer mental resources for remembering information or solving a task. Children learning a second language may be especially affected because they are still developing the ability to distinguish unfamiliar sounds. Older adults and people with hearing difficulties can also experience disproportionate strain in noisy rooms. These findings have encouraged schools to treat acoustic quality as part of educational accessibility rather than a luxury.\n\nMeasurement alone, however, cannot capture every experience. Standard tests may record reverberation time and background noise, but occupants can respond differently to the same environment. A corridor that seems acceptably quiet during an inspection may become stressful when crowded at lunchtime. Researchers therefore combine technical measurements with interviews, observations and listening exercises. Some projects invite users to compare alternative sound environments through temporary installations before a final design is selected.\n\nThere are limits to what architectural treatment can achieve. Poorly maintained ventilation systems, noisy equipment and overcrowding may undermine an otherwise well-designed room. Acoustic improvements can also conflict with budgets, heritage restrictions or infection-control requirements. The most successful projects usually coordinate architects, engineers, facilities staff and users from the beginning. In this way, acoustic design becomes an ongoing process of matching the physical environment to the activities and people it serves, not simply a matter of attaching sound-absorbing products to walls.",
+      "The first commercial weather forecasts were not produced by satellites or computer models. They emerged from networks of observers who recorded atmospheric conditions and exchanged reports by telegraph. During the nineteenth century, improvements in communication allowed measurements from distant locations to be assembled into maps. A pressure reading taken at a coastal station could be compared with observations hundreds of kilometres inland, revealing the movement of weather systems that no single observer could see. The resulting forecasts were limited, but they represented a major change: weather was becoming a coordinated information problem.\n\nEarly forecasting depended on standardisation. Observers needed agreed procedures for measuring temperature, pressure, wind and rainfall. Instruments had to be positioned consistently, and reports had to arrive with reliable time references. Without these conventions, differences between stations might reflect measurement habits rather than actual atmospheric change. International cooperation gradually encouraged shared units, observation schedules and symbols. The process was neither immediate nor uniform; local institutions often retained practices that suited their geography and resources.\n\nThe introduction of numerical weather prediction transformed the field. Instead of relying mainly on the movement of familiar pressure patterns, scientists began representing the atmosphere through mathematical equations describing fluid motion, heat transfer and moisture. These equations could be solved approximately on a grid, with each cell representing a portion of the atmosphere. The calculations required enormous computing power, and early models simplified many processes that occur at scales smaller than the grid. Even so, they provided a systematic way to estimate how atmospheric conditions might evolve.\n\nModern forecasts combine observations from weather stations, ships, aircraft, radar, balloons and satellites. Each source has strengths and weaknesses. A satellite can observe broad regions, including oceans where ground stations are sparse, but some measurements must be interpreted indirectly. A weather balloon provides a vertical profile of temperature and humidity, yet it follows the wind and cannot be retrieved easily. Radar is valuable for tracking precipitation over land, although mountains and the curvature of the Earth can limit coverage. Forecast centres use data-assimilation methods to reconcile these observations with a model's previous estimate of atmospheric conditions.\n\nForecast uncertainty is often misunderstood. A prediction of a high chance of rain does not mean that forecasters are unsure whether clouds exist; it expresses uncertainty about a defined event over a particular area and period. Ensembles help quantify this uncertainty by running a model many times with slightly different initial conditions or assumptions. If most simulations produce a similar outcome, confidence may be relatively high. If their results diverge, the forecast is less certain. A single deterministic map can conceal this spread, which is why professional users increasingly consult probability ranges as well as a central estimate.\n\nThe usefulness of a forecast also depends on the decision being made. A farmer may need to know whether rainfall is likely during a planting window, while an airport requires detailed information about visibility, wind shear and storm development. Emergency managers may care less about the exact path of a storm than about the probability that a river will exceed a warning threshold. Forecast services therefore translate atmospheric predictions into sector-specific guidance. This translation requires knowledge of local vulnerability, not merely meteorology.\n\nClimate change adds another challenge. Historical observations remain essential, but relationships inferred from the past may shift as average temperatures, sea levels and moisture patterns change. A warmer atmosphere can hold more water vapour, influencing the potential intensity of heavy precipitation, while changing circulation patterns may alter regional drought risks. Forecast models are continually evaluated against observations, and researchers investigate whether errors arise from incomplete data, imperfect physics or changing environmental conditions.\n\nDespite technological progress, communication remains a critical part of forecasting. A technically accurate warning can fail if its wording is unclear, arrives too late or does not explain what action is recommended. Communities differ in language, access to digital services and trust in official institutions. Effective systems therefore combine scientific skill with accessible communication and local knowledge. Forecasting is not simply the prediction of atmospheric behaviour; it is the delivery of useful information to people who must make decisions under uncertainty.",
+      "The idea that a city should be designed around a single ideal temperature has become increasingly difficult to defend. Residents experience streets, parks and buildings through a combination of air temperature, sunlight, wind, humidity and the surfaces surrounding them. A shaded pavement may feel comfortable on a hot afternoon even when the official air-temperature reading remains high. Conversely, a street lined with dark stone can become unpleasant because the material absorbs solar energy and releases it slowly. Urban climate researchers therefore study thermal comfort as an interaction between weather, urban form and human activity.\n\nOne response has been the development of cool roofs. These use reflective coatings or materials that absorb less solar radiation than conventional dark roofing. By reducing the amount of heat entering buildings, they can lower indoor temperatures and decrease demand for mechanical cooling. Their benefits vary with climate and building type. In a hot region with substantial air-conditioning use, reflective roofs may reduce electricity consumption during peak periods. In a cold climate, however, reducing winter solar gains may slightly increase heating demand. Researchers consequently evaluate annual energy effects rather than assuming that a high-reflectance surface is universally beneficial.\n\nGreen roofs provide a different set of services. Vegetation and growing media can shade the roof surface, retain some rainfall and release moisture through evapotranspiration. This process can cool the immediate environment, although the effect depends on plant selection, substrate depth, irrigation and weather. Green roofs may also create habitat for insects and birds, especially where ground-level green space is limited. They are not maintenance-free: plants require suitable growing conditions, drainage must be reliable, and buildings need to support the additional load.\n\nAt street level, trees influence heat through shade and evapotranspiration. Their placement matters as much as their number. A row of trees may cool a pedestrian route, but dense planting in a narrow street can sometimes reduce air movement and trap pollution. Species selection involves trade-offs among canopy size, water demand, root behaviour, resilience to pests and maintenance costs. A tree that grows rapidly may provide early shade but have a shorter lifespan or require frequent pruning. Urban forestry teams increasingly consider the future climate in which a tree will mature, rather than selecting species solely on their current local performance.\n\nWater-sensitive design offers another way to moderate urban heat while managing rainfall. Rain gardens, permeable paving and vegetated channels can slow runoff and allow water to enter the soil. Where moisture is available, evaporation can contribute to local cooling. Yet these systems need careful design: compacted soil may prevent infiltration, contaminated runoff may require treatment, and prolonged drought can reduce vegetation performance. Maintenance arrangements are crucial because blocked inlets or neglected planting can quickly undermine the intended function.\n\nThe distribution of cooling benefits raises questions of environmental justice. Wealthier districts may have more mature trees, private gardens and well-insulated homes, while lower-income neighbourhoods may contain extensive paved areas and fewer shaded public spaces. Heat exposure is also shaped by age, occupation, housing quality and access to health services. Mapping surface temperature can identify hot locations, but it does not reveal who is exposed or whether residents can reach a cooler place. Planners increasingly combine satellite data with street-level surveys, demographic information and community consultation.\n\nSome cities have experimented with cooling centres, public fountains and temporary shade structures during heatwaves. These measures can provide immediate relief, but they do not replace long-term changes to buildings and streets. Cooling centres may be inaccessible to people with mobility limitations or those unable to leave work. Public fountains require safe water management, while temporary structures need storage and installation plans. Effective heat adaptation therefore combines emergency services with durable improvements to the urban environment.\n\nNo single intervention can eliminate urban heat. Reflective surfaces, vegetation, water-sensitive infrastructure and building upgrades work through different mechanisms and may compete for space or resources. Their performance depends on local climate, maintenance capacity and the needs of residents. The strongest strategies are usually portfolios of measures selected through evidence and public participation. Rather than pursuing a universal design formula, cities can build resilience by understanding where heat accumulates, who is most exposed and which interventions can be sustained over time."
+    ],
+    "questions": [
+      {
+        "type": "tfng",
+        "q": "Early public-building design often treated acoustics as an issue to address after construction.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "A room with the longest possible reverberation is ideal for every activity.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "The passage states that thin fabric is particularly effective at absorbing deep bass frequencies.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Acoustic diffusers can scatter reflections without necessarily reducing all acoustic energy.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Children learning a second language may find unclear speech especially demanding.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "The author claims technical measurements alone provide a complete account of occupants' acoustic experiences.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "What is the main purpose of the opening paragraph?",
+        "options": [
+          "To show why acoustics should be considered early in building design",
+          "To compare the costs of different building materials",
+          "To explain the history of hospital architecture",
+          "To argue that all public buildings should use soft furnishings"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What determines the desired reverberation characteristics of a room?",
+        "options": [
+          "The activities the room is intended to support",
+          "The age of the building alone",
+          "The number of windows in the room",
+          "The preferences of the construction company"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "The persistence of sound after its source has stopped is called ________.",
+        "answer": "reverberation"
+      },
+      {
+        "type": "completion",
+        "q": "A rapid series of reflections between parallel hard walls is known as ________ echo.",
+        "answer": "flutter"
+      },
+      {
+        "type": "completion",
+        "q": "Some acoustic devices use cavities or resonant systems to target ________ frequencies.",
+        "answer": "lower"
+      },
+      {
+        "type": "completion",
+        "q": "Researchers supplement technical measurements with interviews, observations and ________ exercises.",
+        "answer": "listening"
+      },
+      {
+        "type": "tfng",
+        "q": "Telegraph networks allowed observers to compare weather reports from widely separated locations.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Early weather observers used identical procedures in every country from the beginning.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "The passage says weather balloons can always be recovered after collecting data.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Satellite measurements sometimes require indirect interpretation.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Ensemble forecasts are produced by varying initial conditions or model assumptions.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "The author suggests that one deterministic map always communicates forecast uncertainty adequately.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Emergency managers may focus on whether a river will cross a warning threshold.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "What was the key significance of telegraph-based weather networks?",
+        "options": [
+          "They made it possible to assemble observations into regional maps",
+          "They eliminated the need for local observers",
+          "They allowed scientists to control weather systems",
+          "They immediately produced highly accurate long-range forecasts"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Why was standardisation important in early forecasting?",
+        "options": [
+          "It helped distinguish real atmospheric differences from inconsistent measurement practices",
+          "It made all weather instruments cheaper",
+          "It ensured that every station experienced identical weather",
+          "It removed the need for accurate time records"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What limitation of numerical weather models is mentioned?",
+        "options": [
+          "Some atmospheric processes occur at scales smaller than the model grid",
+          "They cannot represent temperature",
+          "They use only satellite observations",
+          "They are unable to calculate wind direction"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What does a divergent set of ensemble results usually indicate?",
+        "options": [
+          "Greater forecast uncertainty",
+          "A guaranteed absence of severe weather",
+          "A failure of all observations",
+          "That the central estimate is certainly correct"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Why are forecasts translated into sector-specific guidance?",
+        "options": [
+          "Different users need information relevant to different decisions",
+          "Different industries use different temperature units",
+          "Meteorological models cannot predict rainfall",
+          "All users require identical warning thresholds"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "Early commercial forecasts relied on networks of observers exchanging reports by ________.",
+        "answer": "telegraph"
+      },
+      {
+        "type": "completion",
+        "q": "A weather balloon can provide a vertical profile of temperature and ________.",
+        "answer": "humidity"
+      },
+      {
+        "type": "tfng",
+        "q": "A shaded pavement can feel comfortable even when the measured air temperature remains high.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Cool roofs are equally beneficial in every climate and season.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "The cooling effect of a green roof depends partly on plant choice and substrate depth.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "The passage recommends planting the greatest possible number of trees in every narrow street.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Urban trees can sometimes reduce air movement in narrow streets.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Rain gardens are guaranteed to function well even when their soil is compacted.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "Which combination most directly shapes how people experience outdoor thermal comfort?",
+        "options": [
+          "Air temperature, sunlight, wind, humidity and surrounding surfaces",
+          "Air pressure and rainfall totals only",
+          "Building age and road width only",
+          "Humidity and cloud cover without other factors"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Why should cool roofs be assessed over an entire year?",
+        "options": [
+          "Reduced winter solar gains may increase heating needs in some climates",
+          "Reflective roofs stop all rainfall",
+          "Roof coatings change the direction of prevailing winds",
+          "Their effects are limited to the first month after installation"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Which is identified as a potential benefit of green roofs beyond cooling?",
+        "options": [
+          "Providing habitat for insects and birds",
+          "Eliminating the need for drainage",
+          "Preventing every form of roof damage",
+          "Removing all maintenance requirements"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What is one trade-off involved in selecting urban tree species?",
+        "options": [
+          "Balancing canopy and resilience against water demand and maintenance",
+          "Choosing between shade and the ability to absorb sound",
+          "Prioritising fast growth over every other characteristic",
+          "Avoiding species that can support wildlife"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What can undermine a water-sensitive street design?",
+        "options": [
+          "Blocked inlets and neglected planting",
+          "The presence of any permeable surface",
+          "Community consultation",
+          "A moderate amount of rainfall"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Why does the passage discuss environmental justice?",
+        "options": [
+          "Cooling resources and heat exposure are unevenly distributed among communities",
+          "All neighbourhoods have identical access to green space",
+          "Satellite mapping has made demographic data unnecessary",
+          "Heat affects only people who work outdoors"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "Green roofs can release moisture through a process known as ________.",
+        "answer": "evapotranspiration"
+      },
+      {
+        "type": "completion",
+        "q": "Permeable paving can allow water to enter the ________.",
+        "answer": "soil"
+      }
+    ]
   }
 ];
