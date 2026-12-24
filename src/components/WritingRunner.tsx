@@ -177,7 +177,7 @@ export const WritingRunner: React.FC<WritingRunnerProps> = ({ test, onBack, onCo
     const b2 = aiAnalysis2?.estimatedBand ? parseFloat(aiAnalysis2.estimatedBand) : null;
 
     if (b1 !== null && b2 !== null) {
-      // IELTS-style practice calculation: Task 2 is weighted more heavily than Task 1
+      // IELTS Writing task weighting: Task 2 contributes twice as much as Task 1
       const weightedAvg = (b1 + 2 * b2) / 3;
       const dec = weightedAvg - Math.floor(weightedAvg);
       let rounded = Math.floor(weightedAvg);
@@ -422,7 +422,7 @@ export const WritingRunner: React.FC<WritingRunnerProps> = ({ test, onBack, onCo
             )}
           </div>
 
-          {/* AI Diagnostic Report */}
+          {/* Automated practice feedback */}
           {activeAnalysis && (
             <div className="rounded-xl border border-blue-200 bg-white p-5 shadow-xs space-y-5 animate-fade-in">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
@@ -431,8 +431,8 @@ export const WritingRunner: React.FC<WritingRunnerProps> = ({ test, onBack, onCo
                     AI
                   </div>
                   <div>
-                    <h3 className="text-sm font-bold text-slate-900">Automated Writing Feedback</h3>
-                    <span className="text-[11px] text-slate-500">IELTS Academic Assessment</span>
+                    <h3 className="text-sm font-bold text-slate-900">Automated Writing Practice Feedback</h3>
+                    <span className="text-[11px] text-slate-500">IELTS-style criteria · educational estimate only</span>
                   </div>
                 </div>
 
@@ -457,7 +457,7 @@ export const WritingRunner: React.FC<WritingRunnerProps> = ({ test, onBack, onCo
                     </span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    {activeAnalysis.taskScore?.feedback || "Addressed the prompt requirements."}
+                    {activeAnalysis.taskScore?.feedback || "Review the feedback below and compare it with the task instructions."}
                   </p>
                 </div>
 

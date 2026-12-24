@@ -2,6 +2,18 @@
 
 Vocabino is an IELTS Academic preparation platform with focused practice for Reading, Listening, Writing and Speaking, alongside full mock tests and learning resources.
 
+## Published learning catalogue
+
+The current public catalogue contains:
+- 2 curated Academic Reading practice sets. Additional draft sets are not published until editorial review is complete.
+- 20 Listening practice sets.
+- 20 Writing practice sets with distinct Task 1 visuals and Task 2 prompts.
+- 20 Speaking practice sets with distinct Part 2 cue cards and 80 distinct Part 3 discussion prompts.
+- 2 four-skill practice simulations backed by the published reading sets.
+- 8 original learning guides with worked examples, vocabulary in context and knowledge checks.
+
+Practice estimates and automated feedback are educational aids only. They are not official IELTS scores or examiner reports.
+
 ## Features
 
 - Section-based IELTS Academic practice.
@@ -54,7 +66,11 @@ The production build is generated with `npm run build` and served with `npm star
 
 ## Advertising
 
-Google AdSense is the configured advertising provider. Ad placements should remain separate from active test-taking screens. Do not add pop-under scripts or third-party advertising code without an explicit product decision.
+Google AdSense is configured for the site. Its loader is requested only when the Promotions page is opened and a real approved ad-unit slot ID has been configured. Ads remain disabled by default and must stay separate from active test-taking screens. Do not add pop-under scripts or deceptive ad placements.
+
+## Publisher information
+
+Public pages are available at `/about.html`, `/contact.html`, `/editorial-policy.html`, `/privacy-policy.html` and `/terms.html`. Four skill-specific study guides are also published under `/ielts-*-guide.html`.
 
 ## Important note
 

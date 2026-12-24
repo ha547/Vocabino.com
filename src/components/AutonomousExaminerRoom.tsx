@@ -166,13 +166,13 @@ export const AutonomousExaminerRoom: React.FC<AutonomousExaminerRoomProps> = ({
     }
   };
 
-  // STEP 1: Practice voice reads the question aloud
+  // STEP 1: Examiner asks the question out loud
   const askQuestion = (qIndex: number) => {
     stopAllMedia();
     setCurrentIdx(qIndex);
     setSpeechTranscript("");
     setStep("asking");
-    setStatusMessage(`Practice voice is reading Question ${qIndex + 1}...`);
+    setStatusMessage(`Practice prompt is playing for question ${qIndex + 1}...`);
 
     const qText = questions[qIndex];
     if (!qText) {
@@ -187,7 +187,7 @@ export const AutonomousExaminerRoom: React.FC<AutonomousExaminerRoomProps> = ({
       utterance.rate = 0.93;
 
       utterance.onend = () => {
-        // Practice prompt finished!
+        // Practice prompt finished.
         setStep("pre_record");
         setStatusMessage("Please answer now. Recording starting for 30 seconds...");
         setTimeout(() => {
@@ -393,14 +393,14 @@ export const AutonomousExaminerRoom: React.FC<AutonomousExaminerRoomProps> = ({
           <div>
             <div className="flex items-center gap-2">
               <h3 className="text-base font-extrabold text-slate-900">
-                Guided Speaking Practice (Auto-Prompt & 30s Recording)
+                Automated Speaking Practice Partner (Prompt & 30s Recording)
               </h3>
               <span className="rounded-full bg-emerald-100 px-2.5 py-0.5 text-[10px] font-black uppercase text-emerald-800 tracking-wider">
                 Live Simulation
               </span>
             </div>
             <p className="text-xs text-slate-500 mt-0.5">
-              A computer-generated practice voice reads each question aloud, opens your microphone automatically for <strong>30 seconds</strong>, closes recording, and advances to the next question.
+              A text-to-speech practice prompt is read aloud, your microphone opens for <strong>30 seconds</strong>, then recording closes and the tool advances to the next question.
             </p>
           </div>
         </div>
@@ -472,12 +472,12 @@ export const AutonomousExaminerRoom: React.FC<AutonomousExaminerRoomProps> = ({
             </div>
           </div>
 
-          {/* Phase 1: Practice Voice Visualizer */}
+          {/* Phase 1: Examiner Speaking Visualizer */}
           {step === "asking" && (
             <div className="mt-4 flex items-center gap-3 rounded-lg bg-blue-50 border border-blue-200 p-3 text-xs text-blue-900 animate-pulse">
               <Volume2 className="h-5 w-5 text-blue-700 shrink-0" />
               <div>
-                <span className="font-extrabold">Practice voice:</span> Please listen carefully. Recording will automatically begin as soon as the question finishes.
+                <span className="font-extrabold">Practice prompt is playing:</span> Please listen carefully. Recording will automatically begin as soon as the question finishes.
               </div>
             </div>
           )}
@@ -562,7 +562,7 @@ export const AutonomousExaminerRoom: React.FC<AutonomousExaminerRoomProps> = ({
                 Part {activePart} Speaking Interview Completed!
               </div>
               <p className="text-xs text-slate-700">
-                Your responses have been recorded and evaluated by an automated practice tool using publicly available IELTS band descriptors. This is not an official examiner assessment.
+                All responses have been recorded and reviewed against IELTS-style practice criteria. Feedback is automated and is not an official IELTS assessment.
               </p>
               <div className="pt-2 flex flex-wrap justify-center gap-2">
                 {activePart === 1 && (
