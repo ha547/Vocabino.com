@@ -912,7 +912,7 @@ export const Header: React.FC<HeaderProps> = ({
                       </div>
                     </div>
                     <span className="rounded bg-blue-500/30 text-blue-200 border border-blue-400/30 px-2 py-0.5 text-[9px] font-black uppercase">
-                      Official
+                      Independent
                     </span>
                   </motion.button>
 
@@ -973,9 +973,9 @@ export const Header: React.FC<HeaderProps> = ({
                 <div className="flex items-center justify-between px-1">
                   <p className="text-[11px] font-black uppercase tracking-wider text-slate-400 flex items-center gap-1.5">
                     <Award className="h-3.5 w-3.5 text-red-400" />
-                    <span>Official Certification & Verification</span>
+                    <span>Vocabino Practice Reports</span>
                   </p>
-                  <span className="text-[10px] text-slate-500 font-bold">Cryptographic TRF</span>
+                  <span className="text-[10px] text-slate-500 font-bold">Practice-record verification</span>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
@@ -994,8 +994,8 @@ export const Header: React.FC<HeaderProps> = ({
                         <Award className="h-5 w-5" />
                       </div>
                       <div className="text-left">
-                        <div className="font-extrabold text-white">Official TRF Certificate</div>
-                        <div className="text-[10px] text-red-300">Candidate Test Report Form</div>
+                        <div className="font-extrabold text-white">Vocabino Practice Report</div>
+                        <div className="text-[10px] text-red-300">Practice Test Report</div>
                       </div>
                     </div>
                     <span className="rounded bg-red-600/30 text-red-200 border border-red-500/40 px-2 py-0.5 text-[10px] font-bold">
