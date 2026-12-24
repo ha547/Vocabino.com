@@ -31,7 +31,7 @@ export default defineConfig(() => ({
         this.emitFile({
           type: 'asset',
           fileName: 'offline-assets.json',
-          source: JSON.stringify(Array.from(new Set(assets))),
+          source: JSON.stringify({ version: process.env.GITHUB_SHA || Date.now().toString(), assets: Array.from(new Set(assets)) }),
         });
       },
     },
