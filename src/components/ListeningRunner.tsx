@@ -153,6 +153,9 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
   const band = isSubmitted ? getListeningBand(score) : "0.0";
   const answeredCount = Object.keys(userAnswers).filter(k => (userAnswers[k] ?? "").trim() !== "").length;
 
+  const submittedPartStarts = test.parts.map((part, index) =>
+    test.parts.slice(0, index).reduce((total, item) => total + item.questions.length, 0)
+  );
   const currentPart = isSubmitted
     ? { ...test.parts[0], part: 0, questions: test.parts.flatMap(part => part.questions) }
     : test.parts[activePart];
@@ -386,8 +389,12 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
 
         <div className="space-y-6">
           {currentPart.questions.map((q, qIdx) => {
-            const sourcePartIndex = isSubmitted ? Math.floor(qIdx / 10) : activePart;
-            const sourceQuestionIndex = isSubmitted ? qIdx % 10 : qIdx;
+            const sourcePartIndex = isSubmitted
+              ? Math.max(0, submittedPartStarts.findIndex((start, index) =>
+                  qIdx >= start && qIdx < start + test.parts[index].questions.length
+                ))
+              : activePart;
+            const sourceQuestionIndex = isSubmitted ? qIdx - submittedPartStarts[sourcePartIndex] : qIdx;
             const globalIndex = isSubmitted ? qIdx : activePart * 10 + qIdx;
             const qKey = `p${sourcePartIndex}-q${sourceQuestionIndex}`;
             const userVal = userAnswers[qKey];
@@ -395,6 +402,13 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
             const isFlag = !!flagged[qKey];
 
             return (
+              <React.Fragment key={qIdx}>
+              {isSubmitted && submittedPartStarts[sourcePartIndex] === qIdx && (
+                <div className="rounded-lg border border-cyan-200 bg-cyan-50 px-4 py-3 text-sm font-extrabold text-cyan-900">
+                  Listening Part {test.parts[sourcePartIndex].part} — Answer Key
+                </div>
+              )}
+
               <div
                 key={qIdx}
                 id={`lq-${globalIndex}`}
@@ -514,6 +528,7 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
                   </div>
                 )}
               </div>
+              </React.Fragment>
             );
           })}
         </div>
