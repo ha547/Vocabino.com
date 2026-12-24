@@ -25,12 +25,13 @@ const checkIds = (items, label, expectedCount) => {
   assert(ids.every((id, index) => id === expected[index]), `${label}: IDs must be exactly 1–${expectedCount}.`);
 };
 
-checkIds(readingTests, "Reading");
-checkIds(database.listening, "Listening");
-checkIds(database.writing, "Writing");
-checkIds(database.speaking, "Speaking");
-assert(/Array\.from\(\{\s*length:\s*20\s*\}/.test(fullTestsSource), "Full mock catalogue must generate exactly 20 entries.");
+checkIds(readingTests, "Reading", 2);
+checkIds(database.listening, "Listening", 20);
+checkIds(database.writing, "Writing", 20);
+checkIds(database.speaking, "Speaking", 20);
+assert((fullTestsSource.match(/id:\\s*[12],/g) ?? []).length === 2, "Full mock catalogue must publish exactly two curated simulations.");
 assert(!/Official Cambridge Simulation|Cambridge Academic Mock Examination/i.test(fullTestsSource), "Practice catalogue must not claim Cambridge affiliation.");
+
 
 let readingQuestionCount = 0;
 const promptCounts = new Map();
@@ -59,6 +60,7 @@ for (const test of database.listening) {
   assert(Array.isArray(test.parts) && test.parts.length === 4, `Listening ${test.id}: expected four parts.`);
   for (const [partIndex, part] of test.parts.entries()) {
     assert(typeof part.script === "string" && part.script.trim().length > 0, `Listening ${test.id} Part ${partIndex + 1}: missing script.`);
+    assert(!/^Official IELTS Listening Practice/i.test(part.script), `Listening ${test.id} Part ${partIndex + 1}: must not claim official IELTS authorship.`);
     assert(Array.isArray(part.questions) && part.questions.length === 10, `Listening ${test.id} Part ${partIndex + 1}: expected 10 questions.`);
     for (const [questionIndex, question] of part.questions.entries()) {
       listeningQuestionCount += 1;
@@ -73,11 +75,17 @@ for (const test of database.listening) {
 assert(listeningQuestionCount === 800, `Listening: expected 800 questions, found ${listeningQuestionCount}.`);
 
 const writingPrompts = new Set();
+const writingTask1Prompts = new Set();
+const writingVisuals = new Set();
 for (const test of database.writing) {
   assert(test.task1?.trim() && test.task2?.trim() && test.visual, `Writing ${test.id}: incomplete Task 1, Task 2 or visual prompt.`);
   writingPrompts.add(normalize(test.task2));
+  writingTask1Prompts.add(normalize(test.task1));
+  writingVisuals.add(JSON.stringify(test.visual));
 }
 assert(writingPrompts.size === 20, "Writing Task 2 prompts must be distinct across all 20 published sets.");
+assert(writingTask1Prompts.size === 20, "Writing Task 1 prompts must be distinct across all 20 published sets.");
+assert(writingVisuals.size === 20, "Writing Task 1 visuals must be distinct across all 20 published sets.");
 const speakingPart2 = new Set();
 const speakingPart3 = new Set();
 for (const test of database.speaking) {
@@ -91,7 +99,7 @@ assert(speakingPart3.size === 80, "Speaking Part 3 discussion prompts must be di
 const repeatedReadingPrompts = [...promptCounts.values()].filter((count) => count > 1).length;
 console.log(`Reading: ${readingTests.length} curated tests, ${readingTests.reduce((n, item) => n + item.passages.length, 0)} passages, ${readingQuestionCount} questions.`);
 console.log(`Listening: ${database.listening.length} tests, ${listeningQuestionCount} questions across four parts each.`);
-console.log(`Writing: ${database.writing.length} distinct Task 2 prompts. Speaking: ${database.speaking.length} distinct cue cards and 80 distinct Part 3 prompts. Full mocks: 2.`);
+console.log(`Writing: ${database.writing.length} distinct Task 1 visuals and Task 2 prompts. Speaking: ${database.speaking.length} distinct cue cards and 80 distinct Part 3 prompts. Full mocks: 2.`);
 assert(repeatedReadingPrompts === 0, `Reading: ${repeatedReadingPrompts} duplicate question prompts remain in the published bank.`);
 if (process.exitCode) {
   console.error("IELTS data validation failed.");
