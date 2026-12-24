@@ -64,6 +64,66 @@ export function normalizeAnswer(str: string | number | undefined | null): string
     .trim();
 }
 
+const numberWords: Record<string, number> = {
+  zero: 0, oh: 0, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9,
+  ten: 10, eleven: 11, twelve: 12, thirteen: 13, fourteen: 14, fifteen: 15, sixteen: 16,
+  seventeen: 17, eighteen: 18, nineteen: 19, twenty: 20, thirty: 30, forty: 40, fifty: 50,
+  sixty: 60, seventy: 70, eighty: 80, ninety: 90,
+};
+
+function parseNumberWords(value: string): number | null {
+  const tokens = value.replace(/-/g, " ").replace(/\\band\\b/g, " ").split(/\\s+/).filter(Boolean);
+  if (!tokens.length) return null;
+  let total = 0;
+  let current = 0;
+  for (const token of tokens) {
+    if (Object.prototype.hasOwnProperty.call(numberWords, token)) {
+      current += numberWords[token];
+    } else if (token === "hundred") {
+      current = (current || 1) * 100;
+    } else if (token === "thousand") {
+      total += (current || 1) * 1000;
+      current = 0;
+    } else {
+      return null;
+    }
+  }
+  return total + current;
+}
+
+function parseComparableNumber(value: string): number | null {
+  const cleaned = value.replace(/,/g, "");
+  if (/^\\d+(?:\\.\\d+)?$/.test(cleaned)) return Number(cleaned);
+  return parseNumberWords(cleaned);
+}
+
+function parseComparableTime(value: string): number | null {
+  const direct = value.match(/^(\\d{1,2})[.:](\\d{2})$/);
+  if (direct) {
+    const hours = Number(direct[1]);
+    const minutes = Number(direct[2]);
+    return hours <= 23 && minutes <= 59 ? hours * 60 + minutes : null;
+  }
+  const tokens = value.replace(/-/g, " ").split(/\\s+/).filter(Boolean);
+  if (tokens.length < 2) return null;
+  const hours = parseComparableNumber(tokens[0]);
+  const minutes = parseComparableNumber(tokens.slice(1).join(" "));
+  if (hours === null || minutes === null || hours < 0 || hours > 23 || minutes < 0 || minutes > 59) return null;
+  return hours * 60 + minutes;
+}
+
+function answersEquivalent(left: string, right: string): boolean {
+  const a = left.replace(/-/g, " ").replace(/\\s+/g, " ").trim();
+  const b = right.replace(/-/g, " ").replace(/\\s+/g, " ").trim();
+  if (a === b || a.replace(/\\s/g, "") === b.replace(/\\s/g, "")) return true;
+  const aTime = parseComparableTime(a);
+  const bTime = parseComparableTime(b);
+  if (aTime !== null && bTime !== null && aTime === bTime) return true;
+  const aNumber = parseComparableNumber(a);
+  const bNumber = parseComparableNumber(b);
+  return aNumber !== null && bNumber !== null && aNumber === bNumber;
+}
+
 export function isAnswerCorrect(userAnswer: string | number | undefined, expectedAnswer: string | number): boolean {
   if (userAnswer === undefined || userAnswer === null) return false;
 
@@ -71,10 +131,11 @@ export function isAnswerCorrect(userAnswer: string | number | undefined, expecte
     return String(userAnswer).trim() !== "" && Number(userAnswer) === expectedAnswer;
   }
 
-  const normalizedUser = normalizeAnswer(userAnswer);
+  const normalizedUser = normalizeAnswer(userAnswer).replace(/-/g, " ").replace(/\\s+/g, " ").trim();
   if (!normalizedUser) return false;
-  const possibleAnswers = String(expectedAnswer).split("|").map(normalizeAnswer);
+  const possibleAnswers = String(expectedAnswer).split("|").map(value => normalizeAnswer(value).replace(/-/g, " ").replace(/\\s+/g, " ").trim());
   if (possibleAnswers.includes(normalizedUser)) return true;
+  if (possibleAnswers.some(answer => answersEquivalent(normalizedUser, answer))) return true;
 
   const noSpaceUser = normalizedUser.replace(/\s+/g, "");
   if (possibleAnswers.some((answer) => answer.replace(/\s+/g, "") === noSpaceUser)) return true;
