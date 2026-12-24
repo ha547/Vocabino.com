@@ -90,7 +90,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
       color: "border-slate-200 bg-white hover:border-slate-400 hover:shadow-md",
       badgeColor: "bg-slate-100 text-slate-800 border-slate-200",
       time: "60 mins • 3 passages • 40 Qs",
-      description: "Authentic academic research papers, TFNG, matching headings, and sentence completions with instant answer analysis.",
+      description: "Academic-style practice passages with True/False/Not Given, matching headings and sentence-completion questions.",
       count: database.reading.length,
       highlight: "Split-view passage & question layout",
     },
@@ -114,7 +114,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
       time: "60 mins • Tasks 1 & 2",
       description: "Interactive visual chart descriptions plus Task 2 essays with instant AI criterion band scoring and grammar feedback.",
       count: database.writing.length,
-      highlight: "Examiner AI 4-criterion evaluation",
+      highlight: "Automated four-criterion writing feedback",
     },
     {
       key: "speaking",
@@ -123,7 +123,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
       color: "border-slate-200 bg-white hover:border-slate-400 hover:shadow-md",
       badgeColor: "bg-slate-100 text-slate-800 border-slate-200",
       time: "11–14 mins • 3 parts",
-      description: "Examiner video prompts, Part 2 60-second preparation countdown, voice recording, live transcript, and AI speech analysis.",
+      description: "Practice prompts, Part 2 preparation timer, voice recording, transcript and automated feedback.",
       count: database.speaking.length,
       highlight: "Live voice recording & speech AI",
     },
@@ -166,7 +166,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
 
   return (
     <div className="space-y-10 pb-16">
-      {/* 1. HERO SECTION (Vocabino Institute Aesthetic with Real Human Student Imagery & Elevated UI) */}
+      {/* 1. HERO SECTION (Vocabino IELTS Practice Aesthetic with Real Human Student Imagery & Elevated UI) */}
       <motion.section 
         initial={{ opacity: 0, y: 15 }}
         animate={{ opacity: 1, y: 0 }}
@@ -176,10 +176,10 @@ export const Dashboard: React.FC<DashboardProps> = ({
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           {/* Left Column: Value Proposition & CTAs */}
           <div className="lg:col-span-7 space-y-5">
-            {/* Vocabino Institute Badge */}
+            {/* Vocabino IELTS Practice Badge */}
             <div className="inline-flex flex-wrap items-center gap-2 rounded-full border border-slate-200 bg-slate-50 px-4 py-1.5 text-xs font-bold text-slate-800 shadow-2xs">
               <span className="flex h-2.5 w-2.5 rounded-full bg-emerald-500 animate-pulse" />
-              <span className="font-extrabold text-blue-950">Vocabino Institute of Language & Testing</span>
+              <span className="font-extrabold text-blue-950">Vocabino IELTS Practice</span>
               <span className="text-slate-300">•</span>
               <span className="text-slate-600">
                 Independent IELTS Academic Practice Platform
@@ -187,7 +187,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
             </div>
 
             <h1 className="font-serif text-3xl font-extrabold tracking-tight text-slate-950 sm:text-5xl lg:text-[44px] leading-tight">
-              Master Academic IELTS with Real-Exam AI Practice & Scored Mocks
+              Build IELTS Academic skills with structured practice and mock tests
             </h1>
 
             <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-2xl">
@@ -250,23 +250,23 @@ export const Dashboard: React.FC<DashboardProps> = ({
             <div className="pt-3 grid grid-cols-3 gap-3 border-t border-slate-200/80">
               <div>
                 <div className="flex items-center gap-1.5 text-slate-950 font-black text-xl sm:text-2xl tracking-tight">
-                  <span>5 Million+</span>
+                  <span>4 Skills</span>
                 </div>
-                <p className="text-[11px] sm:text-xs text-slate-600 font-extrabold tracking-tight">Students Practicing Worldwide</p>
+                <p className="text-[11px] sm:text-xs text-slate-600 font-extrabold tracking-tight">Reading, Listening, Writing & Speaking</p>
               </div>
 
               <div className="border-l border-slate-200 pl-3">
                 <div className="flex items-center gap-1 text-slate-900 font-black text-xl sm:text-2xl tracking-tight">
-                  <span>80 Full Tests</span>
+                  <span>80 Practice Sets</span>
                 </div>
                 <p className="text-[11px] sm:text-xs text-slate-500 font-medium">20 per skill • structured practice sets</p>
               </div>
 
               <div className="border-l border-slate-200 pl-3">
                 <div className="flex items-center gap-1 text-emerald-700 font-black text-xl sm:text-2xl tracking-tight">
-                  <span>Band 8.0+</span>
+                  <span>20 Full Mocks</span>
                 </div>
-                <p className="text-[11px] sm:text-xs text-slate-500 font-medium">Recorded Highest Scores</p>
+                <p className="text-[11px] sm:text-xs text-slate-500 font-medium">Four-skill timed practice</p>
               </div>
             </div>
           </div>
@@ -288,57 +288,14 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 <div className="absolute bottom-3 left-4 right-4 text-white">
                   <div className="flex items-center gap-1.5 text-xs font-bold text-amber-300">
                     <CheckCircle2 className="h-3.5 w-3.5 text-emerald-400" />
-                    <span>Real Computer-Delivered IELTS Experience</span>
+                    <span>Illustrative study environment</span>
                   </div>
                   <p className="text-[11px] text-slate-200 mt-0.5">
-                    IDP & British Council format • Vocabino Institute (vocabino.com)
+                    Independent practice layout • Vocabino (vocabino.com)
                   </p>
                 </div>
               </div>
 
-              {/* Floating Badge 1: Top Right High Scorer Badge */}
-              <motion.div 
-                initial={{ scale: 0.9, opacity: 0 }}
-                animate={{ scale: 1, opacity: 1 }}
-                transition={{ delay: 0.2 }}
-                className="absolute -top-3 -right-3 sm:-right-4 rounded-2xl border border-slate-200 bg-white/95 p-3 shadow-lg backdrop-blur-md flex items-center gap-3"
-              >
-                <img 
-                  src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80" 
-                  alt="Student portrait" 
-                  className="h-10 w-10 rounded-full object-cover border-2 border-emerald-400"
-                />
-                <div>
-                  <div className="flex items-center gap-1">
-                    <span className="text-xs font-extrabold text-slate-900">Sophia L.</span>
-                    <span className="rounded bg-emerald-100 px-1.5 py-0.2 text-[9px] font-black text-emerald-800">
-                      Band 8.5
-                    </span>
-                  </div>
-                  <span className="text-[10px] text-slate-500 font-medium">Listening 9.0 • Reading 8.5</span>
-                </div>
-              </motion.div>
-
-              {/* Floating Badge 2: Bottom Left Vocabino Institute Accreditation */}
-              <motion.div 
-                initial={{ scale: 0.9, opacity: 0 }}
-                animate={{ scale: 1, opacity: 1 }}
-                transition={{ delay: 0.3 }}
-                onClick={handleOpenCreator}
-                className="absolute -bottom-4 -left-3 sm:-left-4 rounded-2xl border border-amber-300/80 bg-slate-950 text-white p-3 shadow-lg flex items-center gap-2.5 max-w-[270px] cursor-pointer hover:border-amber-400 transition"
-              >
-                <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-amber-400 to-amber-500 text-slate-950 font-black text-xs">
-                  V
-                </div>
-                <div className="min-w-0">
-                  <span className="text-[11px] font-black text-amber-300 block truncate">
-                    Vocabino Institute
-                  </span>
-                  <span className="text-[10px] text-slate-300 block truncate">
-                    Created & Owned by Hamid Ali (IIUI) ↗
-                  </span>
-                </div>
-              </motion.div>
             </div>
           </div>
         </div>
@@ -475,15 +432,15 @@ export const Dashboard: React.FC<DashboardProps> = ({
           <div className="lg:col-span-8 space-y-3">
             <div className="inline-flex items-center gap-2 rounded-full bg-amber-400/20 border border-amber-400/30 px-3 py-1 text-xs font-black text-amber-300 uppercase tracking-wider">
               <ShieldCheck className="h-3.5 w-3.5 text-amber-400" />
-              <span>Vocabino Institute of Language & Testing</span>
+              <span>Vocabino IELTS Practice</span>
             </div>
 
             <h3 className="text-2xl font-serif font-black text-white">
-              Practice Assessment & Verifiable Progress Reports
+              Practice Summary & Learning Progress
             </h3>
 
             <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-              Vocabino practice reports summarize activity recorded by the platform and can be checked using the Vocabino practice-record verification tool. Created and engineered by <strong>Hamid Ali (IIUI)</strong>, test scores cannot be manually modified or fabricated — they are recorded strictly from the candidate's highest achieved score in completed tests.
+              Practice summaries show the highest recorded estimates saved in this browser. They are intended for personal learning and are not official examination results or independently verified credentials.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
