@@ -10918,6 +10918,296 @@
           ]
         }
       ]
+    },
+    {
+      "id": 16,
+      "title": "IELTS Listening Practice Test 16",
+      "parts": [
+        {
+          "part": 1,
+          "script": "Part 1. You will hear a conversation between a caller and a staff member at Northgate Community Centre. [pause] Staff: Northgate Community Centre, how can I help? Caller: I'd like to book a room for a photography club meeting. Staff: Certainly. How many people will attend? Caller: Around eighteen. Staff: The Maple Room holds twenty and costs thirty-five pounds for a three-hour session. Caller: That sounds suitable. Could we book it for Thursday 21 August? Staff: Let me check. Yes, it's free from six until nine in the evening. Caller: We will need a projector. Staff: Projector hire is eight pounds. A whiteboard is included at no extra cost. Caller: Excellent. Is there a kitchen nearby? Staff: There's a small kitchenette opposite the room, but it must be left clean. Caller: Fine. How do we confirm the booking? Staff: Please complete the online form and pay a ten-pound deposit by Monday. The remaining balance is due on the day. Caller: Can we enter a little early to arrange the chairs? Staff: The room will be available from five forty-five. Caller: Thank you. My name is Rachel Morgan. Staff: Could you spell Morgan? Caller: M-O-R-G-A-N. Staff: And your email? Caller: rachel.morgan@example.com. Staff: Thank you. I'll send the details this afternoon.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "The caller wants to book a room for a photography ______.",
+              "answer": "club"
+            },
+            {
+              "type": "completion",
+              "q": "Approximately ______ people are expected to attend.",
+              "answer": "eighteen | 18"
+            },
+            {
+              "type": "completion",
+              "q": "The selected room is called the ______ Room.",
+              "answer": "Maple"
+            },
+            {
+              "type": "completion",
+              "q": "The room hire costs ______ pounds for three hours.",
+              "answer": "thirty-five | 35"
+            },
+            {
+              "type": "completion",
+              "q": "The meeting is booked for Thursday 21 ______.",
+              "answer": "August"
+            },
+            {
+              "type": "completion",
+              "q": "Hiring a projector costs ______ pounds.",
+              "answer": "eight | 8"
+            },
+            {
+              "type": "completion",
+              "q": "A ______ is provided without an additional charge.",
+              "answer": "whiteboard"
+            },
+            {
+              "type": "completion",
+              "q": "The deposit must be paid by ______.",
+              "answer": "Monday"
+            },
+            {
+              "type": "completion",
+              "q": "The room can be entered from five ______.",
+              "answer": "forty-five"
+            },
+            {
+              "type": "completion",
+              "q": "The caller's first name is ______.",
+              "answer": "Rachel"
+            }
+          ]
+        },
+        {
+          "part": 2,
+          "script": "Part 2. You will hear a guide describing facilities at Greenford Transport Museum. [pause] Welcome to Greenford Transport Museum. The museum occupies the former railway station and has recently expanded into the adjoining engine shed. Visitors should begin at the ticket desk in the old booking hall, where a free site map is available. The permanent exhibition about the history of local rail travel is on the ground floor. Our temporary exhibition, which explores the development of city buses, is upstairs in Gallery Three. Families may be interested in the miniature railway outside. It operates every half hour, weather permitting, and tickets are purchased separately from the main admission. The museum café serves hot meals until two thirty, but drinks and snacks are available until closing time. Please leave large bags in the lockers beside the cloakroom; a refundable one-pound coin is required. Photography is permitted throughout most of the building, although flash must not be used in the archive room. A guided tour begins at eleven fifteen near the information desk. Finally, the museum shop is located beside the main exit and sells books, postcards and scale models. We hope you enjoy your visit.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "Where is the museum located?",
+              "options": [
+                "In a former railway station",
+                "Inside a shopping centre",
+                "In a converted school",
+                "Beside the city library"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "mcq",
+              "q": "Where can visitors find the exhibition about city buses?",
+              "options": [
+                "In the booking hall",
+                "On the ground floor",
+                "In Gallery Three",
+                "Inside the engine shed"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "How often does the miniature railway operate?",
+              "options": [
+                "Every fifteen minutes",
+                "Every half hour",
+                "Once an hour",
+                "Twice a day"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "What is required to use a locker?",
+              "options": [
+                "A museum membership card",
+                "A refundable one-pound coin",
+                "A printed ticket",
+                "A photo identification card"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "Where does the guided tour begin?",
+              "options": [
+                "At the main exit",
+                "In the archive room",
+                "Near the information desk",
+                "Beside the café"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "completion",
+              "q": "A free site map is available at the ticket ______.",
+              "answer": "desk"
+            },
+            {
+              "type": "completion",
+              "q": "The local rail history exhibition is on the ______ floor.",
+              "answer": "ground"
+            },
+            {
+              "type": "completion",
+              "q": "The café serves hot meals until two ______.",
+              "answer": "thirty"
+            },
+            {
+              "type": "completion",
+              "q": "Flash photography is prohibited in the ______ room.",
+              "answer": "archive"
+            },
+            {
+              "type": "completion",
+              "q": "The museum shop is beside the main ______.",
+              "answer": "exit"
+            }
+          ]
+        },
+        {
+          "part": 3,
+          "script": "Part 3. Two university students, Priya and James, discuss a group project on food waste in student accommodation. [pause] Priya: I've finished analysing the questionnaire. Most students said they throw away fresh vegetables more often than any other food. James: Did they explain why? Priya: Several said they buy too much because they shop without planning meals. Others forget what is already in the fridge. James: We should compare students living in shared houses with those in university halls. Priya: I separated the responses, but the sample from shared houses is quite small. We should mention that limitation. James: What intervention are we proposing? Priya: A weekly meal-planning workshop and a shared noticeboard where residents can list surplus ingredients. James: Would an app be more effective? Priya: Perhaps later, but developing one would exceed our project budget. The noticeboard is inexpensive and easy to test. James: We need to measure whether it works. We could weigh discarded food in two kitchens before and after the trial. Priya: That would give us numerical data. I'll contact the accommodation manager to request permission. James: I'll prepare the observation sheets and organise the weighing equipment. Priya: Let's run the trial for three weeks, starting on 10 October. James: Agreed. Our written report is due on 7 November, so we should analyse the results during the final week.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "Which type of food was most frequently reported as wasted?",
+              "options": [
+                "Bread",
+                "Fresh vegetables",
+                "Dairy products",
+                "Cooked rice"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "Why do some students buy more food than they need?",
+              "options": [
+                "They shop without planning meals",
+                "They receive incorrect delivery orders",
+                "They cannot use the campus shop",
+                "They prepare food for visitors"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "mcq",
+              "q": "What problem did the students identify in their survey sample?",
+              "options": [
+                "Too many responses from staff",
+                "Very few responses from shared houses",
+                "No responses from first-year students",
+                "An absence of international students"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "Why do the students prefer a noticeboard to developing an app?",
+              "options": [
+                "The app is difficult to translate",
+                "The noticeboard is required by the university",
+                "Developing an app would exceed the budget",
+                "Residents do not have mobile phones"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "How will the students assess the trial's effect?",
+              "options": [
+                "By interviewing local shopkeepers",
+                "By counting weekly food purchases",
+                "By weighing discarded food",
+                "By checking electricity bills"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "completion",
+              "q": "Students often forget what is already in the ______.",
+              "answer": "fridge"
+            },
+            {
+              "type": "completion",
+              "q": "The proposed workshop will focus on meal-______.",
+              "answer": "planning"
+            },
+            {
+              "type": "completion",
+              "q": "Priya will contact the accommodation ______.",
+              "answer": "manager"
+            },
+            {
+              "type": "completion",
+              "q": "The trial will last for three ______.",
+              "answer": "weeks"
+            },
+            {
+              "type": "completion",
+              "q": "The written report must be submitted on 7 ______.",
+              "answer": "November"
+            }
+          ]
+        },
+        {
+          "part": 4,
+          "script": "Part 4. You will hear a lecture about restoring coastal salt marshes. [pause] Coastal salt marshes are wetlands found in sheltered areas where seawater regularly covers the land. They support specialised plants that tolerate salty conditions and provide important habitats for birds, fish and invertebrates. Marsh vegetation also slows moving water and can reduce the energy of waves reaching the shore. This helps limit erosion and may protect nearby settlements during storms. However, many marshes have been lost through land reclamation, construction and changes to water flow. Restoration projects often begin by studying the natural movement of tides. Engineers may remove barriers that prevent seawater from reaching suitable areas, allowing the marsh to recover its normal flooding pattern. In some locations, channels are reshaped to improve drainage. Native plants can then establish naturally, although planting may be needed where vegetation has disappeared completely. Monitoring is essential. Researchers record plant cover, soil conditions and the number of bird species using the site. They also measure changes in the marsh surface because sediment accumulation can gradually raise the ground. Restoration does not produce immediate results. Young vegetation needs time to develop, and storms may damage newly established areas. For this reason, projects should include long-term funding and regular maintenance. Local communities can contribute by reporting pollution, avoiding disturbance to nesting areas and taking part in organised surveys. Successful restoration depends not simply on planting more vegetation, but on restoring the physical processes that allow the ecosystem to function.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "Salt marshes are wetlands in sheltered coastal ______.",
+              "answer": "areas"
+            },
+            {
+              "type": "completion",
+              "q": "Marsh plants are adapted to tolerate ______ conditions.",
+              "answer": "salty"
+            },
+            {
+              "type": "completion",
+              "q": "Vegetation can reduce the energy of incoming ______.",
+              "answer": "waves"
+            },
+            {
+              "type": "completion",
+              "q": "Marsh restoration may involve removing barriers to tidal ______.",
+              "answer": "water"
+            },
+            {
+              "type": "completion",
+              "q": "In some places, channels are reshaped to improve ______.",
+              "answer": "drainage"
+            },
+            {
+              "type": "completion",
+              "q": "Researchers record plant cover and soil ______.",
+              "answer": "conditions"
+            },
+            {
+              "type": "completion",
+              "q": "Scientists monitor the number of bird ______ using the site.",
+              "answer": "species"
+            },
+            {
+              "type": "completion",
+              "q": "Sediment accumulation can gradually raise the marsh ______.",
+              "answer": "ground"
+            },
+            {
+              "type": "completion",
+              "q": "Restoration projects need long-term funding and regular ______.",
+              "answer": "maintenance"
+            },
+            {
+              "type": "completion",
+              "q": "Local residents can help by reporting ______.",
+              "answer": "pollution"
+            }
+          ]
+        }
+      ]
     }
   ],
   "writing": [
