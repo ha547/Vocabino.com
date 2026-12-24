@@ -115,7 +115,7 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
       let detectedCode: string | null = null;
 
       if (typeof content === "string") {
-        const match = content.match(/LF-\d{4}-[A-Z0-9]{4}-[A-Z0-9]{5}-[A-Z0-9]{4}/i);
+        const match = content.match(/VBP-\d{4}-[A-Z0-9]{4}-[A-Z0-9]{5}-[A-Z0-9]{4}/i);
         if (match) {
           detectedCode = match[0].toUpperCase();
         }
@@ -123,7 +123,7 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
 
       // Also check filename
       if (!detectedCode) {
-        const nameMatch = file.name.match(/LF-\d{4}-[A-Z0-9]{4}-[A-Z0-9]{5}-[A-Z0-9]{4}/i);
+        const nameMatch = file.name.match(/VBP-\d{4}-[A-Z0-9]{4}-[A-Z0-9]{5}-[A-Z0-9]{4}/i);
         if (nameMatch) {
           detectedCode = nameMatch[0].toUpperCase();
         }
@@ -305,13 +305,13 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
 
   return (
     <div className="flex flex-col gap-6 pb-20">
-      <div role="note" className="rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed text-blue-950"><strong>Important:</strong> This tool checks Vocabino-generated practice records only. It cannot verify, authenticate or replace an official IELTS Test Report Form.</div>
+      <div role="note" className="rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed text-blue-950"><strong>Important:</strong> This tool checks Vocabino-generated practice records only. It cannot verify, authenticate or replace an official IELTS Test Report Form.</div>\n      <p className="text-xs text-slate-500">If you select a file, Vocabino only looks for a VBP reference in its filename or readable text. It does not perform OCR, authenticate the document issuer or verify an official IELTS result.</p>
       {/* Hidden File Input */}
       <input
         type="file"
         ref={fileInputRef}
         onChange={handleFileChange}
-        accept="application/pdf, image/png, image/jpeg, image/webp"
+        accept="application/pdf, image/png, image/jpeg, image/webp, text/plain"
         className="hidden"
       />
 
