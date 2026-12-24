@@ -29,7 +29,7 @@ export default {
       }
     }
 
-    const response = await handleAsNodeRequest(8787, request);
+    const response = await nodeHandler.fetch!(request, env, ctx);
     const headers = new Headers(response.headers);
     headers.set("X-Content-Type-Options", "nosniff");
     headers.set("Referrer-Policy", "strict-origin-when-cross-origin");
