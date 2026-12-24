@@ -7456,7 +7456,7 @@
           "questions": [
             {
               "type": "completion",
-              "q": "Customer's surname: ______",
+              "q": "What is the customer's family name? ______",
               "answer": "Ahmed"
             },
             {
@@ -7476,7 +7476,7 @@
             },
             {
               "type": "completion",
-              "q": "The course lasts ______ weeks.",
+              "q": "The beginner programme contains ______ weekly lessons.",
               "answer": "6 | six"
             },
             {
