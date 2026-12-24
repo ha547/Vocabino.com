@@ -143,17 +143,17 @@ export const IeltsVideoHub: React.FC<IeltsVideoHubProps> = ({ onNavigateToTest }
         <div className="relative z-10 max-w-3xl space-y-4">
           <div className="inline-flex items-center gap-2 rounded-full border border-red-500/30 bg-red-500/20 px-3.5 py-1 text-xs font-bold text-red-300 backdrop-blur-md">
             <Youtube className="h-4 w-4 text-red-400 fill-red-400" />
-            <span>Official IELTS YouTube Search Directory</span>
+            <span>IELTS learning video search</span>
             <span className="text-slate-400">•</span>
-            <span>Top Trending Topics</span>
+            <span>Suggested study topics</span>
           </div>
 
           <h1 className="font-serif text-3xl font-extrabold tracking-tight sm:text-4xl lg:text-5xl text-white">
-            IELTS Trending Topics & Direct YouTube Search Launcher
+            IELTS video search and topic ideas
           </h1>
 
           <p className="text-sm sm:text-base text-slate-300 leading-relaxed max-w-2xl">
-            No video playback delays — only curated high-yield trending IELTS topics and image briefings. Click any card or relevant search box to open real-time lessons, tutorials, and examiner walkthroughs directly on YouTube.
+            No video playback delays — only curated IELTS topic ideas and image briefings. Click any card or relevant search box to open third-party lessons and tutorials on YouTube.
           </p>
 
           {/* Quick Stats Grid with Interactive Animation */}
@@ -171,64 +171,12 @@ export const IeltsVideoHub: React.FC<IeltsVideoHubProps> = ({ onNavigateToTest }
               whileHover={{ scale: 1.03, y: -2 }}
               className="rounded-2xl border border-white/10 bg-white/5 p-3.5 backdrop-blur-sm shadow-xs"
             >
-              <span className="text-xs text-slate-400 font-medium">Monthly Searches</span>
-              <p className="text-xl sm:text-2xl font-black text-amber-300">50M+ On YouTube</p>
-              <span className="text-[10px] text-amber-200/70 font-semibold">Real Candidate Volume</span>
+              <span className="text-xs text-slate-400 font-medium">Suggested topic ideas</span>
+              <p className="text-xl sm:text-2xl font-black text-amber-300">Search by topic</p>
+              <span className="text-[10px] text-amber-200/70 font-semibold">No popularity estimates</span>
             </motion.div>
 
-            <motion.div 
-              whileHover={{ scale: 1.03, y: -2 }}
-              className="col-span-2 sm:col-span-1 rounded-2xl border border-white/10 bg-white/5 p-3.5 backdrop-blur-sm shadow-xs"
-            >
-              <span className="text-xs text-slate-400 font-medium">Integration Mode</span>
-              <p className="text-xl sm:text-2xl font-black text-red-400">Direct Search</p>
-              <span className="text-[10px] text-slate-300 font-semibold">Instant New Tab</span>
-            </motion.div>
-          </div>
-
-          {/* SEARCH BOX: DYNAMIC RELEVANT SEARCH BOXES */}
-          <div className="pt-4 space-y-3">
-            <div className="relative">
-              <Search className="absolute left-4 top-1/2 -translate-y-1/2 h-5 w-5 text-slate-400" />
-              <input
-                type="text"
-                value={searchQuery}
-                onChange={e => setSearchQuery(e.target.value)}
-                onKeyDown={e => {
-                  if (e.key === "Enter" && searchQuery.trim()) {
-                    handleOpenYoutubeSearch(searchQuery.trim());
-                  }
-                }}
-                placeholder="Type any IELTS topic (e.g. True False Not Given, Cue Card, Bar Chart, Band 9 Speaking)..."
-                className="w-full rounded-2xl border border-slate-700 bg-slate-800/95 pl-12 pr-28 py-3.5 text-sm text-white placeholder-slate-400 focus:border-red-500 focus:outline-hidden focus:ring-2 focus:ring-red-500/30 transition shadow-inner"
-              />
-              <div className="absolute right-2 top-1/2 -translate-y-1/2 flex items-center gap-1.5">
-                {searchQuery && (
-                  <button
-                    onClick={() => setSearchQuery("")}
-                    className="rounded-lg px-2 py-1 text-xs font-bold text-slate-400 hover:text-white transition cursor-pointer"
-                  >
-                    Clear
-                  </button>
-                )}
-                {searchQuery.trim() && (
-                  <motion.button
-                    whileHover={{ scale: 1.05 }}
-                    whileTap={{ scale: 0.95 }}
-                    onClick={() => handleOpenYoutubeSearch(searchQuery.trim())}
-                    className="flex items-center gap-1 rounded-xl bg-red-600 px-3 py-1.5 text-xs font-black text-white hover:bg-red-500 transition shadow-xs cursor-pointer"
-                  >
-                    <span>Search</span>
-                    <ArrowUpRight className="h-3.5 w-3.5" />
-                  </motion.button>
-                )}
-              </div>
-            </div>
-
-            {/* DYNAMIC RELEVANT SEARCH BOXES: Appears when typing query */}
-            <AnimatePresence>
-              {searchQuery.trim().length > 1 && (
-                <motion.div
+            <motion.div
                   initial={{ opacity: 0, y: -10 }}
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: -10 }}
@@ -403,11 +351,11 @@ export const IeltsVideoHub: React.FC<IeltsVideoHubProps> = ({ onNavigateToTest }
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent" />
 
-                {/* Top Badges */}
+                {/* Topic and category labels */}
                 <div className="absolute top-3 left-3 right-3 flex items-center justify-between">
                   <span className="rounded-xl bg-red-600/90 px-2.5 py-1 text-[11px] font-black tracking-wide text-white backdrop-blur-md shadow-xs flex items-center gap-1">
                     <Flame className="h-3 w-3 fill-white" />
-                    {topic.trendBadge}
+                    Suggested search
                   </span>
 
                   <span className="rounded-xl bg-slate-900/80 px-2.5 py-1 text-[10px] font-bold text-slate-200 backdrop-blur-md border border-white/10">
@@ -415,11 +363,11 @@ export const IeltsVideoHub: React.FC<IeltsVideoHubProps> = ({ onNavigateToTest }
                   </span>
                 </div>
 
-                {/* Bottom Search Volume on Image */}
+                {/* Topic focus */}
                 <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between text-xs text-white">
                   <span className="font-extrabold text-amber-300 flex items-center gap-1.5">
                     <TrendingUp className="h-3.5 w-3.5" />
-                    {topic.searchVolume}
+                    Suggested topic
                   </span>
                   <span className="text-[11px] font-semibold text-slate-200 bg-black/60 px-2.5 py-0.5 rounded-lg backdrop-blur-xs">
                     {topic.recommendedFor}
@@ -483,7 +431,7 @@ export const IeltsVideoHub: React.FC<IeltsVideoHubProps> = ({ onNavigateToTest }
       <section className="rounded-3xl border border-slate-200 bg-white p-6 sm:p-8 space-y-4">
         <div className="flex items-center gap-2">
           <Compass className="h-5 w-5 text-red-600" />
-          <h2 className="text-lg font-bold text-slate-900">How to Use YouTube IELTS Trends for Preparation</h2>
+          <h2 className="text-lg font-bold text-slate-900">How to Use Third-Party IELTS Videos for Study</h2>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs text-slate-600">
           <motion.div 
@@ -505,10 +453,10 @@ export const IeltsVideoHub: React.FC<IeltsVideoHubProps> = ({ onNavigateToTest }
           >
             <h4 className="font-bold text-slate-800 text-sm flex items-center gap-1.5">
               <span className="flex h-5 w-5 items-center justify-center rounded-full bg-red-100 text-red-600 text-xs font-black">2</span>
-              Understand Official Descriptors
+              Check the published descriptors
             </h4>
             <p className="leading-relaxed">
-              Former British Council and IDP examiners explain the subtle differences between Band 6.5 and Band 7.0 that students often miss.
+              Compare explanations with the published IELTS band descriptors. Vocabino does not verify the qualifications of third-party video creators.
             </p>
           </motion.div>
 
