@@ -8018,6 +8018,296 @@
           ]
         }
       ]
+    },
+    {
+      "id": 6,
+      "title": "IELTS Listening Practice Test 6",
+      "parts": [
+        {
+          "part": 1,
+          "script": "Part 1. You will hear a conversation between a visitor, Daniel Reed, and an administrator at Northfield Astronomy Centre. Daniel is booking an evening visit for himself and a friend.\n[pause]\nAdministrator: Northfield Astronomy Centre. How may I help?\nDaniel: Hello. I would like to reserve two places for one of your evening telescope sessions.\nAdministrator: Certainly. We run them on Thursday and Saturday. Which date did you have in mind?\nDaniel: Saturday the seventeenth, if there are spaces.\nAdministrator: Let me check. Yes, there are six places left. Could I have the name for the booking?\nDaniel: Daniel Reed. Reed is R-E-E-D.\nAdministrator: Thank you. And a contact number?\nDaniel: It is 07700 614 283.\nAdministrator: I have that. The session begins at seven forty-five and lasts about two hours. Please arrive twenty minutes beforehand for registration.\nDaniel: Fine. Is there an age restriction?\nAdministrator: Visitors must be at least twelve. Anyone under sixteen needs to be accompanied by an adult.\nDaniel: My friend and I are both adults. What is the price?\nAdministrator: It is twenty-eight pounds per person. That includes a short presentation and access to the outdoor telescope platform.\nDaniel: Do we need to bring anything?\nAdministrator: A warm jacket is advisable because the platform can be windy. We provide a red-light torch, so please do not use ordinary white torches near the telescopes.\nDaniel: Understood. Where do we check in?\nAdministrator: At the reception desk inside the west entrance. The car park is behind the science library, and parking is free after six.\nDaniel: Is payment required now?\nAdministrator: No. You can pay by contactless card when you arrive. If cloud prevents observing, we offer an indoor astronomy workshop instead.\nDaniel: That sounds good. Could you email the confirmation?\nAdministrator: Of course. What is your email address?\nDaniel: daniel.reed at example dot net.\nAdministrator: Thank you. Your booking is confirmed.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "Visitor's surname: ______",
+              "answer": "Reed"
+            },
+            {
+              "type": "completion",
+              "q": "Booking date: Saturday the ______",
+              "answer": "17th | 17 | seventeenth"
+            },
+            {
+              "type": "completion",
+              "q": "Number of places reserved: ______",
+              "answer": "2 | two"
+            },
+            {
+              "type": "completion",
+              "q": "Telephone number ends in ______",
+              "answer": "283"
+            },
+            {
+              "type": "completion",
+              "q": "The session starts at ______",
+              "answer": "7:45 | 7.45 | seven forty-five"
+            },
+            {
+              "type": "completion",
+              "q": "Visitors should arrive ______ minutes early.",
+              "answer": "20 | twenty"
+            },
+            {
+              "type": "completion",
+              "q": "Minimum visitor age: ______",
+              "answer": "12 | twelve"
+            },
+            {
+              "type": "completion",
+              "q": "Price per person: £______",
+              "answer": "28 | twenty-eight"
+            },
+            {
+              "type": "completion",
+              "q": "Visitors are advised to bring a warm ______.",
+              "answer": "jacket"
+            },
+            {
+              "type": "completion",
+              "q": "Check-in takes place at the desk by the ______ entrance.",
+              "answer": "west"
+            }
+          ]
+        },
+        {
+          "part": 2,
+          "script": "Part 2. You will hear a coastal field centre officer giving information to visitors who have booked a guided geology walk.\n[pause]\nGood morning, and welcome to Greyhaven Coastal Field Centre. My name is Ruth Ellis, and I will explain how today's visit is organised. Our guided walk follows the eastern section of the headland, where visitors can see several different rock formations and evidence of changes in sea level.\nBefore setting out, please collect a numbered route card from the information counter. The walk begins at the old lifeboat station, not at the main car park. From the centre, follow the blue signs for approximately eight minutes. The path is uneven, so sturdy footwear is essential. Walking sandals are not suitable, even in warm weather.\nThe first stop is a sheltered bay where we examine layers of sandstone. Please do not remove samples; the exposed rock is part of a protected geological site. Your guide will provide small labelled photographs that you can keep instead.\nAt the second stop, we look at a raised beach. This feature was formed when the land gradually rose relative to sea level. You may notice rounded pebbles above the present high-water mark. We will spend around fifteen minutes there, depending on the tide.\nThere is a short break at the lookout point. Toilets are available beside the visitor café, but there are no facilities along the walking route. The café sells hot drinks and sandwiches; packed lunches may be eaten at the picnic tables outside.\nFor safety, remain behind the marked rope barriers and keep a safe distance from the cliff edge. If you need assistance, tell the guide rather than walking back alone. In the event of heavy rain, the outdoor walk will be replaced by a map-based session in the lecture room.\nThe complete visit takes about ninety minutes. Please return your route card to the information counter at the end. We hope you enjoy discovering the coastline.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "Which part of the coast does the guided walk explore?",
+              "options": [
+                "The northern beach",
+                "The eastern headland",
+                "The harbour entrance",
+                "The western dunes"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "What should visitors collect before leaving?",
+              "options": [
+                "A route card",
+                "A safety helmet",
+                "A rock sample",
+                "A café voucher"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "mcq",
+              "q": "Where does the walk actually begin?",
+              "options": [
+                "At the main car park",
+                "Outside the visitor café",
+                "At the old lifeboat station",
+                "Beside the lecture room"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "What type of footwear is required?",
+              "options": [
+                "Walking sandals",
+                "Sturdy footwear",
+                "Rubber slippers",
+                "Light running shoes"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "Why must visitors leave the rocks in place?",
+              "options": [
+                "They are needed for construction",
+                "The site is protected",
+                "The guide will collect them later",
+                "They may be too heavy to carry"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "completion",
+              "q": "The first stop features layers of ______.",
+              "answer": "sandstone"
+            },
+            {
+              "type": "completion",
+              "q": "The second stop is a raised ______.",
+              "answer": "beach"
+            },
+            {
+              "type": "completion",
+              "q": "The break takes place at the ______ point.",
+              "answer": "lookout"
+            },
+            {
+              "type": "completion",
+              "q": "In heavy rain, visitors have a session in the ______ room.",
+              "answer": "lecture"
+            },
+            {
+              "type": "completion",
+              "q": "The whole visit lasts approximately ______ minutes.",
+              "answer": "90 | ninety"
+            }
+          ]
+        },
+        {
+          "part": 3,
+          "script": "Part 3. You will hear two postgraduate students, Priya and Ethan, discussing a small research project with their supervisor. They are investigating how people use self-service facilities at public libraries.\n[pause]\nSupervisor: You have narrowed the project down since our last meeting. What is the research question now?\nPriya: We want to find out which features of self-service borrowing machines make library visits easier, and which cause difficulties.\nEthan: We are not comparing different library systems. Instead, we will observe how visitors use the machines in two branches of the same city network.\nSupervisor: Good. How will you gather evidence?\nPriya: We will conduct short observations during the afternoon, recording where people pause or ask for help. We will not record names or photograph visitors.\nEthan: We also plan to distribute a brief questionnaire. The first draft had twelve questions, but our pilot showed that people were unwilling to spend that long, so we reduced it to seven.\nSupervisor: How many responses are you aiming for?\nPriya: At least sixty completed questionnaires, thirty from each branch.\nSupervisor: Have you decided which branches to use?\nEthan: Yes. We chose Mill Road and Central Square. Mill Road has a smaller building, while Central Square is much busier, so the comparison should be useful.\nSupervisor: What did the pilot tell you about the machines?\nPriya: The clearest problem was the position of the barcode scanner. Some visitors held books too far away because the instructions were placed above eye level.\nEthan: We also noticed that the on-screen language menu was difficult to find. We will include a question about that in the final questionnaire.\nSupervisor: What about the analysis?\nPriya: We will enter the responses into a spreadsheet and group the written comments by theme. Ethan will prepare the charts, and I will write the methods section.\nSupervisor: When will you finish collecting information?\nEthan: By the end of October. We have arranged access with both branch managers.\nSupervisor: And your presentation?\nPriya: It is scheduled for the ninth of November. We will send you a draft summary one week before that.\nSupervisor: Excellent. Make sure your conclusions distinguish observed behaviour from what participants report.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "What is the main subject of the students' research?",
+              "options": [
+                "Library opening hours",
+                "Self-service borrowing facilities",
+                "The cost of library membership",
+                "Reading preferences among teenagers"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "Where will the students carry out observations?",
+              "options": [
+                "At two branches in one city network",
+                "At libraries in two different countries",
+                "Only at the university library",
+                "At a bookshop and a library"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "mcq",
+              "q": "Why was the questionnaire shortened?",
+              "options": [
+                "The supervisor requested fewer topics",
+                "The pilot showed people would not spend so long",
+                "The library managers limited the number",
+                "The questions were too technical to analyse"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "What issue did the pilot reveal about the barcode scanner?",
+              "options": [
+                "It was frequently out of service",
+                "It was positioned too low",
+                "Users held books too far away",
+                "It could not read new books"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "Which task will Ethan take responsibility for?",
+              "options": [
+                "Writing the methods section",
+                "Preparing the charts",
+                "Contacting the branch managers",
+                "Writing the final conclusions"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "completion",
+              "q": "The students are aiming for at least ______ completed questionnaires.",
+              "answer": "60 | sixty"
+            },
+            {
+              "type": "completion",
+              "q": "One branch is called Mill Road and the other is ______ Square.",
+              "answer": "Central"
+            },
+            {
+              "type": "completion",
+              "q": "The revised questionnaire contains ______ questions.",
+              "answer": "7 | seven"
+            },
+            {
+              "type": "completion",
+              "q": "Information collection should finish by the end of ______.",
+              "answer": "October"
+            },
+            {
+              "type": "completion",
+              "q": "The students' presentation is scheduled for the ______ of November.",
+              "answer": "9th | 9 | ninth"
+            }
+          ]
+        },
+        {
+          "part": 4,
+          "script": "Part 4. You will hear part of a lecture about seed banks and the conservation of crop diversity.\n[pause]\nSeed banks are facilities that preserve seeds for future use. They are important because modern agriculture often relies on a relatively small number of crop varieties. If a disease spreads or growing conditions change, crops with limited genetic variation may be vulnerable. Preserving a wider range of seeds gives researchers and farmers more options.\nBefore seeds are stored, specialists assess their quality. They remove damaged material and measure moisture content. Seeds are then dried under controlled conditions because excess moisture can encourage mould and reduce their lifespan. Once prepared, many varieties are sealed in labelled containers and kept at low temperatures.\nStorage is not a one-time task. Some seeds remain viable for decades, but others lose their ability to germinate more quickly. Staff therefore carry out germination tests at planned intervals. If the results fall below an acceptable level, a fresh sample may need to be grown and new seeds collected.\nA seed bank also depends on accurate records. Each sample should have information about its origin, the date it was collected and the conditions in which the original crop was grown. This background is valuable to plant breeders who may be searching for traits such as resistance to drought or tolerance of salty soil.\nThere are practical challenges. A collection can be expensive to maintain, and power interruptions may threaten temperature-controlled storage. For this reason, important collections are sometimes duplicated at separate facilities. Local farming communities can contribute too, particularly by maintaining traditional varieties that are not widely represented in formal collections.\nConservation does not mean keeping every seed permanently unused. Carefully managed distribution allows researchers to study material and farmers to test suitable varieties. The central aim is to keep agricultural options available as climates, pests and food needs change.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "Seed banks preserve seeds for future ______.",
+              "answer": "use"
+            },
+            {
+              "type": "completion",
+              "q": "A lack of genetic ______ can make crops vulnerable.",
+              "answer": "variation"
+            },
+            {
+              "type": "completion",
+              "q": "Before storage, specialists measure the seeds' ______ content.",
+              "answer": "moisture"
+            },
+            {
+              "type": "completion",
+              "q": "Excess moisture can encourage the growth of ______.",
+              "answer": "mould"
+            },
+            {
+              "type": "completion",
+              "q": "Many seed varieties are stored at low ______.",
+              "answer": "temperatures"
+            },
+            {
+              "type": "completion",
+              "q": "Staff use ______ tests to check whether seeds can still grow.",
+              "answer": "germination"
+            },
+            {
+              "type": "completion",
+              "q": "Records should include the sample's ______.",
+              "answer": "origin"
+            },
+            {
+              "type": "completion",
+              "q": "Plant breeders may seek resistance to ______.",
+              "answer": "drought"
+            },
+            {
+              "type": "completion",
+              "q": "Important collections may be duplicated at separate ______.",
+              "answer": "facilities"
+            },
+            {
+              "type": "completion",
+              "q": "Traditional crop varieties can be maintained by local farming ______.",
+              "answer": "communities"
+            }
+          ]
+        }
+      ]
     }
   ],
   "writing": [
