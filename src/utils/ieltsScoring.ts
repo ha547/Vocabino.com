@@ -1,4 +1,4 @@
-// Official IELTS Academic Reading and Listening Band Conversion Tables
+// Approximate IELTS-style Reading and Listening practice band conversion tables. Actual official scores may differ.
 
 export function getReadingBand(score: number): string {
   if (score >= 39) return "9.0";
