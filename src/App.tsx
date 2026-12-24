@@ -330,8 +330,8 @@ export default function App() {
             <button onClick={() => { setCurrentTab("blog"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-indigo-900 hover:underline cursor-pointer">Stories & Guides (110+)</button>
             <button onClick={() => { setCurrentTab("videos"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-red-600 hover:underline cursor-pointer">YouTube IELTS Trends Hub</button>
             <button onClick={() => { setCurrentTab("promotions"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-amber-700 hover:underline cursor-pointer">Promotions</button>
-            <button onClick={() => { setCurrentTab("certificate"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">TRF Certificate</button>
-            <button onClick={() => { setCurrentTab("verify"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-emerald-700 hover:underline cursor-pointer">Direct Verification Portal</button>
+            <button onClick={() => { setCurrentTab("certificate"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Practice Report</button>
+            <button onClick={() => { setCurrentTab("verify"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-emerald-700 hover:underline cursor-pointer">Practice Record Check</button>
             <button onClick={() => { setCurrentTab("creator"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-amber-900 font-extrabold hover:underline cursor-pointer">About Creator: Hamid Ali</button>
             <button onClick={() => { setCurrentTab("guide"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-slate-900 cursor-pointer">Exam Format Guide</button>
           </div>
