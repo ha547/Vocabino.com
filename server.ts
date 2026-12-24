@@ -151,7 +151,7 @@ app.post("/api/analyze-writing", async (req, res) => {
     if ((task !== 1 && task !== 2) ||
         !isBoundedString(question, 4000) ||
         !isBoundedString(answer, 16000) ||
-        (visualDescription !== undefined && !isBoundedString(visualDescription, 6000))) {
+        (visualDescription !== undefined && visualDescription !== null && !isBoundedString(visualDescription, 6000))) {
       return res.status(400).json({ error: "Invalid writing request. Check task, prompt and answer lengths." });
     }
 
