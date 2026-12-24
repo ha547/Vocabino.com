@@ -11498,6 +11498,296 @@
           ]
         }
       ]
+    },
+    {
+      "id": 18,
+      "title": "IELTS Listening Practice Test 18",
+      "parts": [
+        {
+          "part": 1,
+          "script": "Part 1. A caller books an intensive French course at Harbourview Language School. The course begins on 4 November and runs for six weeks. Lessons take place on Monday, Wednesday and Friday mornings, from nine thirty until eleven. The class is limited to twelve students. The fee is two hundred and forty pounds, and the textbook is included. Students should bring a notebook and a pen. The school is on King Street, opposite the post office. The nearest bus stop is Central Square. There is no student parking at the school, but a public car park is behind the supermarket. The caller, Imran Shah, asks for a placement test. It is free and takes twenty minutes, and can be arranged for Thursday afternoon. To reserve a place, he must email identification and pay a forty-pound deposit by 25 October. The remaining fee is due on the first day.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "The caller is interested in an intensive ______ course.",
+              "answer": "French"
+            },
+            {
+              "type": "completion",
+              "q": "The course begins on 4 ______.",
+              "answer": "November"
+            },
+            {
+              "type": "completion",
+              "q": "The programme lasts for ______ weeks.",
+              "answer": "six | 6"
+            },
+            {
+              "type": "completion",
+              "q": "Lessons are held on Monday, Wednesday and ______.",
+              "answer": "Friday"
+            },
+            {
+              "type": "completion",
+              "q": "Each lesson begins at nine ______.",
+              "answer": "thirty"
+            },
+            {
+              "type": "completion",
+              "q": "The maximum class size is ______ students.",
+              "answer": "twelve | 12"
+            },
+            {
+              "type": "completion",
+              "q": "The school is on ______ Street.",
+              "answer": "King"
+            },
+            {
+              "type": "completion",
+              "q": "The nearest bus stop is called Central ______.",
+              "answer": "Square"
+            },
+            {
+              "type": "completion",
+              "q": "The placement test takes approximately ______ minutes.",
+              "answer": "twenty | 20"
+            },
+            {
+              "type": "completion",
+              "q": "A deposit of ______ pounds is required.",
+              "answer": "forty | 40"
+            }
+          ]
+        },
+        {
+          "part": 2,
+          "script": "Part 2. A ranger welcomes visitors to Meadowbrook Country Park. There are three marked walking routes. The shortest is the Orchard Trail, a one-and-a-half-kilometre loop for families with young children. The Ridge Walk covers four kilometres and offers views across the valley. The Wetland Path is two and a half kilometres and passes several birdwatching hides. Visitors can borrow binoculars from the information centre by leaving a refundable deposit. The centre sells maps and reusable water bottles. Toilets are beside the main car park and near the picnic meadow. Please do not feed the ducks. Dogs are welcome but must remain on leads near grazing fields. On Saturdays, a guided nature walk leaves from the information centre at ten fifteen. Places are limited to fifteen people. The café is open daily until four thirty. Report damaged signs or fallen branches to staff. The park closes at dusk, and visitors should take all litter home.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "How long is the Orchard Trail?",
+              "options": [
+                "One kilometre",
+                "One and a half kilometres",
+                "Two and a half kilometres",
+                "Four kilometres"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "Which route provides views across the valley?",
+              "options": [
+                "Orchard Trail",
+                "Wetland Path",
+                "Ridge Walk",
+                "Meadow Loop"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "Where can visitors borrow binoculars?",
+              "options": [
+                "At the café",
+                "At the information centre",
+                "Beside the picnic meadow",
+                "At the main car park"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "What are visitors asked not to do?",
+              "options": [
+                "Walk near the wetlands",
+                "Feed the ducks",
+                "Bring reusable bottles",
+                "Use the birdwatching hides"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "How many people can join the Saturday guided walk?",
+              "options": [
+                "Ten",
+                "Twelve",
+                "Fifteen",
+                "Twenty"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "completion",
+              "q": "The Wetland Path passes several birdwatching ______.",
+              "answer": "hides"
+            },
+            {
+              "type": "completion",
+              "q": "Toilets are available near the picnic ______.",
+              "answer": "meadow"
+            },
+            {
+              "type": "completion",
+              "q": "Dogs must be kept on ______ near grazing fields.",
+              "answer": "leads"
+            },
+            {
+              "type": "completion",
+              "q": "The guided walk starts at ten ______.",
+              "answer": "fifteen"
+            },
+            {
+              "type": "completion",
+              "q": "The park café closes at four ______.",
+              "answer": "thirty"
+            }
+          ]
+        },
+        {
+          "part": 3,
+          "script": "Part 3. Hannah and Yusuf discuss research on electric bicycles for commuting. Their online survey received 180 responses, mostly from people who already cycle. Yusuf says this creates a positive bias because non-cyclists are under-represented. They agree to distribute a shorter paper questionnaire at the railway station to reach a wider group. The most common reason for considering an electric bicycle was the distance between home and work. Cost was the main concern, especially the initial purchase price. Some participants mentioned a lack of secure parking at workplaces. Hannah suggests comparing electric bicycles with ordinary bicycles, not only with cars. Yusuf proposes a table showing travel time, running costs and storage requirements. They exclude battery-brand comparisons because this would exceed the project's scope. Hannah will revise the survey methods section and contact the station manager. Yusuf will prepare the comparison table and summarise interview notes. Their presentation is on 22 June, and the final report is due on 30 June.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "How many responses did the online survey receive?",
+              "options": [
+                "80",
+                "120",
+                "180",
+                "280"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "What weakness did Yusuf identify in the survey?",
+              "options": [
+                "It contained too many technical questions",
+                "People who already cycle were over-represented",
+                "It was conducted in winter",
+                "It included no questions about cost"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "Where will the students distribute another questionnaire?",
+              "options": [
+                "At a shopping centre",
+                "At the railway station",
+                "At a university library",
+                "At a bicycle shop"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "What was the main reason people considered electric bicycles?",
+              "options": [
+                "The distance between home and work",
+                "The availability of free charging",
+                "The design of the bicycles",
+                "The lack of public transport"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "mcq",
+              "q": "Why will battery brands be excluded from the report?",
+              "options": [
+                "The information is unavailable",
+                "The brands are too similar",
+                "The comparison would exceed the project's scope",
+                "The supervisor requested their removal"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "completion",
+              "q": "The students want to reach a wider ______.",
+              "answer": "group"
+            },
+            {
+              "type": "completion",
+              "q": "The initial purchase ______ was a major concern.",
+              "answer": "price"
+            },
+            {
+              "type": "completion",
+              "q": "Some participants lacked secure ______ at work.",
+              "answer": "parking"
+            },
+            {
+              "type": "completion",
+              "q": "Yusuf will prepare a comparison ______.",
+              "answer": "table"
+            },
+            {
+              "type": "completion",
+              "q": "The final report is due on 30 ______.",
+              "answer": "June"
+            }
+          ]
+        },
+        {
+          "part": 4,
+          "script": "Part 4. A lecture explains the restoration of urban rivers. Many rivers were straightened or enclosed in concrete channels during the twentieth century. These changes controlled floods and created development space, but often reduced habitat quality. Modern projects aim to recover natural river processes. Removing artificial barriers can allow fish and other organisms to move along the watercourse. Engineers may reshape riverbanks to create shallow areas where plants grow. Planted margins shelter insects and young fish and help filter pollutants carried by surface water. In suitable locations, floodplains can be reconnected so excess water spreads during high flows. This can reduce pressure downstream but requires careful land-use planning. Before construction, scientists measure water quality, record existing species and map the riverbed. After restoration, they repeat these measurements. Projects may take years to show ecological benefits, and maintenance matters because invasive plants can spread quickly. Residents can help by avoiding littering, reporting pollution and joining organised monitoring. Successful schemes combine ecological improvement, safe public access and long-term management.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "Many urban rivers were enclosed in concrete ______.",
+              "answer": "channels"
+            },
+            {
+              "type": "completion",
+              "q": "Straightening rivers often reduced habitat ______.",
+              "answer": "quality"
+            },
+            {
+              "type": "completion",
+              "q": "Removing artificial barriers can help ______ move along a river.",
+              "answer": "fish"
+            },
+            {
+              "type": "completion",
+              "q": "Reshaped riverbanks can create shallow areas for ______.",
+              "answer": "plants"
+            },
+            {
+              "type": "completion",
+              "q": "Planted margins can help filter ______ carried by surface water.",
+              "answer": "pollutants"
+            },
+            {
+              "type": "completion",
+              "q": "Reconnected ______ allow excess water to spread during high flows.",
+              "answer": "floodplains"
+            },
+            {
+              "type": "completion",
+              "q": "Scientists record existing ______ before restoration work.",
+              "answer": "species"
+            },
+            {
+              "type": "completion",
+              "q": "Before construction, scientists ______ the riverbed.",
+              "answer": "map"
+            },
+            {
+              "type": "completion",
+              "q": "Invasive ______ may spread quickly after restoration.",
+              "answer": "plants"
+            },
+            {
+              "type": "completion",
+              "q": "Successful schemes require long-term ______.",
+              "answer": "management"
+            }
+          ]
+        }
+      ]
     }
   ],
   "writing": [
