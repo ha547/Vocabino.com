@@ -176,7 +176,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
         initial={{ opacity: 0, y: 15 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5 }}
-        className="relative overflow-hidden rounded-3xl border border-slate-200 bg-gradient-to-br from-white via-white to-blue-50/70 p-6 sm:p-10 shadow-[0_12px_40px_rgba(15,23,42,0.07)]"
+        className="vocabino-dashboard-hero relative overflow-hidden rounded-3xl border border-blue-100/80 bg-gradient-to-br from-white via-white to-blue-50/70 p-6 sm:p-10 shadow-[0_12px_40px_rgba(15,23,42,0.07)]"
       >
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           {/* Left Column: Value Proposition & CTAs */}
