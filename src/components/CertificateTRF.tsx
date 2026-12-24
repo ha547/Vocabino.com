@@ -529,14 +529,14 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
         <div className="flex-1">
           <div className="flex items-center gap-2">
             <span className="text-xs font-black uppercase tracking-wider text-amber-950">
-              Critical Security Warning • First-Time Issuance Notice
+              Practice report reference information
             </span>
           </div>
           <p className="mt-1 text-xs font-black text-amber-950 leading-relaxed">
             PRACTICE RECORD NOTICE:
           </p>
           <p className="mt-0.5 text-xs text-amber-900 leading-relaxed">
-            Your practice report includes an internal reference code (<span className="font-mono font-black text-amber-950">{trfNumber}</span>). Keep a copy of this practice summary if you want to retain it. The reference is for a local Vocabino lookup only.
+            Your Vocabino practice report includes a local reference code (<span className="font-mono font-black text-amber-950">{trfNumber}</span>). Keep a copy of this practice summary if you want to retain it. The reference is for a local Vocabino lookup only.
           </p>
         </div>
       </div>
