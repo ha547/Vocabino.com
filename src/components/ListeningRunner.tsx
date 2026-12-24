@@ -153,7 +153,9 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
   const band = isSubmitted ? getListeningBand(score) : "0.0";
   const answeredCount = Object.keys(userAnswers).filter(k => (userAnswers[k] ?? "").trim() !== "").length;
 
-  const currentPart = test.parts[activePart];
+  const currentPart = isSubmitted
+    ? { ...test.parts[0], part: 0, questions: test.parts.flatMap(part => part.questions) }
+    : test.parts[activePart];
 
   return (
     <div className="flex flex-col gap-5 pb-20">
@@ -384,8 +386,10 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
 
         <div className="space-y-6">
           {currentPart.questions.map((q, qIdx) => {
-            const globalIndex = activePart * 10 + qIdx;
-            const qKey = `p${activePart}-q${qIdx}`;
+            const sourcePartIndex = isSubmitted ? Math.floor(qIdx / 10) : activePart;
+            const sourceQuestionIndex = isSubmitted ? qIdx % 10 : qIdx;
+            const globalIndex = isSubmitted ? qIdx : activePart * 10 + qIdx;
+            const qKey = `p${sourcePartIndex}-q${sourceQuestionIndex}`;
             const userVal = userAnswers[qKey];
             const isCorrect = isAnswerCorrect(userVal, q.answer);
             const isFlag = !!flagged[qKey];
