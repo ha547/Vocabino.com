@@ -423,6 +423,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
   if (!hasCompletedAny) {
     return (
       <div className="flex flex-col gap-6">
+        <div role="note" className="rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed text-blue-950"><strong>Important:</strong> This is a Vocabino-generated practice report based on platform activity. It is not an official IELTS Test Report Form and is not issued, endorsed or verified by IELTS, IDP, the British Council or Cambridge.</div>
         <div className="rounded-3xl border border-slate-200 bg-white p-8 sm:p-12 shadow-sm text-center max-w-2xl mx-auto my-6">
           <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-amber-50 text-amber-700 mx-auto mb-5 border border-amber-200 shadow-xs">
             <Lock className="h-8 w-8" />
@@ -431,7 +432,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
             Certificate Provided Only After Test Completion
           </span>
           <h2 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
-            IELTS Test Report Form (TRF)
+            Vocabino Practice Report
           </h2>
           <p className="mt-3 text-sm text-slate-600 leading-relaxed max-w-lg mx-auto font-medium">
             Under official Vocabino examination regulations, an authentic TRF certificate is issued only after you complete a test.
@@ -443,7 +444,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
                 Single Test Completed
               </span>
               <p className="text-xs text-slate-600 leading-relaxed">
-                If you complete one test (Reading, Listening, Writing, or Speaking), an official modular TRF certificate will be provided specifically for that skill.
+                If you complete one test (Reading, Listening, Writing, or Speaking), an practice report for that skill will be provided specifically for that skill.
               </p>
             </div>
             <div className="rounded-2xl border border-emerald-200 bg-emerald-50/60 p-4">
@@ -534,7 +535,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
             CRITICAL SECURITY NOTICE: If you lose a pattern key your certificate won't be regenerated.
           </p>
           <p className="mt-0.5 text-xs text-amber-900 leading-relaxed">
-            Your certificate is cryptographically signed with your unique pattern key (<span className="font-mono font-black text-amber-950">{trfNumber}</span>). Under Vocabino examination regulations: if you lose a pattern key your certificate won't be regenerated. Please download or print your official certificate now and store your key safely. It can be verified at Vocabino.
+            Your certificate is cryptographically signed with your unique pattern key (<span className="font-mono font-black text-amber-950">{trfNumber}</span>). Under Vocabino examination regulations: if you lose a pattern key your certificate won't be regenerated. Please download or print your practice report now and store your key safely. It can be verified at Vocabino.
           </p>
         </div>
       </div>
@@ -551,7 +552,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
             </span>
           </div>
           <span className="text-xs text-slate-600">
-            Complete all 4 modules to earn an all-skills Academic TRF with an official 4-Skill Overall Band.
+            Complete all 4 modules to earn an all-skills Academic TRF with an estimated four-skill practice band.
           </span>
         </div>
       )}
@@ -569,7 +570,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
             </span>
           </div>
           <h2 className="mt-1 text-2xl font-extrabold text-slate-900 tracking-tight">
-            Vocabino Official IELTS Test Report Form (TRF)
+            Vocabino Official Vocabino Practice Report
           </h2>
           <p className="text-xs text-slate-500">
             Certified Academic Certificate with dynamic cryptographic security ID, candidate photo verification, and central bit-matching.
@@ -1126,7 +1127,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
                           Vocabino SEAL
                         </span>
                         <span className="text-[5px] font-bold font-sans text-amber-900 leading-none">
-                          OFFICIAL TRF
+                          PRACTICE REPORT
                         </span>
                       </div>
                     </div>
