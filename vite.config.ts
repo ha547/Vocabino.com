@@ -5,7 +5,25 @@ import { defineConfig } from 'vite';
 
 export default defineConfig(() => ({
   base: '/',
-  plugins: [react(), tailwindcss()],
+  plugins: [
+    react(),
+    tailwindcss(),
+    {
+      name: 'vocabino-offline-asset-index',
+      generateBundle(_options, bundle) {
+        const assets = Object.keys(bundle)
+          .filter(fileName => fileName !== 'offline-assets.json')
+          .filter(fileName => /\\.(js|css|woff2?|ttf|otf|svg|png|jpe?g|webp|ico)$/i.test(fileName))
+          .map(fileName => `/${fileName}`);
+        assets.push('/index.html', '/favicon.svg', '/manifest.webmanifest');
+        this.emitFile({
+          type: 'asset',
+          fileName: 'offline-assets.json',
+          source: JSON.stringify(Array.from(new Set(assets))),
+        });
+      },
+    },
+  ],
   resolve: {
     alias: {
       '@': path.resolve(__dirname, '.'),
