@@ -245,7 +245,7 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
     setVerificationResult(result);
   };
 
-  // One-click prefill with currently issued certificate or sample
+  // One-click prefill with a locally saved practice record or clearly labelled demo
   const handlePrefillRealData = () => {
     const allIssued = getIssuedCertificates();
     if (allIssued.length > 0) {
@@ -305,7 +305,7 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
 
   return (
     <div className="flex flex-col gap-6 pb-20">
-      <div role="note" className="rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed text-blue-950"><strong>Important:</strong> This tool checks Vocabino-generated practice records only. It cannot verify, matchingate or replace an official official IELTS Test Report Form.</div>
+      <div role="note" className="rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed text-blue-950"><strong>Important:</strong> This tool checks Vocabino-generated practice records only. It cannot verify, authenticate or replace an official IELTS Test Report Form.</div>
       {/* Hidden File Input */}
       <input
         type="file"
@@ -828,7 +828,7 @@ const VerificationDossierCard: React.FC<{
               ) : (
                 <XCircle className="h-4 w-4 text-red-600" />
               )}
-              Candidate Personal Identity Confirmation
+              Entered Details Comparison
             </span>
             <span
               className={`text-[10px] font-bold px-2 py-0.5 rounded border ${
@@ -838,8 +838,8 @@ const VerificationDossierCard: React.FC<{
               }`}
             >
               {result.personalConfirmation.status === "CONFIRMED"
-                ? "IDENTITY MATCH: CONFIRMED"
-                : "IDENTITY MISMATCH DETECTED"}
+                ? "DETAILS MATCH"
+                : "DETAILS DO NOT MATCH"}
             </span>
           </div>
 
@@ -891,7 +891,7 @@ const VerificationDossierCard: React.FC<{
             >
               {result.scoreConfirmation.allClaimedScoresMatch
                 ? "SCORES MATCH: CONFIRMED (REAL)"
-                : "BAND SCORE TAMPER DETECTED"}
+                : "PRACTICE SCORE DOES NOT MATCH"}
             </span>
           </div>
 
@@ -1138,7 +1138,7 @@ const VerificationDossierCard: React.FC<{
           </div>
 
           <p className="text-xs text-slate-700 leading-relaxed">
-            The submitted details match a Vocabino practice record. You may add an optional profile photo and download the practice report; this does not certify an official IELTS score.
+            The entered details match a Vocabino practice-record reference. You may add an optional profile photo and download the practice report; this does not certify an official IELTS score.
           </p>
 
           {/* Photo Upload & Certificate Controls */}
