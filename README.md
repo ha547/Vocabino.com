@@ -8,8 +8,8 @@ Vocabino is an IELTS Academic preparation platform with focused practice for Rea
 - Full-length four-skill mock test experiences.
 - Writing and Speaking feedback, with AI-assisted analysis when the configured provider is available.
 - Progress tracking in the browser.
-- Study guides, masterclass stories and video learning resources.
-- Certificate and verification interfaces. Vocabino-generated records are practice-platform records; they are not IELTS Test Report Forms issued by an official IELTS test provider.
+- Study guides and links to publicly available video learning resources.
+- A local practice summary. It is not an IELTS Test Report Form or a credential, and Vocabino does not provide official result verification.
 
 ## Technology
 
