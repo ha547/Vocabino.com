@@ -780,7 +780,7 @@ const VerificationDossierCard: React.FC<{
                   : "STATUS: NO MATCH"}
               </span>
               <span className="text-xs font-mono font-bold text-slate-400">
-                Reference check: {result.accuracyScore}%
+                Reference status: {result.isAuthentic ? "match" : "no match"}
               </span>
             </div>
             <p className="text-xs text-slate-600 mt-0.5">{result.auditMessage}</p>
