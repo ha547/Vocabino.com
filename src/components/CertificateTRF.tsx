@@ -252,22 +252,35 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
       let imgData: string | null = null;
 
       try {
-        // Primary: html2canvas-pro with full support for oklch, oklab, and modern CSS
+        // Render the actual styled report through SVG/foreignObject first.
+        // This preserves the page's Tailwind backgrounds, gradients, badges and text colours.
+        imgData = await toPng(certificateRef.current, {
+          pixelRatio: 3,
+          cacheBust: true,
+          backgroundColor: "#ffffff",
+          style: {
+            backgroundColor: "#ffffff",
+            color: "#0f172a",
+            printColorAdjust: "exact",
+            WebkitPrintColorAdjust: "exact",
+          } as React.CSSProperties,
+        });
+      } catch (imageError) {
+        console.warn("Colour-preserving image export failed; trying html2canvas-pro:", imageError);
+        // Secondary renderer for browsers that cannot rasterize SVG foreignObject.
         const canvas = await html2canvas(certificateRef.current, {
-          scale: 2.5,
+          scale: 3,
           useCORS: true,
+          allowTaint: false,
           logging: false,
           backgroundColor: "#ffffff",
+          foreignObjectRendering: true,
+          onclone: (clonedDocument) => {
+            clonedDocument.documentElement.style.colorScheme = "light";
+            clonedDocument.body.style.backgroundColor = "#ffffff";
+          },
         });
         imgData = canvas.toDataURL("image/png");
-      } catch (canvasErr) {
-        console.warn("html2canvas-pro rendered with warning, trying html-to-image fallback:", canvasErr);
-        // Fallback: SVG foreignObject rasterization natively rendered by browser
-        imgData = await toPng(certificateRef.current, {
-          quality: 0.98,
-          pixelRatio: 2.5,
-          backgroundColor: "#ffffff",
-        });
       }
 
       if (!imgData) {
