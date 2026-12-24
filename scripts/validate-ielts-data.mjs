@@ -26,7 +26,7 @@ const checkIds = (items, label, expectedCount) => {
 };
 
 checkIds(readingTests, "Reading", 2);
-checkIds(database.listening, "Listening", 20);
+checkIds(database.listening, "Listening", 2);
 checkIds(database.writing, "Writing", 20);
 checkIds(database.speaking, "Speaking", 20);
 assert((fullTestsSource.match(/id:\s*[12],/g) ?? []).length === 2, "Full mock catalogue must publish exactly two curated simulations.");
@@ -74,7 +74,7 @@ for (const test of database.listening) {
     }
   }
 }
-assert(listeningQuestionCount === 800, `Listening: expected 800 questions, found ${listeningQuestionCount}.`);
+assert(listeningQuestionCount === 80, `Listening: expected 80 questions, found ${listeningQuestionCount}.`);
 
 const writingPrompts = new Set();
 const writingTask1Prompts = new Set();
@@ -88,20 +88,23 @@ for (const test of database.writing) {
 assert(writingPrompts.size === 20, "Writing Task 2 prompts must be distinct across all 20 published sets.");
 assert(writingTask1Prompts.size === 20, "Writing Task 1 prompts must be distinct across all 20 published sets.");
 assert(writingVisuals.size === 20, "Writing Task 1 visuals must be distinct across all 20 published sets.");
+const speakingPart1 = new Set();
 const speakingPart2 = new Set();
 const speakingPart3 = new Set();
 for (const test of database.speaking) {
   assert(test.part1?.length === 4 && test.part2?.trim() && test.part3?.length === 4, `Speaking ${test.id}: expected four questions in Parts 1 and 3 and one Part 2 cue card.`);
+  for (const prompt of test.part1) speakingPart1.add(normalize(prompt));
   speakingPart2.add(normalize(test.part2));
   for (const prompt of test.part3) speakingPart3.add(normalize(prompt));
 }
+assert(speakingPart1.size === 80, "All 80 Speaking Part 1 questions must be distinct.");
 assert(speakingPart2.size === 20, "Speaking Part 2 cue cards must be distinct.");
 assert(speakingPart3.size === 80, "Speaking Part 3 discussion prompts must be distinct.");
 
 const repeatedReadingPrompts = [...promptCounts.values()].filter((count) => count > 1).length;
 console.log(`Reading: ${readingTests.length} curated tests, ${readingTests.reduce((n, item) => n + item.passages.length, 0)} passages, ${readingQuestionCount} questions.`);
-console.log(`Listening: ${database.listening.length} tests, ${listeningQuestionCount} questions across four parts each.`);
-console.log(`Writing: ${database.writing.length} distinct Task 1 visuals and Task 2 prompts. Speaking: ${database.speaking.length} distinct cue cards and 80 distinct Part 3 prompts. Full mocks: 2.`);
+console.log(`Listening: ${database.listening.length} curated tests, ${listeningQuestionCount} questions across four parts each.`);
+console.log(`Writing: ${database.writing.length} distinct Task 1 visuals and Task 2 prompts. Speaking: ${database.speaking.length} sets, 80 distinct Part 1 questions, 20 distinct cue cards and 80 distinct Part 3 prompts. Full mocks: 2.`);
 assert(repeatedReadingPrompts === 0, `Reading: ${repeatedReadingPrompts} duplicate question prompts remain in the published bank.`);
 if (process.exitCode) {
   console.error("IELTS data validation failed.");
