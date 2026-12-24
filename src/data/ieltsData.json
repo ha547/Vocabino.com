@@ -12078,6 +12078,296 @@
           ]
         }
       ]
+    },
+    {
+      "id": 20,
+      "title": "IELTS Listening Practice Test 20",
+      "parts": [
+        {
+          "part": 1,
+          "script": "Peter contacts Westbridge Archive to arrange a visit for a local history group. The group has fourteen members and would like to come on Wednesday 16 October. The guided visit lasts ninety minutes and begins at eleven fifteen. Visitors should meet beside the reception desk, not at the main entrance, because a school group will arrive there. The archive is in the renovated courthouse on Market Road. There is a charge of six pounds per person, payable together on arrival. The group leader can reserve a seminar room for twelve pounds extra, but Peter declines. Members may bring pencils and notebooks; pens are not allowed in the document room. Photography is prohibited, although staff can provide digital copies of selected items for a fee. Peter asks for a wheelchair-accessible route, and the coordinator confirms the lift will be available. The booking confirmation will be sent by post within three working days.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "Peter is arranging a visit for a local history ______.",
+              "answer": "group"
+            },
+            {
+              "type": "completion",
+              "q": "The group has ______ members.",
+              "answer": "fourteen | 14"
+            },
+            {
+              "type": "completion",
+              "q": "The visit is planned for Wednesday 16 ______.",
+              "answer": "October"
+            },
+            {
+              "type": "completion",
+              "q": "The guided visit lasts ______ minutes.",
+              "answer": "ninety | 90"
+            },
+            {
+              "type": "completion",
+              "q": "Visitors should meet beside the reception ______.",
+              "answer": "desk"
+            },
+            {
+              "type": "completion",
+              "q": "The archive is in a renovated ______.",
+              "answer": "courthouse"
+            },
+            {
+              "type": "completion",
+              "q": "The building is on Market ______.",
+              "answer": "Road"
+            },
+            {
+              "type": "completion",
+              "q": "The admission charge is six ______ per person.",
+              "answer": "pounds"
+            },
+            {
+              "type": "completion",
+              "q": "Visitors may bring pencils and ______.",
+              "answer": "notebooks"
+            },
+            {
+              "type": "completion",
+              "q": "The booking confirmation will arrive by ______.",
+              "answer": "post"
+            }
+          ]
+        },
+        {
+          "part": 2,
+          "script": "The city transport office is introducing changes to the Greenline bus network next month. Route 6 will be extended to the university science campus, while Route 11 will no longer stop at the old market because a pedestrian zone is being created there. Passengers travelling to the hospital should use Route 4, which will run every twelve minutes during weekday mornings. New electronic signs are being installed at the central interchange, and printed timetables will remain available from the information kiosk. A weekly travel card can be purchased through the transport office website or at selected newsagents. The office advises passengers to allow extra time during the first week while drivers become familiar with revised routes. Bicycle spaces are available on the two express services, but must be reserved in advance. Lost property should be reported online, with the date and route number included. The public consultation closes on 21 August.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "Which destination will Route 6 serve in future?",
+              "options": [
+                "The airport",
+                "The science campus",
+                "The old market",
+                "The hospital"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "Why will Route 11 stop serving the old market?",
+              "options": [
+                "A bridge is closed",
+                "A pedestrian zone is planned",
+                "Passenger numbers have fallen",
+                "The road is too narrow"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "How frequently will Route 4 run on weekday mornings?",
+              "options": [
+                "Every six minutes",
+                "Every ten minutes",
+                "Every twelve minutes",
+                "Every twenty minutes"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "Where can passengers obtain printed timetables?",
+              "options": [
+                "At the information kiosk",
+                "On buses only",
+                "At hospital reception",
+                "At the science campus"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "mcq",
+              "q": "What must passengers do to take a bicycle on an express service?",
+              "options": [
+                "Pay in cash",
+                "Travel after midday",
+                "Reserve a space in advance",
+                "Use Route 11"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "completion",
+              "q": "The bus network changes begin next ______.",
+              "answer": "month"
+            },
+            {
+              "type": "completion",
+              "q": "A weekly travel card is available from selected ______.",
+              "answer": "newsagents"
+            },
+            {
+              "type": "completion",
+              "q": "Passengers should allow extra ______ during the first week.",
+              "answer": "time"
+            },
+            {
+              "type": "completion",
+              "q": "Lost property reports should include the route ______.",
+              "answer": "number"
+            },
+            {
+              "type": "completion",
+              "q": "The consultation closes on 21 ______.",
+              "answer": "August"
+            }
+          ]
+        },
+        {
+          "part": 3,
+          "script": "Aisha and Tom are preparing a design project on the environmental impact of clothing choices. Their first idea was to compare prices of new garments, but their supervisor says the project should examine how long clothes are used. They decide to interview thirty students about how often they repair, donate or discard clothing. To avoid relying only on memory, participants will keep a seven-day clothing diary. Tom proposes collecting receipts, but Aisha points out that many people buy clothes online and may not want to share payment records. They agree not to request financial documents. The interview will ask about fabric type, washing frequency and reasons for replacing an item. The students will pilot the questions with four volunteers before recruiting the full sample. Their supervisor recommends including a clear definition of a repair, so small alterations are recorded consistently. Aisha will contact student societies to recruit participants. Tom will prepare the diary template and summarise interview responses. They must submit a poster draft by 9 March and present the project on 27 March.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "What will the project focus on instead of garment prices?",
+              "options": [
+                "How long clothes are used",
+                "Where clothes are manufactured",
+                "Fashion-brand popularity",
+                "The cost of washing machines"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "mcq",
+              "q": "How many students will be interviewed?",
+              "options": [
+                "Four",
+                "Seven",
+                "Thirty",
+                "Forty"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "Why will the students not request receipts?",
+              "options": [
+                "The supervisor has forbidden interviews",
+                "Participants may not want to share payment records",
+                "Receipts do not show fabric types",
+                "The project has no budget"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "What will participants complete for seven days?",
+              "options": [
+                "A shopping list",
+                "A clothing diary",
+                "A washing test",
+                "A repair workshop"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "Why define a repair clearly?",
+              "options": [
+                "To compare shop prices",
+                "To record small alterations consistently",
+                "To reduce the sample size",
+                "To identify clothing brands"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "completion",
+              "q": "The interview will ask about fabric ______.",
+              "answer": "type"
+            },
+            {
+              "type": "completion",
+              "q": "The questions will first be tested with four ______.",
+              "answer": "volunteers"
+            },
+            {
+              "type": "completion",
+              "q": "Aisha will contact student ______ to recruit participants.",
+              "answer": "societies"
+            },
+            {
+              "type": "completion",
+              "q": "Tom will prepare the diary ______.",
+              "answer": "template"
+            },
+            {
+              "type": "completion",
+              "q": "The poster draft is due by 9 ______.",
+              "answer": "March"
+            }
+          ]
+        },
+        {
+          "part": 4,
+          "script": "This lecture considers how volcanic landscapes develop after an eruption. Fresh lava can cover existing vegetation and create a surface with very little soil. Over time, weathering breaks rock into smaller particles, while wind and rain transport organic material into cracks and hollows. The first plants to establish themselves are often mosses and lichens, which tolerate exposed conditions. As these organisms grow and decay, they contribute nutrients and help retain moisture. Later, grasses and small shrubs may take root where soil has accumulated. The speed of recovery depends on factors including rainfall, slope direction and the chemical composition of the rock. Scientists establish permanent observation plots and photograph them at regular intervals. They also collect small soil samples to measure acidity and nutrient levels. Visitors should remain on marked paths because trampling can damage fragile young growth. Recovery has no fixed timetable: some sites develop plant cover within decades, while others remain sparsely vegetated much longer. Long-term records help researchers distinguish natural succession from climate variation.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "An eruption may leave a surface with very little ______.",
+              "answer": "soil"
+            },
+            {
+              "type": "completion",
+              "q": "Weathering breaks rock into smaller ______.",
+              "answer": "particles"
+            },
+            {
+              "type": "completion",
+              "q": "Wind and rain carry organic material into cracks and ______.",
+              "answer": "hollows"
+            },
+            {
+              "type": "completion",
+              "q": "Early colonisers often include mosses and ______.",
+              "answer": "lichens"
+            },
+            {
+              "type": "completion",
+              "q": "These organisms help retain ______.",
+              "answer": "moisture"
+            },
+            {
+              "type": "completion",
+              "q": "Grasses may grow where soil has ______.",
+              "answer": "accumulated"
+            },
+            {
+              "type": "completion",
+              "q": "Recovery speed depends partly on rainfall and slope ______.",
+              "answer": "direction"
+            },
+            {
+              "type": "completion",
+              "q": "Researchers establish permanent observation ______.",
+              "answer": "plots"
+            },
+            {
+              "type": "completion",
+              "q": "Soil samples measure acidity and nutrient ______.",
+              "answer": "levels"
+            },
+            {
+              "type": "completion",
+              "q": "Visitors should remain on marked ______.",
+              "answer": "paths"
+            }
+          ]
+        }
+      ]
     }
   ],
   "writing": [
