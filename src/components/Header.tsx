@@ -244,7 +244,7 @@ export const Header: React.FC<HeaderProps> = ({
                   ? "bg-indigo-900 text-white shadow-xs"
                   : "text-indigo-900 bg-indigo-50/80 hover:bg-indigo-100 border border-indigo-200/60"
               }`}
-              title="110+ Real candidate stories, examiner guides & band 9 breakdowns"
+              title="IELTS learning articles, worked examples and study guidance"
             >
               <Newspaper className="h-4 w-4 text-indigo-600" />
               <span>Stories (110+)</span>
@@ -916,7 +916,7 @@ export const Header: React.FC<HeaderProps> = ({
                     </span>
                   </motion.button>
 
-                  {/* Candidate Stories (110+) */}
+                  {/* IELTS Learning Articles (110+) */}
                   <motion.button
                     whileHover={{ scale: 1.02, y: -2 }}
                     whileTap={{ scale: 0.98 }}
@@ -932,7 +932,7 @@ export const Header: React.FC<HeaderProps> = ({
                         <Newspaper className="h-4 w-4" />
                       </div>
                       <div className="text-left">
-                        <div className="font-extrabold">Candidate Stories</div>
+                        <div className="font-extrabold">IELTS Learning Articles</div>
                         <div className="text-[10px] text-slate-400">Band 9 Guides & Tips</div>
                       </div>
                     </div>
@@ -968,7 +968,7 @@ export const Header: React.FC<HeaderProps> = ({
                 </div>
               </div>
 
-              {/* SECTION 3: Official TRF Certification & Direct Verification */}
+              {/* SECTION 3: Vocabino Practice Reports & Record Checks */}
               <div className="space-y-2">
                 <div className="flex items-center justify-between px-1">
                   <p className="text-[11px] font-black uppercase tracking-wider text-slate-400 flex items-center gap-1.5">
