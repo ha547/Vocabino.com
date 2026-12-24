@@ -8,8 +8,8 @@ Vocabino is an IELTS Academic preparation platform with focused practice for Rea
 - Full-length four-skill mock test experiences.
 - Writing and Speaking feedback, with AI-assisted analysis when the configured provider is available.
 - Progress tracking in the browser.
-- Study guides, masterclass stories and video learning resources.
-- Certificate and verification interfaces. Vocabino-generated records are practice-platform records; they are not IELTS Test Report Forms issued by an official IELTS test provider.
+- Original IELTS learning guides with worked examples, vocabulary in context and knowledge checks; third-party video learning links.
+- Downloadable practice reports and a local record lookup. These are platform-generated learning records, not IELTS Test Report Forms or official results.
 
 ## Technology
 
@@ -52,9 +52,9 @@ npm run check
 
 The production build is generated with `npm run build` and served with `npm start`. The Express health endpoint is available at `/api/health`.
 
-## Advertising
+## Site information and advertising
 
-Google AdSense is the configured advertising provider. Ad placements should remain separate from active test-taking screens. Do not add pop-under scripts or third-party advertising code without an explicit product decision.
+The public site includes About, Contact, Privacy, Terms and Editorial Policy pages. The AdSense loader is intentionally not loaded globally; configure an approved publisher ad-unit slot in the dedicated Promotions page before serving ads. Keep advertising separate from active test-taking screens.
 
 ## Important note
 
