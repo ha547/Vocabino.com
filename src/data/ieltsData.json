@@ -7446,6 +7446,298 @@
           ]
         }
       ]
+    },
+    {
+      "id": 4,
+      "title": "IELTS Listening Practice Test 4",
+      "parts": [
+        {
+          "script": "Part 1. You will hear a telephone conversation between a customer, Noor Ahmed, and an employee at Lakeside Sports Centre. Noor is enquiring about a swimming course.\n[pause]\nEmployee: Lakeside Sports Centre. How may I help you?\nNoor: Hello. I would like some information about the adult swimming lessons advertised online.\nEmployee: Certainly. Are you looking for the beginner or intermediate course?\nNoor: Beginner, please. I can swim a little, but I am not confident in deep water.\nEmployee: The beginner course is on Wednesday evenings. It starts on 7 September and runs for six weeks.\nNoor: What time does it begin?\nEmployee: The lesson starts at 7:20 and finishes at 8:05.\nNoor: That should be fine. How much does it cost?\nEmployee: The total fee is  sixty-eight pounds. You will need to pay a ten-pound deposit to reserve a place.\nNoor: Do I need to bring any equipment?\nEmployee: Please bring your own swimming cap. We can lend you goggles, and towels are available to hire.\nNoor: Where should I go when I arrive?\nEmployee: The changing rooms are in the east wing. The pool entrance is opposite Studio 2.\nNoor: Is there parking nearby?\nEmployee: Yes. The centre has a car park behind the library. Please use the entrance on Mill Road.\nNoor: How can I pay the deposit?\nEmployee: You can pay online by debit card. I will email you the booking form this afternoon.\nNoor: Thank you for your help.\nEmployee: You're welcome. We look forward to seeing you.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "Customer's surname: ______",
+              "answer": "Ahmed"
+            },
+            {
+              "type": "completion",
+              "q": "Course level: ______",
+              "answer": "beginner"
+            },
+            {
+              "type": "completion",
+              "q": "Lessons take place on ______ evenings.",
+              "answer": "Wednesday"
+            },
+            {
+              "type": "completion",
+              "q": "The course starts on 7 ______.",
+              "answer": "September"
+            },
+            {
+              "type": "completion",
+              "q": "The course lasts ______ weeks.",
+              "answer": "6 | six"
+            },
+            {
+              "type": "completion",
+              "q": "Each lesson begins at ______.",
+              "answer": "7:20 | 7.20"
+            },
+            {
+              "type": "completion",
+              "q": "The total course fee is £______.",
+              "answer": "68 | sixty-eight"
+            },
+            {
+              "type": "completion",
+              "q": "Students must bring a swimming ______.",
+              "answer": "cap"
+            },
+            {
+              "type": "completion",
+              "q": "The pool entrance is opposite Studio ______.",
+              "answer": "2"
+            },
+            {
+              "type": "completion",
+              "q": "The car park is behind the ______.",
+              "answer": "library"
+            }
+          ]
+        },
+        {
+          "script": "Part 2. You will hear a local council officer giving information about the restoration of Millford Wetland Park.\n[pause]\nGood afternoon, and thank you for attending this public information session about Millford Wetland Park. My name is Rachel Green, and I work in the council's environmental planning department.\nThe restoration project will improve the wetland habitat while making the park easier for residents to visit. Work is scheduled to begin in early October and is expected to take four months. During this period, the northern footpath will be closed, but the path beside the canal will remain open.\nVisitors will notice three main improvements. First, a new wooden boardwalk will cross the marshy area, allowing people to observe wildlife without disturbing the soil. Second, two observation platforms will be installed near the reed beds. Finally, the existing visitor shelter will be repaired and fitted with solar lighting.\nThe council will organise volunteer planting days in November. Participants should register through the parks website by 20 October. Gloves and tools will be provided, but volunteers are advised to wear waterproof boots.\nThere will also be a series of free talks at the community library. The first talk, on wetland birds, will take place on 12 November. A later session will explain how wetlands reduce surface-water flooding.\nPlease remember that dogs must remain on leads throughout the restoration area. Cycling will continue to be permitted on the canal path, but bicycles are not allowed on the new boardwalk.\nIf you have questions after today, contact the project office by email. The address is printed on the leaflet at the entrance.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "What is the main purpose of the project?",
+              "options": [
+                "To build new houses beside the park",
+                "To restore habitats and improve visitor access",
+                "To create a sports centre",
+                "To widen the canal"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "completion",
+              "q": "The restoration work is expected to last ______ months.",
+              "answer": "4 | four"
+            },
+            {
+              "type": "mcq",
+              "q": "Which path will remain open during construction?",
+              "options": [
+                "The northern footpath",
+                "The woodland trail",
+                "The path beside the canal",
+                "The route through the reed beds"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "completion",
+              "q": "The new boardwalk will cross the ______ area.",
+              "answer": "marshy"
+            },
+            {
+              "type": "completion",
+              "q": "Two observation platforms will be installed near the ______ beds.",
+              "answer": "reed"
+            },
+            {
+              "type": "mcq",
+              "q": "By what date must volunteers register?",
+              "options": [
+                "10 October",
+                "20 October",
+                "12 November",
+                "20 November"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "completion",
+              "q": "Volunteers should wear waterproof ______.",
+              "answer": "boots"
+            },
+            {
+              "type": "completion",
+              "q": "The first public talk will focus on wetland ______.",
+              "answer": "birds"
+            },
+            {
+              "type": "mcq",
+              "q": "Where will the free talks take place?",
+              "options": [
+                "The visitor shelter",
+                "The community library",
+                "The council offices",
+                "The sports pavilion"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "completion",
+              "q": "Dogs must be kept on ______ in the restoration area.",
+              "answer": "leads"
+            }
+          ]
+        },
+        {
+          "script": "Part 3. You will hear two postgraduate students, Priya and Daniel, discussing a proposed research project with their supervisor.\n[pause]\nSupervisor: I have read your outline on the use of rooftop gardens. What is the central question?\nPriya: We want to find out whether rooftop gardens can reduce indoor temperatures in university buildings during hot weather.\nDaniel: We are also interested in whether the gardens are used by students, rather than simply being installed and left empty.\nSupervisor: Those are related, but you need to define separate outcomes. How many buildings are you considering?\nPriya: Four buildings on the main campus. Two already have accessible roofs, and two would need temporary access arrangements.\nSupervisor: How will you collect temperature data?\nDaniel: We plan to place digital sensors in rooms directly below the roofs and in comparable rooms on lower floors.\nSupervisor: Have you checked the equipment?\nPriya: Yes. The laboratory can lend us eight sensors, but we need to purchase protective cases for outdoor use.\nSupervisor: What about student use?\nDaniel: We will conduct short interviews and distribute an online questionnaire. We initially planned to survey all students, but that would be too broad. Instead, we will invite students who regularly use the four buildings.\nSupervisor: How will you account for differences between buildings?\nPriya: We will record roof size, orientation and the amount of existing shade. We will also note whether windows are usually open.\nSupervisor: What is your main concern at this stage?\nDaniel: The project may start too late in the summer to collect enough hot-weather data.\nSupervisor: Then include early autumn readings, but make sure you describe the seasonal limitation in your report.\nPriya: We can submit the ethics application by 3 March and begin data collection in April.\nSupervisor: Good. Send me the revised methods section before the end of this month.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "What is the main research question?",
+              "options": [
+                "Whether rooftop gardens reduce indoor temperatures",
+                "Whether roof gardens increase property prices",
+                "Whether students prefer online lectures",
+                "Whether campus buildings need new windows"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "completion",
+              "q": "The students plan to study ______ buildings.",
+              "answer": "4 | four"
+            },
+            {
+              "type": "mcq",
+              "q": "Where will the temperature sensors be placed?",
+              "options": [
+                "Only on the roofs",
+                "In rooms below roofs and comparable lower-floor rooms",
+                "Inside the university library",
+                "In outdoor sports areas"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "completion",
+              "q": "The laboratory can lend the students ______ sensors.",
+              "answer": "8 | eight"
+            },
+            {
+              "type": "completion",
+              "q": "They need to buy protective ______ for outdoor equipment.",
+              "answer": "cases"
+            },
+            {
+              "type": "mcq",
+              "q": "Who will be invited to complete the questionnaire?",
+              "options": [
+                "Every student at the university",
+                "Only academic staff",
+                "Students who regularly use the selected buildings",
+                "Visitors attending campus events"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "completion",
+              "q": "The researchers will record roof size, orientation and existing ______.",
+              "answer": "shade"
+            },
+            {
+              "type": "mcq",
+              "q": "What concern does Daniel identify?",
+              "options": [
+                "The questionnaire is too expensive",
+                "There may be insufficient hot-weather data",
+                "The sensors cannot measure temperature",
+                "The buildings are too far apart"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "completion",
+              "q": "The ethics application is due by 3 ______.",
+              "answer": "March"
+            },
+            {
+              "type": "completion",
+              "q": "The revised methods section must be sent before the end of this ______.",
+              "answer": "month"
+            }
+          ]
+        },
+        {
+          "script": "Part 4. You will hear a university lecture about the development and management of urban trees.\n[pause]\nUrban trees are often valued for their appearance, but their contribution to city life is much broader. They provide shade, intercept rainfall and create habitats for birds and insects. Their benefits, however, depend on careful selection and long-term management.\nThe first stage in planning an urban tree programme is site assessment. Planners examine soil depth, drainage, underground services and the space available for roots and branches. A species that grows well in a park may be unsuitable for a narrow street where overhead cables restrict its canopy.\nSpecies diversity is another important consideration. In the past, some towns planted large numbers of trees from a single species because this simplified maintenance and created a uniform appearance. However, a disease or pest that affects that species can then damage a large proportion of the urban tree population. A mixed planting strategy reduces this risk.\nWater management is particularly important during the first few years after planting. Young trees have limited root systems and may require regular watering during dry periods. Mulch can help retain soil moisture, but it should not be piled against the trunk because this may encourage decay.\nMonitoring does not end when a tree becomes established. City teams inspect trees for structural weakness, damaged branches and signs of disease. Digital inventories can record each tree's location, species, planting date and maintenance history. These records help managers plan inspections and allocate budgets.\nResidents can contribute by reporting damaged trees, but public reports need to be checked by trained staff. A photograph may show a broken branch without revealing whether the trunk or roots are also affected.\nFinally, successful urban forestry requires continuity. Trees may take decades to reach maturity, while municipal budgets and staff can change from year to year. Long-term plans therefore need clear responsibilities, reliable records and funding for replacement as well as initial planting.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "Urban trees can intercept ______.",
+              "answer": "rainfall"
+            },
+            {
+              "type": "completion",
+              "q": "The first planning stage is a site ______.",
+              "answer": "assessment"
+            },
+            {
+              "type": "completion",
+              "q": "Planners examine soil depth, drainage and underground ______.",
+              "answer": "services"
+            },
+            {
+              "type": "mcq",
+              "q": "Why can planting one tree species across a town be risky?",
+              "options": [
+                "It makes trees grow too slowly",
+                "A single pest or disease may affect many trees",
+                "It prevents residents from reporting damage",
+                "It makes soil testing unnecessary"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "completion",
+              "q": "A mixed planting strategy reduces the risk of widespread ______.",
+              "answer": "damage"
+            },
+            {
+              "type": "completion",
+              "q": "Young trees may need regular ______ during dry periods.",
+              "answer": "watering"
+            },
+            {
+              "type": "mcq",
+              "q": "Where should mulch not be piled?",
+              "options": [
+                "Around the outer roots",
+                "Against the trunk",
+                "Across the planting bed",
+                "Under the tree canopy"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "completion",
+              "q": "Digital inventories can record a tree's planting ______.",
+              "answer": "date"
+            },
+            {
+              "type": "mcq",
+              "q": "Who should check public reports about damaged trees?",
+              "options": [
+                "Only local residents",
+                "Trained staff",
+                "School students",
+                "Street-cleaning contractors"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "completion",
+              "q": "Long-term plans should include funding for ______ as well as initial planting.",
+              "answer": "replacement"
+            }
+          ]
+        }
+      ]
     }
   ],
   "writing": [
