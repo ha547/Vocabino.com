@@ -4547,5 +4547,300 @@ export const readingTests: ReadingTest[] = [
         "answer": "baseline"
       }
     ]
+  },
+  {
+    "id": 17,
+    "title": "Academic Reading Practice Test 17 • Acoustic Accessibility, Postage Stamps & Irrigation Canals",
+    "passages": [
+      "For much of the twentieth century, the design of public buildings treated sound as a problem to be contained. Schools, hospitals and transport terminals were commonly assessed through measurements of reverberation and noise transmission, while the experience of people with different hearing abilities received less attention. In recent decades, however, researchers have begun to describe acoustic accessibility as a component of inclusive design. The aim is not to make every room silent. Rather, it is to ensure that speech, warnings and other important signals can be understood without unreasonable effort.\n\nA room's acoustic character depends on its size, shape, surface materials and the activities taking place inside it. Hard parallel walls may cause sound to persist through repeated reflections. This can make a short announcement difficult to understand even when it is loud enough to hear. Soft furnishings and specially designed ceiling panels can reduce reverberation, although excessive absorption may create a space that feels unnaturally dead. Designers therefore need to balance clarity with the purpose of the room. A music rehearsal space, for example, requires a different response from a clinic reception area.\n\nBackground noise is another source of difficulty. In a busy station, ventilation systems, conversations and the movement of vehicles may overlap. People who use hearing aids can experience particular problems when several sound sources compete. One approach is to install induction loop systems, which transmit audio directly to compatible hearing devices. Another is to provide visual information alongside spoken announcements. Neither measure makes the other unnecessary: a screen may be difficult to see from some positions, while an audio message may be missed by a person who cannot hear it clearly.\n\nThe location of information matters as much as its format. A display placed behind a queue or above a bright window may technically exist but remain practically inaccessible. Good design considers sightlines, lighting, contrast and the time available to read a message. In emergency situations, information should be repeated through more than one channel and should use consistent wording. A flashing light without an explanation, for instance, may attract attention but fail to communicate what action is required.\n\nAcoustic mapping offers a way to identify problems before a building opens. Consultants measure how sound behaves in different areas and may invite users to describe situations they find tiring or confusing. Such assessments can reveal that a corridor is manageable when empty but becomes difficult during a change of class. They can also show that a quiet room is not necessarily useful if visitors cannot find it or if staff treat it as unavailable.\n\nThere are limits to technical solutions. A loop system must be maintained and clearly signposted; otherwise, visitors may not know it exists. Digital displays require accessible language and timely updates. Staff training is also important because a carefully designed environment can still fail when employees speak while facing away, cover their mouths or assume that a companion should interpret. Acoustic accessibility is therefore best understood as a continuing service rather than a one-time construction feature.\n\nThe wider benefit may extend beyond people with diagnosed hearing loss. Older visitors, people learning the local language and anyone trying to understand an unfamiliar announcement may find a clearer environment less stressful. This does not mean that every user has identical needs. It means that buildings should offer several reliable ways to receive essential information and should be evaluated by how well people can use them in practice, not simply by whether equipment has been installed.",
+      "The history of the postage stamp is often told as a story of administrative reform, but stamps also became miniature records of political identity, technology and popular taste. Before prepaid postage became widespread, the cost of sending a letter could depend on distance and the number of sheets. In some systems, the recipient rather than the sender paid. This arrangement created uncertainty for postal services and made correspondence expensive for people who could not predict whether a letter would be accepted.\n\nPostal reformers proposed a simpler principle: payment should be made in advance and indicated by a small adhesive label. The first widely recognised adhesive postage stamp appeared in Britain in 1840. Its success depended not only on the image printed on it but also on a broader reorganisation of postal charges. A uniform rate based on weight made the cost easier to understand, while prepayment reduced the need to collect money at the point of delivery. The stamp became visible evidence that a service had been paid for.\n\nEarly stamps were produced using printing methods that required careful preparation of plates and paper. Security mattered because an imitation stamp could deprive a postal authority of revenue. Printers experimented with fine lines, distinctive frames and watermarks. These features were intended to make counterfeiting more difficult, although no design could eliminate fraud entirely. Later developments included perforation, which allowed individual stamps to be separated from a sheet without scissors. Perforation was initially a practical convenience, but differences in the spacing and shape of holes later became useful to collectors.\n\nAs postal networks expanded, stamps circulated far beyond the places where they were issued. Their designs carried portraits of rulers, national emblems, landscapes and commemorations of public events. Governments could use a stamp to present a preferred image of the state to citizens and overseas recipients. A newly independent country might issue a series showing local architecture or historical figures, thereby asserting a distinct identity. Yet the same small format also encouraged experimentation by artists and printers.\n\nStamp collecting developed alongside this expansion. Collectors classified examples by country, date, printing process, watermark and perforation. Some specialised in a narrow subject, such as ships or medicinal plants, while others sought examples from every postal territory. The market encouraged the preservation of material that might otherwise have been discarded. At the same time, commercial demand sometimes led to the manufacture of reprints and commemorative issues aimed more at collectors than at everyday postal users.\n\nThe shift towards electronic communication reduced the volume of personal letters in many countries, but it did not make stamps irrelevant. Postal administrations continue to issue them for parcels, official correspondence and commemorative purposes. Digital catalogues have made it easier to compare designs and identify varieties, while online communities allow collectors to exchange information across borders. However, a high-resolution image cannot always reveal paper texture, gum condition or subtle printing differences. Physical inspection remains important for specialist study.\n\nStamps are therefore useful historical objects, but they must be interpreted carefully. An image chosen by a government does not necessarily show what all citizens believed, and a commemorative issue may reveal more about official priorities than everyday experience. Their value lies partly in what they depict and partly in the systems that produced, distributed and used them. Examining a stamp alongside postal regulations, newspapers and private correspondence can provide a fuller account of how communication changed.",
+      "In dry regions, the restoration of an abandoned irrigation canal can appear to offer an immediate answer to water scarcity. A channel that once carried seasonal flows may be cleared, repaired and connected to fields again. Yet the return of water does not automatically restore the ecological and social relationships that developed around the original system. Engineers and local communities increasingly recognise that canal restoration requires attention to water allocation, sediment, maintenance and the needs of people and habitats beyond the cultivated land.\n\nTraditional irrigation networks often operated through a combination of physical structures and shared rules. Small gates divided a flow among farms, while local agreements determined who could take water and when. Such arrangements could be adapted to local rainfall and planting cycles. When a canal fell into disuse, the rules sometimes disappeared as well. Reopening the channel without rebuilding a trusted allocation process can create disputes, particularly when upstream users are able to divert water before it reaches downstream fields.\n\nSediment presents a technical challenge. Fine material carried by floods can settle in slow-moving sections and gradually reduce capacity. Removing all sediment may seem desirable, but deposits can also support wetland plants and provide habitat for invertebrates. A restoration plan therefore needs to distinguish between material that blocks essential flow and material that contributes to ecological function. Excavation carried out without surveys can damage buried structures or destabilise banks.\n\nWater quality also changes along a canal. Agricultural runoff may carry nutrients and pesticides, while settlements can introduce household waste. Vegetated margins can slow surface flow and trap some particles, but they cannot treat every pollutant. Monitoring at several points is more informative than taking a single sample near the source. It can reveal whether water quality deteriorates after passing particular fields, roads or communities. Where contamination is serious, the causes must be addressed rather than hidden by cosmetic repairs.\n\nThe ecological effects of restored flow may extend beyond the channel itself. Seasonal water can recharge shallow groundwater, sustain trees and create temporary pools used by amphibians and birds. However, permanent flooding in a landscape adapted to intermittent flows may harm species that depend on dry periods. Restoration should therefore reproduce an appropriate pattern of water movement, not simply maximise the amount delivered. Environmental flow requirements can be negotiated alongside agricultural demand.\n\nClimate variability makes planning more difficult. Historical records may describe a dependable seasonal supply that no longer exists. Higher temperatures can increase evaporation, while intense rainfall may arrive in fewer, more damaging events. Some projects use adjustable gates and local monitoring to respond to changing conditions. Others combine canal repairs with rainwater storage, soil improvements and more efficient irrigation at field level. These measures are not interchangeable; their suitability depends on local geology, crops and governance.\n\nA successful project usually includes a maintenance plan and a way to resolve disagreements. Community water committees can help coordinate schedules, but they need clear authority, transparent records and representation for groups that have historically had little influence. Women who manage household water, tenant farmers and downstream residents may experience the effects of a canal differently from landowners near its head. Consulting them after construction is too late to shape the design.\n\nCanal restoration is consequently not just an engineering exercise. Its performance should be judged through several indicators: reliable access for intended users, acceptable water quality, functioning habitats and the capacity to adapt during dry years. A repaired structure may be easy to photograph, whereas fair allocation and ecological recovery take longer to establish. The most durable projects treat the canal as part of a living watershed and recognise that its benefits depend on cooperation as much as concrete and earthworks."
+    ],
+    "questions": [
+      {
+        "type": "tfng",
+        "q": "The passage argues that acoustic accessibility means eliminating all sound from public buildings.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "What is the main purpose of acoustic accessibility? ",
+        "options": [
+          "To make essential sounds and information understandable to different users",
+          "To ensure that every room has identical acoustics",
+          "To replace spoken announcements with screens",
+          "To reduce the cost of all public construction"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "The repeated reflection of sound between hard parallel walls can increase ___.",
+        "answer": "reverberation"
+      },
+      {
+        "type": "tfng",
+        "q": "A music rehearsal room and a clinic reception area necessarily require the same acoustic treatment.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "What difficulty can background noise create in a busy station?",
+        "options": [
+          "Several sound sources may compete and make messages difficult to distinguish",
+          "It prevents all visual displays from functioning",
+          "It makes induction loops transmit incorrect information",
+          "It always causes announcements to become quieter"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "An induction loop sends audio directly to compatible hearing ___.",
+        "answer": "devices"
+      },
+      {
+        "type": "tfng",
+        "q": "The passage states that visual displays make audio announcements unnecessary.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "Why should the position of a display be considered?",
+        "options": [
+          "A display may exist but remain difficult to see or read",
+          "Displays work only in rooms with soft furnishings",
+          "Bright lighting always improves contrast",
+          "Visitors prefer information placed behind queues"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "In emergencies, information should be repeated through more than one ___.",
+        "answer": "channel"
+      },
+      {
+        "type": "tfng",
+        "q": "Acoustic mapping can identify problems that occur only when a building is busy.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "Which statement best describes the role of staff training?",
+        "options": [
+          "It helps ensure that human behaviour supports the accessible design",
+          "It removes the need to maintain technical equipment",
+          "It guarantees that all visitors have identical needs",
+          "It is useful only during building construction"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "The passage suggests that clearer acoustic environments may benefit people beyond those with diagnosed hearing loss.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Before prepaid postage, the recipient sometimes had to pay for a letter.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "What change helped make postal charges easier to understand?",
+        "options": [
+          "A uniform rate based on weight",
+          "A fee determined by the recipient's income",
+          "A separate charge for every page",
+          "A system in which payment was made after delivery"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "The first widely recognised adhesive postage stamp appeared in Britain in ___.",
+        "answer": "1840"
+      },
+      {
+        "type": "tfng",
+        "q": "The passage claims that the first stamp succeeded solely because of its printed portrait.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "Why did printers introduce security features such as watermarks?",
+        "options": [
+          "To make imitation stamps more difficult",
+          "To help stamps dissolve in water",
+          "To allow letters to be weighed automatically",
+          "To identify the recipient's address"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "Perforation made it possible to separate stamps without using ___.",
+        "answer": "scissors"
+      },
+      {
+        "type": "tfng",
+        "q": "Differences in perforation later became useful to collectors.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "What political function could stamp designs serve?",
+        "options": [
+          "They could present an official image of national identity",
+          "They could determine the price of imported goods",
+          "They could replace all government documents",
+          "They could record every citizen's private opinions"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "Collectors may classify stamps by date, watermark and printing ___.",
+        "answer": "process"
+      },
+      {
+        "type": "tfng",
+        "q": "The passage says that all commemorative stamps were intended mainly for ordinary postal use.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "What limitation of digital stamp catalogues is mentioned?",
+        "options": [
+          "Images may not show paper texture or subtle physical differences",
+          "They cannot display stamps from other countries",
+          "They prevent collectors from sharing information",
+          "They are unable to record issue dates"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "The author recommends interpreting stamp imagery alongside other historical evidence.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "Which source combination is suggested for fuller historical interpretation?",
+        "options": [
+          "Stamps, postal regulations, newspapers and private correspondence",
+          "Stamps and modern advertising alone",
+          "Portraits and auction prices only",
+          "Digital images without written records"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "A commemorative issue may reveal official ___.",
+        "answer": "priorities"
+      },
+      {
+        "type": "tfng",
+        "q": "Reopening an old canal automatically restores the original system of water allocation.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "Why can reopening a canal lead to disputes?",
+        "options": [
+          "The former agreements about sharing water may no longer exist",
+          "Sediment always prevents upstream users from taking water",
+          "All downstream farms receive too much water",
+          "Traditional gates cannot be repaired"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "Fine material carried by floods may settle as ___.",
+        "answer": "sediment"
+      },
+      {
+        "type": "tfng",
+        "q": "The passage recommends removing every sediment deposit from a canal.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "What is the purpose of monitoring water quality at several points?",
+        "options": [
+          "To identify where conditions may deteriorate along the channel",
+          "To prove that water from the source is always clean",
+          "To avoid investigating pollution sources",
+          "To measure only the depth of the canal"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "Vegetated margins can trap some pollutant ___.",
+        "answer": "particles"
+      },
+      {
+        "type": "tfng",
+        "q": "Permanent flooding may harm species adapted to intermittent water flows.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "What should environmental flow planning aim to reproduce?",
+        "options": [
+          "An appropriate pattern of water movement",
+          "The maximum possible volume throughout the year",
+          "A constant depth in every section",
+          "The historical schedule regardless of current conditions"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "Higher temperatures can increase water ___.",
+        "answer": "evaporation"
+      },
+      {
+        "type": "tfng",
+        "q": "The passage states that adjustable gates are suitable for every canal restoration project.",
+        "answer": "NOT GIVEN"
+      },
+      {
+        "type": "mcq",
+        "q": "Why should groups such as tenant farmers be consulted?",
+        "options": [
+          "They may experience the effects of canal decisions differently from landowners",
+          "They are always responsible for maintaining the head gates",
+          "They have no interest in downstream water quality",
+          "They can replace the need for water monitoring"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "The passage suggests that a maintenance plan should include a way to resolve disagreements.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "Which set of indicators is proposed for judging project performance?",
+        "options": [
+          "Fair access, water quality, functioning habitats and adaptability",
+          "Construction cost, canal length and number of gates only",
+          "Photographic appearance and visitor numbers",
+          "Crop yield without regard to ecological effects"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "The canal should be treated as part of a living ___.",
+        "answer": "watershed"
+      }
+    ]
   }
 ];
