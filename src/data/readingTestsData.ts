@@ -3650,5 +3650,300 @@ export const readingTests: ReadingTest[] = [
         "answer": "soil"
       }
     ]
+  },
+  {
+    "id": 14,
+    "title": "Academic Reading Practice Test 14 • Cartography, Museum Conservation & Seed Dormancy",
+    "passages": [
+      "The history of maps is often described as a gradual improvement in geographical accuracy, but maps have also changed because societies ask different questions of space. Medieval portolan charts, for example, were designed primarily to support navigation between coastal destinations. Their dense networks of rhumb lines helped sailors estimate direction, while coastlines and harbours received far more attention than inland political boundaries. These charts were practical instruments rather than attempts to represent every feature of the world equally.\n\nThe spread of printing altered how maps circulated. A chart copied by hand was expensive and could vary between versions, whereas printed maps could be reproduced in larger numbers. This did not automatically make them more accurate. Errors in an original plate could be repeated many times, and publishers sometimes combined observations of different ages without clearly identifying their sources. Nevertheless, print encouraged comparison: readers could place different maps side by side, notice disagreements and debate the claims made by their authors.\n\nSurveying methods gradually became more systematic. Triangulation allowed surveyors to calculate the position of distant points by measuring angles from a baseline of known length. Rather than measuring every distance directly across difficult terrain, teams established a network of connected triangles. The method depended on careful instruments, stable reference points and repeated checks. Small errors could accumulate across a large survey, so observations were adjusted through mathematical procedures to produce a consistent network.\n\nMaps also reflect choices about projection. Because the Earth is curved, representing its surface on a flat sheet inevitably distorts some combination of area, shape, distance or direction. A projection that preserves local angles may enlarge regions near the poles, while an equal-area projection can alter the appearance of shapes. There is therefore no single projection that is best for every purpose. Navigators, geographers and thematic mapmakers select projections according to the properties most important to their task.\n\nThe development of geographic information systems brought another shift. Digital maps can store separate layers for roads, elevation, land ownership, vegetation and public services. Users can combine these layers to investigate relationships that would be difficult to examine on a single printed sheet. A transport planner might compare bus routes with population density, while a conservation team could examine habitat fragmentation alongside proposed construction. The analytical value comes not simply from digitising a paper map but from linking spatial information to structured data.\n\nHowever, digital mapping can create a misleading impression of completeness. A detailed display may contain gaps where data were never collected, and the absence of a feature may be interpreted incorrectly as proof that it does not exist. Some communities are poorly represented in official datasets, particularly where addresses are informal or land tenure is disputed. The choice of what to record, how frequently to update it and which categories to use can influence decisions about funding and services.\n\nPublic participation offers one way to improve local information. Residents may identify footpaths, flood-prone crossings or informal meeting places that are missing from official records. Their contributions can reveal how spaces are actually used, not merely how they appear in administrative documents. Yet participatory mapping also raises questions about privacy and control. Publishing the location of a vulnerable community resource, for example, could expose it to unwanted attention. Good practice requires clear decisions about consent, access and the future use of collected information.\n\nMaps are therefore neither neutral pictures nor simple containers of facts. They are selective representations created for particular purposes, using methods that carry assumptions and limitations. Their reliability depends on evidence and technical quality, but also on transparency about omissions and on whether the people represented have a voice in how information is collected and interpreted.",
+      "For many years, the management of museum collections focused on preserving individual objects in stable storage conditions. Temperature and relative humidity were monitored, light exposure was restricted, and fragile materials were handled with protective supports. These measures remain essential, but conservators increasingly recognise that an object does not exist independently of its history. Previous repairs, storage materials, display environments and patterns of use can all affect its present condition.\n\nPreventive conservation aims to reduce the likelihood of damage before treatment becomes necessary. It includes controlling environmental conditions, managing pests, improving security and preparing for emergencies such as leaks or fires. The approach is often more effective than repeatedly repairing objects after deterioration has occurred. A museum may, for instance, use sealed display cases to reduce dust and fluctuations in humidity, while also checking whether the materials inside the case release harmful gases.\n\nEnvironmental control involves compromise. Some materials respond poorly to rapid changes in humidity, expanding or contracting as they absorb or release moisture. Yet maintaining one narrow temperature and humidity range throughout a large historic building can be costly and may place stress on the structure itself. Different objects also have different needs: metals may corrode in damp conditions, while some organic materials become brittle when the air is too dry. Collection managers therefore consider the vulnerability of groups of objects, the building's characteristics and the resources available.\n\nLight presents a different challenge because its effects are cumulative. Ultraviolet radiation can accelerate fading and chemical change, but visible light can also damage sensitive dyes and papers. Reducing illumination and limiting the duration of display can slow deterioration. Museums sometimes rotate light-sensitive objects, allowing them to spend periods in dark storage. This practice creates a tension between access and preservation: an object cannot contribute to public understanding if it is never displayed, but continuous exhibition may shorten its useful life.\n\nScientific analysis has expanded the tools available to conservators. Microscopy can reveal the structure of paint layers, while infrared imaging may identify underdrawings hidden beneath a surface. X-ray techniques can show internal construction or corrosion that is not visible externally. These methods do not always provide definitive answers. A signal may have several possible explanations, and sampling can be destructive. Conservators weigh the expected value of additional information against the risks and may prefer non-invasive methods when uncertainty remains.\n\nTreatment decisions are also shaped by changing ideas about authenticity. Earlier restoration sometimes aimed to make an object look complete, filling losses and disguising repairs. Contemporary practice generally favours interventions that are distinguishable on close inspection and, where possible, reversible. Reversibility is not absolute: adhesives and consolidants may be difficult to remove without causing further harm. The more realistic goal is to choose materials and methods that allow future conservators to understand what has been done and, if necessary, reconsider it.\n\nMuseums increasingly involve communities in decisions about care and access. Objects may hold cultural or ceremonial significance that is not captured by laboratory analysis. Consultation can influence whether an item should be displayed, photographed, handled or returned to a community. Such discussions may challenge the assumption that a museum's professional judgement is the only relevant source of authority. They can also reveal that preservation sometimes involves respecting restrictions on access rather than maximising public exposure.\n\nConservation is consequently a continuing process rather than a final state in which an object becomes permanently safe. Monitoring, documentation, maintenance and dialogue all contribute to responsible care. The best choice is not always the most technologically advanced treatment; it is the approach that balances physical condition, historical meaning, ethical obligations and the needs of future generations.",
+      "A seed does not begin growing simply because it is placed in soil. Many seeds remain dormant until environmental conditions signal that the surrounding season is suitable for establishment. Dormancy can be influenced by the seed coat, chemical inhibitors, embryo development and the conditions experienced by the parent plant. This delay can be advantageous in unpredictable environments, reducing the chance that a seed germinates during a brief warm spell followed by frost or drought.\n\nSome seeds require a period of cold, a process known as stratification, before they can germinate. In nature, winter conditions may gradually alter the tissues surrounding the embryo or reduce chemical barriers to growth. Other species respond to changes in light. Small seeds that remain close to the soil surface may need light as an indication that they are not buried too deeply. Seeds from plants adapted to fire-prone landscapes can respond to heat or chemicals in smoke, which may signal that competition has been reduced and nutrients have become available.\n\nWater uptake is one of the first visible stages of germination. The dry seed absorbs moisture and swells, a process called imbibition. Enzymes become active and stored food reserves are mobilised to support the embryo before it can produce enough energy through photosynthesis. The root usually emerges first, anchoring the young plant and allowing further water uptake. The shoot then develops towards the surface, although the exact sequence and speed vary among species.\n\nGermination experiments must distinguish between seeds that are dormant and those that are no longer viable. A seed that fails to sprout under one set of conditions may still be alive but require a different temperature, light exposure or treatment. Researchers may use viability tests to examine whether the embryo is alive, then apply controlled treatments to investigate dormancy. Recording only the final percentage of seeds that germinate can conceal important differences in the timing and uniformity of emergence.\n\nSeed banks use this knowledge to preserve plant diversity. Collections are dried to an appropriate moisture level and stored at low temperatures when the species can tolerate such conditions. Each sample is labelled with information about its origin, collection date and identification, and periodic tests assess whether germination capacity has declined. Some plants produce seeds that cannot survive conventional drying and freezing. These are often called recalcitrant seeds and may need alternative conservation approaches, including living collections or the storage of plant tissues.\n\nThe value of a seed bank depends on more than the number of samples it contains. A collection may be large yet represent only a narrow range of genetic variation if seeds were gathered from a few parent plants or one small location. Conservation teams therefore plan collection strategies to capture variation across populations and habitats. They must also avoid collecting so much that the wild population is damaged. Local knowledge can help identify seasonal patterns, rare populations and culturally important plants.\n\nStored seeds do not guarantee successful restoration. A species may depend on soil fungi, pollinators or disturbance patterns that are absent from a proposed site. Climate conditions may also have shifted since the seeds were collected. Restoration projects need to assess whether the original habitat still exists and whether ecological relationships can be re-established. In some cases, assisted movement to a more suitable location is considered, but this raises questions about ecological risk and the possibility of introducing a species where it could become invasive.\n\nSeed conservation links laboratory science with field ecology and long-term planning. Its purpose is not merely to keep seeds cold, but to retain options for future research, restoration and food security. Those options are most valuable when collections are genetically representative, carefully documented and connected to realistic plans for the landscapes and communities in which plants may one day grow again."
+    ],
+    "questions": [
+      {
+        "type": "tfng",
+        "q": "Portolan charts generally gave coastal features more attention than inland political boundaries.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "The spread of printing guaranteed that every published map was geographically accurate.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Triangulation requires surveyors to measure every distance directly across the landscape.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "A projection that preserves local angles may distort area.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "The passage says geographic information systems only reproduce paper maps without adding analytical functions.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Residents may contribute information about places missing from official datasets.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "What is the main point about early portolan charts?",
+        "options": [
+          "They were practical navigational tools designed around coastal travel",
+          "They aimed to show political borders in equal detail",
+          "They were mainly used to record agricultural production",
+          "They represented the entire world with consistent accuracy"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Why did printing not automatically improve map accuracy?",
+        "options": [
+          "Errors in source material could be reproduced repeatedly",
+          "Printed maps could not be compared with one another",
+          "Printers were unable to include coastlines",
+          "Hand-drawn maps always used better measurements"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What is the basic principle of triangulation?",
+        "options": [
+          "Calculating distant positions from measured angles and a known baseline",
+          "Measuring every route with a chain",
+          "Estimating locations from written descriptions",
+          "Using satellite images to identify political boundaries"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Why do mapmakers select different projections?",
+        "options": [
+          "Each projection preserves some properties while distorting others",
+          "Every projection can preserve area, shape and distance simultaneously",
+          "Projection choice depends only on paper size",
+          "All projections are designed for marine navigation"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "A network of connected triangles can be established through a method called ________.",
+        "answer": "triangulation"
+      },
+      {
+        "type": "completion",
+        "q": "Digital geographic systems can store information in separate data ________.",
+        "answer": "layers"
+      },
+      {
+        "type": "tfng",
+        "q": "Preventive conservation includes measures intended to reduce damage before treatment is required.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "The passage recommends maintaining exactly the same humidity for every material in every museum.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Visible light can damage sensitive papers and dyes.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Museums may rotate light-sensitive objects between display and storage.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "X-ray techniques are described as useful for examining internal construction.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "The author says all conservation treatments can be completely reversed without risk.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Community consultation may affect decisions about whether an object is photographed or displayed.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "What is the central aim of preventive conservation?",
+        "options": [
+          "Reducing the likelihood of damage before it occurs",
+          "Making every object appear newly manufactured",
+          "Replacing scientific analysis with visual inspection",
+          "Increasing the length of every exhibition"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Why can environmental control be difficult in historic buildings?",
+        "options": [
+          "Narrow environmental targets may be expensive and can stress the building",
+          "Historic buildings cannot be monitored",
+          "All objects react identically to humidity",
+          "Temperature has no effect on collection materials"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Why do museums limit the display time of some objects?",
+        "options": [
+          "Light damage accumulates over time",
+          "Objects become heavier when displayed",
+          "Visitors may change the chemical composition of every object",
+          "Dark storage increases ultraviolet exposure"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What is one limitation of scientific imaging methods?",
+        "options": [
+          "A signal may have more than one possible interpretation",
+          "They always require destruction of the object",
+          "They cannot reveal hidden structures",
+          "They provide no information about materials"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What is a contemporary preference in restoration described in the passage?",
+        "options": [
+          "Making interventions distinguishable on close inspection",
+          "Disguising every repair so that it cannot be noticed",
+          "Replacing original material whenever possible",
+          "Avoiding written records of treatment"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "The process by which a dry seed absorbs water and swells is called ________.",
+        "answer": "imbibition"
+      },
+      {
+        "type": "completion",
+        "q": "Museums may use sealed display cases to reduce dust and humidity ________.",
+        "answer": "fluctuations"
+      },
+      {
+        "type": "tfng",
+        "q": "Seed dormancy can reduce the risk of germination during a short favourable period followed by harsh conditions.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "All seeds require a period of cold before they can germinate.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Some fire-adapted plants respond to chemicals present in smoke.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "The root usually emerges before the shoot during germination.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "A seed that fails to germinate in one experiment is necessarily dead.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Recalcitrant seeds can generally be preserved through conventional drying and freezing.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Collecting seeds from only a few parent plants may limit the genetic variation represented in a collection.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "What can dormancy help a seed avoid?",
+        "options": [
+          "Germinating during a brief spell of favourable weather before conditions worsen",
+          "Absorbing any water from the environment",
+          "Developing a root after the shoot",
+          "Being dispersed by animals"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What may light indicate to a very small seed?",
+        "options": [
+          "That it is close enough to the soil surface to emerge",
+          "That winter has lasted long enough",
+          "That a fire has recently occurred",
+          "That the seed has lost viability"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Why do researchers conduct viability tests?",
+        "options": [
+          "To distinguish living dormant seeds from seeds that are no longer alive",
+          "To measure the height of mature plants",
+          "To determine the colour of the seed coat",
+          "To identify the parent plant's age"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What is a key concern when collecting seeds from wild populations?",
+        "options": [
+          "Capturing genetic diversity without damaging the population",
+          "Collecting the largest possible quantity from one plant",
+          "Avoiding all local ecological knowledge",
+          "Ensuring every sample comes from the same habitat"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Why might a restoration site be unsuitable even when viable seeds are available?",
+        "options": [
+          "Essential ecological relationships or habitat conditions may be missing",
+          "Seed banks cannot label their samples",
+          "Seeds always require artificial light",
+          "Stored seeds cannot be transported"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "The period of cold that can help some seeds become ready to germinate is called ________.",
+        "answer": "stratification"
+      },
+      {
+        "type": "completion",
+        "q": "Seeds that cannot tolerate conventional drying and freezing are described as ________.",
+        "answer": "recalcitrant"
+      }
+    ]
   }
 ];
