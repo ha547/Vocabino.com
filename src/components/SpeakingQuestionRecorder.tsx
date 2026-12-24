@@ -265,7 +265,7 @@ export const SpeakingQuestionRecorder: React.FC<SpeakingQuestionRecorderProps> =
   const handleTranscribeAndEvaluate = async () => {
     setIsLoadingAi(true);
     setAiError(null);
-    setAiStatusMsg("Processing audio recording with AI Examiner...");
+    setAiStatusMsg("Processing audio recording for automated practice feedback...");
 
     try {
       let audioBase64 = "";
@@ -353,7 +353,7 @@ export const SpeakingQuestionRecorder: React.FC<SpeakingQuestionRecorderProps> =
         <div className="flex items-center gap-2 shrink-0 self-end sm:self-auto">
           <button
             onClick={handleAutoAskAndRecord30}
-            title="Examiner asks question and opens 30-second recording automatically"
+            title="Practice voice reads the question and opens 30-second recording automatically"
             className="flex items-center gap-1.5 rounded-lg border border-emerald-300 bg-emerald-50 px-2.5 py-1.5 text-xs font-extrabold text-emerald-800 hover:bg-emerald-100 transition-colors shadow-2xs cursor-pointer"
           >
             <Sparkles className="h-3.5 w-3.5 text-emerald-600" />
@@ -362,7 +362,7 @@ export const SpeakingQuestionRecorder: React.FC<SpeakingQuestionRecorderProps> =
 
           <button
             onClick={handleReadQuestion}
-            title="Hear British Examiner speak question"
+            title="Hear the practice voice read the question"
             className="flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-bold text-slate-700 hover:bg-slate-100 transition-colors shadow-2xs cursor-pointer"
           >
             <Volume2 className="h-3.5 w-3.5 text-blue-600" />
@@ -388,12 +388,12 @@ export const SpeakingQuestionRecorder: React.FC<SpeakingQuestionRecorderProps> =
             exit={{ opacity: 0, height: 0 }}
             className="p-4 sm:p-5 space-y-4"
           >
-            {/* Examiner Speaking Banner */}
+            {/* Practice Voice Banner */}
             {isExaminerSpeaking && (
               <div className="flex items-center gap-2 rounded-lg bg-blue-50 border border-blue-200 p-3 text-xs text-blue-900 animate-pulse">
                 <Volume2 className="h-4 w-4 text-blue-600 shrink-0" />
                 <span>
-                  <strong>Examiner is speaking:</strong> Listen carefully. Your microphone will automatically open for 30 seconds once the question finishes.
+                  <strong>Practice voice:</strong> Listen carefully. Your microphone will automatically open for 30 seconds once the question finishes.
                 </span>
               </div>
             )}
@@ -590,7 +590,7 @@ export const SpeakingQuestionRecorder: React.FC<SpeakingQuestionRecorderProps> =
               </div>
             )}
 
-            {/* AI Examiner Assessment Card */}
+            {/* Automated Speaking Feedback Card */}
             {aiAnalysis && (
               <motion.div
                 initial={{ opacity: 0, y: 10 }}
@@ -601,7 +601,7 @@ export const SpeakingQuestionRecorder: React.FC<SpeakingQuestionRecorderProps> =
                   <div className="flex items-center gap-2">
                     <Award className="h-4 w-4 text-emerald-700" />
                     <span className="text-xs font-extrabold text-emerald-900 uppercase">
-                      Official IELTS Examiner Diagnostic
+                      Automated practice feedback
                     </span>
                   </div>
                   <span className="rounded-md bg-emerald-600 px-2.5 py-0.5 text-xs font-black text-white">
