@@ -157,7 +157,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
               className="flex items-center gap-1.5 rounded-xl bg-slate-900 px-3 py-1.5 text-xs font-black text-white hover:bg-slate-800 transition shadow-2xs cursor-pointer"
             >
               <Layers className="h-3.5 w-3.5 text-amber-400" />
-              <span>20 Mock Tests</span>
+              <span>2 Full Mock Simulations</span>
             </motion.button>
           )}
 
