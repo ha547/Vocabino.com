@@ -860,7 +860,7 @@ export const Header: React.FC<HeaderProps> = ({
                     <Sparkles className="h-3.5 w-3.5 text-amber-400" />
                     <span>Learning & Search Trends</span>
                   </p>
-                  <span className="text-[10px] text-slate-500 font-bold">110+ Posts & Real-time Trends</span>
+                  <span className="text-[10px] text-slate-500 font-bold">YouTube IELTS Learning Videos</span>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
