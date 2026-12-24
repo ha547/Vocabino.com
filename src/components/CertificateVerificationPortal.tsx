@@ -920,7 +920,7 @@ const VerificationDossierCard: React.FC<{
                 >
                   {result.scoreConfirmation.overallMatch
                     ? `✓ Matches ${result.scores?.overall.toFixed(1)}`
-                    : `✗ Certified ${result.scores?.overall.toFixed(1)}`}
+                    : `✗ Does not match ${result.scores?.overall.toFixed(1)}`}
                 </span>
               </div>
             )}
@@ -1184,7 +1184,7 @@ const VerificationDossierCard: React.FC<{
                   className="flex items-center gap-1.5 rounded-lg bg-emerald-700 px-3.5 py-2 text-xs font-bold text-white hover:bg-emerald-800 transition cursor-pointer shadow-xs"
                 >
                   <Upload className="h-3.5 w-3.5" />
-                  {candidatePhoto ? "Change Photo" : "Upload Optional learner image"}
+                  {candidatePhoto ? "Change Photo" : "Upload optional profile image"}
                 </button>
 
                 {onViewCertificate && (
@@ -1225,10 +1225,10 @@ const VerificationDossierCard: React.FC<{
         </div>
       )}
 
-      {/* Pattern Accuracy & Mathematical Integrity Breakdown */}
+      {/* Practice reference-format checks */}
       <div className="border-t border-slate-200 pt-4">
         <span className="text-[10px] font-extrabold uppercase tracking-wider text-slate-500 block mb-2">
-          Pattern Accuracy & Mathematical Integrity Breakdown
+          Practice reference-format checks
         </span>
         <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 text-[11px]">
           <div className="flex items-center gap-1.5 text-slate-700">
