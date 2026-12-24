@@ -1,4 +1,4 @@
-import React, { useState, useRef, useEffect } from "react";
+import React, { useState, useEffect } from "react";
 import { FullIeltsTest, IeltsDatabase } from "../types/ielts";
 import { ProgressState } from "../utils/storage";
 import { stopAllActiveMedia } from "../utils/audioControl";
@@ -15,8 +15,6 @@ import {
   PenTool, 
   Mic, 
   Award, 
-  User, 
-  Upload, 
   ShieldCheck, 
   Sparkles,
   ArrowRight,
@@ -47,16 +45,10 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
   const [currentStep, setCurrentStep] = useState<StepType>("listening");
 
   // Candidate Details for final certification
-  const [candidateName, setCandidateName] = useState("ALEXANDER MORGAN");
-  const [candidateId, setCandidateId] = useState("P98421049B");
-  const [dob, setDob] = useState("18/05/1997");
-  const [sex, setSex] = useState<"M" | "F">("M");
-  const [countryOrigin, setCountryOrigin] = useState("UNITED KINGDOM");
-  const [firstLanguage, setFirstLanguage] = useState("ENGLISH");
-  const [photoUrl, setPhotoUrl] = useState<string | null>(null);
+  const [candidateName, setCandidateName] = useState("");
+  const [candidateId, setCandidateId] = useState("");
   const [isCertificateReady, setIsCertificateReady] = useState(false);
 
-  const fileInputRef = useRef<HTMLInputElement>(null);
 
   // Retrieve underlying tests from database
   const listeningTest = database.listening.find(t => t.id === test.listeningId) || database.listening[0];
@@ -69,19 +61,6 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
   const isReadingDone = !!progress.attempts[`reading_${test.readingId}`];
   const isWritingDone = !!progress.attempts[`writing_${test.writingId}`];
   const isSpeakingDone = !!progress.attempts[`speaking_${test.speakingId}`];
-
-  const handlePhotoUpload = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const file = e.target.files?.[0];
-    if (file) {
-      const reader = new FileReader();
-      reader.onload = ev => {
-        if (ev.target?.result) {
-          setPhotoUrl(ev.target.result as string);
-        }
-      };
-      reader.readAsDataURL(file);
-    }
-  };
 
   const handleStepTransition = (targetStep: StepType) => {
     stopAllActiveMedia();
@@ -110,15 +89,6 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
 
   return (
     <div className="flex flex-col gap-6">
-      {/* Hidden Photo Upload Input */}
-      <input
-        type="file"
-        ref={fileInputRef}
-        onChange={handlePhotoUpload}
-        accept="image/png, image/jpeg, image/webp"
-        className="hidden"
-      />
-
       {/* Top Breadcrumb & Step Navigation Bar */}
       <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-xs">
         <div className="flex flex-wrap items-center justify-between gap-4 pb-3 border-b border-slate-100">
@@ -241,146 +211,28 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
         {currentStep === "certification" && (
           <div className="flex flex-col gap-6">
             {!isCertificateReady ? (
-              <div className="rounded-2xl border border-slate-200 bg-white p-8 shadow-md">
-                <div className="flex items-center gap-3 mb-4">
-                  <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-red-600 text-white shadow-sm">
-                    <Award className="h-6 w-6" />
-                  </div>
+              <div className="mx-auto w-full max-w-2xl rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
+                <div className="mb-5 flex items-center gap-3">
+                  <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-100 text-blue-900"><Award className="h-6 w-6" /></div>
                   <div>
-                    <span className="inline-block rounded bg-red-100 px-2 py-0.5 text-[10px] font-black text-red-800 uppercase tracking-wide">
-                      Examination Completed
-                    </span>
-                    <h2 className="text-xl font-black text-slate-900 mt-0.5">
-                      Practice Report Details
-                    </h2>
-                    <p className="text-xs text-slate-500">
-                      Add your name and an optional profile photo to personalize your Vocabino practice report.
-                    </p>
+                    <span className="text-[10px] font-black uppercase tracking-wide text-blue-800">Practice completed</span>
+                    <h2 className="text-xl font-black text-slate-900">Personalise your practice report</h2>
                   </div>
                 </div>
-
-                <div className="mt-6 grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
-                  {/* Photo upload column */}
-                  <div className="md:col-span-4 rounded-2xl border-2 border-dashed border-slate-300 bg-slate-50/70 p-6 flex flex-col items-center justify-center text-center">
-                    <div className="relative h-36 w-28 rounded-lg overflow-hidden border-2 border-slate-400 bg-slate-200 flex items-center justify-center shadow-xs">
-                      {photoUrl ? (
-                        <img src={photoUrl} alt="Candidate" className="h-full w-full object-cover" />
-                      ) : (
-                        <div className="flex flex-col items-center justify-center">
-                          <User className="h-16 w-16 text-slate-400" />
-                          <span className="text-[9px] font-bold text-slate-500 uppercase mt-1">
-                            PHOTO
-                          </span>
-                        </div>
-                      )}
-                    </div>
-
-                    <button
-                      type="button"
-                      onClick={() => fileInputRef.current?.click()}
-                      className="mt-4 flex items-center gap-1.5 rounded-xl bg-[#002d62] px-4 py-2 text-xs font-bold text-white hover:bg-blue-950 transition cursor-pointer"
-                    >
-                      <Upload className="h-3.5 w-3.5" />
-                      {photoUrl ? "Change Photo" : "Upload Profile Photo"}
-                    </button>
-                    <span className="text-[10px] text-slate-400 mt-1">PNG or JPG portrait image</span>
-                  </div>
-
-                  {/* Form Details */}
-                  <div className="md:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <div>
-                      <label className="text-[11px] font-bold text-slate-600 uppercase">
-                        Candidate Full Name
-                      </label>
-                      <input
-                        type="text"
-                        value={candidateName}
-                        onChange={e => setCandidateName(e.target.value.toUpperCase())}
-                        className="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-xs font-bold text-slate-900 focus:border-red-500 focus:outline-none"
-                      />
-                    </div>
-
-                    <div>
-                      <label className="text-[11px] font-bold text-slate-600 uppercase">
-                        Optional Candidate Reference
-                      </label>
-                      <input
-                        type="text"
-                        value={candidateId}
-                        onChange={e => setCandidateId(e.target.value.toUpperCase())}
-                        placeholder="e.g. VOC-2026-001"
-                        className="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-xs font-bold text-slate-900 focus:border-red-500 focus:outline-none"
-                      />
-                      <span className="text-[10px] text-slate-400 mt-1 block">
-                        Use a non-sensitive reference only. Do not enter a passport number or government ID.
-                      </span>
-                    </div>
-
-                    <div>
-                      <label className="text-[11px] font-bold text-slate-600 uppercase">
-                        Date of Birth (DD/MM/YYYY)
-                      </label>
-                      <input
-                        type="text"
-                        value={dob}
-                        onChange={e => setDob(e.target.value)}
-                        className="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-xs font-semibold text-slate-900 focus:border-red-500 focus:outline-none"
-                      />
-                    </div>
-
-                    <div>
-                      <label className="text-[11px] font-bold text-slate-600 uppercase">
-                        Sex
-                      </label>
-                      <select
-                        value={sex}
-                        onChange={e => setSex(e.target.value as "M" | "F")}
-                        className="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-xs font-semibold text-slate-900 focus:border-red-500 focus:outline-none"
-                      >
-                        <option value="M">Male (M)</option>
-                        <option value="F">Female (F)</option>
-                      </select>
-                    </div>
-
-                    <div>
-                      <label className="text-[11px] font-bold text-slate-600 uppercase">
-                        Country or Region of Origin
-                      </label>
-                      <input
-                        type="text"
-                        value={countryOrigin}
-                        onChange={e => setCountryOrigin(e.target.value.toUpperCase())}
-                        className="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-xs font-semibold text-slate-900 focus:border-red-500 focus:outline-none"
-                      />
-                    </div>
-
-                    <div>
-                      <label className="text-[11px] font-bold text-slate-600 uppercase">
-                        First Language
-                      </label>
-                      <input
-                        type="text"
-                        value={firstLanguage}
-                        onChange={e => setFirstLanguage(e.target.value.toUpperCase())}
-                        className="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-xs font-semibold text-slate-900 focus:border-red-500 focus:outline-none"
-                      />
-                    </div>
-
-                    <div className="sm:col-span-2 mt-4 pt-3 border-t border-slate-200 flex items-center justify-between">
-                      <div className="flex items-center gap-1.5 text-xs text-slate-500">
-                        <ShieldCheck className="h-4 w-4 text-emerald-600" />
-                        <span>A local practice reference is available after all four skills are completed.</span>
-                      </div>
-
-                      <button
-                        onClick={() => setIsCertificateReady(true)}
-                        className="flex items-center gap-2 rounded-xl bg-red-600 px-6 py-2.5 text-xs font-extrabold text-white shadow-md hover:bg-red-700 transition cursor-pointer"
-                      >
-                        <Sparkles className="h-4 w-4" />
-                        Generate & View Practice Report
-                      </button>
-                    </div>
-                  </div>
+                <p className="mb-5 text-sm leading-6 text-slate-600">A name and a non-sensitive learner reference are optional. Do not enter passport numbers, government IDs or other sensitive information. The report is a Vocabino learning record, not an official IELTS result.</p>
+                <div className="grid gap-4 sm:grid-cols-2">
+                  <label className="text-xs font-bold text-slate-700">Optional learner name
+                    <input type="text" value={candidateName} onChange={e => setCandidateName(e.target.value)} placeholder="Your display name" className="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-sm font-medium text-slate-900 focus:border-blue-600 focus:outline-none" />
+                  </label>
+                  <label className="text-xs font-bold text-slate-700">Optional learner reference
+                    <input type="text" value={candidateId} onChange={e => setCandidateId(e.target.value)} placeholder="A reference you choose" className="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-sm font-medium text-slate-900 focus:border-blue-600 focus:outline-none" />
+                  </label>
+                </div>
+                <div className="mt-6 flex flex-col gap-3 border-t border-slate-100 pt-5 sm:flex-row sm:items-center sm:justify-between">
+                  <p className="text-xs leading-5 text-slate-500">A local reference is available only after all four skill attempts are recorded.</p>
+                  <button onClick={() => setIsCertificateReady(true)} className="inline-flex items-center justify-center gap-2 rounded-xl bg-blue-900 px-6 py-3 text-sm font-bold text-white hover:bg-blue-800">
+                    <Sparkles className="h-4 w-4" /> View practice report
+                  </button>
                 </div>
               </div>
             ) : (
