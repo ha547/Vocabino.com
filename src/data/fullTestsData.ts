@@ -2,16 +2,14 @@ import { FullIeltsTest } from "../types/ielts";
 
 export const fullIeltsTests: FullIeltsTest[] = Array.from({ length: 20 }, (_, i) => {
   const id = i + 1;
-  const difficulties: ("Standard Academic" | "High Stakes Academic" | "Official Cambridge Simulation")[] = [
-    "Official Cambridge Simulation",
-    "Standard Academic",
-    "High Stakes Academic",
-    "Official Cambridge Simulation",
+  const difficulties: ("Standard Academic Practice" | "Advanced Academic Practice")[] = [
+    "Standard Academic Practice",
+    "Advanced Academic Practice",
   ];
   const difficulty = difficulties[i % difficulties.length];
 
   const themes = [
-    "Cambridge Academic Mock Examination 1 • Science & Environment",
+    "Original Academic Practice Set 1 • Science & Environment",
     "Cambridge Academic Mock Examination 2 • Society & Urban Dynamics",
     "Cambridge Academic Mock Examination 3 • Technology & Cognitive Science",
     "Cambridge Academic Mock Examination 4 • Climate, Oceans & Ecology",
@@ -35,7 +33,7 @@ export const fullIeltsTests: FullIeltsTest[] = Array.from({ length: 20 }, (_, i)
 
   return {
     id,
-    title: `Full IELTS Academic Test ${id}`,
+    title: `Full IELTS Academic Practice Test ${id}`,
     subTitle: themes[i] || `Full 4-Skill Standard Academic Examination ${id}`,
     readingId: id,
     listeningId: id,
