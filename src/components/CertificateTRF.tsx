@@ -511,7 +511,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
 
   return (
     <div className="flex flex-col gap-6">
-      <div role="note" className="rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed text-blue-950"><strong>Important:</strong> This is a Vocabino-generated practice report based on platform activity. It is not an official IELTS Practice Progress Report and is not issued, endorsed or verified by IELTS, IDP, the British Council or Cambridge.</div>
+      <div role="note" className="rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed text-blue-950"><strong>Important:</strong> This is a Vocabino-generated practice report based on platform activity. It is not an official IELTS Test Report Form and is not issued, endorsed or verified by IELTS, IDP, the British Council or Cambridge.</div>
       {/* Hidden File Input for Photo Upload */}
       <input
         type="file"
@@ -876,6 +876,8 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
           </footer>
         </div>
       </div>
+
+        </div>
 
       {/* Verification instructions banner */}
       <div className="rounded-2xl border border-blue-200 bg-blue-50/60 p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
