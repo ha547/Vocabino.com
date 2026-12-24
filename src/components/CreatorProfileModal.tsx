@@ -79,7 +79,7 @@ export const CreatorProfileModal: React.FC<CreatorProfileModalProps> = ({
                   className="w-full h-full object-cover object-top"
                   referrerPolicy="no-referrer"
                 />
-                <span className="absolute -bottom-1 -right-1 flex h-6 w-6 sm:h-7 sm:w-7 items-center justify-center rounded-full bg-emerald-500 text-white ring-2 ring-[#09152b]" title="Verified Creator & Author">
+                <span className="absolute -bottom-1 -right-1 flex h-6 w-6 sm:h-7 sm:w-7 items-center justify-center rounded-full bg-emerald-500 text-white ring-2 ring-[#09152b]" title="Creator & Author">
                   <CheckCircle2 className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
                 </span>
               </div>
@@ -95,17 +95,14 @@ export const CreatorProfileModal: React.FC<CreatorProfileModalProps> = ({
 
                 {/* Key Meta Badges */}
                 <div className="flex flex-wrap items-center gap-2 pt-1 text-[11px] text-slate-300 font-medium">
-                  <span className="inline-flex items-center gap-1 rounded-md bg-white/10 px-2 py-0.5 border border-white/10">
-                    <Calendar className="h-3 w-3 text-amber-300" />
-                    <span>Born: 2003</span>
-                  </span>
+                  
                   <span className="inline-flex items-center gap-1 rounded-md bg-white/10 px-2 py-0.5 border border-white/10">
                     <MapPin className="h-3 w-3 text-emerald-300" />
-                    <span>Islamabad / Rawalpindi, Pakistan</span>
+                    <span>Pakistan</span>
                   </span>
                   <span className="inline-flex items-center gap-1 rounded-md bg-white/10 px-2 py-0.5 border border-white/10">
                     <GraduationCap className="h-3 w-3 text-blue-300" />
-                    <span>IIUI Alumnus / Scholar</span>
+                    <span>BS English student at IIUI</span>
                   </span>
                 </div>
               </div>
@@ -199,7 +196,7 @@ export const CreatorProfileModal: React.FC<CreatorProfileModalProps> = ({
               </div>
             </div>
 
-            {/* Official Credentials Strip */}
+            {/* Education and background */}
             <div className="rounded-2xl bg-slate-900 p-4 sm:p-5 text-white flex flex-col sm:flex-row items-center justify-between gap-4">
               <div className="flex items-center gap-3 text-left">
                 <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-blue-600/30 border border-blue-400/30 text-blue-300">
