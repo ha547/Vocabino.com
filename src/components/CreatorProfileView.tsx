@@ -243,7 +243,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
                   />
-                  <span className="absolute bottom-2 right-2 flex h-7 w-7 items-center justify-center rounded-full bg-emerald-500 text-white ring-2 ring-[#030e22] shadow-md" title="Verified Creator & Platform Owner">
+                  <span className="absolute bottom-2 right-2 flex h-7 w-7 items-center justify-center rounded-full bg-emerald-500 text-white ring-2 ring-[#030e22] shadow-md" title="Creator profile">
                     <CheckCircle2 className="h-4 w-4" />
                   </span>
                   <button
@@ -281,7 +281,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
                     <span className="text-slate-400">Status:</span>
                     <strong className="text-emerald-400 flex items-center gap-1">
                       <CheckCircle2 className="h-3.5 w-3.5" />
-                      Verified Official
+                      Independent Creator
                     </strong>
                   </div>
                 </div>
@@ -533,7 +533,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
             </p>
 
             <p>
-              Recognizing that existing commercial preparation materials frequently lock full-length simulations behind steep subscriptions, Hamid engineered a comprehensive testing portal comprising <strong className="text-slate-900">80 authentic modular practice tests</strong> (20 Reading, 20 Listening, 20 Writing, 20 Speaking) and <strong className="text-slate-900">20 complete 4-skill full simulation tests</strong> complete with automated timing, instant scoring, AI feedback, and official Test Report Form (TRF) generation.
+              Recognizing that existing commercial preparation materials frequently lock full-length simulations behind steep subscriptions, Hamid engineered a comprehensive testing portal comprising <strong className="text-slate-900">80 authentic modular practice tests</strong> (20 Reading, 20 Listening, 20 Writing, 20 Speaking) and <strong className="text-slate-900">20 complete 4-skill full simulation tests</strong> complete with automated timing, instant scoring, AI feedback, and Vocabino-generated practice reports.
             </p>
 
             <p>
@@ -591,10 +591,10 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
             <div className="rounded-2xl border border-amber-300 bg-gradient-to-br from-amber-50 to-yellow-50 p-5 space-y-2">
               <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-amber-900">
                 <ShieldCheck className="h-4 w-4 text-amber-600" />
-                <span>Verified Independent Platform</span>
+                <span>Independent Educational Project</span>
               </div>
               <p className="text-xs text-amber-950 font-medium leading-relaxed">
-                Vocabino is maintained under Hamid Ali's autonomous academic stewardship, adhering strictly to Cambridge ESOL and IDP alignment criteria.
+                Vocabino is maintained under Hamid Ali's autonomous academic stewardship, using an independent practice format informed by publicly available IELTS Academic information.
               </p>
             </div>
           </div>
