@@ -74,7 +74,8 @@ export interface UserTestAttempt {
   testId: number;
   completedAt: string;
   score?: number; // e.g. 34/40
-  band?: string;  // e.g. 7.5
+  band?: string;
+  answers?: Record<string, string>; // learner's objective answers, keyed by question index  // e.g. 7.5
   task1Response?: string;
   task2Response?: string;
   speakingTranscript?: string;
