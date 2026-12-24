@@ -7201,6 +7201,251 @@
           ]
         }
       ]
+    },
+    {
+      "id": 3,
+      "title": "IELTS Listening Practice Test 3",
+      "parts": [
+        {
+          "part": 1,
+          "script": "Part 1. You will hear a telephone conversation between Nadia Rahman and an employee at North Quay Repair Workshop. Nadia is arranging a bicycle repair.\n[pause]\nEmployee: North Quay Repair Workshop. How can I help?\nNadia: I need to book a service. The rear wheel has started making a clicking noise.\nEmployee: May I take your name?\nNadia: Nadia Rahman, R-A-H-M-A-N.\nEmployee: Is it a road bicycle or a mountain model?\nNadia: A hybrid, mainly used for commuting.\nEmployee: Thursday morning is available. Could you arrive at 9:30?\nNadia: Yes. How long will the inspection take?\nEmployee: About ninety minutes, unless we need to order a part.\nNadia: What is the inspection charge?\nEmployee: Twenty-eight pounds. If you approve extra work, we deduct that amount from the final bill.\nNadia: Should I bring anything?\nEmployee: Please bring the small key for the wheel lock. We recommend photographing the frame number before arriving.\nNadia: Where are you located?\nEmployee: Dock Lane, opposite the public library. Look for the blue door beside the loading bay.\nNadia: How can I pay?\nEmployee: By card or cash. We do not accept cheques.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "Customer's surname: ______",
+              "answer": "Rahman"
+            },
+            {
+              "type": "completion",
+              "q": "Type of bicycle: ______",
+              "answer": "hybrid"
+            },
+            {
+              "type": "completion",
+              "q": "Appointment day: ______",
+              "answer": "Thursday"
+            },
+            {
+              "type": "completion",
+              "q": "Appointment time: ______",
+              "answer": "9:30"
+            },
+            {
+              "type": "completion",
+              "q": "Usual inspection duration: ______ minutes",
+              "answer": "90"
+            },
+            {
+              "type": "completion",
+              "q": "Inspection charge: £______",
+              "answer": "28"
+            },
+            {
+              "type": "completion",
+              "q": "Customer must bring the wheel-lock ______.",
+              "answer": "key"
+            },
+            {
+              "type": "completion",
+              "q": "The workshop is opposite the public ______.",
+              "answer": "library"
+            },
+            {
+              "type": "completion",
+              "q": "The entrance has a ______ door.",
+              "answer": "blue"
+            },
+            {
+              "type": "mcq",
+              "q": "Which payment method is not accepted?",
+              "options": [
+                "Card",
+                "Cash",
+                "Cheque"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "part": 2,
+          "script": "Part 2. You will hear an announcement by the manager of Hillcrest Nature Reserve.\n[pause]\nWelcome to Hillcrest Nature Reserve. The visitor centre is the starting point for all marked walks. Collect a printed trail map from the desk near the main entrance. The shortest route is the Orchard Loop, which takes about forty minutes and is suitable for families with pushchairs. The Ridge Path takes two hours and includes steep sections.\nThe bird-watching hide is open. Approach it quietly from the eastern path. Binoculars can be borrowed from the information desk with a refundable deposit. Please do not feed the birds.\nThe café opens at ten thirty and serves hot drinks and light meals. Picnic tables are available outside. Drinking water is beside the toilets.\nThe reserve closes at six in the evening. Report damaged fencing or injured animals to a ranger. Rangers wear green jackets.\nGuided walks leave from the wooden shelter at eleven fifteen on Saturdays and Sundays. Register at the desk before ten forty-five.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "All marked walks begin at the visitor ______.",
+              "answer": "centre"
+            },
+            {
+              "type": "completion",
+              "q": "Trail maps are available near the main ______.",
+              "answer": "entrance"
+            },
+            {
+              "type": "completion",
+              "q": "The family route is called the ______ Loop.",
+              "answer": "Orchard"
+            },
+            {
+              "type": "completion",
+              "q": "The Orchard Loop takes about ______ minutes.",
+              "answer": "40"
+            },
+            {
+              "type": "completion",
+              "q": "The bird hide should be approached from the ______ path.",
+              "answer": "eastern"
+            },
+            {
+              "type": "completion",
+              "q": "Binoculars require a refundable ______.",
+              "answer": "deposit"
+            },
+            {
+              "type": "completion",
+              "q": "The café opens at ______.",
+              "answer": "10:30"
+            },
+            {
+              "type": "completion",
+              "q": "Drinking water is beside the ______.",
+              "answer": "toilets"
+            },
+            {
+              "type": "completion",
+              "q": "The reserve closes at ______ in the evening.",
+              "answer": "six"
+            },
+            {
+              "type": "completion",
+              "q": "Weekend guided walks leave from the wooden ______.",
+              "answer": "shelter"
+            }
+          ]
+        },
+        {
+          "part": 3,
+          "script": "Part 3. You will hear postgraduate students Farah and James discussing a research project about repair cafés with their supervisor.\n[pause]\nSupervisor: What question are you investigating?\nFarah: Why residents choose to repair household items or replace them. We are focusing on community repair cafés.\nJames: Three community centres were contacted, but only the Maple Centre confirmed an observation session.\nSupervisor: How will you collect evidence?\nFarah: Short interviews with visitors and volunteers. We will record the types of objects brought in, but will not photograph people without permission.\nJames: We planned to weigh discarded items, but the centres do not have suitable scales. Instead, we will classify each item and record whether it was repaired successfully.\nSupervisor: How many interviews?\nFarah: Around twenty-four in total. We will use the same questions at each session.\nJames: Observation will last four weeks. We will avoid the school holiday because attendance may be unusual.\nSupervisor: When will you analyse the results?\nFarah: In the first week of November. The computer room is booked for the data workshop.\nJames: The department research forum is on 19 November. The written report is due two days earlier.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "What is the main focus of the students' research?",
+              "options": [
+                "Why residents repair or replace household items",
+                "How professional shops set prices",
+                "How to design appliances"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "completion",
+              "q": "The confirmed observation site is the ______ Centre.",
+              "answer": "Maple"
+            },
+            {
+              "type": "completion",
+              "q": "The students will interview visitors and ______.",
+              "answer": "volunteers"
+            },
+            {
+              "type": "completion",
+              "q": "They will not photograph people without ______.",
+              "answer": "permission"
+            },
+            {
+              "type": "mcq",
+              "q": "Why did the students abandon the plan to weigh discarded objects?",
+              "options": [
+                "The objects were too valuable",
+                "The centres lacked suitable scales",
+                "The supervisor prohibited measurements"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "completion",
+              "q": "They will record whether each item was repaired ______.",
+              "answer": "successfully"
+            },
+            {
+              "type": "completion",
+              "q": "The target number of interviews is ______.",
+              "answer": "24"
+            },
+            {
+              "type": "completion",
+              "q": "The observation period will last ______ weeks.",
+              "answer": "four"
+            },
+            {
+              "type": "completion",
+              "q": "The students will analyse results in the first week of ______.",
+              "answer": "November"
+            },
+            {
+              "type": "completion",
+              "q": "The written report is due before the research ______.",
+              "answer": "forum"
+            }
+          ]
+        },
+        {
+          "part": 4,
+          "script": "Part 4. You will hear a lecture about acoustic monitoring in wildlife research.\n[pause]\nAcoustic monitoring uses sound recordings to study animals that may be difficult to observe directly. Microphones can be installed in forests, wetlands or urban green spaces and left to record at intervals. The files allow researchers to identify activity patterns without remaining at a site throughout the day.\nSome bats produce ultrasonic calls beyond the range of ordinary human hearing. Special detectors convert these signals into frequencies that can be stored and analysed. Call patterns may identify broad groups, although sound alone cannot always establish the species.\nEquipment must be positioned carefully. Wind can create noise that masks animal calls, while rain may damage microphones. Protective covers are used, and recordings from more than one night are compared. A single recording is not proof that a species permanently occupies a location.\nAutomated software scans large collections and flags likely animal sounds. It can confuse insect calls, machinery and bird vocalisations. Human experts review a sample of flagged files and check the system's errors. This checking process is called validation.\nRepeated recordings may show whether animal activity changes after a road is built or lighting is altered. Sound records alone cannot explain every cause, so researchers combine them with habitat surveys and weather information.\nCommunity groups can contribute recordings. Volunteers need training: they must label files consistently, record microphone positions and report equipment failures.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "Acoustic monitoring studies animals through sound ______.",
+              "answer": "recordings"
+            },
+            {
+              "type": "completion",
+              "q": "Many bat species produce ______ calls.",
+              "answer": "ultrasonic"
+            },
+            {
+              "type": "completion",
+              "q": "Detectors convert signals into frequencies that can be stored and ______.",
+              "answer": "analysed"
+            },
+            {
+              "type": "completion",
+              "q": "Wind noise can ______ animal calls.",
+              "answer": "mask"
+            },
+            {
+              "type": "completion",
+              "q": "Protective covers help prevent damage caused by ______.",
+              "answer": "rain"
+            },
+            {
+              "type": "completion",
+              "q": "Automated software flags ______ animal sounds.",
+              "answer": "likely"
+            },
+            {
+              "type": "completion",
+              "q": "Experts review files to check the system's ______.",
+              "answer": "errors"
+            },
+            {
+              "type": "completion",
+              "q": "The checking process is called ______.",
+              "answer": "validation"
+            },
+            {
+              "type": "completion",
+              "q": "Researchers combine recordings with habitat surveys and ______ information.",
+              "answer": "weather"
+            },
+            {
+              "type": "completion",
+              "q": "Volunteers must record the position of each ______.",
+              "answer": "microphone"
+            }
+          ]
+        }
+      ]
     }
   ],
   "writing": [
