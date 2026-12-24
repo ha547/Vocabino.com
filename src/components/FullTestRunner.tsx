@@ -87,6 +87,16 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
     { id: "certification" as StepType, label: "5. Practice Report", icon: Award, done: isCertificateReady },
   ];
 
+  if (!listeningTest || !readingTest || !writingTest || !speakingTest) {
+    return (
+      <div className="mx-auto max-w-2xl rounded-2xl border border-amber-200 bg-amber-50 p-6 text-slate-800">
+        <h2 className="text-lg font-bold">This full mock test is unavailable</h2>
+        <p className="mt-2 text-sm">A matching skill test could not be found. No other test has been substituted. Return to the full mock list and choose an available test.</p>
+        <button onClick={handleBack} className="mt-4 rounded-lg bg-slate-900 px-4 py-2 text-sm font-semibold text-white">Back to full tests</button>
+      </div>
+    );
+  }
+
   return (
     <div className="flex flex-col gap-6">
       {/* Top Breadcrumb & Step Navigation Bar */}
