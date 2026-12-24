@@ -1,9 +1,11 @@
-const CACHE_NAME = "vocabino-offline-v2";
+const RUNTIME_CACHE = "vocabino-runtime-v3";
+const OFFLINE_CACHE = "vocabino-offline-library";
+const OFFLINE_VERSION_KEY = "/__vocabino_offline_version__";
 const CORE_URLS = ["/", "/index.html", "/favicon.svg", "/manifest.webmanifest"];
 
 self.addEventListener("install", event => {
   event.waitUntil((async () => {
-    const cache = await caches.open(CACHE_NAME);
+    const cache = await caches.open(RUNTIME_CACHE);
     await Promise.all(CORE_URLS.map(async url => {
       try {
         const response = await fetch(url, { cache: "reload" });
@@ -19,55 +21,101 @@ self.addEventListener("install", event => {
 self.addEventListener("activate", event => {
   event.waitUntil((async () => {
     const keys = await caches.keys();
-    await Promise.all(keys.filter(key => key.startsWith("vocabino-offline-") && key !== CACHE_NAME).map(key => caches.delete(key)));
+    // Only rotate the small app-runtime cache. Never clear the user's offline library
+    // when the browser refreshes or a new service-worker version activates.
+    await Promise.all(keys.filter(key => key.startsWith("vocabino-runtime-") && key !== RUNTIME_CACHE).map(key => caches.delete(key)));
     await self.clients.claim();
   })());
 });
 
+async function getOfflineManifest() {
+  const response = await fetch("/offline-assets.json", { cache: "no-store" });
+  if (!response.ok) throw new Error("The offline resource list is unavailable. Connect to the internet and refresh Vocabino.");
+  const manifest = await response.json();
+  if (!manifest || typeof manifest.version !== "string" || !Array.isArray(manifest.assets)) {
+    throw new Error("Vocabino received an invalid offline resource list.");
+  }
+  const assets = Array.from(new Set([...CORE_URLS, ...manifest.assets].filter(url =>
+    typeof url === "string" && url.startsWith("/") && !url.startsWith("//")
+  )));
+  return { version: manifest.version, assets };
+}
+
+async function inspectOfflineLibrary() {
+  const manifest = await getOfflineManifest();
+  const cache = await caches.open(OFFLINE_CACHE);
+  const savedVersion = await cache.match(OFFLINE_VERSION_KEY);
+  const version = savedVersion ? await savedVersion.text() : null;
+  if (!version) return { status: "not-downloaded", version: manifest.version, total: manifest.assets.length };
+  if (version !== manifest.version) return { status: "update-available", version: manifest.version, total: manifest.assets.length };
+
+  let missing = 0;
+  for (const url of manifest.assets) {
+    if (!(await cache.match(url))) missing += 1;
+  }
+  return missing
+    ? { status: "incomplete", version: manifest.version, total: manifest.assets.length, missing }
+    : { status: "up-to-date", version: manifest.version, total: manifest.assets.length };
+}
+
 self.addEventListener("message", event => {
-  if (event.data?.type !== "DOWNLOAD_OFFLINE_PACK") return;
   const port = event.ports?.[0];
+  if (event.data?.type === "CHECK_OFFLINE_STATUS") {
+    event.waitUntil((async () => {
+      try {
+        port?.postMessage({ type: "offline-status", ...(await inspectOfflineLibrary()) });
+      } catch (error) {
+        port?.postMessage({ type: "error", message: error instanceof Error ? error.message : "Unable to check offline status." });
+      }
+    })());
+    return;
+  }
+
+  if (event.data?.type !== "DOWNLOAD_OFFLINE_PACK") return;
   event.waitUntil((async () => {
     try {
-      const response = await fetch("/offline-assets.json", { cache: "no-store" });
-      if (!response.ok) throw new Error("The offline resource list is unavailable. Please refresh Vocabino and try again.");
-      const assets = await response.json();
-      if (!Array.isArray(assets) || assets.length === 0) throw new Error("Vocabino's offline resource list is empty.");
+      const manifest = await getOfflineManifest();
+      const cache = await caches.open(OFFLINE_CACHE);
+      const savedVersionResponse = await cache.match(OFFLINE_VERSION_KEY);
+      const savedVersion = savedVersionResponse ? await savedVersionResponse.text() : null;
+      if (savedVersion === manifest.version) {
+        const current = await inspectOfflineLibrary();
+        if (current.status === "up-to-date") {
+          port?.postMessage({ type: "already-current", ...current });
+          return;
+        }
+      }
 
-      const urls = Array.from(new Set([...CORE_URLS, ...assets].filter(url =>
-        typeof url === "string" && url.startsWith("/") && !url.startsWith("//")
-      )));
-      const cache = await caches.open(CACHE_NAME);
-      const failed = [];
       let done = 0;
-
-      for (const url of urls) {
+      const failed = [];
+      for (const url of manifest.assets) {
         try {
           const assetResponse = await fetch(url, { cache: "reload" });
-          if (!assetResponse.ok || assetResponse.type === "opaque") {
-            throw new Error("HTTP " + assetResponse.status);
-          }
+          if (!assetResponse.ok || assetResponse.type === "opaque") throw new Error("HTTP " + assetResponse.status);
           await cache.put(url, assetResponse);
         } catch (error) {
           failed.push(url);
           console.warn("Vocabino could not save offline resource:", url, error);
         }
         done += 1;
-        port?.postMessage({ type: "progress", done, total: urls.length, failed: failed.length });
+        port?.postMessage({ type: "progress", done, total: manifest.assets.length, failed: failed.length });
       }
 
       if (failed.length) {
         port?.postMessage({
           type: "error",
           done,
-          total: urls.length,
+          total: manifest.assets.length,
           failed: failed.length,
-          message: failed.length + " of " + urls.length + " resources could not be saved. Connect to the internet and try again."
+          message: failed.length + " resources could not be saved. Your previous offline version has been kept; reconnect and try again."
         });
         return;
       }
 
-      port?.postMessage({ type: "complete", done, total: urls.length, failed: 0 });
+      await cache.put(OFFLINE_VERSION_KEY, new Response(manifest.version, {
+        headers: { "Content-Type": "text/plain" }
+      }));
+      port?.postMessage({ type: "complete", done, total: manifest.assets.length, version: manifest.version });
     } catch (error) {
       port?.postMessage({ type: "error", message: error instanceof Error ? error.message : "Offline download failed." });
     }
@@ -85,29 +133,35 @@ self.addEventListener("fetch", event => {
       try {
         const response = await fetch(request);
         if (response.ok) {
-          const cache = await caches.open(CACHE_NAME);
+          const cache = await caches.open(RUNTIME_CACHE);
           await cache.put("/", response.clone());
         }
         return response;
       } catch {
-        return (await caches.match(request)) || (await caches.match("/")) || (await caches.match("/index.html"));
+        return (await caches.match(request, { cacheName: OFFLINE_CACHE })) ||
+          (await caches.match(request, { cacheName: RUNTIME_CACHE })) ||
+          (await caches.match("/index.html", { cacheName: OFFLINE_CACHE })) ||
+          (await caches.match("/index.html", { cacheName: RUNTIME_CACHE })) ||
+          new Response("Vocabino is offline and this page is not saved on this device.", { status: 503 });
       }
     })());
     return;
   }
 
   const isAppAsset = url.pathname.startsWith("/assets/") ||
-    /\.(?:mp3|m4a|aac|wav|ogg|oga|flac|mp4|webm|html|json|txt|xml|pdf|csv|woff2?|ttf|otf|svg|png|jpe?g|webp|ico)$/i.test(url.pathname) ||
+    /\\.(?:mp3|m4a|aac|wav|ogg|oga|flac|mp4|webm|html|json|txt|xml|pdf|csv|woff2?|ttf|otf|svg|png|jpe?g|webp|ico)$/i.test(url.pathname) ||
     ["/favicon.svg", "/manifest.webmanifest", "/offline-assets.json", "/index.html"].includes(url.pathname);
 
   if (isAppAsset) {
     event.respondWith((async () => {
-      const cached = await caches.match(request);
-      if (cached) return cached;
+      const saved = await caches.match(request, { cacheName: OFFLINE_CACHE });
+      if (saved) return saved;
+      const runtime = await caches.match(request, { cacheName: RUNTIME_CACHE });
+      if (runtime) return runtime;
       try {
         const response = await fetch(request);
         if (response.ok) {
-          const cache = await caches.open(CACHE_NAME);
+          const cache = await caches.open(RUNTIME_CACHE);
           await cache.put(request, response.clone());
         }
         return response;
