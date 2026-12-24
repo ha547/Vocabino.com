@@ -139,7 +139,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
 
           {/* Breadcrumb path */}
           <div className="hidden sm:flex items-center gap-2 text-xs font-semibold text-slate-500">
-            <span>Vocabino Institute</span>
+            <span>Vocabino</span>
             <ChevronRight className="h-3.5 w-3.5 text-slate-400" />
             <span>Academic Leadership</span>
             <ChevronRight className="h-3.5 w-3.5 text-slate-400" />
@@ -184,12 +184,12 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
         <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           {/* Left Column: Creator Identity & Narrative Badges */}
           <div className="lg:col-span-8 space-y-4">
-            {/* Top Official Badge */}
+            {/* Creator profile */}
             <div className="inline-flex flex-wrap items-center gap-2 rounded-full bg-amber-400/20 px-3.5 py-1 text-xs font-extrabold uppercase tracking-wider text-amber-300 border border-amber-400/30 backdrop-blur-xs">
               <Sparkles className="h-3.5 w-3.5 text-amber-300" />
-              <span>Founder, Architect & Sole Owner</span>
+              <span>Founder & Creator</span>
               <span className="text-amber-300/50">•</span>
-              <span className="text-white">Vocabino Institute</span>
+              <span className="text-white">Vocabino</span>
             </div>
 
             {/* Name */}
@@ -204,14 +204,11 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
 
             {/* Key Metadata Pill Strip */}
             <div className="flex flex-wrap items-center gap-2 pt-2 text-xs sm:text-sm font-semibold text-slate-200">
-              <span className="inline-flex items-center gap-1.5 rounded-xl bg-white/10 px-3 py-1.5 border border-white/10 backdrop-blur-xs">
-                <Calendar className="h-4 w-4 text-amber-300" />
-                <span>Born: <strong>2003</strong></span>
-              </span>
+              
 
               <span className="inline-flex items-center gap-1.5 rounded-xl bg-white/10 px-3 py-1.5 border border-white/10 backdrop-blur-xs">
                 <MapPin className="h-4 w-4 text-emerald-300" />
-                <span>Islamabad / Rawalpindi, Pakistan</span>
+                <span>Pakistan</span>
               </span>
 
               <span className="inline-flex items-center gap-1.5 rounded-xl bg-white/10 px-3 py-1.5 border border-white/10 backdrop-blur-xs">
@@ -223,7 +220,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
             {/* Vision Quote Box */}
             <div className="rounded-2xl bg-white/5 border border-white/10 p-4 sm:p-5 mt-4 backdrop-blur-xs">
               <p className="font-serif text-sm sm:text-base italic leading-relaxed text-slate-100">
-                &ldquo;By synthesizing English linguistics, pedagogical assessment standards, and modern web engineering, Vocabino provides an accessible, authentic computer-delivered testing environment for students worldwide.&rdquo;
+                &ldquo;I combine English-language education and software development to build accessible IELTS-style practice resources and digital learning tools.&rdquo;
               </p>
               <div className="mt-2 text-xs font-bold text-amber-300">
                 — Hamid Ali, Founder & Author of <em>The Lost Happiness</em>
@@ -235,24 +232,24 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
           <div className="lg:col-span-4 flex flex-col items-center sm:items-start lg:items-center justify-center space-y-4">
             <div className="relative p-1 rounded-3xl bg-gradient-to-tr from-amber-400 via-yellow-200 to-blue-400 shadow-2xl w-full max-w-xs">
               <div className="rounded-[22px] bg-[#030e22] p-5 text-center flex flex-col items-center space-y-3">
-                {/* Official Portrait Photo on Profile */}
+                {/* Creator portrait Photo on Profile */}
                 <div className="relative overflow-hidden rounded-2xl ring-4 ring-amber-400/40 shadow-xl w-44 h-56 sm:w-48 sm:h-60 bg-slate-900 flex items-center justify-center group">
                   <img
                     src={pic1Src}
-                    alt="Hamid Ali - Founder & Creator, Vocabino Institute"
+                    alt="Hamid Ali - Founder & Creator, Vocabino"
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
                   />
-                  <span className="absolute bottom-2 right-2 flex h-7 w-7 items-center justify-center rounded-full bg-emerald-500 text-white ring-2 ring-[#030e22] shadow-md" title="Verified Creator & Platform Owner">
+                  <span className="absolute bottom-2 right-2 flex h-7 w-7 items-center justify-center rounded-full bg-emerald-500 text-white ring-2 ring-[#030e22] shadow-md" title="Creator & Platform Owner">
                     <CheckCircle2 className="h-4 w-4" />
                   </span>
                   <button
                     onClick={() =>
                       setActivePhotoModal({
                         src: pic1Src,
-                        title: "Hamid Ali — Official Portrait",
+                        title: "Hamid Ali — Creator portrait",
                         caption:
-                          "Founder, Lead Architect & Platform Owner of Vocabino Institute. Student of English Language & Literature at IIUI.",
+                          "Founder, Lead Architect & Platform Owner of Vocabino. Student of English Language & Literature at IIUI.",
                       })
                     }
                     aria-label="View photo in full size"
@@ -281,7 +278,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
                     <span className="text-slate-400">Status:</span>
                     <strong className="text-emerald-400 flex items-center gap-1">
                       <CheckCircle2 className="h-3.5 w-3.5" />
-                      Verified Official
+                      Creator
                     </strong>
                   </div>
                 </div>
@@ -345,7 +342,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
 
         {/* Two Photo Frames Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {/* PHOTO 1: Official Portrait */}
+          {/* PHOTO 1: Creator portrait */}
           <div className="group relative rounded-3xl border border-slate-200 bg-white p-4 shadow-md transition-all hover:shadow-lg">
             <div className="relative overflow-hidden rounded-2xl bg-slate-900 min-h-[380px] sm:min-h-[440px] flex items-center justify-center">
               <img
@@ -393,9 +390,9 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
                   onClick={() =>
                     setActivePhotoModal({
                       src: pic1Src,
-                      title: "Hamid Ali — Official Portrait",
+                      title: "Hamid Ali — Creator portrait",
                       caption:
-                        "Founder, Lead Architect & Platform Owner of Vocabino Institute. Student of English Language & Literature at IIUI.",
+                        "Founder, Lead Architect & Platform Owner of Vocabino. Student of English Language & Literature at IIUI.",
                     })
                   }
                   aria-label="View photo full size"
@@ -413,7 +410,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
                   Portrait Profile
                 </span>
                 <span className="rounded-md bg-amber-50 px-2.5 py-0.5 text-[10px] font-black text-amber-900 border border-amber-200">
-                  Official Portrait
+                  Creator portrait
                 </span>
               </div>
               <h3 className="font-serif text-lg font-bold text-slate-900">
@@ -529,11 +526,11 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
             </p>
 
             <p>
-              He is the <strong className="text-blue-950 font-black">creator, developer, and sole platform owner of Vocabino Institute</strong>. The platform was established as an independent educational technology project to eliminate the financial and logistical barriers that often hinder candidates preparing for international examinations such as IELTS Academic.
+              He is the <strong className="text-blue-950 font-black">creator, developer, and sole platform owner of Vocabino</strong>. The platform was established as an independent educational technology project to eliminate the financial and logistical barriers that often hinder candidates preparing for international examinations such as IELTS Academic.
             </p>
 
             <p>
-              Recognizing that existing commercial preparation materials frequently lock full-length simulations behind steep subscriptions, Hamid engineered a comprehensive testing portal comprising <strong className="text-slate-900">80 authentic modular practice tests</strong> (20 Reading, 20 Listening, 20 Writing, 20 Speaking) and <strong className="text-slate-900">20 complete 4-skill full simulation tests</strong> complete with automated timing, instant scoring, AI feedback, and official Test Report Form (TRF) generation.
+              Recognizing that existing commercial preparation materials frequently lock full-length simulations behind steep subscriptions, Hamid engineered a comprehensive testing portal comprising <strong className="text-slate-900">80 modular practice activities</strong> (20 Reading, 20 Listening, 20 Writing, 20 Speaking) and <strong className="text-slate-900">20 four-skill practice simulations</strong> complete with automated timing, instant scoring, AI feedback, and Vocabino practice-report generation.
             </p>
 
             <p>
@@ -555,8 +552,8 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
                 </div>
 
                 <div>
-                  <span className="text-slate-500 font-semibold block">Year of Birth:</span>
-                  <strong className="text-slate-900 text-sm">2003</strong>
+                  <span className="text-slate-500 font-semibold block"></span>
+                  
                 </div>
 
                 <div>
@@ -591,10 +588,10 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
             <div className="rounded-2xl border border-amber-300 bg-gradient-to-br from-amber-50 to-yellow-50 p-5 space-y-2">
               <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-amber-900">
                 <ShieldCheck className="h-4 w-4 text-amber-600" />
-                <span>Verified Independent Platform</span>
+                <span>Independent learning project</span>
               </div>
               <p className="text-xs text-amber-950 font-medium leading-relaxed">
-                Vocabino is maintained under Hamid Ali's autonomous academic stewardship, adhering strictly to Cambridge ESOL and IDP alignment criteria.
+                Vocabino is an independent learning project. Its practice activities are not produced, endorsed or verified by IELTS, the British Council, IDP or Cambridge.
               </p>
             </div>
           </div>
@@ -699,7 +696,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
             <span>Educational Engineering</span>
           </div>
           <h2 className="font-serif text-2xl sm:text-3xl font-black text-white">
-            Architecture of Vocabino Institute
+            Architecture of Vocabino
           </h2>
           <p className="text-xs sm:text-sm text-slate-300 max-w-3xl">
             Engineered by Hamid Ali from the ground up to solve critical deficiencies in conventional IELTS test prep portals.
@@ -712,9 +709,9 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
             <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-500/20 text-blue-300 border border-blue-400/30 font-black">
               01
             </div>
-            <h4 className="text-base font-bold text-white">Authentic Computer-Delivered UX</h4>
+            <h4 className="text-base font-bold text-white">IELTS-style timed practice interface</h4>
             <p className="text-xs text-slate-300 leading-relaxed">
-              Replicates the actual IDP and British Council exam interface with dual-pane reading passages, audio controls, live word counters, and strict timed countdown clocks.
+              Provides an independent practice interface with timed reading passages, audio controls, word counters and countdown timers. It is not the official IELTS test interface.
             </p>
           </div>
 
@@ -723,9 +720,9 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
             <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-amber-500/20 text-amber-300 border border-amber-400/30 font-black">
               02
             </div>
-            <h4 className="text-base font-bold text-white">Examiner Intelligence Brain</h4>
+            <h4 className="text-base font-bold text-white">Automated practice feedback</h4>
             <p className="text-xs text-slate-300 leading-relaxed">
-              Custom scoring matrix evaluating candidate writing across Task Achievement, Coherence & Cohesion, Lexical Resource, and Grammatical Range with instant Band feedback.
+              Automated feedback can comment on task response, coherence, vocabulary and grammar. It is a learning aid, not an examiner assessment or official band score.
             </p>
           </div>
 
@@ -734,9 +731,9 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
             <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 font-black">
               03
             </div>
-            <h4 className="text-base font-bold text-white">Cryptographic TRF Verification</h4>
+            <h4 className="text-base font-bold text-white">Local practice-record lookup</h4>
             <p className="text-xs text-slate-300 leading-relaxed">
-              Every completed full mock test generates an authentic Test Report Form with a unique verification code that can be verified in real time on Vocabino's public verification portal.
+              A completed mock can generate a Vocabino practice report. Its reference can be checked against a locally saved platform record; it does not verify an official IELTS result.
             </p>
           </div>
         </div>
@@ -746,7 +743,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
           <div className="flex items-center gap-3">
             <LingofiLogo size="sm" variant="white" />
             <span className="text-xs text-slate-400 font-semibold">
-              Vocabino Institute • Founded by Hamid Ali (IIUI)
+              Vocabino • Founded by Hamid Ali (IIUI)
             </span>
           </div>
 
