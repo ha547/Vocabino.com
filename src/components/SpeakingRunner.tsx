@@ -337,7 +337,7 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
         testId: test.id,
         completedAt: new Date().toISOString(),
         speakingTranscript: data.transcript || transcript,
-        band: data.analysis?.estimatedBand || "0.0",
+        ...(data.analysis?.estimatedBand ? { band: String(data.analysis.estimatedBand) } : {}),
       });
       setIsSaved(true);
       setTimeout(() => {
@@ -444,8 +444,7 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
         section: "speaking",
         testId: test.id,
         completedAt: new Date().toISOString(),
-        speakingTranscript: "No spoken answer recorded. Band 0.0 awarded for non-attempt.",
-        band: "0.0",
+        speakingTranscript: "No spoken answer was captured. No band score was assigned.",
       });
       setIsSaved(true);
     }
