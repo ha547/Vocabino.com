@@ -105,7 +105,7 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
     { id: "reading" as StepType, label: "2. Reading", icon: BookOpen, done: isReadingDone },
     { id: "writing" as StepType, label: "3. Writing", icon: PenTool, done: isWritingDone },
     { id: "speaking" as StepType, label: "4. Speaking", icon: Mic, done: isSpeakingDone },
-    { id: "certification" as StepType, label: "5. TRF Certificate", icon: Award, done: isCertificateReady },
+    { id: "certification" as StepType, label: "5. Practice Report", icon: Award, done: isCertificateReady },
   ];
 
   return (
@@ -254,7 +254,7 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
                       Candidate Details & Biometric Photo Verification
                     </h2>
                     <p className="text-xs text-slate-500">
-                      Please enter your candidate credentials and upload your passport photo to generate your official Lingofi Test Report Form.
+                      Please enter your candidate credentials and upload your passport photo to generate your Vocabino practice report.
                     </p>
                   </div>
                 </div>
@@ -312,7 +312,7 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
                         className="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-xs font-bold text-slate-900 focus:border-red-500 focus:outline-none"
                       />
                       <span className="text-[10px] text-slate-400 mt-1 block">
-                        Your passport number is used as your official Candidate Number on the TRF certificate.
+                        Your passport number is used as your practice record ID on the TRF certificate.
                       </span>
                     </div>
 
