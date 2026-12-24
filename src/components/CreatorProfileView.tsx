@@ -139,7 +139,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
 
           {/* Breadcrumb path */}
           <div className="hidden sm:flex items-center gap-2 text-xs font-semibold text-slate-500">
-            <span>Vocabino Institute</span>
+            <span>Vocabino IELTS Practice</span>
             <ChevronRight className="h-3.5 w-3.5 text-slate-400" />
             <span>Academic Leadership</span>
             <ChevronRight className="h-3.5 w-3.5 text-slate-400" />
@@ -189,7 +189,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
               <Sparkles className="h-3.5 w-3.5 text-amber-300" />
               <span>Founder, Architect & Sole Owner</span>
               <span className="text-amber-300/50">•</span>
-              <span className="text-white">Vocabino Institute</span>
+              <span className="text-white">Vocabino IELTS Practice</span>
             </div>
 
             {/* Name */}
@@ -239,7 +239,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
                 <div className="relative overflow-hidden rounded-2xl ring-4 ring-amber-400/40 shadow-xl w-44 h-56 sm:w-48 sm:h-60 bg-slate-900 flex items-center justify-center group">
                   <img
                     src={pic1Src}
-                    alt="Hamid Ali - Founder & Creator, Vocabino Institute"
+                    alt="Hamid Ali - Founder & Creator, Vocabino IELTS Practice"
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
                   />
@@ -252,7 +252,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
                         src: pic1Src,
                         title: "Hamid Ali — Creator Portrait",
                         caption:
-                          "Founder, Lead Architect & Platform Owner of Vocabino Institute. Student of English Language & Literature at IIUI.",
+                          "Founder, Lead Architect & Platform Owner of Vocabino IELTS Practice. Student of English Language & Literature at IIUI.",
                       })
                     }
                     aria-label="View photo in full size"
@@ -393,9 +393,9 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
                   onClick={() =>
                     setActivePhotoModal({
                       src: pic1Src,
-                      title: "Hamid Ali — Official Portrait",
+                      title: "Hamid Ali — Creator Portrait",
                       caption:
-                        "Founder, Lead Architect & Platform Owner of Vocabino Institute. Student of English Language & Literature at IIUI.",
+                        "Founder, Lead Architect & Platform Owner of Vocabino IELTS Practice. Student of English Language & Literature at IIUI.",
                     })
                   }
                   aria-label="View photo full size"
@@ -413,7 +413,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
                   Portrait Profile
                 </span>
                 <span className="rounded-md bg-amber-50 px-2.5 py-0.5 text-[10px] font-black text-amber-900 border border-amber-200">
-                  Official Portrait
+                  Creator Portrait
                 </span>
               </div>
               <h3 className="font-serif text-lg font-bold text-slate-900">
@@ -529,7 +529,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
             </p>
 
             <p>
-              He is the <strong className="text-blue-950 font-black">creator, developer, and sole platform owner of Vocabino Institute</strong>. The platform was established as an independent educational technology project to eliminate the financial and logistical barriers that often hinder candidates preparing for international examinations such as IELTS Academic.
+              He is the <strong className="text-blue-950 font-black">creator, developer, and sole platform owner of Vocabino IELTS Practice</strong>. The platform was established as an independent educational technology project to eliminate the financial and logistical barriers that often hinder candidates preparing for international examinations such as IELTS Academic.
             </p>
 
             <p>
@@ -699,7 +699,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
             <span>Educational Engineering</span>
           </div>
           <h2 className="font-serif text-2xl sm:text-3xl font-black text-white">
-            Architecture of Vocabino Institute
+            Architecture of Vocabino IELTS Practice
           </h2>
           <p className="text-xs sm:text-sm text-slate-300 max-w-3xl">
             Engineered by Hamid Ali from the ground up to solve critical deficiencies in conventional IELTS test prep portals.
@@ -734,7 +734,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
             <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 font-black">
               03
             </div>
-            <h4 className="text-base font-bold text-white">Cryptographic TRF Verification</h4>
+            <h4 className="text-base font-bold text-white">Practice-record limitations</h4>
             <p className="text-xs text-slate-300 leading-relaxed">
               Completed mock tests can generate a Vocabino practice report with a unique platform reference that can be checked through Vocabino's practice-record portal. It is not an official IELTS Test Report Form.
             </p>
@@ -746,7 +746,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
           <div className="flex items-center gap-3">
             <LingofiLogo size="sm" variant="white" />
             <span className="text-xs text-slate-400 font-semibold">
-              Vocabino Institute • Founded by Hamid Ali (IIUI)
+              Vocabino IELTS Practice • Founded by Hamid Ali (IIUI)
             </span>
           </div>
 
