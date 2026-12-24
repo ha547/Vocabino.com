@@ -50,6 +50,8 @@ jobs:
     name: Deploy Vocabino to Cloudflare Workers
     needs: verify
     runs-on: ubuntu-latest
+    env:
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
     if: ${{ github.event_name == 'workflow_dispatch' || github.ref == 'refs/heads/main' }}
     steps:
       - name: Checkout repository
@@ -76,12 +78,8 @@ jobs:
 
       - name: Configure Groq AI secret when supplied
         if: ${{ env.GROQ_API_KEY != '' }}
-        env:
-          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         run: printf '%s' "$GROQ_API_KEY" | npx wrangler secret put GROQ
 
       - name: Warn when Groq AI secret is not configured
         if: ${{ env.GROQ_API_KEY == '' }}
-        env:
-          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         run: echo "::warning::Cloudflare deployment is live, but AI evaluation is disabled until GROQ_API_KEY is added to GitHub Actions secrets."
