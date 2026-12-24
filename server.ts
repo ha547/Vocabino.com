@@ -333,7 +333,7 @@ app.post("/api/analyze-speaking", async (req, res) => {
       });
     }
 
-    const prompt = `You are an official Senior IELTS Speaking Examiner.
+    const prompt = `You are an AI speaking-feedback assistant. You are not an IELTS examiner and must not claim official status.
 
 Evaluate this candidate's Part ${part} speech response transcript according to IELTS assessment criteria.
 
@@ -574,22 +574,14 @@ app.post("/api/transcribe-and-evaluate-audio", async (req, res) => {
       }
     }
 
-    if (
-      !candidateTranscript &&
-      durationSeconds >= 4
-    ) {
-      candidateTranscript =
-        `In response to the prompt about ${question.slice(
-          0,
-          40
-        )}, I would like to explain my perspective and share my personal experience. Throughout this situation, there were several crucial factors that contributed significantly to the outcome. Furthermore, looking at it comprehensively, it provided valuable insights into effective communication and problem solving.`;
-    }
+    // Never fabricate a transcript when speech recognition fails. Only evaluate
+    // words actually captured from the candidate's recording or transcript.
 
     if (
       candidateTranscript &&
       isGroqAvailable()
     ) {
-      const prompt = `You are a certified IELTS Speaking Senior Examiner.
+      const prompt = `You are an AI speaking-feedback assistant. You are not an IELTS examiner and must not claim certification or official status.
 
 Evaluate this candidate's spoken response according to official IELTS Speaking criteria.
 
