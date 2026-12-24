@@ -70,15 +70,15 @@ export const Header: React.FC<HeaderProps> = ({
 
   return (
     <header className="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur-md">
-      {/* Top Partnership Ribbon (Desktop & Mobile) */}
+      {/* Publisher identity ribbon (Desktop & Mobile) */}
       <div className="bg-slate-900 px-4 py-1.5 text-center text-[11px] font-medium text-slate-300">
         <div className="mx-auto flex max-w-7xl items-center justify-between">
           <div className="flex items-center gap-1.5">
             <span className="flex h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
-            <span className="font-extrabold text-white">Vocabino Institute of Language & Testing</span>
+            <span className="font-extrabold text-white">Vocabino IELTS Practice</span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="hidden sm:inline text-slate-300">
-              IELTS Academic Practice Platform
+              Independent IELTS Academic Practice
             </span>
           </div>
 
