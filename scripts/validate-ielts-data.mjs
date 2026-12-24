@@ -56,6 +56,13 @@ for (const test of readingTests) {
     if (question.type === "tfng") {
       assert(["TRUE", "FALSE", "NOT GIVEN"].includes(String(question.answer).toUpperCase()), `Reading ${test.id} Q${index + 1}: invalid TRUE/FALSE/NOT GIVEN key.`);
     }
+    assert(typeof question.q === "string" && question.q.trim().length > 0, `Reading ${test.id} Q${index + 1}: empty question prompt.`);
+    if (question.type === "completion" || question.type === "short") {
+      const passageText = normalize(test.passages.join(" "));
+      const answerVariants = String(question.answer).split("|").map(normalize).filter(answer => answer.length >= 4);
+      assert(answerVariants.length === 0 || answerVariants.some(answer => passageText.includes(answer)),
+        `Reading ${test.id} Q${index + 1}: answer key is not textually supported by its passages; review manually.`);
+    }
     const prompt = normalize(question.q);
     promptCounts.set(prompt, (promptCounts.get(prompt) ?? 0) + 1);
   }
