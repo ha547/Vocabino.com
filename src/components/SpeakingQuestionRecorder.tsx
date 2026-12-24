@@ -639,7 +639,7 @@ export const SpeakingQuestionRecorder: React.FC<SpeakingQuestionRecorderProps> =
                     <div className="flex items-center justify-between font-bold text-slate-800 mb-0.5">
                       <span>Grammar & Accuracy</span>
                       <span className="text-emerald-700 text-[11px]">
-                        Band {aiAnalysis.grammarScore?.band || "6.5"}
+                        Band {aiAnalysis.grammarScore?.band || "—"}
                       </span>
                     </div>
                     <p className="text-[11px] text-slate-600 leading-relaxed">
