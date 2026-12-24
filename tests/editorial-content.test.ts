@@ -29,3 +29,13 @@ test("editorial guides do not contain candidate credentials or invented engageme
     assert.equal(serialized.includes(prohibited), false, "unexpected synthetic claim: " + prohibited);
   }
 });
+
+
+test("automated feedback prompts do not claim official IELTS examiner credentials", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const server = await readFile(new URL("../server.ts", import.meta.url), "utf8");
+  assert.equal(server.includes("certified IELTS Academic Writing Senior Examiner"), false);
+  assert.match(server, /You are an AI IELTS Academic Writing feedback assistant/);
+  assert.match(server, /You are not an IELTS examiner/);
+  assert.equal(server.includes("examiner-intelligence-brain"), false);
+});
