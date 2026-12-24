@@ -51,16 +51,16 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
 
 
   // Retrieve underlying tests from database
-  const listeningTest = database.listening.find(t => t.id === test.listeningId) || database.listening[0];
-  const readingTest = database.reading.find(t => t.id === test.readingId) || database.reading[0];
-  const writingTest = database.writing.find(t => t.id === test.writingId) || database.writing[0];
-  const speakingTest = database.speaking.find(t => t.id === test.speakingId) || database.speaking[0];
+  const listeningTest = database.listening.find(t => t.id === test.listeningId);
+  const readingTest = database.reading.find(t => t.id === test.readingId);
+  const writingTest = database.writing.find(t => t.id === test.writingId);
+  const speakingTest = database.speaking.find(t => t.id === test.speakingId);
 
   // Check which sections are done
-  const isListeningDone = !!progress.attempts[`listening_${test.listeningId}`];
-  const isReadingDone = !!progress.attempts[`reading_${test.readingId}`];
-  const isWritingDone = !!progress.attempts[`writing_${test.writingId}`];
-  const isSpeakingDone = !!progress.attempts[`speaking_${test.speakingId}`];
+  const isListeningDone = !!(progress.attempts[`listening-${test.listeningId}`] || progress.attempts[`listening_${test.listeningId}`]);
+  const isReadingDone = !!(progress.attempts[`reading-${test.readingId}`] || progress.attempts[`reading_${test.readingId}`]);
+  const isWritingDone = !!(progress.attempts[`writing-${test.writingId}`] || progress.attempts[`writing_${test.writingId}`]);
+  const isSpeakingDone = !!(progress.attempts[`speaking-${test.speakingId}`] || progress.attempts[`speaking_${test.speakingId}`]);
 
   const handleStepTransition = (targetStep: StepType) => {
     stopAllActiveMedia();
@@ -150,7 +150,7 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
         {currentStep === "listening" && (
           <ListeningRunner
             test={listeningTest}
-            onBack={() => handleStepTransition("reading")}
+            onBack={handleBack}
             onComplete={() => {
               stopAllActiveMedia();
               onComplete();
@@ -162,7 +162,7 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
         {currentStep === "reading" && (
           <ReadingRunner
             test={readingTest}
-            onBack={() => handleStepTransition("writing")}
+            onBack={() => handleStepTransition("listening")}
             onComplete={() => {
               stopAllActiveMedia();
               onComplete();
@@ -174,7 +174,7 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
         {currentStep === "writing" && (
           <WritingRunner
             test={writingTest}
-            onBack={() => handleStepTransition("speaking")}
+            onBack={() => handleStepTransition("reading")}
             onComplete={() => {
               stopAllActiveMedia();
               onComplete();
