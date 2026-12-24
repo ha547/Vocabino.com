@@ -384,7 +384,7 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
         testId: test.id,
         completedAt: new Date().toISOString(),
         speakingTranscript: transcript,
-        band: data.analysis?.estimatedBand || "0.0",
+        ...(data.analysis?.estimatedBand ? { band: String(data.analysis.estimatedBand) } : {}),
       });
       setIsSaved(true);
       setTimeout(() => {
