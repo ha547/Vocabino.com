@@ -153,7 +153,7 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
     }
   };
 
-  // Run the AI Bit-Matching and Pattern Accuracy Evaluation
+  // Run the practice-record reference check
   const runAccuracyScan = async (detectedCode: string | null) => {
     setIsScanning(true);
     setVerificationResult(null);
@@ -227,15 +227,15 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
     setIsScanning(true);
     setVerificationResult(null);
     setScanProgress(25);
-    setScanStep("Validating institutional cryptographic structure...");
+    setScanStep("Checking Vocabino reference format...");
 
     await new Promise(r => setTimeout(r, 350));
     setScanProgress(60);
-    setScanStep("Cross-validating personal details against embedded cryptographic token...");
+    setScanStep("Comparing entered details with the practice-record reference...");
 
     await new Promise(r => setTimeout(r, 350));
     setScanProgress(85);
-    setScanStep("Verifying claimed scores (e.g. 8 or 8.0) against encrypted band codes...");
+    setScanStep("Comparing the entered practice estimates with the reference...");
 
     await new Promise(r => setTimeout(r, 300));
     setScanProgress(100);
@@ -267,15 +267,15 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
       });
     } else {
       const sample = generateTrfSecurityCode(
-        "ALEXANDER MORGAN",
-        "P98421049B",
-        "05/SEP/2026",
-        "LF084",
+        "DEMO LEARNER",
+        "DEMO-0001",
+        "24/DEC/2026",
+        "VBP",
         { listening: 8.5, reading: 8.0, writing: 7.5, speaking: 8.0 }
       );
       setSearchCode(sample.trfNumber);
-      setCandidateName("ALEXANDER MORGAN");
-      setCandidateId("P98421049B");
+      setCandidateName("DEMO LEARNER");
+      setCandidateId("DEMO-0001");
       // Use "8" to clearly show "8" works identically to "8.0"
       setClaimedOverall("8");
       setClaimedListening("8.5");
@@ -305,7 +305,7 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
 
   return (
     <div className="flex flex-col gap-6 pb-20">
-      <div role="note" className="rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed text-blue-950"><strong>Important:</strong> This tool checks Vocabino-generated practice records only. It cannot verify, authenticate or replace an official official IELTS Test Report Form.</div>
+      <div role="note" className="rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed text-blue-950"><strong>Important:</strong> This tool checks Vocabino-generated practice records only. It cannot verify, matchingate or replace an official official IELTS Test Report Form.</div>
       {/* Hidden File Input */}
       <input
         type="file"
@@ -322,9 +322,9 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
             <div className="flex items-center gap-2 mb-2">
               <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/20 border border-emerald-400/40 px-3 py-0.5 text-xs font-bold text-emerald-200 uppercase tracking-wide">
                 <ShieldCheck className="h-3.5 w-3.5 text-emerald-400" />
-                Certificate verified through manual check is a Vocabino practice-record check
+                Reference matches a Vocabino practice record
               </span>
-              <span className="text-xs text-slate-300">Direct Institutional Protocol</span>
+              <span className="text-xs text-slate-300">Local practice-record lookup</span>
             </div>
             <h1 className="text-2xl sm:text-3xl font-black tracking-tight text-white">
               Vocabino Practice Report Check
@@ -340,7 +340,7 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
               className="flex items-center gap-2 rounded-xl bg-emerald-600 px-4 py-2.5 text-xs font-black text-white hover:bg-emerald-500 transition shadow-md cursor-pointer"
             >
               <Sparkles className="h-4 w-4" />
-              Autofill Sample Practice Record
+              Load clearly labelled demo record
             </button>
 
             {onBackToApp && (
@@ -386,7 +386,7 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
 
       {/* Verification Layout */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-        {/* Left Form: Inputs for Pattern Code, Personal Details, and Bands */}
+        {/* Left Form: Inputs for Reference Code, Personal Details, and Bands */}
         <div className="lg:col-span-6 flex flex-col gap-4">
           {activeTab === "upload" && (
             <div
@@ -406,7 +406,7 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
                 type="button"
                 className="mt-3 rounded-xl bg-blue-600 px-3.5 py-1.5 text-xs font-bold text-white pointer-events-none"
               >
-                Browse Certificate File
+                Select a practice-report file
               </button>
             </div>
           )}
@@ -686,18 +686,18 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
               </div>
               <h3 className="text-sm font-bold text-slate-800">Awaiting Verification Submission</h3>
               <p className="text-xs text-slate-500 mt-1 max-w-sm leading-relaxed">
-                Enter the Practice Record Reference, Candidate Name/ID, and Band Scores on the left, or click <strong>"Autofill Sample Practice Record"</strong> above to test with a sample practice record.
+                Enter the Practice Record Reference, Candidate Name/ID, and Band Scores on the left, or click <strong>"Load clearly labelled demo record"</strong> above to test with a sample practice record.
               </p>
             </div>
           )}
         </div>
       </div>
 
-      {/* Institutional Guarantee Footer */}
+      {/* About this practice-record check */}
       <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
         <h3 className="text-sm font-extrabold text-slate-900 flex items-center gap-2">
           <BadgeCheck className="h-4 w-4 text-blue-600" />
-          Direct About Vocabino practice-record checks
+          About Vocabino practice-record checks
         </h3>
         <p className="text-xs text-slate-600 mt-1 leading-relaxed">
           Vocabino practice reports can be checked against records stored by this platform. This is not an IELTS examination-board verification service.
@@ -724,7 +724,7 @@ const VerificationDossierCard: React.FC<{
       reader.onload = ev => {
         const dataUrl = ev.target?.result as string;
         setCandidatePhoto(dataUrl);
-        localStorage.setItem("lingofi_candidate_photo", dataUrl);
+        localStorage.setItem("vocabino_practice_profile_photo", dataUrl);
       };
       reader.readAsDataURL(file);
     }
@@ -777,10 +777,10 @@ const VerificationDossierCard: React.FC<{
               >
                 {result.isAuthentic
                   ? "STATUS: Vocabino practice record"
-                  : "STATUS: INVALID / TAMPER DETECTED"}
+                  : "STATUS: NO MATCH"}
               </span>
               <span className="text-xs font-mono font-bold text-slate-400">
-                Accuracy: {result.accuracyScore}%
+                Reference check: {result.accuracyScore}%
               </span>
             </div>
             <p className="text-xs text-slate-600 mt-0.5">{result.auditMessage}</p>
@@ -789,7 +789,7 @@ const VerificationDossierCard: React.FC<{
 
         <div className="text-right">
           <span className="text-[10px] font-bold uppercase text-slate-400 block">
-            Pattern Code
+            Reference Code
           </span>
           <span className="font-mono text-xs font-black text-blue-900">
             {result.trfNumber}
@@ -803,10 +803,10 @@ const VerificationDossierCard: React.FC<{
           <BadgeCheck className="h-5 w-5 text-emerald-700 shrink-0 mt-0.5" />
           <div>
             <div className="text-xs font-black uppercase tracking-wide text-emerald-900">
-              Certificate verified through manual check is a Vocabino practice-record check.
+              Reference matches a Vocabino practice record.
             </div>
             <p className="text-[11px] text-emerald-800 mt-0.5 leading-relaxed">
-              This credential has passed manual candidate identity confirmation, personal token checking, and cryptographic pattern validation against central assessment records.
+              The entered details match the Vocabino reference pattern. This does not confirm a person's identity, test attendance or an official IELTS result.
             </p>
           </div>
         </div>
@@ -1129,7 +1129,7 @@ const VerificationDossierCard: React.FC<{
                 All Patterns Matched
               </span>
               <h4 className="mt-1 text-sm font-black text-emerald-950">
-                A certificate verified through manual check is a Vocabino practice-record check
+                A certificate matched against the Vocabino reference pattern is a Vocabino practice-record check
               </h4>
             </div>
             <span className="text-[11px] font-bold text-emerald-800 bg-emerald-100 px-2.5 py-1 rounded-md border border-emerald-300">
@@ -1143,7 +1143,7 @@ const VerificationDossierCard: React.FC<{
 
           {/* Photo Upload & Certificate Controls */}
           <div className="flex flex-col sm:flex-row items-center gap-4 bg-white p-4 rounded-xl border border-emerald-200">
-            {/* Candidate Photo Box */}
+            {/* Optional learner image Box */}
             <div className="relative h-28 w-24 rounded-lg border-2 border-slate-300 bg-slate-100 flex items-center justify-center overflow-hidden shrink-0 shadow-2xs">
               {candidatePhoto ? (
                 <img
@@ -1161,7 +1161,7 @@ const VerificationDossierCard: React.FC<{
 
             <div className="flex-1 space-y-2 text-center sm:text-left">
               <span className="text-xs font-black text-slate-900 block">
-                Candidate Photograph & Practice Report
+                Optional learner imagegraph & Practice Report
               </span>
               <p className="text-[11px] text-slate-500">
                 {candidatePhoto 
@@ -1184,7 +1184,7 @@ const VerificationDossierCard: React.FC<{
                   className="flex items-center gap-1.5 rounded-lg bg-emerald-700 px-3.5 py-2 text-xs font-bold text-white hover:bg-emerald-800 transition cursor-pointer shadow-xs"
                 >
                   <Upload className="h-3.5 w-3.5" />
-                  {candidatePhoto ? "Change Photo" : "Upload Candidate Photo"}
+                  {candidatePhoto ? "Change Photo" : "Upload Optional learner image"}
                 </button>
 
                 {onViewCertificate && (
@@ -1194,7 +1194,7 @@ const VerificationDossierCard: React.FC<{
                     className="flex items-center gap-1.5 rounded-lg bg-[#002d62] px-4 py-2 text-xs font-bold text-white hover:bg-blue-900 transition cursor-pointer shadow-xs"
                   >
                     <FileCheck className="h-3.5 w-3.5" />
-                    Get Your Certificate
+                    View practice report
                   </button>
                 )}
 
@@ -1204,7 +1204,7 @@ const VerificationDossierCard: React.FC<{
                   className="flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-xs font-bold text-slate-800 hover:bg-slate-50 transition cursor-pointer shadow-2xs"
                 >
                   <Printer className="h-3.5 w-3.5 text-slate-700" />
-                  Print Certificate
+                  Print practice report
                 </button>
               </div>
             </div>
@@ -1215,10 +1215,10 @@ const VerificationDossierCard: React.FC<{
             <AlertTriangle className="h-5 w-5 text-amber-800 shrink-0 mt-0.5" />
             <div className="space-y-1">
               <span className="font-black text-amber-950 block">
-                CRITICAL NOTICE: If you lose a pattern key your certificate won't be regenerated.
+                PRACTICE RECORD NOTE:
               </span>
               <p className="text-[11px] text-amber-900 leading-relaxed">
-                When taking or saving your certificate for the first time, make sure to keep your pattern key (<span className="font-mono font-bold text-amber-950">{result.trfNumber}</span>) safely recorded. Under Lingofi examination regulations: if you lose a pattern key your certificate won't be regenerated. It can be verified at lingofi.
+                Keep a copy of your practice-record reference (<span className="font-mono font-bold text-amber-950">{result.trfNumber}</span>) safely recorded. This reference is for a local Vocabino practice-record lookup only.
               </p>
             </div>
           </div>
