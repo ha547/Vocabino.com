@@ -323,7 +323,7 @@ export const ReadingRunner: React.FC<ReadingRunnerProps> = ({ test, onBack, onCo
           <div className="max-h-[640px] overflow-y-auto pr-3 space-y-6">
             {test.questions.map((q, idx) => {
               const pRange = passageQuestionRanges[activePassage];
-              if (idx < pRange.start || idx > pRange.end) return null;
+              if (!isSubmitted && (idx < pRange.start || idx > pRange.end)) return null;
 
               const userVal = userAnswers[idx];
               const isCorrect = isAnswerCorrect(userVal, q.answer);
