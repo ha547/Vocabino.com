@@ -4,19 +4,21 @@ import { ieltsDatabase } from "./data/ieltsData";
 import { loadProgress, resetSectionProgress, ProgressState } from "./utils/storage";
 import { Header, NavTab } from "./components/Header";
 import { Dashboard } from "./components/Dashboard";
-import { SectionListView } from "./components/SectionListView";
-import { ReadingRunner } from "./components/ReadingRunner";
-import { ListeningRunner } from "./components/ListeningRunner";
-import { WritingRunner } from "./components/WritingRunner";
-import { SpeakingRunner } from "./components/SpeakingRunner";
-import { FormatGuide } from "./components/FormatGuide";
-import { CertificateTRF } from "./components/CertificateTRF";
-import { FullTestListView } from "./components/FullTestListView";
-import { FullTestRunner } from "./components/FullTestRunner";
-import { CertificateVerificationPortal } from "./components/CertificateVerificationPortal";
-import { IeltsVideoHub } from "./components/IeltsVideoHub";
-import { CreatorProfileView } from "./components/CreatorProfileView";
-import { PromotionsView } from "./components/PromotionsView";
+const SectionListView = React.lazy(() => import("./components/SectionListView").then(m => ({ default: m.SectionListView })));
+const ReadingRunner = React.lazy(() => import("./components/ReadingRunner").then(m => ({ default: m.ReadingRunner })));
+const ListeningRunner = React.lazy(() => import("./components/ListeningRunner").then(m => ({ default: m.ListeningRunner })));
+const WritingRunner = React.lazy(() => import("./components/WritingRunner").then(m => ({ default: m.WritingRunner })));
+const SpeakingRunner = React.lazy(() => import("./components/SpeakingRunner").then(m => ({ default: m.SpeakingRunner })));
+const FormatGuide = React.lazy(() => import("./components/FormatGuide").then(m => ({ default: m.FormatGuide })));
+const CertificateTRF = React.lazy(() => import("./components/CertificateTRF").then(m => ({ default: m.CertificateTRF })));
+const FullTestListView = React.lazy(() => import("./components/FullTestListView").then(m => ({ default: m.FullTestListView })));
+const FullTestRunner = React.lazy(() => import("./components/FullTestRunner").then(m => ({ default: m.FullTestRunner })));
+const CertificateVerificationPortal = React.lazy(() => import("./components/CertificateVerificationPortal").then(m => ({ default: m.CertificateVerificationPortal })));
+const IeltsVideoHub = React.lazy(() => import("./components/IeltsVideoHub").then(m => ({ default: m.IeltsVideoHub })));
+const CreatorProfileView = React.lazy(() => import("./components/CreatorProfileView").then(m => ({ default: m.CreatorProfileView })));
+const PromotionsView = React.lazy(() => import("./components/PromotionsView").then(m => ({ default: m.PromotionsView })));
+
+
 import { fullIeltsTests } from "./data/fullTestsData";
 
 export default function App() {
@@ -143,6 +145,11 @@ export default function App() {
 
       {/* Main Content Area */}
       <main className="mx-auto w-full max-w-7xl flex-1 px-3 py-4 sm:px-6 sm:py-6">
+        <React.Suspense fallback={
+          <div role="status" aria-live="polite" className="flex min-h-[30vh] items-center justify-center text-sm font-medium text-slate-500">
+            Loading practice module…
+          </div>
+        }>
         {/* Dedicated Mobile Back Button Bar when in Test Mode */}
         {(activeTest || activeFullTest) && (
           <div className="sm:hidden mb-3 flex items-center justify-between rounded-xl border border-blue-200 bg-gradient-to-r from-blue-50 to-indigo-50 p-2.5 shadow-xs">
@@ -307,6 +314,7 @@ export default function App() {
             )}
           </div>
         )}
+        </React.Suspense>
       </main>
 
       {/* Footer */}
