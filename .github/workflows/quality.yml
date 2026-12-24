@@ -9,7 +9,7 @@ on:
       - main
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: vocabino-quality-${{ github.ref }}
@@ -33,10 +33,13 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Apply compatible dependency security fixes
+        run: npm audit fix
+
       - name: Dependency security report
         run: |
           npm audit --json > npm-audit.json || true
-          node -e 'const report = require("./npm-audit.json"); for (const [name, item] of Object.entries(report.vulnerabilities || {})) console.log(JSON.stringify({ name, severity: item.severity, range: item.range, via: item.via.map(v => typeof v === "string" ? v : v.title), fixAvailable: item.fixAvailable }));'
+          node -e 'const report = require("./npm-audit.json"); console.log("Remaining dependency vulnerabilities:", report.metadata?.vulnerabilities); for (const [name, item] of Object.entries(report.vulnerabilities || {})) console.log(JSON.stringify({ name, severity: item.severity, range: item.range, via: item.via.map(v => typeof v === "string" ? v : v.title), fixAvailable: item.fixAvailable }));'
 
       - name: TypeScript check
         run: npm run lint
@@ -54,3 +57,15 @@ jobs:
         run: |
           test -f dist/index.html
           test -f dist/server.cjs
+
+      - name: Commit tested dependency security updates
+        run: |
+          if git diff --quiet -- package.json package-lock.json; then
+            echo "No dependency lockfile changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add package.json package-lock.json
+          git commit -m "fix: patch vulnerable npm dependencies"
+          git push origin HEAD:main
