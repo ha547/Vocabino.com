@@ -198,7 +198,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
     const months = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
     return `${String(d.getDate()).padStart(2, "0")}/${months[d.getMonth()]}/${d.getFullYear()}`;
   });
-  // Candidate number in TRF certificate is taken directly from the passport number of the candidate
+  // Practice report reference is supplied by the candidate and should not contain sensitive identifiers
   const candidateNumber = candidateId ? candidateId.trim().toUpperCase() : "P98421049B";
   const [candidatePhoto, setCandidatePhoto] = useState<string | null>(initialCandidateDetails?.photoUrl || null);
 
@@ -667,7 +667,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
                   className="mt-2.5 flex items-center gap-1.5 rounded-lg bg-slate-900 px-3 py-1.5 text-[11px] font-bold text-white hover:bg-slate-800 cursor-pointer"
                 >
                   <Upload className="h-3 w-3" />
-                  {candidatePhoto ? "Change Photo" : "Upload Passport Photo"}
+                  {candidatePhoto ? "Change Photo" : "Upload Profile Photo"}
                 </button>
                 <span className="text-[10px] text-slate-400 mt-1">JPG or PNG (max 8MB)</span>
               </div>
@@ -683,7 +683,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
               </div>
 
               <div>
-                <label className="text-[11px] font-bold text-slate-600 uppercase">Passport Number (Candidate Number)</label>
+                <label className="text-[11px] font-bold text-slate-600 uppercase">Optional Candidate Reference</label>
                 <input
                   type="text"
                   value={candidateId}
@@ -692,7 +692,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
                   className="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-900 focus:border-red-500 focus:outline-none"
                 />
                 <span className="text-[10px] text-slate-400 mt-0.5 block">
-                  The Candidate Number on the TRF certificate is taken directly from this passport number.
+                  Use a non-sensitive reference only. Do not enter a passport number or government ID.
                 </span>
               </div>
 
@@ -934,7 +934,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
                     </div>
 
                     <div className="grid grid-cols-12 border-b border-slate-200">
-                      <div className="col-span-4 bg-slate-50 p-2 font-bold text-[10px] text-slate-600 uppercase">Candidate ID / Passport No.</div>
+                      <div className="col-span-4 bg-slate-50 p-2 font-bold text-[10px] text-slate-600 uppercase">Candidate Reference</div>
                       <div className="col-span-8 p-2 font-mono font-bold text-slate-900">{candidateId}</div>
                     </div>
 
