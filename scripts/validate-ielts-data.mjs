@@ -29,7 +29,7 @@ checkIds(readingTests, "Reading", 2);
 checkIds(database.listening, "Listening", 20);
 checkIds(database.writing, "Writing", 20);
 checkIds(database.speaking, "Speaking", 20);
-assert((fullTestsSource.match(/id:\\s*[12],/g) ?? []).length === 2, "Full mock catalogue must publish exactly two curated simulations.");
+assert((fullTestsSource.match(/id:\s*[12],/g) ?? []).length === 2, "Full mock catalogue must publish exactly two curated simulations.");
 assert(!/Official Cambridge Simulation|Cambridge Academic Mock Examination/i.test(fullTestsSource), "Practice catalogue must not claim Cambridge affiliation.");
 
 
@@ -37,6 +37,8 @@ let readingQuestionCount = 0;
 const promptCounts = new Map();
 for (const test of readingTests) {
   assert(Array.isArray(test.passages) && test.passages.length === 3, `Reading ${test.id}: expected 3 passages.`);
+  assert(test.passages.every((passage) => typeof passage === "string" && passage.length >= 1800), `Reading ${test.id}: each published passage must contain substantial text.`);
+  assert(!test.passages.some((passage) => /Scientific research into .* has accelerated over recent decades/i.test(passage)), `Reading ${test.id}: generic draft passage must not be published.`);
   assert(Array.isArray(test.questions) && test.questions.length === 40, `Reading ${test.id}: expected 40 questions.`);
   for (const [index, question] of test.questions.entries()) {
     readingQuestionCount += 1;
