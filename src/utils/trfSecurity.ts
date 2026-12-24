@@ -616,7 +616,7 @@ export function verifyTrfCodePattern(
   if (!isPatternAuthentic) {
     auditMessage = "NO MATCH: The reference failed internal format or consistency checks.";
   } else if (!personalDetailsMatch) {
-    auditMessage = "IDENTITY MISMATCH: Candidate personal details do not match the reference token encoded in the reference.";
+    auditMessage = "DETAILS DO NOT MATCH: The entered learner details do not match this Vocabino reference.";
   } else if (!allScoresMatch) {
     auditMessage = "PRACTICE ESTIMATE MISMATCH: The entered estimates differ from the values in this reference.";
   } else {
