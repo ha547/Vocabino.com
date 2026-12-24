@@ -5432,5 +5432,300 @@ export const readingTests: ReadingTest[] = [
         "answer": "FALSE"
       }
     ]
+  },
+  {
+    "id": 20,
+    "title": "Academic Reading Practice Test 20 • Seed Dispersal, Public Weather Forecasting & Writing Systems",
+    "passages": [
+      "The Hidden Work of Seed Dispersal\n\nPlants cannot move from place to place in the way that animals do, yet their offspring often travel considerable distances. Seed dispersal carries seeds away from the parent plant and can reduce competition for light, water and nutrients. It may also allow a species to reach a newly suitable habitat. The mechanisms are diverse: seeds can be transported by wind, water and animals, or moved by the plant's own physical structures.\n\nWind dispersal is especially familiar because many seeds have wings, hairs or other lightweight structures. These features increase the time a seed remains airborne, although the distance travelled depends on more than its shape. Wind speed, turbulence, vegetation height and the timing of release all influence the outcome. A seed released during a strong gust may travel farther than one released in still air, but it may also land in an unsuitable location. Models of wind dispersal therefore combine measurements of seed traits with local weather and landscape information.\n\nWater provides another route. Some plants produce buoyant fruits or seeds that can remain afloat long enough to cross rivers, lakes or coastal waters. Salt tolerance is important for species whose seeds travel through the sea, because prolonged exposure to seawater can damage living tissues. Even a seed that survives the journey must reach a place where it can settle, germinate and obtain the resources needed for growth. Dispersal is only the first stage of successful establishment.\n\nAnimals move seeds in several ways. Fruits may be eaten, with seeds later deposited in droppings at a distance from the parent plant. Other seeds attach to fur or feathers through hooks, sticky coatings or small barbs. These relationships can be highly specific. A fruit's colour, scent and nutritional content may attract certain animals, while the size and hardness of its seeds influence whether they survive digestion. Changes in animal populations can therefore alter the movement of plants across a landscape.\n\nSome plants use mechanical processes to disperse their seeds. As a fruit dries, tension can build within its tissues until the structure splits and ejects seeds. The resulting movement may cover only a short distance, but it can move seeds away from the immediate shade and competition of the parent. Researchers measure these events using high-speed cameras and controlled experiments, because the release can happen too quickly for ordinary observation.\n\nThe effectiveness of any dispersal strategy depends on the landscape. Roads, fences, farms and expanding settlements can interrupt the movement of animals or change wind patterns. Habitat fragmentation may leave a plant population isolated even when its seeds are capable of travelling long distances. Conservation planners sometimes create connected habitat corridors to support the movement of both plants and the animals that carry them. The success of a corridor depends on its width, vegetation, surrounding land use and the behaviour of local species.\n\nSeed dispersal is difficult to measure directly. Researchers may place seed traps at different distances from parent plants, track animals with cameras or GPS devices, and compare genetic patterns among plant populations. Each method reveals a different part of the process. A seed found far from its parent does not necessarily produce a mature plant, so studies must distinguish movement from successful recruitment.\n\nUnderstanding dispersal is important when restoring damaged ecosystems. Introducing seeds without considering how they will spread can produce plantings that remain isolated and vulnerable. Restoration projects increasingly consider the animals, water flows and landscape connections that help vegetation renew itself. The movement of seeds is not a minor detail in plant life; it is a process that shapes the composition and resilience of entire ecosystems.",
+      "The Rise of Public Weather Forecasting\n\nFor centuries, people relied on local experience, seasonal patterns and observations of the sky to anticipate changes in the weather. Farmers watched clouds and wind; sailors judged conditions from the appearance of the sea; and communities passed down sayings about particular winds or animal behaviour. Such knowledge could be valuable, but it was difficult to transfer consistently between regions or to use for planning far beyond the immediate future.\n\nThe development of scientific meteorology depended on instruments that could measure atmospheric conditions. Thermometers, barometers and rain gauges turned observations into records that could be compared over time. The invention of the telegraph then transformed the scale of weather reporting. Observations from distant locations could be transmitted quickly, allowing meteorologists to assemble a broader picture of atmospheric conditions. This made it possible to identify developing weather systems rather than relying only on reports from a single town.\n\nEarly forecasting remained uncertain. Instruments were not always standardised, observations arrived at different times, and the physics of atmospheric movement was only partly understood. Nevertheless, organised weather services began to issue warnings and forecasts for shipping, agriculture and public safety. Their usefulness depended on clear communication: a technically accurate prediction was of little value if it reached a harbour or farming district too late to influence decisions.\n\nThe twentieth century brought major advances. Radiosondes carried instruments into the atmosphere, measuring temperature, humidity and pressure at different heights. Aircraft provided additional observations, while weather radar helped locate precipitation and follow the movement of storms. Satellites later supplied wide-area views of cloud systems and other atmospheric features, including over oceans where ground-based observations were sparse. Each new source improved the evidence available to forecasting systems, although no instrument could eliminate uncertainty.\n\nNumerical weather prediction became possible as scientists translated atmospheric physics into mathematical equations that computers could solve. A model divides the atmosphere into a three-dimensional grid and estimates how conditions will change in each section. Initial observations are essential: errors in the starting state can grow as the simulation proceeds. Modern forecasting centres combine measurements from many sources through data-assimilation methods, which seek to produce the most coherent estimate of current atmospheric conditions.\n\nForecast quality is not identical for every place or time horizon. Small-scale thunderstorms can develop rapidly and are difficult to predict precisely several days in advance. Large weather patterns may be more predictable over longer periods, though their local effects can still vary. Forecasters often use ensembles, running a model many times with slightly different starting conditions or assumptions. The spread of results provides information about uncertainty rather than a single guaranteed outcome.\n\nPublic communication is another essential part of forecasting. A warning needs to explain the hazard, the area affected and the action people should consider. Colour-coded maps can be useful, but colours and alert levels must be understood consistently. A probability of rain also requires careful interpretation: it describes the likelihood of measurable rainfall for a defined area and period, not necessarily the percentage of the day that will be wet.\n\nClimate change adds further challenges. Historical observations remain valuable, but changing temperatures and moisture patterns can alter the frequency or intensity of some hazards. Forecasting services must update their tools and communicate what is known without presenting every unusual event as proof of a single cause. The purpose of public forecasting is not to promise certainty. It is to turn the best available evidence into timely information that helps people make safer and better-informed decisions.",
+      "Why Some Languages Develop Writing Systems\n\nA spoken language can exist for generations without a widely used writing system. People communicate through speech, gesture and shared memory, passing stories, laws, knowledge and practical instructions from one generation to another. Writing introduces a durable way to record language, but it is not a necessary measure of a language's complexity or cultural value. Communities adopt writing for many reasons, and the process often involves choices about identity, education, administration and technology.\n\nWriting systems represent language in different ways. An alphabet uses symbols that broadly correspond to individual consonant and vowel sounds. An abjad primarily records consonants, while readers supply much of the vowel information from context. A syllabary uses symbols for syllables, and a logographic system uses signs associated with words or meaningful units. Actual writing traditions may combine these principles, and the categories are useful descriptions rather than rigid boundaries.\n\nThe creation of a writing system is rarely a purely technical exercise. A community may adapt an existing script, develop new characters or choose among competing proposals. Decisions about spelling can influence how dialect differences are represented. If a standard form is based heavily on one regional variety, speakers of other varieties may feel that their speech has been treated as less legitimate. For this reason, consultation and broad participation can be important during standardisation.\n\nEducation is often a major reason for developing written materials. Textbooks, dictionaries and teaching resources can support literacy and make it easier to produce materials in subjects such as science, law and public administration. Yet a new script does not automatically create widespread literacy. Teachers need training, schools need appropriate materials and learners need opportunities to use the language in daily life. Digital fonts, keyboards and spell-checking tools can also influence whether a writing system is convenient to use.\n\nPrinting and digital communication have changed the economics of written language. A script that can be represented easily on standard devices may be more visible online, while one that lacks technical support can be difficult to publish or search. Unicode, an international character-encoding standard, has helped computers represent writing systems from many languages. However, encoding characters is only one step. Communities still need suitable fonts, input methods, software support and content that reflects their needs.\n\nWritten records can strengthen the preservation of oral traditions, but they cannot capture every feature of spoken performance. Rhythm, tone of voice, gesture and the relationship between storyteller and audience may be central to a narrative. Audio and video archives can complement written transcription, while community-led projects help ensure that recordings are collected and described in culturally appropriate ways. Access arrangements may also matter when some knowledge is restricted or intended for particular audiences.\n\nA writing system can become a visible symbol of cultural continuity, especially when a language has experienced pressure from a dominant language or educational policy. At the same time, communities may choose different approaches: some promote a new or revived script, while others prioritise teaching the language through an established alphabet. There is no single model that suits every situation. The most durable efforts tend to be those in which speakers have meaningful control over the choices and resources involved.\n\nWriting therefore changes how language can be stored, taught and circulated, but it does not create the language itself. Its success depends on social use, educational support, technical accessibility and community ownership."
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "What is one benefit of seed dispersal for a parent plant's offspring?",
+        "options": [
+          "It can reduce competition with the parent",
+          "It guarantees immediate flowering",
+          "It removes the need for water",
+          "It prevents all seed predators"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Wind is the only mechanism by which seeds move away from parent plants.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "completion",
+        "q": "Some wind-dispersed seeds have wings or ______ that help them remain airborne.",
+        "answer": "hairs"
+      },
+      {
+        "type": "mcq",
+        "q": "Which factor influences the distance a wind-dispersed seed travels?",
+        "options": [
+          "Turbulence",
+          "The colour of nearby rocks",
+          "The age of the parent plant alone",
+          "The number of leaves on a distant tree"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "A seed travelling farther always lands in a suitable place.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "completion",
+        "q": "Salt tolerance matters for seeds travelling through the ______.",
+        "answer": "sea"
+      },
+      {
+        "type": "mcq",
+        "q": "How can animals transport seeds after eating fruits?",
+        "options": [
+          "They deposit seeds in droppings",
+          "They convert seeds into pollen",
+          "They carry seeds only in their mouths",
+          "They bury every seed in water"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "The size and hardness of seeds can affect whether they survive digestion.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "completion",
+        "q": "Some seeds attach to animal fur through hooks or small ______.",
+        "answer": "barbs"
+      },
+      {
+        "type": "mcq",
+        "q": "What can cause some fruits to eject seeds mechanically?",
+        "options": [
+          "Tension building as the fruit dries",
+          "A sudden change in soil acidity",
+          "The arrival of pollinating insects",
+          "The expansion of tree roots"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Habitat fragmentation can isolate plant populations.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "completion",
+        "q": "Researchers may place seed ______ at different distances from parent plants.",
+        "answer": "traps"
+      },
+      {
+        "type": "mcq",
+        "q": "What did people commonly use before organised scientific forecasting?",
+        "options": [
+          "Local experience and observations of the sky",
+          "Global satellite images",
+          "Computer simulations",
+          "International radar networks"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Thermometers and barometers helped turn weather observations into comparable records.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "completion",
+        "q": "The telegraph allowed observations from distant locations to be transmitted ______.",
+        "answer": "quickly"
+      },
+      {
+        "type": "mcq",
+        "q": "Why was clear communication important to early weather services?",
+        "options": [
+          "A late warning might not influence practical decisions",
+          "It made atmospheric pressure constant",
+          "It removed the need for instruments",
+          "It guaranteed accurate forecasts"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Radiosondes measure atmospheric conditions at different heights.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "completion",
+        "q": "Weather radar helps locate ______ and follow storm movement.",
+        "answer": "precipitation"
+      },
+      {
+        "type": "mcq",
+        "q": "What does a numerical weather model divide the atmosphere into?",
+        "options": [
+          "A three-dimensional grid",
+          "A set of ocean-only regions",
+          "A list of historical calendars",
+          "A single surface measurement"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Errors in a model's starting conditions can grow during a simulation.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "completion",
+        "q": "Data-assimilation methods combine observations to estimate current atmospheric ______.",
+        "answer": "conditions"
+      },
+      {
+        "type": "mcq",
+        "q": "Why do forecasters run ensemble predictions?",
+        "options": [
+          "To examine uncertainty across different model runs",
+          "To ensure every prediction is identical",
+          "To replace all observations with averages",
+          "To predict only the next hour"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Small-scale thunderstorms are always easy to predict precisely several days ahead.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "completion",
+        "q": "A probability of rain refers to the likelihood of measurable ______.",
+        "answer": "rainfall"
+      },
+      {
+        "type": "mcq",
+        "q": "What does the passage identify as an added forecasting challenge?",
+        "options": [
+          "Changing climate conditions",
+          "The disappearance of all weather instruments",
+          "The end of satellite observations",
+          "A permanent reduction in atmospheric variation"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "The purpose of public forecasting is to provide useful evidence rather than promise certainty.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "What does the passage say about languages without widely used writing systems?",
+        "options": [
+          "They can still be complex and culturally valuable",
+          "They cannot preserve knowledge",
+          "They are necessarily recent inventions",
+          "They cannot be taught"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "A writing system is essential for a spoken language to exist.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "completion",
+        "q": "An alphabet uses symbols that broadly correspond to individual consonant and vowel ______.",
+        "answer": "sounds"
+      },
+      {
+        "type": "mcq",
+        "q": "What primarily distinguishes an abjad in the passage?",
+        "options": [
+          "It mainly records consonants",
+          "It uses only pictures of objects",
+          "It assigns one symbol to every complete sentence",
+          "It records only vowel sounds"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "The passage describes writing-system categories as rigid boundaries with no overlap.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "completion",
+        "q": "A standard spelling system may influence how ______ differences are represented.",
+        "answer": "dialect"
+      },
+      {
+        "type": "mcq",
+        "q": "Why can consultation matter when standardising a writing system?",
+        "options": [
+          "It can help prevent some speakers' varieties being treated as less legitimate",
+          "It guarantees that all dialects become identical",
+          "It removes the need for teachers",
+          "It prevents scripts from changing"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Developing a new script automatically produces widespread literacy.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "completion",
+        "q": "Unicode is an international character-______ standard.",
+        "answer": "encoding"
+      },
+      {
+        "type": "mcq",
+        "q": "What else is needed beyond character encoding for practical digital use?",
+        "options": [
+          "Fonts, input methods and software support",
+          "Only a faster internet connection",
+          "A separate language for every keyboard",
+          "The removal of spoken communication"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Written transcription can capture every feature of spoken performance.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "completion",
+        "q": "Audio and video archives can complement written ______.",
+        "answer": "transcription"
+      },
+      {
+        "type": "mcq",
+        "q": "What is described as important for durable writing-system efforts?",
+        "options": [
+          "Meaningful community control over choices and resources",
+          "A single universal script for all languages",
+          "The exclusion of regional speakers",
+          "The replacement of all oral traditions"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Writing changes how language is stored and circulated, but does not create the language itself.",
+        "answer": "TRUE"
+      }
+    ]
   }
 ];
