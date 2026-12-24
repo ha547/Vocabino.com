@@ -97,7 +97,7 @@ self.addEventListener("fetch", event => {
   }
 
   const isAppAsset = url.pathname.startsWith("/assets/") ||
-    /\.(?:mp3|m4a|aac|wav|ogg|oga|flac|mp4|webm|woff2?|ttf|otf|svg|png|jpe?g|webp|ico)$/i.test(url.pathname) ||
+    /\.(?:mp3|m4a|aac|wav|ogg|oga|flac|mp4|webm|html|json|txt|xml|pdf|csv|woff2?|ttf|otf|svg|png|jpe?g|webp|ico)$/i.test(url.pathname) ||
     ["/favicon.svg", "/manifest.webmanifest", "/offline-assets.json", "/index.html"].includes(url.pathname);
 
   if (isAppAsset) {
