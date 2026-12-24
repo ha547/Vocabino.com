@@ -6,7 +6,7 @@ Vocabino is an IELTS Academic preparation platform with focused practice for Rea
 
 The current public catalogue contains:
 - 2 curated Academic Reading practice sets. Additional draft sets are not published until editorial review is complete.
-- 20 Listening practice sets.
+- 2 curated listening practice sets.
 - 20 Writing practice sets with distinct Task 1 visuals and Task 2 prompts.
 - 20 Speaking practice sets with distinct Part 2 cue cards and 80 distinct Part 3 discussion prompts.
 - 2 four-skill practice simulations backed by the published reading sets.
