@@ -18,6 +18,22 @@ export default defineConfig(() => {
       },
     },
 
+    build: {
+      rollupOptions: {
+        output: {
+          manualChunks(id) {
+            if (!id.includes('/node_modules/')) return;
+            if (id.includes('/@google/genai/')) return 'vendor-google-genai';
+            if (/\/(html-to-image|html2canvas|html2canvas-pro|jspdf|dompurify)\//.test(id)) return 'vendor-certificates';
+            if (/\/(react|react-dom|scheduler|react-is)\//.test(id)) return 'vendor-react';
+            if (id.includes('/lucide-react/')) return 'vendor-icons';
+            if (id.includes('/motion/')) return 'vendor-motion';
+            return 'vendor';
+          },
+        },
+      },
+    },
+
     server: {
       host: '0.0.0.0',
       allowedHosts: true as const,
