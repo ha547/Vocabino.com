@@ -2,6 +2,18 @@
 
 Vocabino is an IELTS Academic preparation platform with focused practice for Reading, Listening, Writing and Speaking, alongside full mock tests and learning resources.
 
+## Published learning catalogue
+
+The current public catalogue contains:
+- 2 curated Academic Reading practice sets (the other draft sets are not published until editorial review is complete).
+- 20 Listening practice sets.
+- 20 Writing practice sets with distinct Task 1 visuals and Task 2 prompts.
+- 20 Speaking practice sets with distinct Part 2 cue cards and 80 distinct Part 3 discussion prompts.
+- 2 four-skill practice simulations backed by the published reading sets.
+- 8 original learning guides with examples, vocabulary in context and knowledge checks.
+
+Practice estimates and automated feedback are educational aids only. They are not official IELTS scores or examiner reports.
+
 ## Features
 
 - Section-based IELTS Academic practice.
