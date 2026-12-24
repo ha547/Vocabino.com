@@ -182,7 +182,7 @@ app.post("/api/analyze-writing", async (req, res) => {
       });
     }
 
-    const prompt = `You are a certified IELTS Academic Writing Senior Examiner.
+    const prompt = `You are an AI IELTS Academic Writing feedback assistant. You are not an IELTS examiner and must not claim examiner credentials, official status or affiliation with an IELTS test provider.
 
 Evaluate this candidate response using publicly available IELTS band descriptors with PRECISE half-band differentiation.
 
@@ -226,7 +226,7 @@ Return valid JSON with this exact structure:
   "bandCategory": "string",
   "taskScore": {
     "band": "string",
-    "feedback": "Detailed examiner comments"
+    "feedback": "Detailed criterion-based feedback"
   },
   "coherenceScore": {
     "band": "string",
@@ -713,7 +713,7 @@ Return ONLY raw JSON.`;
       analysis: brainAnalysis,
       isAiPowered: false,
       evaluationMode:
-        "examiner-intelligence-brain",
+        "automated-practice-feedback",
     });
   } catch (err: any) {
     console.error(
