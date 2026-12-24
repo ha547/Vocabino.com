@@ -133,6 +133,9 @@ export const ReadingRunner: React.FC<ReadingRunnerProps> = ({ test, onBack, onCo
   const score = isSubmitted ? calculateScore() : 0;
   const band = isSubmitted ? getReadingBand(score) : "0.0";
   const answeredCount = Object.keys(userAnswers).filter(k => (userAnswers[Number(k)] ?? "").trim() !== "").length;
+  const totalQuestionCount = test.questions.length;
+  const unansweredCount = Math.max(0, totalQuestionCount - answeredCount);
+  const incorrectCount = Math.max(0, totalQuestionCount - score - unansweredCount);
 
   const fontClasses = {
     sm: "text-sm leading-relaxed",
@@ -262,21 +265,19 @@ export const ReadingRunner: React.FC<ReadingRunnerProps> = ({ test, onBack, onCo
                 Practice Result: <span className="text-emerald-700">{score} / 40</span> • Estimated Band <span className="text-blue-700">{band}</span>
               </h3>
               <p className="mt-1 text-xs text-slate-600">
-                This is an estimated practice score, not an official IELTS result. Review your answers below; correct items are marked in green, while errors highlight the expected answer.
+                This is an estimated practice score, not an official IELTS result. Correct: {score} · Incorrect: {incorrectCount} · Unanswered: {unansweredCount}.
               </p>
             </div>
-            <button
-              onClick={onBack}
-              className="rounded-lg bg-slate-900 px-4 py-2 text-xs font-bold text-white hover:bg-slate-800 transition-colors shrink-0"
-            >
-              Back to Test List
-            </button>
+            <div className="flex flex-wrap gap-2 shrink-0">
+              <button onClick={() => document.getElementById("reading-answer-sheet")?.scrollIntoView({ behavior: "smooth", block: "start" })} className="rounded-lg bg-blue-900 px-4 py-2 text-xs font-bold text-white hover:bg-blue-800">See your answers</button>
+              <button onClick={onComplete} className="rounded-lg bg-slate-900 px-4 py-2 text-xs font-bold text-white hover:bg-slate-800">Continue with certificate</button>
+            </div>
           </div>
         </div>
       )}
 
       {/* Split Workstation: Left (Passage) / Right (Questions) */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+      <div id="reading-answer-sheet" className="scroll-mt-6 grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
         {/* Left: Passage Viewer */}
         <div className="lg:col-span-6 rounded-xl border border-slate-200 bg-white p-5 shadow-xs flex flex-col gap-4">
           <div className="flex items-center justify-between border-b border-slate-100 pb-3">
