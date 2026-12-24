@@ -171,7 +171,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
 
   return (
     <div className="space-y-10 pb-16">
-      {/* 1. HERO SECTION (Vocabino Institute Aesthetic with Real Human Student Imagery & Elevated UI) */}
+      {/* 1. HERO SECTION (Vocabino Aesthetic with Real Human Student Imagery & Elevated UI) */}
       <motion.section 
         initial={{ opacity: 0, y: 15 }}
         animate={{ opacity: 1, y: 0 }}
@@ -306,7 +306,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 <span className="text-[10px] text-slate-500 font-medium">Review answers • Track progress • Build skills</span>
               </div>
 
-              {/* Floating Badge 2: Bottom Left Vocabino Institute Accreditation */}
+              {/* Floating Badge 2: Bottom Left Independent Vocabino platform */}
               <motion.div 
                 initial={{ scale: 0.9, opacity: 0 }}
                 animate={{ scale: 1, opacity: 1 }}
@@ -322,7 +322,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                     Vocabino Institute
                   </span>
                   <span className="text-[10px] text-slate-300 block truncate">
-                    Created & Owned by Hamid Ali (IIUI) ↗
+                    Independent learning resource • Created by Hamid Ali ↗
                   </span>
                 </div>
               </motion.div>
@@ -547,7 +547,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
         </div>
       </section>
 
-      {/* 7. COMPREHENSIVE TEST CATALOG & SEARCH (All 80 Tests) */}
+      {/* 7. COMPREHENSIVE TEST CATALOG & SEARCH (Published practice catalogue) */}
       <section className="space-y-4">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <div>
