@@ -423,13 +423,13 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
   if (!hasCompletedAny) {
     return (
       <div className="flex flex-col gap-6">
-        <div role="note" className="rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed text-blue-950"><strong>Important:</strong> This is a Vocabino-generated practice report based on platform activity. It is not an official IELTS Practice Report and is not issued, endorsed or verified by IELTS, IDP, the British Council or Cambridge.</div>
+        <div role="note" className="rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed text-blue-950"><strong>Important:</strong> This is a Vocabino-generated practice report based on platform activity. It is not an official IELTS Test Report Form and is not issued, endorsed or verified by IELTS, IDP, the British Council or Cambridge.</div>
         <div className="rounded-3xl border border-slate-200 bg-white p-8 sm:p-12 shadow-sm text-center max-w-2xl mx-auto my-6">
           <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-amber-50 text-amber-700 mx-auto mb-5 border border-amber-200 shadow-xs">
             <Lock className="h-8 w-8" />
           </div>
           <span className="inline-flex items-center gap-1.5 rounded-full bg-red-100 px-3.5 py-1 text-xs font-black uppercase tracking-wider text-red-800 mb-3">
-            Certificate Provided Only After Test Completion
+            Practice report available after test completion
           </span>
           <h2 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
             Vocabino Practice Report
@@ -444,7 +444,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
                 Single Test Completed
               </span>
               <p className="text-xs text-slate-600 leading-relaxed">
-                If you complete one test (Reading, Listening, Writing, or Speaking), an practice report for that skill will be provided specifically for that skill.
+                If you complete one test (Reading, Listening, Writing, or Speaking), a practice report for that skill will be provided specifically for that skill.
               </p>
             </div>
             <div className="rounded-2xl border border-emerald-200 bg-emerald-50/60 p-4">
@@ -459,7 +459,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
 
           <div className="mt-8 pt-6 border-t border-slate-100">
             <h4 className="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3.5">
-              Choose an examination test to begin:
+              Choose a practice test to begin:
             </h4>
             <div className="flex flex-wrap items-center justify-center gap-2.5">
               <button
@@ -495,12 +495,12 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
             </div>
 
             <div className="mt-5 text-xs text-slate-500">
-              Already hold an issued certificate?{" "}
+              Need to check a Vocabino practice report?{" "}
               <button
                 onClick={() => onOpenVerificationPortal?.()}
                 className="font-bold text-blue-700 underline hover:text-blue-900 cursor-pointer"
               >
-                It can be verified at Vocabino
+                Check the Vocabino practice-record reference
               </button>
             </div>
           </div>
@@ -511,7 +511,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
 
   return (
     <div className="flex flex-col gap-6">
-      <div role="note" className="rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed text-blue-950"><strong>Important:</strong> This is a Vocabino-generated practice report based on platform activity. It is not an official IELTS Practice Report and is not issued, endorsed or verified by IELTS, IDP, the British Council or Cambridge.</div>
+      <div role="note" className="rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed text-blue-950"><strong>Important:</strong> This is a Vocabino-generated practice report based on platform activity. It is not an official IELTS Test Report Form and is not issued, endorsed or verified by IELTS, IDP, the British Council or Cambridge.</div>
       {/* Hidden File Input for Photo Upload */}
       <input
         type="file"
@@ -536,7 +536,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
             CRITICAL SECURITY NOTICE: If you lose a pattern key your certificate won't be regenerated.
           </p>
           <p className="mt-0.5 text-xs text-amber-900 leading-relaxed">
-            Your practice report is linked to a unique platform reference code (<span className="font-mono font-black text-amber-950">{trfNumber}</span>). For your records: if you lose a pattern key your certificate won't be regenerated. Please download or print your practice report now and store your key safely. It can be verified at Vocabino.
+            Your practice report is linked to a unique platform reference code (<span className="font-mono font-black text-amber-950">{trfNumber}</span>). For your records: if you lose a pattern key your certificate won't be regenerated. Please download or print your practice report now and store your key safely. Check the Vocabino practice-record reference.
           </p>
         </div>
       </div>
@@ -549,7 +549,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
               MODULAR PRACTICE REPORT
             </span>
             <span className="text-xs font-bold text-blue-950">
-              Certified for: <span className="text-blue-700">{completedSkillNames.join(", ").toUpperCase()}</span> ({completedSkillsCount} of 4 Modules Completed)
+              Completed modules: <span className="text-blue-700">{completedSkillNames.join(", ").toUpperCase()}</span> ({completedSkillsCount} of 4 Modules Completed)
             </span>
           </div>
           <span className="text-xs text-slate-600">
