@@ -5137,5 +5137,300 @@ export const readingTests: ReadingTest[] = [
         "answer": "TRUE"
       }
     ]
+  },
+  {
+    "id": 19,
+    "title": "Academic Reading Practice Test 19 • Meteorite Collections, Public Bathhouses & Forest Carbon Records",
+    "passages": [
+      "The Science of Meteorite Collections\n\nMeteorites are fragments of natural objects that have survived passage through a planetary atmosphere and reached the ground. Most are pieces of asteroids, although a smaller number originated on the Moon or Mars. Their scientific value is considerable because they preserve materials formed during the early history of the Solar System. Unlike rocks that have remained on Earth, meteorites may retain chemical and mineral evidence from environments that existed before our planet had fully developed.\n\nFinding a meteorite is not always straightforward. A dark stone on pale ground may attract attention, but many ordinary terrestrial rocks look similar. Some meteorites contain metallic iron and feel unusually heavy for their size; others have a thin, dark fusion crust produced as their outer surface heats during atmospheric entry. Neither feature is conclusive on its own. Weathering can alter the surface, and iron-rich rocks also occur naturally on Earth. Specialists therefore combine visual inspection with measurements of density, magnetism and chemical composition.\n\nAntarctica has become an important collection region. The movement of ice can concentrate meteorites in particular areas. When ice encounters an obstacle beneath or within the landscape, it may be forced upward, carrying embedded stones towards the surface. Wind can remove some of the surrounding snow and ice, exposing the meteorites. Because dark stones are conspicuous against a bright background, search teams can locate specimens that might be difficult to see elsewhere. The process is not uniform, however, and researchers must understand local ice movement before interpreting the distribution of finds.\n\nDeserts provide another productive setting. In dry environments, limited rainfall slows some forms of chemical weathering, allowing meteorites to remain recognisable for long periods. Yet desert collection presents its own difficulties. Terrestrial rocks may have dark surfaces, and wind can move small specimens. Researchers also need to distinguish recently fallen meteorites from older material that has been altered by exposure to the environment. A specimen's location and surrounding conditions are therefore important scientific data, not incidental details.\n\nOnce a candidate is recovered, it receives a provisional description and is examined in a laboratory. A small sample may be cut or polished to reveal its internal structure. Microscopy can identify mineral relationships, while chemical analysis helps establish the specimen's composition. Some meteorites contain rounded inclusions known as chondrules, which formed from molten or partly molten droplets in the early Solar System. Other groups have different textures and histories. Classification is based on several lines of evidence rather than a single visual characteristic.\n\nCurators face a further responsibility: preserving the material for future research. Moisture can cause some iron-bearing meteorites to corrode, so storage conditions must be controlled. Labels and digital records should connect every fragment to its original specimen, collection location and analytical history. If samples are divided among laboratories, a reliable record makes it possible to trace the relationship between each portion and the original find.\n\nMuseum displays can make meteorites accessible to the public, but a specimen's scientific value is not determined by its size or appearance. A tiny fragment may answer a precise question about planetary formation, while a dramatic display piece may have limited information about its original context. Responsible collections balance public education with long-term preservation and access for qualified researchers.",
+      "Public Bathhouses and the Making of Cities\n\nCommunal bathing has served purposes extending well beyond personal cleanliness. In many societies, bathhouses have functioned as places for social exchange, relaxation, exercise and sometimes medical treatment. Their design reflects local climates, available technologies and ideas about public life. Although the institutions differ greatly across regions, they reveal how a basic human activity can become part of a city's social and architectural structure.\n\nIn the ancient Roman world, large public bathing complexes were prominent urban institutions. They often included rooms with different temperatures, open courtyards and spaces for exercise. Heating systems circulated hot air beneath floors and through cavities in walls. Such engineering required fuel, labour and maintenance, so the largest complexes depended on substantial public or private resources. Bathing was not necessarily a brief, isolated activity: visitors could spend time talking, exercising or conducting informal business.\n\nBathing traditions in the eastern Mediterranean and parts of the Middle East developed distinctive arrangements. Some bathhouses used a sequence of rooms that gradually moved visitors from cooler areas to warmer ones. The transition helped the body adjust to heat and allowed different activities to take place in separate spaces. In many communities, bathhouses also provided facilities for people whose homes lacked adequate bathing arrangements. Their social role could be especially important in densely populated neighbourhoods.\n\nThe Ottoman hamam became a recognisable architectural form, with a heated central room, domed roofs and carefully managed water and heat. Light often entered through small openings in the domes, creating a subdued interior atmosphere. Attendants supported the bathing process, while the building's layout organised movement between changing, warming and washing areas. The hamam was not simply a replica of Roman practice; it developed within a different cultural, religious and urban context.\n\nIndustrialisation altered the economics of bathing. As piped water and private bathrooms became more common, the practical necessity of public bathing declined in some cities. Public facilities nevertheless remained important where housing was crowded or domestic plumbing was limited. Municipal bathhouses were sometimes established as part of public-health programmes, combining washing facilities with swimming pools and exercise spaces. Their success depended not only on construction but also on affordable access, regular maintenance and public confidence in cleanliness.\n\nToday, historic bathhouses are often treated as heritage buildings, tourist destinations or cultural centres. Restoration can be complicated because the original heating, drainage and ventilation systems may no longer function. Replacing them with modern equipment can improve safety and efficiency, but excessive alteration may remove features that explain how the building operated. Conservation specialists therefore need to distinguish essential structural repairs from changes that affect historical character.\n\nContemporary public bathing facilities also face questions of inclusion. Opening hours, admission prices, accessibility for disabled visitors and rules about clothing can determine who feels welcome. A building may be architecturally impressive yet fail as a public institution if large sections of the community cannot use it. Consultation with local residents can help planners understand practical needs and cultural expectations.\n\nThe history of bathhouses demonstrates that public infrastructure is never only technical. Water supply, heating and drainage are engineering matters, but the way a facility is organised also expresses ideas about health, privacy, sociability and shared space. Understanding these relationships helps explain why some bathhouses became enduring civic landmarks while others disappeared as cities changed.",
+      "When Forests Become Carbon Records\n\nTrees take in carbon dioxide during photosynthesis and use carbon to build leaves, roots, wood and other tissues. Some of this carbon remains stored for decades or centuries, making forests important components of the global carbon cycle. Scientists estimate how much carbon forests hold by combining measurements of tree size, species information, soil surveys and satellite observations. No single method captures every part of the system, so estimates often include uncertainty.\n\nA tree's annual growth can be recorded in the width of its rings. In many temperate and boreal species, a new layer of wood forms during each growing season. Wide rings may indicate favourable conditions, such as adequate moisture and a long growing season, while narrow rings can reflect drought, cold or competition. The relationship is not universal: a tree growing in a dense stand may form narrow rings because neighbouring trees compete for light, even when the climate is favourable.\n\nDendrochronology, the science of dating tree rings, uses patterns of wide and narrow rings to establish timelines. Researchers compare overlapping patterns from living trees, dead wood and historic buildings. If a sequence matches a known chronology, the outermost preserved ring can help establish when a tree was cut or when a wooden structure was built. In some regions, these records extend far beyond written documentation.\n\nTree rings can also preserve evidence of disturbance. A fire may leave a scar in a trunk, after which the tree continues growing around the damaged area. By dating scars in multiple trees, researchers can reconstruct the timing and approximate extent of past fires. Insect outbreaks, floods and changes in land use may leave other signals, although interpreting them requires care. A growth reduction is not automatically proof of a single event; several stresses can produce similar patterns.\n\nSatellite instruments provide a different perspective. They can measure reflected light and other signals related to vegetation condition across large areas. Repeated observations help researchers identify changes in forest cover, seasonal growth and disturbance. However, satellite data do not directly reveal the age or exact carbon content of every tree. Ground measurements are needed to calibrate models and test whether remote observations correspond to conditions on the forest floor.\n\nCarbon accounting becomes especially challenging when forests are harvested or disturbed. A harvested area may lose some stored carbon immediately, but wood products can retain carbon for a period, depending on how they are used. Regrowth can absorb carbon again, although recovery may take decades and may not recreate the original ecosystem. Fires can release carbon rapidly, while some carbon remains in dead wood and soil. Estimates must account for these different pathways rather than treating every tree as a permanent storage unit.\n\nForest management decisions also involve trade-offs. Protecting mature trees can preserve existing carbon stocks and habitat, while carefully planned restoration may increase future storage in degraded landscapes. Planting a single fast-growing species may produce rapid wood volume but can reduce habitat diversity and increase vulnerability to pests or drought. Mixed forests may be more resilient in some conditions, though outcomes depend on species, soil and climate.\n\nThe strongest carbon assessments combine field plots, tree-ring evidence, soil sampling and satellite records. Each source has limitations, but together they provide a more complete picture than any one could offer alone. Forests are not static warehouses of carbon: they are changing ecological systems whose ability to store carbon depends on climate, disturbance, management and time."
+    ],
+    "questions": [
+      {
+        "type": "mcq",
+        "q": "Where do most meteorites originate, according to the passage?",
+        "options": [
+          "Asteroids",
+          "The Earth's mantle",
+          "Comets from outside the Solar System",
+          "Human-made satellites"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "A dark stone found on pale ground is necessarily a meteorite.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "completion",
+        "q": "Some meteorites contain metallic ______.",
+        "answer": "iron"
+      },
+      {
+        "type": "mcq",
+        "q": "What can produce a meteorite's dark outer fusion crust?",
+        "options": [
+          "Heating during atmospheric entry",
+          "Long-term growth beneath a tree",
+          "Chemical treatment in a museum",
+          "Pressure from ocean water"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Magnetism alone is sufficient to identify every meteorite.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "completion",
+        "q": "Antarctic ice can concentrate meteorites when it encounters an ______ beneath the landscape.",
+        "answer": "obstacle"
+      },
+      {
+        "type": "mcq",
+        "q": "Why can meteorites be easier to spot in some Antarctic areas?",
+        "options": [
+          "Dark stones contrast with bright ice",
+          "All Antarctic rocks are metallic",
+          "The atmosphere prevents weathering",
+          "Search teams use underground radar exclusively"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Desert conditions can slow some forms of chemical weathering.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "completion",
+        "q": "A meteorite's collection ______ is important scientific data.",
+        "answer": "location"
+      },
+      {
+        "type": "mcq",
+        "q": "What may microscopy help researchers identify?",
+        "options": [
+          "Mineral relationships within a specimen",
+          "The exact date it entered the atmosphere",
+          "The name of its original asteroid",
+          "Its future position in space"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Chondrules are described as inclusions formed from molten or partly molten droplets.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "completion",
+        "q": "Moisture can cause iron-bearing meteorites to ______.",
+        "answer": "corrode"
+      },
+      {
+        "type": "mcq",
+        "q": "Which activity could take place in addition to bathing at Roman complexes?",
+        "options": [
+          "Exercise",
+          "Commercial deep-sea fishing",
+          "Agricultural harvesting",
+          "Metal mining"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Large Roman bathing complexes required fuel, labour and maintenance.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "completion",
+        "q": "Some bathhouses arranged rooms in a sequence from cooler to ______ areas.",
+        "answer": "warmer"
+      },
+      {
+        "type": "mcq",
+        "q": "What helped define the Ottoman hamam's interior atmosphere?",
+        "options": [
+          "Small openings in domed roofs",
+          "Large glass walls facing the street",
+          "Open fireplaces in every room",
+          "Underground railway platforms"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "The Ottoman hamam was simply an unchanged copy of Roman bathing facilities.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "completion",
+        "q": "Industrialisation made piped water and private ______ more common.",
+        "answer": "bathrooms"
+      },
+      {
+        "type": "mcq",
+        "q": "Why did municipal bathhouses remain important in some areas?",
+        "options": [
+          "Crowded housing and limited domestic plumbing",
+          "A complete absence of public transport",
+          "A shortage of swimming competitions",
+          "The disappearance of all private homes"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Restoring a historic bathhouse can involve decisions about modern equipment and historical character.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "completion",
+        "q": "Conservation specialists distinguish structural repairs from changes affecting historical ______.",
+        "answer": "character"
+      },
+      {
+        "type": "mcq",
+        "q": "Which factor can influence whether a contemporary facility is inclusive?",
+        "options": [
+          "Admission prices",
+          "The age of its original roof tiles alone",
+          "The number of tourists in the country",
+          "The colour of nearby road signs"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "An architecturally impressive building automatically succeeds as a public institution.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "completion",
+        "q": "Consultation with local ______ can reveal practical needs and cultural expectations.",
+        "answer": "residents"
+      },
+      {
+        "type": "mcq",
+        "q": "What broader lesson does the history of bathhouses illustrate?",
+        "options": [
+          "Public infrastructure reflects social ideas as well as technical systems",
+          "Water engineering has no effect on urban life",
+          "All bathing traditions developed in exactly the same way",
+          "Historic buildings should never be adapted"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "The passage presents bathhouses as places that could support social exchange.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "How do trees obtain carbon used to build their tissues?",
+        "options": [
+          "Through photosynthesis",
+          "By absorbing finished wood from soil",
+          "By extracting carbon directly from rocks",
+          "By converting oxygen into metal"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Tree-ring width always provides an unambiguous measure of annual rainfall.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "completion",
+        "q": "The science of dating tree rings is called ______.",
+        "answer": "dendrochronology"
+      },
+      {
+        "type": "mcq",
+        "q": "How can overlapping ring patterns help establish a chronology?",
+        "options": [
+          "Researchers compare sequences from living trees, dead wood and buildings",
+          "They count only the leaves on a tree",
+          "They measure the colour of nearby flowers",
+          "They compare the height of forest canopies"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "The outermost preserved ring can help establish when a tree was cut.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "completion",
+        "q": "A fire may leave a ______ in a tree trunk.",
+        "answer": "scar"
+      },
+      {
+        "type": "mcq",
+        "q": "What is one limitation of satellite observations?",
+        "options": [
+          "They do not directly reveal the exact carbon content of every tree",
+          "They cannot observe vegetation over large areas",
+          "They only operate during winter",
+          "They measure soil carbon with perfect accuracy"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Ground measurements are used to help calibrate remote-sensing models.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "completion",
+        "q": "Some carbon may remain stored in harvested wood ______.",
+        "answer": "products"
+      },
+      {
+        "type": "mcq",
+        "q": "Why might regrowth after harvesting not recreate the original ecosystem?",
+        "options": [
+          "Recovery may take decades and conditions may have changed",
+          "All new trees immediately become mature",
+          "Soil and climate cease to influence growth",
+          "Carbon is permanently removed from the atmosphere"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Planting a single fast-growing species always maximises habitat diversity and resilience.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "completion",
+        "q": "A forest's carbon storage depends partly on climate, disturbance, management and ______.",
+        "answer": "time"
+      },
+      {
+        "type": "mcq",
+        "q": "Which combination provides the strongest carbon assessment in the passage?",
+        "options": [
+          "Field plots, tree rings, soil sampling and satellite records",
+          "Satellite images alone",
+          "Tree height and visitor numbers",
+          "Wood prices and road maps"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "The passage describes forests as static warehouses of carbon.",
+        "answer": "FALSE"
+      }
+    ]
   }
 ];
