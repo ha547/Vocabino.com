@@ -494,7 +494,7 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
                 <div>
                   <label className="text-[10px] font-bold uppercase text-slate-600 block mb-1 flex items-center gap-1">
                     <CreditCard className="h-3 w-3 text-slate-400" />
-                    Passport / Candidate ID
+                    Candidate Reference
                   </label>
                   <input
                     type="text"
@@ -867,7 +867,7 @@ const VerificationDossierCard: React.FC<{
             )}
             {result.personalConfirmation.idProvided && (
               <div>
-                <span className="text-slate-400 font-bold uppercase text-[9px] block">Provided Passport/ID</span>
+                <span className="text-slate-400 font-bold uppercase text-[9px] block">Provided Reference</span>
                 <span className="font-mono font-bold text-slate-800">{result.personalConfirmation.idProvided}</span>
               </div>
             )}
@@ -1177,7 +1177,7 @@ const VerificationDossierCard: React.FC<{
               <p className="text-[11px] text-slate-500">
                 {candidatePhoto 
                   ? "Your photo has been attached to your practice report record."
-                  : "Upload your candidate portrait photo to include your biometric badge on the certificate."}
+                  : "Upload an optional profile photo to personalize your practice report."}
               </p>
               
               <div className="flex flex-wrap items-center gap-2 justify-center sm:justify-start pt-1">
