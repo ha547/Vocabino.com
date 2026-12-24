@@ -1,5 +1,4 @@
-// Two curated IELTS-style Academic Reading practice sets are currently published.
-// Additional draft sets remain unpublished until their passages and answer evidence receive editorial review.
+// Three curated IELTS-style Academic Reading practice sets with original passages and answer keys.
 import { ReadingTest } from "../types/ielts";
 
 export const readingTests: ReadingTest[] = [
@@ -590,6 +589,277 @@ export const readingTests: ReadingTest[] = [
         "type": "completion",
         "q": "Memory transfer from hippocampus to neocortex strengthens synapses via long-term ________.",
         "answer": "potentiation"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Academic Reading Practice Test 3 • Peatland Recovery, Connected Transport & Seed Conservation",
+    "passages": [
+      "[A] Peatlands are wetlands in which dead vegetation accumulates faster than it decomposes. Waterlogged soil limits the supply of oxygen to microbes, allowing partially decayed plant matter to build up over centuries. The resulting peat may be several metres deep and stores carbon removed from the atmosphere by earlier generations of plants. Although peatlands occupy a relatively small proportion of the Earth's land surface, their carbon stores make them important in climate discussions. Their value extends beyond carbon: they regulate water movement, provide habitat and preserve evidence of past environmental conditions.\n\n[B] Drainage can transform this slow-forming system. Ditches lower the water table, exposing peat to air and accelerating microbial decomposition. The process releases carbon dioxide, while dry surfaces can become more vulnerable to fire. Peat loss can also cause the land surface to subside, damaging roads and other infrastructure. Water flowing from disturbed sites may carry dissolved organic matter into reservoirs, increasing the complexity and cost of treatment. These effects explain why drainage decisions can influence communities well beyond a wetland boundary.\n\n[C] Rewetting is a central restoration method, but it requires careful design. On flat ground, blocking existing channels may raise water levels; on sloping terrain, several low barriers may be needed to slow water movement. Before work begins, teams map peat depth, locate buried pipes and study seasonal flows. A barrier placed without this information can send water towards neighbouring fields or create isolated pools. Restoration plans therefore include monitoring after construction, with adjustments when observations reveal unexpected effects.\n\n[D] Vegetation recovery is not simply a matter of planting the fastest-growing species. Sphagnum mosses are valued because they retain water and contribute to peat formation. Other native plants may provide early cover while moss communities re-establish. Material collected from nearby reference sites can be better adapted to local conditions than imported stock. Yet warmer temperatures may mean that the future plant community will not exactly reproduce the historical one. Ecologists consequently set goals that protect ecological function rather than insisting on an unchanged appearance.\n\n[E] Restoration outcomes emerge at different speeds. Water levels may respond within weeks, and some insects or birds may return over several seasons. A reduction in net greenhouse-gas emissions can take longer, especially where the peat surface has been severely damaged. Researchers distinguish between preventing further carbon loss and rebuilding a functioning carbon sink. The first objective may be achieved before the second. A restored wetland should not be described as immediately cancelling emissions produced elsewhere; its contribution is more accurately understood as avoiding continued damage and improving landscape resilience.\n\n[F] Local cooperation affects whether restoration lasts. Farmers may be concerned about water reaching productive land, while residents may welcome reduced flood peaks or improved wildlife habitat. Agreements that identify maintenance responsibilities and make monitoring results accessible can build trust. Financial incentives may support landholders, but they do not by themselves settle questions about access, boundaries or future land use. Durable projects combine hydrological evidence with consultation and remain willing to revise their approach.\n\n[G] Peatland recovery is a long-term process involving engineering, ecology and public decisions. Reliable programmes set measurable objectives, explain their methods and publish setbacks as well as successes. Such transparency helps other regions learn from comparable sites without assuming that one design can be copied everywhere. Useful evidence identifies why an intervention worked, which local conditions mattered and what should change when results differ from expectations.",
+      "[A] Public transport networks were traditionally designed to carry commuters between residential districts and a central business area. This radial model suited cities where employment was concentrated in one centre. Many urban areas now contain several employment zones, universities, hospitals and distribution centres outside the traditional core. A network built around a single destination can make journeys between these newer locations inconvenient, even when each district has a bus route of its own.\n\n[B] Planners increasingly assess connectivity rather than counting routes in isolation. A district may have several services but remain poorly connected if they all terminate at the same interchange. A smaller number of routes can provide better access when they meet at reliable transfer points. The number of changes matters, but so do waiting times, walking distances between platforms and the reliability of connections. Timetables that appear coordinated may fail when a delayed vehicle causes passengers to miss the next service.\n\n[C] Integrated ticketing can reduce the inconvenience of changing between operators. Under a well-designed system, a passenger pays for a journey rather than buying a separate ticket for every leg. However, technical integration does not guarantee a fair fare structure. Daily caps can protect frequent users from unexpectedly high costs, while discounts for low-income passengers may require an application. Authorities must consider whether the people most likely to benefit can actually obtain the concessions.\n\n[D] Mobile-device records and vehicle sensors have expanded the evidence available to planners. Passenger counts can reveal crowded services, while location records can suggest where journeys begin and end. These sources have limitations: people without smartphones may be under-represented, and a device location does not reveal the purpose of a trip. Researchers therefore compare digital records with household surveys, manual counts and interviews. Combining methods takes longer, but can expose patterns automated systems miss.\n\n[E] Accessibility is another measure of network quality. A station may be geographically close yet difficult to reach if its entrance has stairs, the pavement is uneven or the crossing is unsafe. Step-free routes, audible information and clear signs support passengers with different needs, including people carrying luggage or travelling with young children. These features are sometimes treated as optional additions, although they can improve journeys for many users. Retrofitting them after construction can be expensive, so accessibility should be considered during planning.\n\n[F] New routes should be evaluated beyond their first months. Initial passenger numbers may be high because residents are curious, or low because people have not yet changed their routines. Planners track patronage, journey times, operating costs and access to essential services over a longer period. They also examine how benefits are distributed. A route that improves average travel time while leaving a low-income district with fewer services may increase inequality despite looking successful in an overall statistic.\n\n[G] No single model is ideal for every city. Density, street layout, employment patterns and public budgets shape what is practical. A frequent bus corridor may suit one district, while demand-responsive transport may work better in a sparsely populated area. The central task is to make choices transparent, test them against evidence and revise services when results differ from expectations. Network planning is an ongoing public process, not a one-time exercise in drawing a map.",
+      "[A] Seed banks preserve genetic variation that may have disappeared from farms or natural habitats. This diversity can become valuable when a crop faces a new disease, rainfall patterns change or breeders seek traits that were previously overlooked. A collection's usefulness depends on accurate records as much as on the physical condition of its seeds. Curators must know where samples came from, how they were handled and whether they remain capable of germination.\n\n[B] Before storage, staff check whether a seed lot is mature, clean and sufficiently dry. Moisture is important because water inside a seed can form ice crystals during freezing and damage living tissues. Many species tolerate drying and low temperatures, but others do not. Seeds that cannot survive conventional storage are often called recalcitrant. They may require alternative methods, such as maintaining living plants, storing tissue at extremely low temperatures or preserving material in field collections. No single protocol is suitable for every species.\n\n[C] Collections require periodic testing. A sample may be germinated under controlled conditions to estimate viability: the proportion capable of producing healthy seedlings. If viability falls below a threshold, staff may arrange regeneration by growing plants and collecting a new batch of seed. This process carries risks. Pollen may arrive from nearby varieties, and a small number of parent plants may fail to represent the genetic range of the original sample. Isolation, adequate population sizes and detailed records help reduce these risks.\n\n[D] The origin of a collection matters ethically as well as scientifically. Some seeds were gathered when local communities had little control over access to their biological resources. Modern agreements increasingly specify how samples may be used, how benefits should be shared and whether communities can obtain material for local cultivation. A database entry that records only a species name and collection date may omit traditional uses, preferred growing conditions or cultural significance. Curators therefore work with local organisations to improve documentation and governance.\n\n[E] Digital databases make collections easier to discover, but they can suggest that all stored material is immediately available. Some samples are restricted by legal agreements, others are too small to distribute, and some have not been tested recently. A catalogue should distinguish between material physically present, material known to be viable and material that can be supplied. Clear status labels prevent researchers from planning experiments around access that cannot be guaranteed.\n\n[F] Seed banks cannot replace conservation in natural habitats. A stored sample represents only part of the variation in a living population and does not preserve ecological relationships among plants, pollinators, soil organisms and other species. In-situ conservation protects those relationships where they developed. Ex-situ collections provide a complementary safeguard, especially when a habitat is threatened or material is needed for research and restoration.\n\n[G] Long-term conservation requires stable funding, skilled staff and cooperation among institutions. Equipment failures, power interruptions and incomplete records can undermine decades of work. Many collections keep duplicate samples at geographically separate facilities, maintain backup records and test emergency procedures. The goal is not simply to accumulate the largest number of accessions, but to maintain collections that remain trustworthy, representative and useful to future generations."
+    ],
+    "questions": [
+      {
+        "type": "tfng",
+        "q": "Peat accumulates when waterlogged conditions slow the decomposition of dead vegetation.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Most peatland carbon is stored in branches of mature trees.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Drainage can expose peat to oxygen and accelerate decomposition.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Every restored peatland becomes a net carbon sink within one year.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "What can dissolved organic matter from disturbed peat increase?",
+        "options": [
+          "Increase water-treatment costs",
+          "Prevent all algal growth",
+          "Make reservoirs deeper"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Why may a sloping restoration site need several low barriers?",
+        "options": [
+          "Increase vehicle access",
+          "Slow water movement",
+          "Attract grazing animals"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "completion",
+        "q": "Peat contains a large store of ______ accumulated from vegetation.",
+        "answer": "carbon"
+      },
+      {
+        "type": "completion",
+        "q": "Ditches lower the ______ table and allow air to reach peat.",
+        "answer": "water"
+      },
+      {
+        "type": "tfng",
+        "q": "A poorly positioned barrier can affect neighbouring farmland.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "Which plants are valued for retaining water and contributing to peat formation?",
+        "options": [
+          "Sphagnum mosses",
+          "Oak seedlings",
+          "Alpine grasses"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Restoration should introduce any fast-growing species regardless of ecological effects.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "completion",
+        "q": "Researchers distinguish preventing carbon loss from rebuilding a carbon ______.",
+        "answer": "sink"
+      },
+      {
+        "type": "mcq",
+        "q": "Which response may occur within weeks after rewetting?",
+        "options": [
+          "Water levels changing",
+          "All species returning immediately",
+          "The peat layer being fully replaced"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "A restored wetland instantly cancels emissions produced elsewhere.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Traditional radial transport networks mainly served journeys to a central business area.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "What can make a district poorly connected despite having several bus routes?",
+        "options": [
+          "All routes ending at one interchange",
+          "Every bus having a low floor",
+          "A station offering clear signs"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "A passenger may pay for a journey rather than a separate ______ for each leg.",
+        "answer": "ticket"
+      },
+      {
+        "type": "tfng",
+        "q": "Integrated ticketing automatically guarantees a fair fare structure.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "Why do planners combine mobile records with surveys and interviews?",
+        "options": [
+          "Identify patterns one data source may miss",
+          "Avoid passenger counts",
+          "Remove public consultation"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "A mobile device's location always reveals the purpose of a journey.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "completion",
+        "q": "A station route without stairs is described as ______-free.",
+        "answer": "step"
+      },
+      {
+        "type": "mcq",
+        "q": "When should accessibility features ideally be considered?",
+        "options": [
+          "Only after a station opens",
+          "During the planning stage",
+          "When the network closes"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "tfng",
+        "q": "Passenger numbers in the first months may not represent long-term demand.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "completion",
+        "q": "Planners examine whether transport benefits are distributed across ______.",
+        "answer": "neighbourhoods"
+      },
+      {
+        "type": "mcq",
+        "q": "Which factor can influence the choice of a transport model?",
+        "options": [
+          "Street layout",
+          "Ticket-machine colour",
+          "The city name"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Network services should be revised when evidence contradicts expectations.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Every city should adopt the same transport network design.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Seed banks can preserve genetic variation no longer common in farms or habitats.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "Why must many seeds be dried before freezing?",
+        "options": [
+          "Encourage immediate flowering",
+          "Reduce damage from ice crystals",
+          "Increase seed size"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "completion",
+        "q": "Seeds unable to tolerate conventional drying and freezing are called ______.",
+        "answer": "recalcitrant"
+      },
+      {
+        "type": "tfng",
+        "q": "The same storage protocol is suitable for every plant species.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "What does a germination test help staff estimate?",
+        "options": [
+          "The market price of a crop",
+          "The viability of a seed sample",
+          "The height of the storage building"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "completion",
+        "q": "Growing plants to collect a replacement seed batch is called ______.",
+        "answer": "regeneration"
+      },
+      {
+        "type": "tfng",
+        "q": "Pollen from nearby varieties can affect regenerated samples.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "Why do modern agreements record how biological samples may be used?",
+        "options": [
+          "Address access and benefit-sharing",
+          "Prevent all research",
+          "Remove community involvement"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "A database should distinguish stored material, viable material and material available for supply.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "completion",
+        "q": "Conservation within a species' natural environment is known as ______-situ conservation.",
+        "answer": "in"
+      },
+      {
+        "type": "tfng",
+        "q": "Seed collections preserve all ecological relationships found in natural habitats.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "Why do institutions keep duplicate samples at separate facilities?",
+        "options": [
+          "Reduce the risk of losing collections",
+          "Increase catalogue prices",
+          "Avoid viability tests"
+        ],
+        "answer": 1
+      },
+      {
+        "type": "completion",
+        "q": "The goal is to preserve collections that remain trustworthy and ______.",
+        "answer": "representative"
       }
     ]
   }
