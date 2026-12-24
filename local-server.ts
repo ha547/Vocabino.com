@@ -24,8 +24,12 @@ async function startServer() {
 
   } else {
 
+    const publicPath = path.resolve(process.cwd(), "public");
     const distPath = path.resolve(process.cwd(), "dist");
 
+    // Serve publisher/legal and editorial pages directly from /public first.
+    // Keep index.html handling in the built Vite output below.
+    app.use(express.static(publicPath, { index: false }));
     app.use(express.static(distPath));
 
     app.get("*", (req, res) => {
