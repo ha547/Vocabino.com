@@ -58,9 +58,9 @@ export function normalizeAnswer(str: string | number | undefined | null): string
     .toLowerCase()
     .replace(/[£$€]/g, "")
     // Preserve decimal points between digits (for example, 25.50).
-    .replace(/(?<!\\d)\\.|\\.(?!\\d)/g, "")
-    .replace(/[\"'“”‘’,!?;:()[\\]{}]/g, "")
-    .replace(/\\s+/g, " ")
+    .replace(/(?<!\d)\.|\.(?!\d)/g, "")
+    .replace(/[\"'“”‘’,!?;:()[\]{}]/g, "")
+    .replace(/\s+/g, " ")
     .trim();
 }
 
@@ -76,16 +76,16 @@ export function isAnswerCorrect(userAnswer: string | number | undefined, expecte
   const possibleAnswers = String(expectedAnswer).split("|").map(normalizeAnswer);
   if (possibleAnswers.includes(normalizedUser)) return true;
 
-  const noSpaceUser = normalizedUser.replace(/\\s+/g, "");
-  if (possibleAnswers.some((answer) => answer.replace(/\\s+/g, "") === noSpaceUser)) return true;
+  const noSpaceUser = normalizedUser.replace(/\s+/g, "");
+  if (possibleAnswers.some((answer) => answer.replace(/\s+/g, "") === noSpaceUser)) return true;
 
   // Accept a numeric response against an answer such as "25 pounds", but
   // do not accept malformed values such as "25abc".
-  const userNumericMatch = normalizedUser.match(/^[+-]?(?:\\d+\\.?\\d*|\\.\\d+)$/);
+  const userNumericMatch = normalizedUser.match(/^[+-]?(?:\d+\.?\d*|\.\d+)$/);
   if (userNumericMatch) {
     const userNum = Number(userNumericMatch[0]);
     for (const answer of possibleAnswers) {
-      const answerNumericMatch = answer.match(/^[+-]?(?:\\d+\\.?\\d*|\\.\\d+)/);
+      const answerNumericMatch = answer.match(/^[+-]?(?:\d+\.?\d*|\.\d+)/);
       if (answerNumericMatch && userNum === Number(answerNumericMatch[0])) return true;
     }
   }
