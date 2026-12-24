@@ -525,7 +525,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
         className="hidden"
       />
 
-      {/* Critical Pattern Key Warning Notice */}
+      {/* Practice report reference information */}
       <div className="rounded-2xl border-2 border-amber-400 bg-amber-50 p-4 shadow-xs flex items-start gap-3.5">
         <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-amber-200 text-amber-900">
           <AlertTriangle className="h-6 w-6 text-amber-800" />
@@ -540,12 +540,14 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
             PRACTICE RECORD NOTICE:
           </p>
           <p className="mt-0.5 text-xs text-amber-900 leading-relaxed">
-            Your Vocabino practice report includes a local reference code (<span className="font-mono font-black text-amber-950">{trfNumber}</span>). Keep a copy of this practice summary if you want to retain it. The reference is for a local Vocabino lookup only.
+            {isAllCompleted
+              ? <>Your Vocabino practice report includes a local reference code (<span className="font-mono font-black text-amber-950">{trfNumber}</span>). Keep a copy if you want to retain it. The reference is for a local Vocabino lookup only.</>
+              : "A local reference is generated only after practice attempts have been recorded for all four skills. Until then, this page shows a partial learning summary."}
           </p>
         </div>
       </div>
 
-      {/* Modular Certificate Notice Banner when not all 4 skills completed */}
+      {/* Partial practice summary notice */}
       {!isAllCompleted && (
         <div className="rounded-2xl border border-blue-200 bg-blue-50/70 p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shadow-2xs">
           <div className="flex items-center gap-2.5">
