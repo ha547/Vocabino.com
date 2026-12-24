@@ -95,7 +95,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
       color: "border-slate-200 bg-white hover:border-slate-400 hover:shadow-md",
       badgeColor: "bg-slate-100 text-slate-800 border-slate-200",
       time: "60 mins • 3 passages • 40 Qs",
-      description: "Two curated academic reading sets with multiple-choice, TRUE/FALSE/NOT GIVEN and completion questions.",
+      description: "A growing library of original academic passages with multiple-choice, TRUE/FALSE/NOT GIVEN and completion questions.",
       count: database.reading.length,
       highlight: "Split-view passage & question layout",
     },
@@ -106,7 +106,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
       color: "border-slate-200 bg-white hover:border-slate-400 hover:shadow-md",
       badgeColor: "bg-slate-100 text-slate-800 border-slate-200",
       time: "30 mins • 4 parts • 40 Qs",
-      description: "Two newly authored listening practice sets with distinct social and academic scenarios.",
+      description: "Structured listening activities covering social and academic scenarios, with browser-based audio playback.",
       count: database.listening.length,
       highlight: "Chronological audio playback engine",
     },
@@ -176,7 +176,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
         initial={{ opacity: 0, y: 15 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5 }}
-        className="relative overflow-hidden rounded-3xl border border-slate-200 bg-white p-6 sm:p-10 shadow-[0_4px_24px_rgba(15,23,42,0.04)]"
+        className="relative overflow-hidden rounded-3xl border border-slate-200 bg-gradient-to-br from-white via-white to-blue-50/70 p-6 sm:p-10 shadow-[0_12px_40px_rgba(15,23,42,0.07)]"
       >
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           {/* Left Column: Value Proposition & CTAs */}
@@ -191,7 +191,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
               </span>
             </div>
 
-            <h1 className="font-serif text-3xl font-extrabold tracking-tight text-slate-950 sm:text-5xl lg:text-[44px] leading-tight">
+            <h1 className="font-serif text-3xl font-extrabold tracking-tight text-slate-950 sm:text-5xl lg:text-[48px] leading-[1.08]">
               Master Academic IELTS with Guided IELTS Practice & Scored Mocks
             </h1>
 
@@ -269,9 +269,9 @@ export const Dashboard: React.FC<DashboardProps> = ({
 
               <div className="border-l border-slate-200 pl-3">
                 <div className="flex items-center gap-1 text-emerald-700 font-black text-xl sm:text-2xl tracking-tight">
-                  <span>Your Progress</span>
+                  <span>{visibleCompletedCount}/{totalCount}</span>
                 </div>
-                <p className="text-[11px] sm:text-xs text-slate-500 font-medium">Saved in this browser</p>
+                <p className="text-[11px] sm:text-xs text-slate-500 font-medium">Activities completed · {overallPercentage}%</p>
               </div>
             </div>
           </div>
@@ -368,7 +368,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
               <div
                 key={sec.key}
                 onClick={() => onSelectSection(sec.key)}
-                className={`group flex flex-col justify-between rounded-2xl border p-5 transition-all cursor-pointer ${sec.color}`}
+                role="button" tabIndex={0} aria-label={`Open ${sec.title} with ${sec.count} practice activities`} onKeyDown={e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); onSelectSection(sec.key); } }} className={`group flex flex-col justify-between rounded-2xl border p-5 transition-all duration-200 cursor-pointer hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 ${sec.color}`}
               >
                 <div>
                   <div className="flex items-center justify-between mb-3">
