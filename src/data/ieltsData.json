@@ -6624,7 +6624,7 @@
   "listening": [
     {
       "id": 1,
-      "title": "IELTS Listening Test 1 • Outdoor Recreation & Natural Sciences",
+      "title": "IELTS Listening Practice Test 1",
       "parts": [
         {
           "part": 1,
@@ -6914,7 +6914,7 @@
     },
     {
       "id": 2,
-      "title": "IELTS Listening Test 2 • Health, Community & Biomimetic Engineering",
+      "title": "IELTS Listening Practice Test 2",
       "parts": [
         {
           "part": 1,
@@ -7204,7 +7204,7 @@
     },
     {
       "id": 3,
-      "title": "IELTS Listening Test 3 • Maritime Heritage & Marine Archaeology",
+      "title": "IELTS Listening Practice Test 3",
       "parts": [
         {
           "part": 1,
@@ -7494,7 +7494,7 @@
     },
     {
       "id": 4,
-      "title": "IELTS Listening Test 4 • Sustainable Urban Ecology & Chronobiology",
+      "title": "IELTS Listening Practice Test 4",
       "parts": [
         {
           "part": 1,
@@ -7784,7 +7784,7 @@
     },
     {
       "id": 5,
-      "title": "IELTS Listening Test 5 • Agriculture, National Parks & Deep Oceans",
+      "title": "IELTS Listening Practice Test 5",
       "parts": [
         {
           "part": 1,
@@ -8074,7 +8074,7 @@
     },
     {
       "id": 6,
-      "title": "IELTS Listening Test 6 • International Education, Astronomy & History",
+      "title": "IELTS Listening Practice Test 6",
       "parts": [
         {
           "part": 1,
@@ -8364,7 +8364,7 @@
     },
     {
       "id": 7,
-      "title": "IELTS Listening Test 7 • Public Libraries, Smart Mobility & Forest Biology",
+      "title": "IELTS Listening Practice Test 7",
       "parts": [
         {
           "part": 1,
@@ -8654,7 +8654,7 @@
     },
     {
       "id": 8,
-      "title": "IELTS Listening Test 8 • Vehicle Safety, Conservation & Ancient Ceramics",
+      "title": "IELTS Listening Practice Test 8",
       "parts": [
         {
           "part": 1,
@@ -8944,7 +8944,7 @@
     },
     {
       "id": 9,
-      "title": "IELTS Listening Test 9 • Linguistics, Industrial Heritage & Glaciology",
+      "title": "IELTS Listening Practice Test 9",
       "parts": [
         {
           "part": 1,
@@ -9234,7 +9234,7 @@
     },
     {
       "id": 10,
-      "title": "IELTS Listening Test 10 • Sports Events, Rural Crafts & Auditory Science",
+      "title": "IELTS Listening Practice Test 10",
       "parts": [
         {
           "part": 1,
@@ -9524,7 +9524,7 @@
     },
     {
       "id": 11,
-      "title": "IELTS Listening Test 11 • Camping Pitch  & Advanced Studies",
+      "title": "IELTS Listening Practice Test 11",
       "parts": [
         {
           "part": 1,
@@ -9814,7 +9814,7 @@
     },
     {
       "id": 12,
-      "title": "IELTS Listening Test 12 • Historic Architectural Walking Tours & Advanced Studies",
+      "title": "IELTS Listening Practice Test 12",
       "parts": [
         {
           "part": 1,
@@ -10104,7 +10104,7 @@
     },
     {
       "id": 13,
-      "title": "IELTS Listening Test 13 • Youth Ocean Sailing  & Advanced Studies",
+      "title": "IELTS Listening Practice Test 13",
       "parts": [
         {
           "part": 1,
@@ -10394,7 +10394,7 @@
     },
     {
       "id": 14,
-      "title": "IELTS Listening Test 14 • Apartment Tenancy  & Advanced Studies",
+      "title": "IELTS Listening Practice Test 14",
       "parts": [
         {
           "part": 1,
@@ -10684,7 +10684,7 @@
     },
     {
       "id": 15,
-      "title": "IELTS Listening Test 15 • University Bookstore  & Advanced Studies",
+      "title": "IELTS Listening Practice Test 15",
       "parts": [
         {
           "part": 1,
@@ -10974,7 +10974,7 @@
     },
     {
       "id": 16,
-      "title": "IELTS Listening Test 16 • Airport Shuttle Transfer Service & Advanced Studies",
+      "title": "IELTS Listening Practice Test 16",
       "parts": [
         {
           "part": 1,
@@ -11264,7 +11264,7 @@
     },
     {
       "id": 17,
-      "title": "IELTS Listening Test 17 • Wildlife Photography Safari Expedition & Advanced Studies",
+      "title": "IELTS Listening Practice Test 17",
       "parts": [
         {
           "part": 1,
@@ -11554,7 +11554,7 @@
     },
     {
       "id": 18,
-      "title": "IELTS Listening Test 18 • Dental Health Practice Scheme & Advanced Studies",
+      "title": "IELTS Listening Practice Test 18",
       "parts": [
         {
           "part": 1,
@@ -11844,7 +11844,7 @@
     },
     {
       "id": 19,
-      "title": "IELTS Listening Test 19 • Public Transit Rail Smart Card & Advanced Studies",
+      "title": "IELTS Listening Practice Test 19",
       "parts": [
         {
           "part": 1,
@@ -12134,7 +12134,7 @@
     },
     {
       "id": 20,
-      "title": "IELTS Listening Test 20 • Weekend Pottery  & Advanced Studies",
+      "title": "IELTS Listening Practice Test 20",
       "parts": [
         {
           "part": 1,
@@ -12426,10 +12426,10 @@
   "writing": [
     {
       "id": 1,
-      "title": "IELTS Academic Writing Test 1",
+      "title": "IELTS Academic Writing Practice Test 1",
       "task1": "The graph below shows changes in the percentage of households using four forms of transport between 2000 and 2025.",
       "task1_type": "line graph",
-      "task2": "Some people believe that governments should spend more money on urban green spaces, while others think individuals and private organisations should take greater responsibility. Discuss both views and give your own opinion.",
+      "task2": "In many cities, public parks and green spaces are being replaced by housing and commercial development. To what extent do you agree that local governments should protect existing green spaces, even when land is needed for new buildings?",
       "visual": {
         "kind": "line",
         "labels": [
@@ -12490,10 +12490,10 @@
     },
     {
       "id": 2,
-      "title": "IELTS Academic Writing Test 2",
+      "title": "IELTS Academic Writing Practice Test 2",
       "task1": "The chart below compares the number of international students at four universities in 2010 and 2025.",
       "task1_type": "bar chart",
-      "task2": "Some people believe that governments should spend more money on renewable energy storage, while others think individuals and private organisations should take greater responsibility. Discuss both views and give your own opinion.",
+      "task2": "The shift to renewable electricity depends on reliable energy storage. What are the main challenges of developing large-scale storage, and what measures should governments and companies take?",
       "visual": {
         "kind": "bar",
         "labels": [
@@ -12526,10 +12526,10 @@
     },
     {
       "id": 3,
-      "title": "IELTS Academic Writing Test 3",
+      "title": "IELTS Academic Writing Practice Test 3",
       "task1": "The table below gives information about average weekly spending in five categories in three countries.",
       "task1_type": "table",
-      "task2": "Some people believe that governments should spend more money on language change, while others think individuals and private organisations should take greater responsibility. Discuss both views and give your own opinion.",
+      "task2": "Languages change as people migrate and communicate online. Some people see this as natural development, while others fear the loss of traditional language forms. Discuss both views and give your opinion.",
       "visual": {
         "kind": "table",
         "headers": [
@@ -12566,10 +12566,10 @@
     },
     {
       "id": 4,
-      "title": "IELTS Academic Writing Test 4",
+      "title": "IELTS Academic Writing Practice Test 4",
       "task1": "The charts below show how a university allocated its annual budget in 2005 and 2025.",
       "task1_type": "pie charts",
-      "task2": "Some people believe that governments should spend more money on public libraries, while others think individuals and private organisations should take greater responsibility. Discuss both views and give your own opinion.",
+      "task2": "Public libraries now provide digital services as well as printed books. Should governments continue to fund libraries, or should these services be left to private providers? Discuss both views and give your opinion.",
       "visual": {
         "kind": "pie",
         "labels": [
@@ -12590,10 +12590,10 @@
     },
     {
       "id": 5,
-      "title": "IELTS Academic Writing Test 5",
+      "title": "IELTS Academic Writing Practice Test 5",
       "task1": "The diagram below shows the stages involved in recycling household plastic.",
       "task1_type": "process diagram",
-      "task2": "Some people believe that governments should spend more money on sleep and learning, while others think individuals and private organisations should take greater responsibility. Discuss both views and give your own opinion.",
+      "task2": "Some schools start lessons very early in the morning. Do the educational benefits of early schedules outweigh the effects on students' sleep and health?",
       "visual": {
         "kind": "process",
         "steps": [
@@ -12607,10 +12607,10 @@
     },
     {
       "id": 6,
-      "title": "IELTS Academic Writing Test 6",
+      "title": "IELTS Academic Writing Practice Test 6",
       "task1": "The maps below show changes to a town centre between 2000 and 2025.",
       "task1_type": "map",
-      "task2": "Some people believe that governments should spend more money on volcanic landscapes, while others think individuals and private organisations should take greater responsibility. Discuss both views and give your own opinion.",
+      "task2": "Tourism can bring income to communities near volcanic landscapes, but it can also damage fragile environments. Discuss the benefits and risks, and suggest how these areas should be managed.",
       "visual": {
         "kind": "map",
         "before": [
@@ -12627,10 +12627,10 @@
     },
     {
       "id": 7,
-      "title": "IELTS Academic Writing Test 7",
+      "title": "IELTS Academic Writing Practice Test 7",
       "task1": "The graph below shows changes in the percentage of households using four forms of transport between 2000 and 2025.",
       "task1_type": "line graph",
-      "task2": "Some people believe that governments should spend more money on ancient trade routes, while others think individuals and private organisations should take greater responsibility. Discuss both views and give your own opinion.",
+      "task2": "Ancient trade routes influenced the exchange of goods, ideas and technology. To what extent do you think historical trade networks still shape modern international relations?",
       "visual": {
         "kind": "line",
         "labels": [
@@ -12691,10 +12691,10 @@
     },
     {
       "id": 8,
-      "title": "IELTS Academic Writing Test 8",
+      "title": "IELTS Academic Writing Practice Test 8",
       "task1": "The chart below compares the number of international students at four universities in 2010 and 2025.",
       "task1_type": "bar chart",
-      "task2": "Some people believe that governments should spend more money on the science of bees, while others think individuals and private organisations should take greater responsibility. Discuss both views and give your own opinion.",
+      "task2": "The decline of bee populations threatens agriculture and biodiversity. What factors are contributing to this problem, and what actions can individuals, businesses and governments take?",
       "visual": {
         "kind": "bar",
         "labels": [
@@ -12727,10 +12727,10 @@
     },
     {
       "id": 9,
-      "title": "IELTS Academic Writing Test 9",
+      "title": "IELTS Academic Writing Practice Test 9",
       "task1": "The table below gives information about average weekly spending in five categories in three countries.",
       "task1_type": "table",
-      "task2": "Some people believe that governments should spend more money on museums in the digital age, while others think individuals and private organisations should take greater responsibility. Discuss both views and give your own opinion.",
+      "task2": "Digital collections allow people to explore museums without visiting them. Do online exhibitions make physical museums less important, or do the two forms serve different purposes?",
       "visual": {
         "kind": "table",
         "headers": [
@@ -12767,10 +12767,10 @@
     },
     {
       "id": 10,
-      "title": "IELTS Academic Writing Test 10",
+      "title": "IELTS Academic Writing Practice Test 10",
       "task1": "The charts below show how a university allocated its annual budget in 2005 and 2025.",
       "task1_type": "pie charts",
-      "task2": "Some people believe that governments should spend more money on water in agriculture, while others think individuals and private organisations should take greater responsibility. Discuss both views and give your own opinion.",
+      "task2": "Agriculture uses a large share of freshwater in many regions. What can farmers and governments do to reduce water waste while maintaining food production?",
       "visual": {
         "kind": "pie",
         "labels": [
@@ -12791,10 +12791,10 @@
     },
     {
       "id": 11,
-      "title": "IELTS Academic Writing Test 11",
+      "title": "IELTS Academic Writing Practice Test 11",
       "task1": "The diagram below shows the stages involved in recycling household plastic.",
       "task1_type": "process diagram",
-      "task2": "Some people believe that governments should spend more money on bird migration, while others think individuals and private organisations should take greater responsibility. Discuss both views and give your own opinion.",
+      "task2": "Changes in climate and land use are affecting the routes of migratory birds. Why are these changes occurring, and what can be done to protect migratory species?",
       "visual": {
         "kind": "process",
         "steps": [
@@ -12808,10 +12808,10 @@
     },
     {
       "id": 12,
-      "title": "IELTS Academic Writing Test 12",
+      "title": "IELTS Academic Writing Practice Test 12",
       "task1": "The maps below show changes to a town centre between 2000 and 2025.",
       "task1_type": "map",
-      "task2": "Some people believe that governments should spend more money on bicycle-friendly cities, while others think individuals and private organisations should take greater responsibility. Discuss both views and give your own opinion.",
+      "task2": "Some cities are investing in cycling infrastructure rather than expanding roads for cars. What are the advantages and disadvantages of this approach?",
       "visual": {
         "kind": "map",
         "before": [
@@ -12828,10 +12828,10 @@
     },
     {
       "id": 13,
-      "title": "IELTS Academic Writing Test 13",
+      "title": "IELTS Academic Writing Practice Test 13",
       "task1": "The graph below shows changes in the percentage of households using four forms of transport between 2000 and 2025.",
       "task1_type": "line graph",
-      "task2": "Some people believe that governments should spend more money on archaeology and technology, while others think individuals and private organisations should take greater responsibility. Discuss both views and give your own opinion.",
+      "task2": "Modern technologies such as satellite imaging and ground-penetrating radar are changing archaeology. Do these developments bring more benefits than drawbacks to the study of the past?",
       "visual": {
         "kind": "line",
         "labels": [
@@ -12892,10 +12892,10 @@
     },
     {
       "id": 14,
-      "title": "IELTS Academic Writing Test 14",
+      "title": "IELTS Academic Writing Practice Test 14",
       "task1": "The chart below compares the number of international students at four universities in 2010 and 2025.",
       "task1_type": "bar chart",
-      "task2": "Some people believe that governments should spend more money on psychology of music, while others think individuals and private organisations should take greater responsibility. Discuss both views and give your own opinion.",
+      "task2": "Music is increasingly used in schools, hospitals and workplaces to influence mood and concentration. Should its use be encouraged in these settings?",
       "visual": {
         "kind": "bar",
         "labels": [
@@ -12928,10 +12928,10 @@
     },
     {
       "id": 15,
-      "title": "IELTS Academic Writing Test 15",
+      "title": "IELTS Academic Writing Practice Test 15",
       "task1": "The table below gives information about average weekly spending in five categories in three countries.",
       "task1_type": "table",
-      "task2": "Some people believe that governments should spend more money on forest restoration, while others think individuals and private organisations should take greater responsibility. Discuss both views and give your own opinion.",
+      "task2": "Who should bear the main responsibility for restoring damaged forests: governments, businesses or local communities? Discuss and give your view.",
       "visual": {
         "kind": "table",
         "headers": [
@@ -12968,10 +12968,10 @@
     },
     {
       "id": 16,
-      "title": "IELTS Academic Writing Test 16",
+      "title": "IELTS Academic Writing Practice Test 16",
       "task1": "The charts below show how a university allocated its annual budget in 2005 and 2025.",
       "task1_type": "pie charts",
-      "task2": "Some people believe that governments should spend more money on food preservation, while others think individuals and private organisations should take greater responsibility. Discuss both views and give your own opinion.",
+      "task2": "Traditional food-preservation methods are being replaced by industrial processing and refrigeration. Is this a positive or negative development?",
       "visual": {
         "kind": "pie",
         "labels": [
@@ -12992,10 +12992,10 @@
     },
     {
       "id": 17,
-      "title": "IELTS Academic Writing Test 17",
+      "title": "IELTS Academic Writing Practice Test 17",
       "task1": "The diagram below shows the stages involved in recycling household plastic.",
       "task1_type": "process diagram",
-      "task2": "Some people believe that governments should spend more money on ocean currents, while others think individuals and private organisations should take greater responsibility. Discuss both views and give your own opinion.",
+      "task2": "Ocean currents influence weather patterns and marine ecosystems. Should governments invest more in ocean research even when its benefits may take many years to become clear?",
       "visual": {
         "kind": "process",
         "steps": [
@@ -13009,10 +13009,10 @@
     },
     {
       "id": 18,
-      "title": "IELTS Academic Writing Test 18",
+      "title": "IELTS Academic Writing Practice Test 18",
       "task1": "The maps below show changes to a town centre between 2000 and 2025.",
       "task1_type": "map",
-      "task2": "Some people believe that governments should spend more money on learning through play, while others think individuals and private organisations should take greater responsibility. Discuss both views and give your own opinion.",
+      "task2": "Some educators argue that young children learn best through play, while others favour structured lessons. Discuss both views and give your opinion.",
       "visual": {
         "kind": "map",
         "before": [
@@ -13029,10 +13029,10 @@
     },
     {
       "id": 19,
-      "title": "IELTS Academic Writing Test 19",
+      "title": "IELTS Academic Writing Practice Test 19",
       "task1": "The graph below shows changes in the percentage of households using four forms of transport between 2000 and 2025.",
       "task1_type": "line graph",
-      "task2": "Some people believe that governments should spend more money on coral reef ecosystems, while others think individuals and private organisations should take greater responsibility. Discuss both views and give your own opinion.",
+      "task2": "Coral reefs are under pressure from rising sea temperatures, pollution and tourism. What are the most effective ways to protect them?",
       "visual": {
         "kind": "line",
         "labels": [
@@ -13093,10 +13093,10 @@
     },
     {
       "id": 20,
-      "title": "IELTS Academic Writing Test 20",
+      "title": "IELTS Academic Writing Practice Test 20",
       "task1": "The chart below compares the number of international students at four universities in 2010 and 2025.",
       "task1_type": "bar chart",
-      "task2": "Some people believe that governments should spend more money on paper and human communication, while others think individuals and private organisations should take greater responsibility. Discuss both views and give your own opinion.",
+      "task2": "Digital communication has reduced the need for printed paper in education and business. Is this change mostly beneficial, or are there important disadvantages?",
       "visual": {
         "kind": "bar",
         "labels": [
@@ -13131,342 +13131,342 @@
   "speaking": [
     {
       "id": 1,
-      "title": "IELTS Speaking Test 1",
+      "title": "IELTS Speaking Practice Test 1",
       "part1": [
-        "Where do you live?",
-        "What do you like most about your area?",
-        "How often do you use public transport?",
-        "Would you like to change anything about your area?"
+        "How often do you visit a park or public garden?",
+        "What makes a public place comfortable to spend time in?",
+        "Do you prefer walking alone or with other people?",
+        "What public space would you like to improve in your area?"
       ],
-      "part2": "Describe something you have learned or experienced related to cities, parks and public landscapes. You should say what it was, when you experienced it, what you learned, and explain why it was useful or memorable.",
+      "part2": "Describe a public place in your town or city that you enjoy visiting. You should say where it is, what people do there, when you usually visit it, and explain why you like this place.",
       "part3": [
-        "Why is this topic important to society?",
-        "What are the main advantages and disadvantages of changes in this area?",
-        "What responsibilities should governments and individuals have?",
-        "How might this issue develop over the next few decades?"
+        "How can city planners balance housing development with access to green spaces?",
+        "Should public parks receive the same level of investment as roads and transport?",
+        "How can communities make public spaces welcoming to people of different ages?",
+        "What role should local residents have in deciding how shared spaces are used?"
       ]
     },
     {
       "id": 2,
-      "title": "IELTS Speaking Test 2",
+      "title": "IELTS Speaking Practice Test 2",
       "part1": [
-        "Do you enjoy visiting museums?",
-        "What kind of history interests you?",
-        "Have you ever visited a historical site?",
-        "Should young people learn more about local history?"
+        "Do you try to save electricity at home?",
+        "Which household appliance do you use most often?",
+        "Do you prefer natural light or electric lighting?",
+        "Should children learn about energy conservation at school?"
       ],
-      "part2": "Describe something you have learned or experienced related to solar, wind power and electricity storage. You should say what it was, when you experienced it, what you learned, and explain why it was useful or memorable.",
+      "part2": "Describe a time when you tried to save energy or learned about renewable energy. You should say what you did or learned, where it happened, who was involved, and explain why it was important to you.",
       "part3": [
-        "Why is this topic important to society?",
-        "What are the main advantages and disadvantages of changes in this area?",
-        "What responsibilities should governments and individuals have?",
-        "How might this issue develop over the next few decades?"
+        "What makes large-scale energy storage difficult to develop?",
+        "Should governments subsidise household renewable-energy systems?",
+        "How can companies encourage people to use electricity outside peak hours?",
+        "Will energy storage change the way cities are designed?"
       ]
     },
     {
       "id": 3,
-      "title": "IELTS Speaking Test 3",
+      "title": "IELTS Speaking Practice Test 3",
       "part1": [
-        "How often do you spend time outdoors?",
-        "What outdoor activity do you enjoy?",
-        "Do you prefer natural places or busy cities?",
-        "How can people protect natural areas?"
+        "Have you ever studied a foreign language?",
+        "What helps you remember new words?",
+        "Do you enjoy learning about different accents?",
+        "Do people in your area use more than one language?"
       ],
-      "part2": "Describe something you have learned or experienced related to languages, communication and social change. You should say what it was, when you experienced it, what you learned, and explain why it was useful or memorable.",
+      "part2": "Describe a language, expression or word from another culture that you found interesting. You should say what it means, where you encountered it, how you learned about it, and explain why it interested you.",
       "part3": [
-        "Why is this topic important to society?",
-        "What are the main advantages and disadvantages of changes in this area?",
-        "What responsibilities should governments and individuals have?",
-        "How might this issue develop over the next few decades?"
+        "Why do some languages disappear while others spread?",
+        "Can digital platforms help preserve minority languages?",
+        "Should schools teach regional languages as well as national languages?",
+        "Does a shared international language make communication easier or reduce cultural diversity?"
       ]
     },
     {
       "id": 4,
-      "title": "IELTS Speaking Test 4",
+      "title": "IELTS Speaking Practice Test 4",
       "part1": [
-        "How do you save electricity at home?",
-        "What technology do you use every day?",
-        "Are you interested in new technology?",
-        "Do you think technology will change daily life further?"
+        "Do you prefer printed books or electronic books?",
+        "How often do you visit a library?",
+        "What kind of books did you enjoy as a child?",
+        "Should libraries provide more digital services?"
       ],
-      "part2": "Describe something you have learned or experienced related to libraries, reading and digital access. You should say what it was, when you experienced it, what you learned, and explain why it was useful or memorable.",
+      "part2": "Describe a library or reading space that you have used. You should say where it is, what facilities it offers, what you did there, and explain how useful the place was.",
       "part3": [
-        "Why is this topic important to society?",
-        "What are the main advantages and disadvantages of changes in this area?",
-        "What responsibilities should governments and individuals have?",
-        "How might this issue develop over the next few decades?"
+        "Why do public libraries remain important when information is available online?",
+        "Should libraries prioritise community activities or quiet study spaces?",
+        "How can libraries support people who lack reliable internet access?",
+        "Who should pay for digital books and other library services?"
       ]
     },
     {
       "id": 5,
-      "title": "IELTS Speaking Test 5",
+      "title": "IELTS Speaking Practice Test 5",
       "part1": [
-        "Where do you live?",
-        "What do you like most about your area?",
-        "How often do you use public transport?",
-        "Would you like to change anything about your area?"
+        "Do you usually wake up early?",
+        "What helps you sleep well?",
+        "Do you feel more productive in the morning or evening?",
+        "Has your sleep routine changed over the years?"
       ],
-      "part2": "Describe something you have learned or experienced related to sleep, memory and educational performance. You should say what it was, when you experienced it, what you learned, and explain why it was useful or memorable.",
+      "part2": "Describe a habit that helps you sleep well or concentrate. You should say what the habit is, when you developed it, how you maintain it, and explain how it affects your daily life.",
       "part3": [
-        "Why is this topic important to society?",
-        "What are the main advantages and disadvantages of changes in this area?",
-        "What responsibilities should governments and individuals have?",
-        "How might this issue develop over the next few decades?"
+        "How does insufficient sleep affect students' learning?",
+        "Should schools consider starting lessons later for teenagers?",
+        "What habits make it difficult for people to sleep well?",
+        "How can employers support healthy sleep routines among staff?"
       ]
     },
     {
       "id": 6,
-      "title": "IELTS Speaking Test 6",
+      "title": "IELTS Speaking Practice Test 6",
       "part1": [
-        "Do you enjoy visiting museums?",
-        "What kind of history interests you?",
-        "Have you ever visited a historical site?",
-        "Should young people learn more about local history?"
+        "Do you enjoy visiting natural landscapes?",
+        "What kind of scenery do you find relaxing?",
+        "Have you ever visited a mountain or volcanic area?",
+        "How can visitors protect natural places?"
       ],
-      "part2": "Describe something you have learned or experienced related to volcanoes, soils and human settlement. You should say what it was, when you experienced it, what you learned, and explain why it was useful or memorable.",
+      "part2": "Describe a natural landscape that you would like to visit. You should say where it is, what it looks like, what you could do there, and explain why you find it appealing.",
       "part3": [
-        "Why is this topic important to society?",
-        "What are the main advantages and disadvantages of changes in this area?",
-        "What responsibilities should governments and individuals have?",
-        "How might this issue develop over the next few decades?"
+        "How can tourism support communities without damaging fragile landscapes?",
+        "Should access to dangerous natural sites be restricted?",
+        "What responsibilities do tour operators have towards the environment?",
+        "How can local people benefit from conservation programmes?"
       ]
     },
     {
       "id": 7,
-      "title": "IELTS Speaking Test 7",
+      "title": "IELTS Speaking Practice Test 7",
       "part1": [
-        "How often do you spend time outdoors?",
-        "What outdoor activity do you enjoy?",
-        "Do you prefer natural places or busy cities?",
-        "How can people protect natural areas?"
+        "Are you interested in local history?",
+        "Have you visited a historical building?",
+        "Do you enjoy hearing stories about the past?",
+        "Should history be taught through visits as well as books?"
       ],
-      "part2": "Describe something you have learned or experienced related to trade, transport and cultural exchange. You should say what it was, when you experienced it, what you learned, and explain why it was useful or memorable.",
+      "part2": "Describe a historical route, building or trading place that you have learned about. You should say where it is, what happened there, how you learned about it, and explain why it is worth remembering.",
       "part3": [
-        "Why is this topic important to society?",
-        "What are the main advantages and disadvantages of changes in this area?",
-        "What responsibilities should governments and individuals have?",
-        "How might this issue develop over the next few decades?"
+        "How did historic trade routes influence the spread of ideas and technology?",
+        "Do modern transport networks create the same cultural exchanges?",
+        "Can international trade reduce conflict between countries?",
+        "What can historians learn from studying everyday goods rather than luxury objects?"
       ]
     },
     {
       "id": 8,
-      "title": "IELTS Speaking Test 8",
+      "title": "IELTS Speaking Practice Test 8",
       "part1": [
-        "How do you save electricity at home?",
-        "What technology do you use every day?",
-        "Are you interested in new technology?",
-        "Do you think technology will change daily life further?"
+        "Do you notice insects and birds in your neighbourhood?",
+        "Do you enjoy gardening or growing plants?",
+        "Are there many flowers in public spaces near you?",
+        "What can people do to protect small wildlife?"
       ],
-      "part2": "Describe something you have learned or experienced related to bees, pollination and colony behaviour. You should say what it was, when you experienced it, what you learned, and explain why it was useful or memorable.",
+      "part2": "Describe an insect or small animal that plays an important role in nature. You should say what it is, where it can be found, what it does, and explain why people should protect it.",
       "part3": [
-        "Why is this topic important to society?",
-        "What are the main advantages and disadvantages of changes in this area?",
-        "What responsibilities should governments and individuals have?",
-        "How might this issue develop over the next few decades?"
+        "Why are pollinators important to food production?",
+        "How can farming methods reduce harm to bees and other insects?",
+        "Should pesticide use be more strictly controlled?",
+        "What can city residents do to support pollinator populations?"
       ]
     },
     {
       "id": 9,
-      "title": "IELTS Speaking Test 9",
+      "title": "IELTS Speaking Practice Test 9",
       "part1": [
-        "Where do you live?",
-        "What do you like most about your area?",
-        "How often do you use public transport?",
-        "Would you like to change anything about your area?"
+        "How often do you visit museums?",
+        "What kind of exhibitions interest you?",
+        "Do you prefer interactive displays or traditional displays?",
+        "Would you like to visit a museum in another country?"
       ],
-      "part2": "Describe something you have learned or experienced related to museums, technology and cultural access. You should say what it was, when you experienced it, what you learned, and explain why it was useful or memorable.",
+      "part2": "Describe a museum or exhibition that you visited or would like to visit. You should say what it displays, who you would go with, what you might learn, and explain why it interests you.",
       "part3": [
-        "Why is this topic important to society?",
-        "What are the main advantages and disadvantages of changes in this area?",
-        "What responsibilities should governments and individuals have?",
-        "How might this issue develop over the next few decades?"
+        "Should museums make all collections available online?",
+        "How can museums attract younger visitors?",
+        "Is preserving historical objects more important than making them accessible?",
+        "Who should fund museums and cultural institutions?"
       ]
     },
     {
       "id": 10,
-      "title": "IELTS Speaking Test 10",
+      "title": "IELTS Speaking Practice Test 10",
       "part1": [
-        "Do you enjoy visiting museums?",
-        "What kind of history interests you?",
-        "Have you ever visited a historical site?",
-        "Should young people learn more about local history?"
+        "Do you try to save water at home?",
+        "Is tap water commonly used where you live?",
+        "Have you ever experienced a water shortage?",
+        "What simple habits can reduce water waste?"
       ],
-      "part2": "Describe something you have learned or experienced related to irrigation, crops and water management. You should say what it was, when you experienced it, what you learned, and explain why it was useful or memorable.",
+      "part2": "Describe a time when you or someone you know tried to save water. You should say what was done, why it was necessary, whether it was successful, and explain what you learned from it.",
       "part3": [
-        "Why is this topic important to society?",
-        "What are the main advantages and disadvantages of changes in this area?",
-        "What responsibilities should governments and individuals have?",
-        "How might this issue develop over the next few decades?"
+        "How can farmers use technology to reduce irrigation waste?",
+        "Should water be priced differently for domestic and agricultural use?",
+        "What should governments do during prolonged droughts?",
+        "Can traditional water-management methods still be useful today?"
       ]
     },
     {
       "id": 11,
-      "title": "IELTS Speaking Test 11",
+      "title": "IELTS Speaking Practice Test 11",
       "part1": [
-        "How often do you spend time outdoors?",
-        "What outdoor activity do you enjoy?",
-        "Do you prefer natural places or busy cities?",
-        "How can people protect natural areas?"
+        "Do you enjoy watching birds?",
+        "Are there birds near your home?",
+        "Have you ever seen birds migrating?",
+        "Do you think cities should create more wildlife habitats?"
       ],
-      "part2": "Describe something you have learned or experienced related to migratory birds, navigation and habitats. You should say what it was, when you experienced it, what you learned, and explain why it was useful or memorable.",
+      "part2": "Describe a bird or other animal whose behaviour you find interesting. You should say what it is, where it lives, what you know about its behaviour, and explain why you find it interesting.",
       "part3": [
-        "Why is this topic important to society?",
-        "What are the main advantages and disadvantages of changes in this area?",
-        "What responsibilities should governments and individuals have?",
-        "How might this issue develop over the next few decades?"
+        "How do roads, buildings and farming affect migratory birds?",
+        "Can countries protect species that cross international borders?",
+        "What information do scientists need to understand migration routes?",
+        "How can urban areas provide safer habitats for birds?"
       ]
     },
     {
       "id": 12,
-      "title": "IELTS Speaking Test 12",
+      "title": "IELTS Speaking Practice Test 12",
       "part1": [
-        "How do you save electricity at home?",
-        "What technology do you use every day?",
-        "Are you interested in new technology?",
-        "Do you think technology will change daily life further?"
+        "Do you know how to ride a bicycle?",
+        "Do people cycle much in your area?",
+        "Would you feel safe cycling on local roads?",
+        "What would encourage more people to cycle?"
       ],
-      "part2": "Describe something you have learned or experienced related to cycling, transport planning and urban design. You should say what it was, when you experienced it, what you learned, and explain why it was useful or memorable.",
+      "part2": "Describe a change that could make a city safer for cyclists. You should say what the change would be, where it could be introduced, who would benefit, and explain why it is needed.",
       "part3": [
-        "Why is this topic important to society?",
-        "What are the main advantages and disadvantages of changes in this area?",
-        "What responsibilities should governments and individuals have?",
-        "How might this issue develop over the next few decades?"
+        "What infrastructure makes cycling safer in busy cities?",
+        "Should city centres restrict private cars?",
+        "How can governments encourage people to cycle in bad weather?",
+        "What are the public-health benefits of cycling?"
       ]
     },
     {
       "id": 13,
-      "title": "IELTS Speaking Test 13",
+      "title": "IELTS Speaking Practice Test 13",
       "part1": [
-        "Where do you live?",
-        "What do you like most about your area?",
-        "How often do you use public transport?",
-        "Would you like to change anything about your area?"
+        "Do you use digital maps or archives?",
+        "Are you interested in how people lived in the past?",
+        "Have you watched a documentary about archaeology?",
+        "Should museums use more technology?"
       ],
-      "part2": "Describe something you have learned or experienced related to archaeology, remote sensing and digital methods. You should say what it was, when you experienced it, what you learned, and explain why it was useful or memorable.",
+      "part2": "Describe a technology that helps people discover information about the past. You should say what the technology is, how it works, where you learned about it, and explain why it is useful.",
       "part3": [
-        "Why is this topic important to society?",
-        "What are the main advantages and disadvantages of changes in this area?",
-        "What responsibilities should governments and individuals have?",
-        "How might this issue develop over the next few decades?"
+        "How have digital tools changed archaeological research?",
+        "What ethical issues arise when ancient sites are scanned or excavated?",
+        "Can technology replace direct study of historical objects?",
+        "How can museums make digital archaeological records accessible?"
       ]
     },
     {
       "id": 14,
-      "title": "IELTS Speaking Test 14",
+      "title": "IELTS Speaking Practice Test 14",
       "part1": [
-        "Do you enjoy visiting museums?",
-        "What kind of history interests you?",
-        "Have you ever visited a historical site?",
-        "Should young people learn more about local history?"
+        "What kind of music do you listen to?",
+        "Do you listen to music while studying or working?",
+        "Have your music preferences changed?",
+        "Can music affect your mood?"
       ],
-      "part2": "Describe something you have learned or experienced related to music, emotion and human behaviour. You should say what it was, when you experienced it, what you learned, and explain why it was useful or memorable.",
+      "part2": "Describe a piece of music that affects your mood. You should say what it is, when you listen to it, what you feel when you hear it, and explain why it has this effect on you.",
       "part3": [
-        "Why is this topic important to society?",
-        "What are the main advantages and disadvantages of changes in this area?",
-        "What responsibilities should governments and individuals have?",
-        "How might this issue develop over the next few decades?"
+        "Why can music influence mood and concentration?",
+        "Should music education be compulsory in schools?",
+        "Can music therapy support people with health difficulties?",
+        "How do musical preferences reflect cultural identity?"
       ]
     },
     {
       "id": 15,
-      "title": "IELTS Speaking Test 15",
+      "title": "IELTS Speaking Practice Test 15",
       "part1": [
-        "How often do you spend time outdoors?",
-        "What outdoor activity do you enjoy?",
-        "Do you prefer natural places or busy cities?",
-        "How can people protect natural areas?"
+        "Are there many trees near your home?",
+        "Do you enjoy walking in wooded areas?",
+        "Have you taken part in a tree-planting activity?",
+        "What can communities do to protect forests?"
       ],
-      "part2": "Describe something you have learned or experienced related to forests, ecological recovery and conservation. You should say what it was, when you experienced it, what you learned, and explain why it was useful or memorable.",
+      "part2": "Describe a forest or green area that should be protected. You should say where it is, what wildlife or plants can be found there, what threatens it, and explain why it should be conserved.",
       "part3": [
-        "Why is this topic important to society?",
-        "What are the main advantages and disadvantages of changes in this area?",
-        "What responsibilities should governments and individuals have?",
-        "How might this issue develop over the next few decades?"
+        "What are the main causes of deforestation?",
+        "Should businesses be legally responsible for restoring forests they damage?",
+        "How can local communities earn income while protecting woodland?",
+        "Do tree-planting campaigns always lead to successful restoration?"
       ]
     },
     {
       "id": 16,
-      "title": "IELTS Speaking Test 16",
+      "title": "IELTS Speaking Practice Test 16",
       "part1": [
-        "How do you save electricity at home?",
-        "What technology do you use every day?",
-        "Are you interested in new technology?",
-        "Do you think technology will change daily life further?"
+        "Do you enjoy cooking?",
+        "How do you usually store leftover food?",
+        "Are traditional foods popular in your family?",
+        "Have you learned any food-preservation methods?"
       ],
-      "part2": "Describe something you have learned or experienced related to food storage, microbes and traditional methods. You should say what it was, when you experienced it, what you learned, and explain why it was useful or memorable.",
+      "part2": "Describe a traditional way of preserving food. You should say what food is preserved, how the method works, who taught you about it, and explain why the method is useful.",
       "part3": [
-        "Why is this topic important to society?",
-        "What are the main advantages and disadvantages of changes in this area?",
-        "What responsibilities should governments and individuals have?",
-        "How might this issue develop over the next few decades?"
+        "Why is food waste a serious problem?",
+        "How can households store food more safely and efficiently?",
+        "Should governments support traditional food-preservation knowledge?",
+        "What are the advantages and risks of industrial food processing?"
       ]
     },
     {
       "id": 17,
-      "title": "IELTS Speaking Test 17",
+      "title": "IELTS Speaking Practice Test 17",
       "part1": [
-        "Where do you live?",
-        "What do you like most about your area?",
-        "How often do you use public transport?",
-        "Would you like to change anything about your area?"
+        "Do you prefer the sea or the mountains?",
+        "How often do you visit beaches?",
+        "Are you interested in marine animals?",
+        "What problems affect oceans today?"
       ],
-      "part2": "Describe something you have learned or experienced related to oceans, circulation and climate. You should say what it was, when you experienced it, what you learned, and explain why it was useful or memorable.",
+      "part2": "Describe an ocean or sea environment that you would like to learn more about. You should say where it is, what lives there, what environmental pressures it faces, and explain why it interests you.",
       "part3": [
-        "Why is this topic important to society?",
-        "What are the main advantages and disadvantages of changes in this area?",
-        "What responsibilities should governments and individuals have?",
-        "How might this issue develop over the next few decades?"
+        "Why is long-term ocean research difficult to fund?",
+        "How do ocean currents influence weather and fisheries?",
+        "Should marine scientific data be shared internationally?",
+        "What policies can reduce human pressure on ocean ecosystems?"
       ]
     },
     {
       "id": 18,
-      "title": "IELTS Speaking Test 18",
+      "title": "IELTS Speaking Practice Test 18",
       "part1": [
-        "Do you enjoy visiting museums?",
-        "What kind of history interests you?",
-        "Have you ever visited a historical site?",
-        "Should young people learn more about local history?"
+        "What games did you play as a child?",
+        "Do you enjoy board games or outdoor games?",
+        "Can games help people learn new skills?",
+        "Do children today play differently from children in the past?"
       ],
-      "part2": "Describe something you have learned or experienced related to children, play and learning. You should say what it was, when you experienced it, what you learned, and explain why it was useful or memorable.",
+      "part2": "Describe a game or playful activity that helped someone learn. You should say what the activity was, who took part, what was learned, and explain why it was effective.",
       "part3": [
-        "Why is this topic important to society?",
-        "What are the main advantages and disadvantages of changes in this area?",
-        "What responsibilities should governments and individuals have?",
-        "How might this issue develop over the next few decades?"
+        "How can play develop children's communication and problem-solving skills?",
+        "Should schools assess creativity as well as academic knowledge?",
+        "What are the disadvantages of relying only on play-based learning?",
+        "How can parents support learning through everyday activities?"
       ]
     },
     {
       "id": 19,
-      "title": "IELTS Speaking Test 19",
+      "title": "IELTS Speaking Practice Test 19",
       "part1": [
-        "How often do you spend time outdoors?",
-        "What outdoor activity do you enjoy?",
-        "Do you prefer natural places or busy cities?",
-        "How can people protect natural areas?"
+        "Have you ever visited a coral reef or aquarium?",
+        "Are you interested in underwater wildlife?",
+        "Would you like to learn to dive?",
+        "How can tourists avoid harming marine environments?"
       ],
-      "part2": "Describe something you have learned or experienced related to coral reefs, biodiversity and environmental pressure. You should say what it was, when you experienced it, what you learned, and explain why it was useful or memorable.",
+      "part2": "Describe an underwater environment or marine animal that you would like to see. You should say what it is, where it can be found, what makes it special, and explain why you want to learn more about it.",
       "part3": [
-        "Why is this topic important to society?",
-        "What are the main advantages and disadvantages of changes in this area?",
-        "What responsibilities should governments and individuals have?",
-        "How might this issue develop over the next few decades?"
+        "What makes coral reefs valuable to coastal communities?",
+        "How can tourism be managed to reduce damage to reefs?",
+        "Should fishing be restricted in vulnerable marine areas?",
+        "How serious is the effect of rising sea temperatures on reef ecosystems?"
       ]
     },
     {
       "id": 20,
-      "title": "IELTS Speaking Test 20",
+      "title": "IELTS Speaking Practice Test 20",
       "part1": [
-        "How do you save electricity at home?",
-        "What technology do you use every day?",
-        "Are you interested in new technology?",
-        "Do you think technology will change daily life further?"
+        "Do you still write by hand?",
+        "When did you last send a letter or postcard?",
+        "Do you prefer text messages or phone calls?",
+        "Do you keep paper notes when studying?"
       ],
-      "part2": "Describe something you have learned or experienced related to paper, writing and the spread of information. You should say what it was, when you experienced it, what you learned, and explain why it was useful or memorable.",
+      "part2": "Describe a change in the way people communicate that you have noticed. You should say what changed, when you noticed it, how it affects people, and explain whether you think the change is positive.",
       "part3": [
-        "Why is this topic important to society?",
-        "What are the main advantages and disadvantages of changes in this area?",
-        "What responsibilities should governments and individuals have?",
-        "How might this issue develop over the next few decades?"
+        "How has digital communication changed written language?",
+        "Will printed books and newspapers remain important?",
+        "What information is lost when people stop keeping paper records?",
+        "How can societies reduce the environmental impact of digital technology?"
       ]
     }
   ]
