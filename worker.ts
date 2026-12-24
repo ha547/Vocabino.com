@@ -7,7 +7,7 @@ const nodeHandler = httpServerHandler({ port: 8787 });
 
 interface Env {
   AI_API_RATE_LIMITER: {
-    limit(input: { key: string }): Promise<{ success: boolean }>;
+    limit(input: { key: string; delta?: number }): Promise<{ success: boolean }>;
   };
 }
 
@@ -17,8 +17,10 @@ export default {
 
     if (url.pathname.startsWith("/api/") && request.method === "POST") {
       const clientIp = request.headers.get("CF-Connecting-IP") || "unknown";
+      const requestWeight = url.pathname === "/api/transcribe-and-evaluate-audio" ? 2 : 1;
       const { success } = await env.AI_API_RATE_LIMITER.limit({
         key: `${clientIp}:${url.pathname}`,
+        delta: requestWeight,
       });
 
       if (!success) {
