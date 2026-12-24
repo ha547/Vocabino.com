@@ -55,7 +55,7 @@ for (const test of readingTests) {
     promptCounts.set(prompt, (promptCounts.get(prompt) ?? 0) + 1);
   }
 }
-assert(readingQuestionCount === 80, `Reading: expected 80 questions, found ${readingQuestionCount}.`);
+assert(readingQuestionCount === 120, `Reading: expected 120 questions, found ${readingQuestionCount}.`);
 
 let listeningQuestionCount = 0;
 const listeningPrompts = new Set();
@@ -83,8 +83,8 @@ for (const test of database.listening) {
     }
   }
 }
-assert(listeningQuestionCount === 80, `Listening: expected 80 questions, found ${listeningQuestionCount}.`);
-assert(listeningPrompts.size === 80, `Listening: expected 80 distinct question prompts, found ${listeningPrompts.size}.`);
+assert(listeningQuestionCount === 120, `Listening: expected 120 questions, found ${listeningQuestionCount}.`);
+assert(listeningPrompts.size === 120, `Listening: expected 120 distinct question prompts, found ${listeningPrompts.size}.`);
 
 const writingPrompts = new Set();
 const writingTask1Prompts = new Set();
@@ -114,7 +114,7 @@ assert(speakingPart3.size === 80, "Speaking Part 3 discussion prompts must be di
 const repeatedReadingPrompts = [...promptCounts.values()].filter((count) => count > 1).length;
 console.log(`Reading: ${readingTests.length} curated tests, ${readingTests.reduce((n, item) => n + item.passages.length, 0)} passages, ${readingQuestionCount} questions.`);
 console.log(`Listening: ${database.listening.length} curated tests, ${listeningQuestionCount} questions across four parts each.`);
-console.log(`Writing: ${database.writing.length} distinct Task 1 visuals and Task 2 prompts. Speaking: ${database.speaking.length} sets, 80 distinct Part 1 questions, 20 distinct cue cards and 80 distinct Part 3 prompts. Full mocks: 2.`);
+console.log(`Writing: ${database.writing.length} distinct Task 1 visuals and Task 2 prompts. Speaking: ${database.speaking.length} sets, 80 distinct Part 1 questions, 20 distinct cue cards and 80 distinct Part 3 prompts. Full mocks: 3.`);
 assert(repeatedReadingPrompts === 0, `Reading: ${repeatedReadingPrompts} duplicate question prompts remain in the published bank.`);
 if (process.exitCode) {
   console.error("IELTS data validation failed.");
