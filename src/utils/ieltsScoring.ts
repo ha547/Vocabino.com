@@ -72,7 +72,7 @@ const numberWords: Record<string, number> = {
 };
 
 function parseNumberWords(value: string): number | null {
-  const tokens = value.replace(/-/g, " ").replace(/\\band\\b/g, " ").split(/\\s+/).filter(Boolean);
+  const tokens = value.replace(/-/g, " ").replace(/\band\b/g, " ").split(/\s+/).filter(Boolean);
   if (!tokens.length) return null;
   let total = 0;
   let current = 0;
@@ -93,18 +93,18 @@ function parseNumberWords(value: string): number | null {
 
 function parseComparableNumber(value: string): number | null {
   const cleaned = value.replace(/,/g, "");
-  if (/^\\d+(?:\\.\\d+)?$/.test(cleaned)) return Number(cleaned);
+  if (/^\d+(?:\.\d+)?$/.test(cleaned)) return Number(cleaned);
   return parseNumberWords(cleaned);
 }
 
 function parseComparableTime(value: string): number | null {
-  const direct = value.match(/^(\\d{1,2})[.:](\\d{2})$/);
+  const direct = value.match(/^(\d{1,2})[.:](\d{2})$/);
   if (direct) {
     const hours = Number(direct[1]);
     const minutes = Number(direct[2]);
     return hours <= 23 && minutes <= 59 ? hours * 60 + minutes : null;
   }
-  const tokens = value.replace(/-/g, " ").split(/\\s+/).filter(Boolean);
+  const tokens = value.replace(/-/g, " ").split(/\s+/).filter(Boolean);
   if (tokens.length < 2) return null;
   const hours = parseComparableNumber(tokens[0]);
   const minutes = parseComparableNumber(tokens.slice(1).join(" "));
@@ -113,9 +113,9 @@ function parseComparableTime(value: string): number | null {
 }
 
 function answersEquivalent(left: string, right: string): boolean {
-  const a = left.replace(/-/g, " ").replace(/\\s+/g, " ").trim();
-  const b = right.replace(/-/g, " ").replace(/\\s+/g, " ").trim();
-  if (a === b || a.replace(/\\s/g, "") === b.replace(/\\s/g, "")) return true;
+  const a = left.replace(/-/g, " ").replace(/\s+/g, " ").trim();
+  const b = right.replace(/-/g, " ").replace(/\s+/g, " ").trim();
+  if (a === b || a.replace(/\s/g, "") === b.replace(/\s/g, "")) return true;
   const aTime = parseComparableTime(a);
   const bTime = parseComparableTime(b);
   if (aTime !== null && bTime !== null && aTime === bTime) return true;
