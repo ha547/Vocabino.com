@@ -234,7 +234,7 @@ export const ReadingRunner: React.FC<ReadingRunnerProps> = ({ test, onBack, onCo
                 Practice Result: <span className="text-emerald-700">{score} / 40</span> • Estimated Band <span className="text-blue-700">{band}</span>
               </h3>
               <p className="mt-1 text-xs text-slate-600">
-                Review your answers below. Correct items are marked in green, while errors highlight the expected answer.
+                This is an estimated practice score, not an official IELTS result. Review your answers below; correct items are marked in green, while errors highlight the expected answer.
               </p>
             </div>
             <button
