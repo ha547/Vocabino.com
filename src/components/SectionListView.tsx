@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { TestSection, IeltsDatabase } from "../types/ielts";
 import { ProgressState } from "../utils/storage";
-import { BookOpen, Headphones, PenTool, Mic, CheckCircle2, Clock, Play, RotateCcw, ArrowRight } from "lucide-react";
+import { BookOpen, Headphones, PenTool, Mic, CheckCircle2, Clock, ArrowRight, Search } from "lucide-react";
 
 interface SectionListViewProps {
   section: TestSection;
@@ -17,6 +17,7 @@ export const SectionListView: React.FC<SectionListViewProps> = ({
   onSelectTest,
 }) => {
   const [filter, setFilter] = useState<"all" | "completed" | "uncompleted">("all");
+  const [searchTerm, setSearchTerm] = useState("");
 
   const meta = {
     reading: {
@@ -24,7 +25,7 @@ export const SectionListView: React.FC<SectionListViewProps> = ({
       icon: BookOpen,
       count: database.reading.length,
       time: "60 minutes • 3 passages • 40 questions",
-      desc: "Two curated original academic-style reading sets with True/False/Not Given, multiple-choice and completion questions. Scores are practice estimates.",
+      desc: "Explore original academic passages with True/False/Not Given, multiple-choice and completion questions. Scores are practice estimates.",
       color: "bg-blue-600",
       pillColor: "bg-blue-100 text-blue-800",
     },
@@ -68,6 +69,8 @@ export const SectionListView: React.FC<SectionListViewProps> = ({
   const rawList = database[section] as any[];
 
   const filtered = rawList.filter(t => {
+    const matchesSearch = !searchTerm || `${t.title} ${t.id}`.toLowerCase().includes(searchTerm.toLowerCase());
+    if (!matchesSearch) return false;
     const isDone = !!progress.completed[`${section}-${t.id}`];
     if (filter === "completed") return isDone;
     if (filter === "uncompleted") return !isDone;
@@ -77,7 +80,7 @@ export const SectionListView: React.FC<SectionListViewProps> = ({
   return (
     <div className="space-y-8 pb-16">
       {/* Section Hero Banner */}
-      <div className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-xs">
+      <div className="relative overflow-hidden rounded-3xl border border-slate-200 bg-gradient-to-br from-white via-white to-blue-50/80 p-6 sm:p-8 shadow-[0_10px_32px_rgba(15,23,42,0.06)]">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div className="flex items-start gap-4">
             <div className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-xl text-white shadow-xs ${meta.color}`}>
@@ -118,13 +121,18 @@ export const SectionListView: React.FC<SectionListViewProps> = ({
         </div>
 
         {/* Filter bar */}
-        <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-slate-100 pt-4">
+        <div className="mt-6 flex flex-col gap-3 border-t border-slate-100 pt-4 sm:flex-row sm:items-center sm:justify-between">
           <span className="text-xs font-bold text-slate-500 flex items-center gap-1.5">
             <Clock className="h-3.5 w-3.5" />
             {meta.time}
           </span>
 
-          <div className="flex rounded-lg border border-slate-200 bg-slate-100 p-1">
+          <div className="flex flex-wrap items-center gap-2">
+            <label className="relative block w-full sm:w-64">
+              <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
+              <input value={searchTerm} onChange={e => setSearchTerm(e.target.value)} placeholder="Search tests or topics..." aria-label="Search practice tests" className="w-full rounded-xl border border-slate-200 bg-white py-2 pl-9 pr-3 text-xs font-medium text-slate-800 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100" />
+            </label>
+          <div className="flex max-w-full overflow-x-auto rounded-lg border border-slate-200 bg-slate-100 p-1">
             <button
               onClick={() => setFilter("all")}
               className={`rounded-md px-3 py-1 text-xs font-bold transition-colors ${
@@ -150,11 +158,12 @@ export const SectionListView: React.FC<SectionListViewProps> = ({
               Completed ({completedInSection})
             </button>
           </div>
+          </div>
         </div>
       </div>
 
       {/* Published practice sets */}
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">
         {filtered.map(t => {
           const isDone = !!progress.completed[`${section}-${t.id}`];
           const attempt = progress.attempts[`${section}-${t.id}`];
@@ -174,7 +183,7 @@ export const SectionListView: React.FC<SectionListViewProps> = ({
           return (
             <div
               key={t.id}
-              className={`flex flex-col justify-between rounded-xl border p-5 transition-all hover:shadow-md bg-white ${
+              className={`group flex flex-col justify-between rounded-2xl border p-5 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lg bg-white ${
                 isDone ? "border-slate-200" : "border-slate-200/90 hover:border-blue-300"
               }`}
             >
@@ -194,7 +203,7 @@ export const SectionListView: React.FC<SectionListViewProps> = ({
                   )}
                 </div>
 
-                <h3 className="text-base font-bold text-slate-900 leading-snug">
+                <h3 className="text-base font-bold text-slate-900 leading-snug group-hover:text-blue-800 transition-colors">
                   {t.title}
                 </h3>
                 <p className="mt-1 text-xs text-slate-500 font-medium">
@@ -231,6 +240,14 @@ export const SectionListView: React.FC<SectionListViewProps> = ({
             </div>
           );
         })}
+        {filtered.length === 0 && (
+          <div className="col-span-full rounded-2xl border border-dashed border-slate-300 bg-white px-6 py-12 text-center">
+            <Search className="mx-auto h-7 w-7 text-slate-300" />
+            <h3 className="mt-3 text-sm font-bold text-slate-800">No matching practice tests</h3>
+            <p className="mt-1 text-xs text-slate-500">Try another keyword or change the completion filter.</p>
+            <button onClick={() => { setSearchTerm(""); setFilter("all"); }} className="mt-4 rounded-lg bg-slate-900 px-4 py-2 text-xs font-bold text-white hover:bg-slate-700">Clear filters</button>
+          </div>
+        )}
       </div>
     </div>
   );
