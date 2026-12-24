@@ -533,7 +533,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
             </p>
 
             <p>
-              Recognizing that existing commercial preparation materials frequently lock full-length simulations behind steep subscriptions, Hamid engineered a comprehensive testing portal comprising <strong className="text-slate-900">80 authentic modular practice tests</strong> (20 Reading, 20 Listening, 20 Writing, 20 Speaking) and <strong className="text-slate-900">20 complete 4-skill full simulation tests</strong> complete with automated timing, instant scoring, AI feedback, and Vocabino-generated practice reports.
+              Recognizing that existing commercial preparation materials frequently lock full-length simulations behind steep subscriptions, Hamid engineered a comprehensive testing portal comprising <strong className="text-slate-900">80 original modular practice sets</strong> (20 Reading, 20 Listening, 20 Writing, 20 Speaking) and <strong className="text-slate-900">20 complete 4-skill full simulation tests</strong> complete with automated timing, instant scoring, AI feedback, and Vocabino-generated practice reports.
             </p>
 
             <p>
@@ -714,7 +714,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
             </div>
             <h4 className="text-base font-bold text-white">Authentic Computer-Delivered UX</h4>
             <p className="text-xs text-slate-300 leading-relaxed">
-              Replicates the actual IDP and British Council exam interface with dual-pane reading passages, audio controls, live word counters, and strict timed countdown clocks.
+              Provides an independent computer-delivered practice layout with dual-pane reading passages, audio controls, live word counters and timed sessions. It is not an official IELTS, IDP or British Council interface.
             </p>
           </div>
 
@@ -723,7 +723,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
             <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-amber-500/20 text-amber-300 border border-amber-400/30 font-black">
               02
             </div>
-            <h4 className="text-base font-bold text-white">Examiner Intelligence Brain</h4>
+            <h4 className="text-base font-bold text-white">Automated Feedback Engine</h4>
             <p className="text-xs text-slate-300 leading-relaxed">
               Custom scoring matrix evaluating candidate writing across Task Achievement, Coherence & Cohesion, Lexical Resource, and Grammatical Range with instant Band feedback.
             </p>
@@ -736,7 +736,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
             </div>
             <h4 className="text-base font-bold text-white">Cryptographic TRF Verification</h4>
             <p className="text-xs text-slate-300 leading-relaxed">
-              Every completed full mock test generates an authentic Test Report Form with a unique verification code that can be verified in real time on Vocabino's public verification portal.
+              Completed mock tests can generate a Vocabino practice report with a unique platform reference that can be checked through Vocabino's practice-record portal. It is not an official IELTS Test Report Form.
             </p>
           </div>
         </div>
