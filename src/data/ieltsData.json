@@ -7738,6 +7738,286 @@
           ]
         }
       ]
+    },
+    {
+      "id": 5,
+      "title": "IELTS Listening Practice Test 5",
+      "parts": [
+        {
+          "script": "Part 1. You will hear a telephone conversation between Leila Morgan and an assistant at Cedar Lane Pottery Studio. Leila is asking about a beginners' wheel-throwing course.\n[pause]\nAssistant: Cedar Lane Pottery Studio. How can I help?\nLeila: Hello. I saw your advertisement for evening pottery classes. Do you have any places left?\nAssistant: Yes. Are you interested in hand-building or wheel throwing?\nLeila: Wheel throwing, please. I've made a bowl once, but I'm still a beginner.\nAssistant: The next beginners' group starts on Tuesday 14 October. It meets every Tuesday for five weeks.\nLeila: What time does it start?\nAssistant: The class begins at 6:40 and finishes at 8:10.\nLeila: How many people are in a group?\nAssistant: We accept a maximum of eight students, so everyone has time with the instructor.\nLeila: And what is the price?\nAssistant: The full charge for the five-week programme is ninety-two pounds. That includes clay and the first firing. A twenty-pound deposit is needed to reserve a place.\nLeila: Should I bring an apron?\nAssistant: We provide aprons, but please bring an old towel to clean your hands and tools.\nLeila: Where is the entrance?\nAssistant: At the rear of the building, next to the delivery yard. The front door is for the gallery.\nLeila: Can I leave my bicycle there?\nAssistant: There are bicycle racks beside the side gate. Please don't leave bicycles in the delivery yard.\nLeila: How do I confirm the booking?\nAssistant: Complete the online form and pay the deposit by card. We'll email confirmation within one working day.\nLeila: Thank you.\nAssistant: You're welcome. We look forward to seeing you.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "Caller's family name: ______",
+              "answer": "Morgan"
+            },
+            {
+              "type": "completion",
+              "q": "Course selected: pottery ______",
+              "answer": "wheel"
+            },
+            {
+              "type": "completion",
+              "q": "The caller describes herself as a ______.",
+              "answer": "beginner"
+            },
+            {
+              "type": "completion",
+              "q": "The first class is on Tuesday 14 ______.",
+              "answer": "October"
+            },
+            {
+              "type": "completion",
+              "q": "The course runs for ______ weeks.",
+              "answer": "5 | five"
+            },
+            {
+              "type": "completion",
+              "q": "Each class begins at ______.",
+              "answer": "6:40 | 6.40"
+            },
+            {
+              "type": "completion",
+              "q": "The maximum group size is ______ students.",
+              "answer": "8 | eight"
+            },
+            {
+              "type": "completion",
+              "q": "The full charge for the programme is £______.",
+              "answer": "92 | ninety-two"
+            },
+            {
+              "type": "completion",
+              "q": "Students should bring an old ______.",
+              "answer": "towel"
+            },
+            {
+              "type": "completion",
+              "q": "Bicycle racks are beside the side ______.",
+              "answer": "gate"
+            }
+          ]
+        },
+        {
+          "script": "Part 2. You will hear an organiser describing an open day at Eastborough Heritage Railway.\n[pause]\nGood morning, and welcome to the information briefing for Eastborough Heritage Railway's open day. I'm Martin Ellis, the event coordinator. The event takes place on Saturday 18 July and is designed for families as well as railway enthusiasts.\nThe main entrance is at the old station building on Station Road. The car park is not beside the station; it is on the opposite side of the river. A free shuttle bus will run every fifteen minutes.\nShort train rides will operate throughout the day, leaving from Platform 2. The first departure is at 10:20, and the final ride leaves at 4:40. Each journey lasts about twenty minutes.\nA restoration workshop will be open between 11 and 3. Staff will demonstrate how wooden carriage seats are repaired. For safety, visitors must remain behind the yellow line and may not handle tools.\nChildren can take part in a signal-box activity. They will learn how railway signals were operated and receive a small activity booklet. The activity is suitable for children aged seven to twelve. Places should be reserved at the welcome desk.\nRefreshments will be available in the former goods shed, now converted into a café. It serves sandwiches, soup and hot drinks. There is also a picnic area beside the stream, but visitors should take their rubbish home.\nThe event may be busy, so bring cash for the second-hand railway book stall. Card payments are accepted at the café and ticket office, but the book stall is cash only.\nIf you need help, speak to a member of staff wearing a blue badge. Lost property should be taken to the station office, next to the ticket window.\nThank you for supporting the railway. Ticket income helps us maintain the historic carriages and track.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "Where is the main entrance to the event?",
+              "options": [
+                "At the goods shed",
+                "At the old station building",
+                "Beside the river bridge",
+                "Inside the workshop"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "completion",
+              "q": "The car park is on the opposite side of the ______.",
+              "answer": "river"
+            },
+            {
+              "type": "completion",
+              "q": "The shuttle bus operates every ______ minutes.",
+              "answer": "15 | fifteen"
+            },
+            {
+              "type": "completion",
+              "q": "Train rides leave from Platform ______.",
+              "answer": "2"
+            },
+            {
+              "type": "completion",
+              "q": "The first train departs at ______.",
+              "answer": "10:20 | 10.20"
+            },
+            {
+              "type": "mcq",
+              "q": "What will staff demonstrate in the restoration workshop?",
+              "options": [
+                "Painting station signs",
+                "Repairing wooden carriage seats",
+                "Cleaning steam engines",
+                "Making railway models"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "completion",
+              "q": "Children receive an activity ______ after the signal-box session.",
+              "answer": "booklet"
+            },
+            {
+              "type": "completion",
+              "q": "The café is located in the former goods ______.",
+              "answer": "shed"
+            },
+            {
+              "type": "mcq",
+              "q": "Where are card payments not accepted?",
+              "options": [
+                "The café",
+                "The ticket office",
+                "The second-hand book stall",
+                "The shuttle bus"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "completion",
+              "q": "Lost property should be taken to the station ______.",
+              "answer": "office"
+            }
+          ]
+        },
+        {
+          "script": "Part 3. You will hear two university students, Hannah and Yusuf, discussing a group project with their tutor. They are investigating a reusable food-container scheme on campus.\n[pause]\nTutor: I've read your outline. What do you want to find out?\nHannah: We want to understand why some students return the containers while others keep them or put them in ordinary bins.\nYusuf: We also want to see whether the return points are convenient. There are currently only three on campus.\nTutor: Don't assume convenience is the only factor. What evidence will you collect?\nHannah: We'll observe the return points during lunch periods and count the containers that come back.\nYusuf: Then we'll interview students who have used the scheme at least once. We planned to interview catering staff too, but our methods tutor advised us to keep the participant group consistent.\nTutor: How many interviews can you complete?\nHannah: Our target is twenty-four. We'll invite students from different departments, not just our friends.\nTutor: How will you compare the locations?\nYusuf: We'll record the distance from each return point to the nearest dining area and whether it is clearly signposted.\nTutor: What about the condition of the containers?\nHannah: We'll note visible damage, but we won't assess hygiene. That would require specialist procedures and approval.\nTutor: Have you considered the time of day?\nYusuf: Yes. We first planned to observe only at lunchtime, but the library café is busiest in the late afternoon. We'll add a second observation period there.\nTutor: That should improve the sample. What is the main limitation?\nHannah: The project will run for only three weeks, so we can't measure whether habits change over a whole term.\nTutor: Explain that in your discussion. When will you submit the ethics form?\nYusuf: By 9 February. If it is approved, we'll begin observations on 2 March.\nTutor: Send me the final questionnaire before you distribute it.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "What is the main aim of the students' project?",
+              "options": [
+                "To compare food prices in campus cafés",
+                "To investigate use of a reusable-container scheme",
+                "To design a new dining hall",
+                "To measure food waste in kitchens"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "completion",
+              "q": "There are currently ______ return points on campus.",
+              "answer": "3 | three"
+            },
+            {
+              "type": "completion",
+              "q": "The students will count the containers that are ______.",
+              "answer": "returned"
+            },
+            {
+              "type": "mcq",
+              "q": "Why will catering staff not be interviewed?",
+              "options": [
+                "They work at different campuses",
+                "The project needs a consistent participant group",
+                "They refused to take part",
+                "Interviews require translation"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "completion",
+              "q": "The target number of student interviews is ______.",
+              "answer": "24 | twenty-four"
+            },
+            {
+              "type": "completion",
+              "q": "Researchers will record the distance to the nearest dining ______.",
+              "answer": "area"
+            },
+            {
+              "type": "mcq",
+              "q": "What will the students do about container hygiene?",
+              "options": [
+                "Test samples in a laboratory",
+                "Ask café staff to rate it",
+                "Avoid assessing it",
+                "Photograph every container"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "completion",
+              "q": "An additional observation period will take place at the library ______.",
+              "answer": "café"
+            },
+            {
+              "type": "completion",
+              "q": "The project will last ______ weeks.",
+              "answer": "3 | three"
+            },
+            {
+              "type": "completion",
+              "q": "The ethics form must be submitted by 9 ______.",
+              "answer": "February"
+            }
+          ]
+        },
+        {
+          "script": "Part 4. You will hear a university lecture about constructed wetlands and wastewater treatment.\n[pause]\nConstructed wetlands are engineered systems that use processes found in natural wetlands to improve water quality. They can treat wastewater from small communities, farms and some industrial facilities. Although they may look like shallow ponds or planted channels, their operation depends on careful engineering.\nA typical system contains gravel or sand, water-tolerant plants and communities of microorganisms. Wastewater moves through the system either above the surface or beneath the gravel. In a subsurface-flow wetland, water remains below the surface. This helps reduce unpleasant smells and limits direct contact with people.\nPlants are important, but they do not remove every pollutant alone. Their roots provide surfaces where microorganisms can grow. These organisms break down some organic matter, while the gravel traps suspended particles. Certain chemical compounds may also be changed by biological processes.\nDesigners must consider local climate. In cold conditions, biological activity can slow, so a system may need a larger treatment area or a different operating arrangement. Heavy rainfall is another concern because a sudden increase in water volume can shorten the time available for treatment.\nMaintenance is essential. Operators remove unwanted plants, check that water flows evenly and clear blocked inlet pipes. They also collect water samples at the entrance and exit. Comparing these samples helps determine whether the treatment is working as intended.\nConstructed wetlands generally use less energy than many mechanical systems, but they require land. This can make them unsuitable in densely built urban areas where space is expensive. They are often more practical on the edge of a settlement, where sufficient land is available.\nA well-managed wetland can also provide habitat for insects and birds. However, it should not be treated as an unrestricted public pond. Access needs to be controlled, and signs should explain that the water is undergoing treatment.\nIn conclusion, constructed wetlands are not a universal solution. Success depends on suitable design, routine monitoring and a realistic understanding of local conditions. Engineers should compare land requirements, expected water quality and long-term maintenance costs before selecting this approach.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "Constructed wetlands imitate processes found in natural ______.",
+              "answer": "wetlands"
+            },
+            {
+              "type": "completion",
+              "q": "A typical system contains gravel, plants and ______.",
+              "answer": "microorganisms"
+            },
+            {
+              "type": "mcq",
+              "q": "What is one benefit of subsurface-flow wetlands?",
+              "options": [
+                "They need no maintenance",
+                "They reduce odours and direct human contact",
+                "They operate without plants",
+                "They require no land"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "completion",
+              "q": "Plant roots provide surfaces for microorganisms to ______.",
+              "answer": "grow"
+            },
+            {
+              "type": "completion",
+              "q": "Gravel can trap suspended ______.",
+              "answer": "particles"
+            },
+            {
+              "type": "mcq",
+              "q": "What may happen to biological activity in cold conditions?",
+              "options": [
+                "It may slow down",
+                "It becomes unnecessary",
+                "It doubles in speed",
+                "It stops all water movement"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "completion",
+              "q": "Heavy rainfall can shorten the time available for ______.",
+              "answer": "treatment"
+            },
+            {
+              "type": "completion",
+              "q": "Operators take water samples at the entrance and ______.",
+              "answer": "exit"
+            },
+            {
+              "type": "mcq",
+              "q": "Why may constructed wetlands be unsuitable in dense urban areas?",
+              "options": [
+                "There are too many birds",
+                "The soil is always polluted",
+                "They require considerable land",
+                "They cannot treat wastewater"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "completion",
+              "q": "Engineers should include long-term maintenance ______ in their comparisons.",
+              "answer": "costs"
+            }
+          ]
+        }
+      ]
     }
   ],
   "writing": [
