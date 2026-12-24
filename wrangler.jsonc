@@ -36,7 +36,7 @@
       "name": "AI_API_RATE_LIMITER",
       "namespace_id": "2026122501",
       "simple": {
-        "limit": 20,
+        "limit": 60,
         "period": 60
       }
     }
