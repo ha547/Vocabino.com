@@ -146,6 +146,7 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
       completedAt: new Date().toISOString(),
       score,
       band,
+      answers: userAnswers,
     });
     if (isFullMock) onComplete();
   };
