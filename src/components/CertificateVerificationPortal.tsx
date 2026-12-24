@@ -316,6 +316,7 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
 
   return (
     <div className="flex flex-col gap-6 pb-20">
+      <div role="note" className="rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed text-blue-950"><strong>Important:</strong> This portal checks Vocabino-generated practice records only. It cannot verify or authenticate an official IELTS Test Report Form.</div>
       {/* Hidden File Input */}
       <input
         type="file"
@@ -337,7 +338,7 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
               <span className="text-xs text-slate-300">Direct Institutional Protocol</span>
             </div>
             <h1 className="text-2xl sm:text-3xl font-black tracking-tight text-white">
-              Official TRF Direct Verification
+              Vocabino Practice Report Check
             </h1>
             <p className="mt-2 text-sm text-slate-300 max-w-2xl leading-relaxed">
               Verify candidate test credentials directly through authoritative manual and cryptographic pattern verification. Enter the TRF code, candidate identity details, and claimed band scores (accepts <strong>8</strong>, <strong>8.0</strong>, or any format) to confirm original authenticity. Certificates are issued directly upon test completion.
@@ -786,7 +787,7 @@ const VerificationDossierCard: React.FC<{
                 }`}
               >
                 {result.isAuthentic
-                  ? "STATUS: REAL • AUTHENTIC IELTS TRF"
+                  ? "STATUS: Vocabino practice record"
                   : "STATUS: INVALID / TAMPER DETECTED"}
               </span>
               <span className="text-xs font-mono font-bold text-slate-400">
@@ -1175,7 +1176,7 @@ const VerificationDossierCard: React.FC<{
               </span>
               <p className="text-[11px] text-slate-500">
                 {candidatePhoto 
-                  ? "Your photo has been attached to your official certificate record."
+                  ? "Your photo has been attached to your practice report record."
                   : "Upload your candidate portrait photo to include your biometric badge on the certificate."}
               </p>
               
