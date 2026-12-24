@@ -141,7 +141,7 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
           </div>
 
           <div className="flex items-center gap-2 text-xs font-semibold text-slate-500">
-            <span>Official Sequence:</span>
+            <span>Practice sequence:</span>
             <span className="font-mono font-bold text-[#002d62]">Listening → Reading → Writing → Speaking → TRF</span>
           </div>
         </div>
@@ -237,7 +237,7 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
           />
         )}
 
-        {/* Step 5: Official Certification Ceremony & Candidate Details Setup */}
+        {/* Step 5: Practice Summary */}
         {currentStep === "certification" && (
           <div className="flex flex-col gap-6">
             {!isCertificateReady ? (
@@ -377,7 +377,7 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
                         className="flex items-center gap-2 rounded-xl bg-red-600 px-6 py-2.5 text-xs font-extrabold text-white shadow-md hover:bg-red-700 transition cursor-pointer"
                       >
                         <Sparkles className="h-4 w-4" />
-                        Generate & View Official Certificate
+                        Generate & View Practice Summary
                       </button>
                     </div>
                   </div>
