@@ -157,7 +157,7 @@ export const Header: React.FC<HeaderProps> = ({
               onClick={() => handleNavClick("promotions")}
               className={`flex items-center gap-1.5 rounded-lg px-2.5 py-2 text-xs font-bold transition-all cursor-pointer ${
                 currentTab === "promotions" ? "bg-amber-100 text-amber-900" : "text-slate-600 hover:bg-amber-50 hover:text-amber-900"
-
+              }`}
             >
               <Megaphone className="h-4 w-4" />
               Promotions
@@ -530,7 +530,7 @@ export const Header: React.FC<HeaderProps> = ({
           onClick={() => handleNavClick("promotions")}
           className={`flex shrink-0 items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-bold transition-all cursor-pointer ${
             currentTab === "promotions" ? "bg-amber-600 text-white" : "bg-amber-50 text-amber-900 border border-amber-200"
-
+          }`}
         >
           <Megaphone className="h-3.5 w-3.5" />
           Promotions
