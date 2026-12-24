@@ -25,11 +25,11 @@ const checkIds = (items, label, expectedCount) => {
   assert(ids.every((id, index) => id === expected[index]), `${label}: IDs must be exactly 1–${expectedCount}.`);
 };
 
-checkIds(readingTests, "Reading", 2);
-checkIds(database.listening, "Listening", 2);
+checkIds(readingTests, "Reading", 3);
+checkIds(database.listening, "Listening", 3);
 checkIds(database.writing, "Writing", 20);
 checkIds(database.speaking, "Speaking", 20);
-assert((fullTestsSource.match(/id:\s*[12],/g) ?? []).length === 2, "Full mock catalogue must publish exactly two curated simulations.");
+assert((fullTestsSource.match(/id:\s*[123],/g) ?? []).length === 3, "Full mock catalogue must publish exactly three curated simulations.");
 assert(!/Official Cambridge Simulation|Cambridge Academic Mock Examination/i.test(fullTestsSource), "Practice catalogue must not claim Cambridge affiliation.");
 
 
