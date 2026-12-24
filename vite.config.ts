@@ -22,6 +22,8 @@ export default defineConfig(() => {
       rollupOptions: {
         output: {
           manualChunks(id) {
+            if (id.endsWith('/src/data/ieltsData.json')) return 'data-listening-writing-speaking';
+            if (id.endsWith('/src/data/readingTestsData.ts')) return 'data-reading';
             if (!id.includes('/node_modules/')) return;
             if (id.includes('/@google/genai/')) return 'vendor-google-genai';
             if (/\/(html-to-image|html2canvas|html2canvas-pro|jspdf|dompurify)\//.test(id)) return 'vendor-certificates';
