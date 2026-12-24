@@ -108,7 +108,7 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
   const processUploadedFile = (file: File) => {
     setUploadedFile(file);
 
-    // Read file to detect TRF code pattern if in text/name or metadata
+    // Read file to detect practice record reference pattern if in text/name or metadata
     const reader = new FileReader();
     reader.onload = ev => {
       const content = ev.target?.result;
@@ -176,21 +176,10 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
     setIsScanning(false);
 
     let codeToTest = detectedCode || searchCode;
-    if (!codeToTest) {
-      const allIssued = getIssuedCertificates();
-      if (allIssued.length > 0) {
-        codeToTest = allIssued[0].trfNumber;
-      } else {
-        const sample = generateTrfSecurityCode(
-          "ALEXANDER MORGAN",
-          "P98421049B",
-          "05/SEP/2026",
-          "LF084",
-          { listening: 8.5, reading: 8.0, writing: 7.5, speaking: 8.0 }
-        );
-        codeToTest = sample.trfNumber;
-      }
-      setSearchCode(codeToTest);
+    if (!codeToTest.trim()) {
+      setIsScanning(false);
+      setScanStep("Enter a Vocabino practice record reference to continue.");
+      return;
     }
 
     const claim: CandidateVerificationClaim = {
@@ -209,7 +198,7 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
     setVerificationResult(res);
   };
 
-  // Run verification directly by TRF code with optional claim overrides
+  // Run verification directly by practice record reference with optional claim overrides
   const handleSearchVerify = async (
     codeToVerify?: string | unknown,
     overrideClaim?: CandidateVerificationClaim
@@ -316,7 +305,7 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
 
   return (
     <div className="flex flex-col gap-6 pb-20">
-      <div role="note" className="rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed text-blue-950"><strong>Important:</strong> This portal checks Vocabino-generated practice records only. It cannot verify or authenticate an official IELTS Test Report Form.</div>
+      <div role="note" className="rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed text-blue-950"><strong>Important:</strong> This tool checks Vocabino-generated practice records only. It cannot verify, authenticate or replace an official official IELTS Test Report Form.</div>
       {/* Hidden File Input */}
       <input
         type="file"
@@ -333,7 +322,7 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
             <div className="flex items-center gap-2 mb-2">
               <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/20 border border-emerald-400/40 px-3 py-0.5 text-xs font-bold text-emerald-200 uppercase tracking-wide">
                 <ShieldCheck className="h-3.5 w-3.5 text-emerald-400" />
-                Certificate verified through manual check is original verification
+                Certificate verified through manual check is a Vocabino practice-record check
               </span>
               <span className="text-xs text-slate-300">Direct Institutional Protocol</span>
             </div>
@@ -444,12 +433,12 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
               </button>
             </div>
 
-            {/* Field 1: TRF Code */}
+            {/* Field 1: Practice Record Reference */}
             <div>
               <label className="text-[11px] font-bold text-slate-700 uppercase flex items-center justify-between">
                 <span className="flex items-center gap-1.5">
                   <Hash className="h-3.5 w-3.5 text-blue-600" />
-                  Cryptographic TRF Code (Required)
+                  Vocabino Practice Record Reference (required)
                 </span>
                 <span className="text-[10px] text-slate-400 font-mono">LF-YYMM-PERS-BAND-PART</span>
               </label>
@@ -487,7 +476,7 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
                     className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs font-semibold text-slate-900 focus:border-blue-600 focus:outline-none uppercase"
                   />
                   <span className="text-[9px] text-slate-400 mt-0.5 block">
-                    Personal token verified against candidate name
+                    Name matched against Vocabino record
                   </span>
                 </div>
 
@@ -504,7 +493,7 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
                     className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs font-mono font-bold text-slate-900 focus:border-blue-600 focus:outline-none uppercase"
                   />
                   <span className="text-[9px] text-slate-400 mt-0.5 block">
-                    Personal token verified against candidate ID
+                    Reference matched against Vocabino record
                   </span>
                 </div>
               </div>
@@ -515,7 +504,7 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
                 <span className="text-xs font-extrabold text-blue-950 flex items-center gap-1.5">
                   <Sliders className="h-3.5 w-3.5 text-blue-700" />
-                  Claimed IELTS 9-Band Scores
+                  Recorded practice estimates
                 </span>
                 <span className="text-[10px] font-bold text-blue-700 bg-blue-100/70 px-2 py-0.5 rounded">
                   Accepts "8", "8.0", "7.5", etc.
@@ -643,7 +632,7 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
               className="w-full flex items-center justify-center gap-2 rounded-xl bg-[#002d62] px-5 py-3 text-xs font-black text-white hover:bg-blue-900 transition disabled:opacity-50 cursor-pointer shadow-sm"
             >
               <Search className="h-4 w-4" />
-              Confirm Details & Scores with Pattern
+              Check Vocabino practice record
             </button>
           </div>
 
@@ -654,7 +643,7 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
               How Pattern Verification Works
             </span>
             <p className="text-[11px] text-slate-500 leading-relaxed">
-              The engine decrypts the TRF code into its 5 mathematical components: date sequence, candidate personal token, 9-band substitution cipher, and mathematical parity. It confirms whether the entered candidate name, ID, and scores (regardless of writing 8 or 8.0) match the Vocabino practice-record pattern.
+              The checker compares the reference code and the details you enter with a Vocabino practice record saved by this platform. A successful match confirms only that the details match this platform's own record; it is not an IELTS result check.
             </p>
           </div>
         </div>
@@ -668,7 +657,7 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
                 <Cpu className="absolute inset-0 m-auto h-7 w-7 text-blue-600 animate-pulse" />
               </div>
               <h3 className="text-base font-extrabold text-slate-900">
-                Pattern Accuracy Analysis in Progress
+                Checking Vocabino practice record
               </h3>
               <p className="text-xs text-blue-700 font-semibold mt-1 max-w-sm">
                 {scanStep}
@@ -682,7 +671,7 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
                 />
               </div>
               <span className="text-[11px] font-mono font-bold text-slate-400 mt-2">
-                {scanProgress}% Audited
+                {scanProgress}% complete
               </span>
             </div>
           ) : verificationResult ? (
@@ -697,7 +686,7 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
               </div>
               <h3 className="text-sm font-bold text-slate-800">Awaiting Verification Submission</h3>
               <p className="text-xs text-slate-500 mt-1 max-w-sm leading-relaxed">
-                Enter the TRF Code, Candidate Name/ID, and Band Scores on the left, or click <strong>"Autofill Sample Practice Record"</strong> above to test with a sample practice record.
+                Enter the Practice Record Reference, Candidate Name/ID, and Band Scores on the left, or click <strong>"Autofill Sample Practice Record"</strong> above to test with a sample practice record.
               </p>
             </div>
           )}
@@ -708,7 +697,7 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
       <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
         <h3 className="text-sm font-extrabold text-slate-900 flex items-center gap-2">
           <BadgeCheck className="h-4 w-4 text-blue-600" />
-          Direct Institutional Guarantee for Organizations
+          Direct About Vocabino practice-record checks
         </h3>
         <p className="text-xs text-slate-600 mt-1 leading-relaxed">
           Vocabino practice reports can be checked against records stored by this platform. This is not an IELTS examination-board verification service.
@@ -814,7 +803,7 @@ const VerificationDossierCard: React.FC<{
           <BadgeCheck className="h-5 w-5 text-emerald-700 shrink-0 mt-0.5" />
           <div>
             <div className="text-xs font-black uppercase tracking-wide text-emerald-900">
-              Certificate verified through manual check is original verification.
+              Certificate verified through manual check is a Vocabino practice-record check.
             </div>
             <p className="text-[11px] text-emerald-800 mt-0.5 leading-relaxed">
               This credential has passed manual candidate identity confirmation, personal token checking, and cryptographic pattern validation against central assessment records.
@@ -1140,7 +1129,7 @@ const VerificationDossierCard: React.FC<{
                 All Patterns Matched
               </span>
               <h4 className="mt-1 text-sm font-black text-emerald-950">
-                A certificate verified through manual check is original verification
+                A certificate verified through manual check is a Vocabino practice-record check
               </h4>
             </div>
             <span className="text-[11px] font-bold text-emerald-800 bg-emerald-100 px-2.5 py-1 rounded-md border border-emerald-300">
