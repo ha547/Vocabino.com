@@ -52,7 +52,7 @@ export const OfflineDownloadButton: React.FC = () => {
         </span>
         <div>
           <p className="text-sm font-extrabold text-slate-900">Study offline on this device</p>
-          <p className="text-xs leading-relaxed text-slate-600">Save the Reading, Listening, Writing and Speaking library for use without internet. Download separately on each device.</p>
+          <p className="text-xs leading-relaxed text-slate-600">Save Reading, Listening scripts, Writing and Speaking practice for use without internet. Download separately on each device. Listening speech uses your device voice; offline playback depends on an offline voice being installed.</p>
           {message && <p className={`mt-1 text-xs font-semibold ${saved ? "text-emerald-700" : "text-blue-800"}`} role="status" aria-live="polite">{message}</p>}
           {busy && progress.total > 0 && <div className="mt-2 h-1.5 w-full max-w-xs overflow-hidden rounded-full bg-blue-100"><div className="h-full rounded-full bg-blue-700 transition-all" style={{ width: `${Math.round((progress.done / progress.total) * 100)}%` }} /></div>}
         </div>
