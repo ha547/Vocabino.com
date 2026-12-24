@@ -91,22 +91,13 @@ export const WritingRunner: React.FC<WritingRunnerProps> = ({ test, onBack, onCo
 
   const handleSaveIntermediateTask1AndNext = () => {
     stopAllActiveMedia();
-    // Save draft & intermediate attempt
-    let estBand = "5.0";
-    if (aiAnalysis1?.estimatedBand) {
-      estBand = parseFloat(aiAnalysis1.estimatedBand).toFixed(1);
-    } else if (wordCount1 >= 150) {
-      estBand = "6.0";
-    } else if (wordCount1 >= 80) {
-      estBand = "5.0";
-    }
+    // Save the draft, but do not assign a Writing band from one task or word count.
     saveAttempt({
       section: "writing",
       testId: test.id,
       completedAt: new Date().toISOString(),
       task1Response: task1Text,
       task2Response: task2Text,
-      band: estBand,
     });
     setCurrentTask(2);
     window.scrollTo({ top: 120, behavior: "smooth" });
@@ -172,9 +163,11 @@ export const WritingRunner: React.FC<WritingRunnerProps> = ({ test, onBack, onCo
       return;
     }
 
-    let estimatedBand = "0.0";
-    const b1 = aiAnalysis1?.estimatedBand ? parseFloat(aiAnalysis1.estimatedBand) : null;
-    const b2 = aiAnalysis2?.estimatedBand ? parseFloat(aiAnalysis2.estimatedBand) : null;
+    const b1Value = aiAnalysis1?.estimatedBand;
+    const b2Value = aiAnalysis2?.estimatedBand;
+    const b1 = b1Value && Number.isFinite(parseFloat(b1Value)) ? parseFloat(b1Value) : null;
+    const b2 = b2Value && Number.isFinite(parseFloat(b2Value)) ? parseFloat(b2Value) : null;
+    let estimatedBand: string | undefined;
 
     if (b1 !== null && b2 !== null) {
       // IELTS Writing task weighting: Task 2 contributes twice as much as Task 1
@@ -184,18 +177,6 @@ export const WritingRunner: React.FC<WritingRunnerProps> = ({ test, onBack, onCo
       if (dec >= 0.75) rounded = Math.ceil(weightedAvg);
       else if (dec >= 0.25) rounded = Math.floor(weightedAvg) + 0.5;
       estimatedBand = rounded.toFixed(1);
-    } else if (b2 !== null) {
-      estimatedBand = b2.toFixed(1);
-    } else if (b1 !== null) {
-      estimatedBand = b1.toFixed(1);
-    } else {
-      // Candidate hasn't analyzed either task with the brain yet
-      // If words were typed, evaluate band roughly by substantive length, or award 0.0
-      const totalWords = wordCount1 + wordCount2;
-      if (totalWords < 40) estimatedBand = "1.0";
-      else if (totalWords < 100) estimatedBand = "3.0";
-      else if (totalWords < 200) estimatedBand = "4.5";
-      else estimatedBand = "5.0";
     }
 
     saveAttempt({
@@ -204,7 +185,7 @@ export const WritingRunner: React.FC<WritingRunnerProps> = ({ test, onBack, onCo
       completedAt: new Date().toISOString(),
       task1Response: task1Text,
       task2Response: task2Text,
-      band: estimatedBand,
+      ...(estimatedBand ? { band: estimatedBand } : {}),
     });
 
     setIsSaved(true);
@@ -439,7 +420,7 @@ export const WritingRunner: React.FC<WritingRunnerProps> = ({ test, onBack, onCo
                 <div className="flex items-center gap-2">
                   <span className="text-xs font-semibold text-slate-500">Estimated Band:</span>
                   <span className="rounded-lg bg-blue-600 px-3 py-1 text-sm font-black text-white shadow-2xs">
-                    Band {activeAnalysis.estimatedBand || "6.5"}
+                    Band {activeAnalysis.estimatedBand || "Not scored"}
                   </span>
                 </div>
               </div>
@@ -453,7 +434,7 @@ export const WritingRunner: React.FC<WritingRunnerProps> = ({ test, onBack, onCo
                       {currentTask === 1 ? "Task Achievement" : "Task Response"}
                     </span>
                     <span className="rounded bg-blue-100 px-1.5 py-0.5 text-[10px] font-extrabold text-blue-800">
-                      Band {activeAnalysis.taskScore?.band || "6.5"}
+                      Band {activeAnalysis.taskScore?.band || "—"}
                     </span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
@@ -466,7 +447,7 @@ export const WritingRunner: React.FC<WritingRunnerProps> = ({ test, onBack, onCo
                   <div className="flex items-center justify-between mb-1">
                     <span className="text-xs font-bold text-slate-800">Coherence & Cohesion</span>
                     <span className="rounded bg-blue-100 px-1.5 py-0.5 text-[10px] font-extrabold text-blue-800">
-                      Band {activeAnalysis.coherenceScore?.band || "6.5"}
+                      Band {activeAnalysis.coherenceScore?.band || "—"}
                     </span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
@@ -479,7 +460,7 @@ export const WritingRunner: React.FC<WritingRunnerProps> = ({ test, onBack, onCo
                   <div className="flex items-center justify-between mb-1">
                     <span className="text-xs font-bold text-slate-800">Lexical Resource</span>
                     <span className="rounded bg-blue-100 px-1.5 py-0.5 text-[10px] font-extrabold text-blue-800">
-                      Band {activeAnalysis.lexicalScore?.band || "6.5"}
+                      Band {activeAnalysis.lexicalScore?.band || "—"}
                     </span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
@@ -492,7 +473,7 @@ export const WritingRunner: React.FC<WritingRunnerProps> = ({ test, onBack, onCo
                   <div className="flex items-center justify-between mb-1">
                     <span className="text-xs font-bold text-slate-800">Grammar & Accuracy</span>
                     <span className="rounded bg-blue-100 px-1.5 py-0.5 text-[10px] font-extrabold text-blue-800">
-                      Band {activeAnalysis.grammarScore?.band || "6.5"}
+                      Band {activeAnalysis.grammarScore?.band || "—"}
                     </span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed">
