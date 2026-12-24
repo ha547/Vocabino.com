@@ -383,7 +383,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
         <!DOCTYPE html>
         <html>
           <head>
-            <title>Official IELTS Test Report Form - ${candidateName}</title>
+            <title>Vocabino Practice Report - ${candidateName}</title>
             ${styles}
             <style>
               @page { size: A4 portrait; margin: 8mm; }
@@ -435,7 +435,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
             Vocabino Practice Report
           </h2>
           <p className="mt-3 text-sm text-slate-600 leading-relaxed max-w-lg mx-auto font-medium">
-            Under official Vocabino examination regulations, an authentic TRF certificate is issued only after you complete a test.
+            Vocabino practice reports summarize recorded platform attempts. They are not official IELTS scores or certificates.
           </p>
 
           <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-left">
@@ -511,6 +511,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
 
   return (
     <div className="flex flex-col gap-6">
+      <div role="note" className="rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed text-blue-950"><strong>Important:</strong> This is a Vocabino-generated practice report based on platform activity. It is not an official IELTS Test Report Form and is not issued, endorsed or verified by IELTS, IDP, the British Council or Cambridge.</div>
       {/* Hidden File Input for Photo Upload */}
       <input
         type="file"
@@ -563,14 +564,14 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
           <div className="flex items-center gap-2">
             <span className="inline-flex items-center gap-1.5 rounded-full bg-red-100 px-3 py-0.5 text-xs font-extrabold tracking-wide text-red-800 uppercase">
               <ShieldCheck className="h-3.5 w-3.5" />
-              Official Examination Document
+              Vocabino Practice Report
             </span>
             <span className="text-xs text-slate-500 font-medium">
               British Council & IDP Aligned Standards • Direct Institutional Verification
             </span>
           </div>
           <h2 className="mt-1 text-2xl font-extrabold text-slate-900 tracking-tight">
-            Vocabino Official Vocabino Practice Report
+            Vocabino Practice Report
           </h2>
           <p className="text-xs text-slate-500">
             Certified Academic Certificate with dynamic cryptographic security ID, candidate photo verification, and central bit-matching.
@@ -642,7 +643,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
               <div>
                 <h3 className="text-sm font-bold text-slate-800">Candidate Details & Biometric Photograph</h3>
                 <p className="text-xs text-slate-500">
-                  Verify your candidate identity details and upload a photo for the official TRF.
+                  Verify your candidate identity details and upload a photo for your Vocabino practice report.
                 </p>
               </div>
               <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-bold">
@@ -754,7 +755,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
                   <div className="flex items-center gap-2">
                     <Lock className="h-4 w-4 text-red-600" />
                     <div>
-                      <span className="text-xs font-bold text-slate-900">Official Exam Ledger: Highest Test Score Recorded</span>
+                      <span className="text-xs font-bold text-slate-900">Vocabino Practice Record: Highest Recorded Attempt</span>
                       <p className="text-[11px] text-slate-500">Manual score editing is strictly disabled. Scores are securely recorded from your highest-scoring test attempts.</p>
                     </div>
                   </div>
@@ -857,7 +858,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
                       Vocabino Institute of Language & Testing
                     </p>
                     <p className="font-sans text-[9px] text-slate-600 tracking-wide mt-0.5">
-                      British Council & IDP Aligned Framework • Official Academic Examination System
+                      Independent IELTS-style practice • Vocabino-generated record
                     </p>
                   </div>
                 </div>
@@ -967,7 +968,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
                       {candidatePhoto ? (
                         <img 
                           src={candidatePhoto} 
-                          alt="Official Candidate" 
+                          alt="Candidate" 
                           className="h-full w-full object-cover" 
                         />
                       ) : (
@@ -978,7 +979,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
                         </div>
                       )}
 
-                      {/* Official Round Ink Stamp Overlay */}
+                      {/* Vocabino Practice Report Mark */}
                       <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
                         <div className="h-24 w-24 rounded-full border-2 border-red-700/80 p-0.5 rotate-12 flex items-center justify-center text-center">
                           <div className="h-full w-full rounded-full border border-dashed border-red-700/70 flex flex-col items-center justify-center">
@@ -996,7 +997,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
                       </div>
                     </div>
                     <span className="text-[7.5px] font-sans text-slate-500 mt-1 font-semibold uppercase tracking-tight text-center">
-                      Official Candidate Photograph
+                      Candidate Photograph
                     </span>
                   </div>
                 </div>
@@ -1060,7 +1061,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
               <div className="mt-3 border border-slate-300 p-2.5 bg-slate-50/60 font-sans text-[9px] text-slate-600">
                 <div className="font-bold text-slate-800 uppercase tracking-wide mb-1 flex items-center gap-1.5">
                   <ShieldCheck className="h-3.5 w-3.5 text-emerald-600" />
-                  Official Skill Proficiency Standard Level
+                  Estimated Practice Band
                 </div>
                 <div className={`grid ${
                   activeSkills.length === 1 ? "grid-cols-1" :
@@ -1090,7 +1091,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
                     </span>
                   </div>
                   <p className="text-[8px] text-slate-600 leading-tight">
-                    <strong>No physical signature required.</strong> Officially generated and certified directly by the Vocabino Central Assessment Authority.
+                    <strong>No physical signature required.</strong> Generated by Vocabino as a practice record; this is not an official certification.
                   </p>
                   <div className="mt-2 pt-1 border-t border-slate-200 text-[7px] font-mono text-slate-400">
                     FINGERPRINT: {shaFingerprint}
@@ -1110,14 +1111,14 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
                     Verified at Vocabino Institute (vocabino.com)
                   </div>
                   <p className="text-[7.5px] text-slate-500 mt-1">
-                    Enter the dynamic pattern key below to authenticate original test records:
+                    Enter the dynamic pattern key below to check this Vocabino practice record:
                   </p>
                   <div className="mt-1 font-mono text-[11px] font-black tracking-wider text-red-700 bg-red-50/80 py-0.5 px-2 rounded border border-red-200">
                     {trfNumber}
                   </div>
                 </div>
 
-                {/* Right: Official Metallic Gold Security Stamp */}
+                {/* Right: Vocabino Practice Report Mark */}
                 <div className="col-span-3 flex flex-col items-center">
                   <div className="relative flex items-center justify-center">
                     <div className="h-16 w-16 rounded-full bg-gradient-to-br from-amber-300 via-amber-500 to-yellow-600 p-0.5 shadow-md flex items-center justify-center text-center">
@@ -1162,7 +1163,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
           <div>
             <h4 className="text-sm font-bold text-slate-900">How Direct Verification Works for Organizations</h4>
             <p className="text-xs text-slate-600 mt-0.5">
-              This certificate carries <strong>no scanning criteria</strong>. Recognizing organizations verify directly: It can be verified at Vocabino, where our system evaluates all cryptographic pattern tokens and identity credentials to confirm 100% original authenticity against the central examination ledger.
+              This certificate carries <strong>no scanning criteria</strong>. This practice report can be checked within Vocabino. It is not an official IELTS credential and must not be used as proof of an IELTS result.
             </p>
           </div>
         </div>
