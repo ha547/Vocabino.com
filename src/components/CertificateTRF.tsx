@@ -423,13 +423,13 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
   if (!hasCompletedAny) {
     return (
       <div className="flex flex-col gap-6">
-        <div role="note" className="rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed text-blue-950"><strong>Important:</strong> This is a Vocabino-generated practice report based on platform activity. It is not an official IELTS Practice Progress Report and is not issued, endorsed or verified by IELTS, IDP, the British Council or Cambridge.</div>
+        <div role="note" className="rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed text-blue-950"><strong>Important:</strong> This is a Vocabino-generated practice report based on platform activity. It is not an official IELTS Test Report Form and is not issued, endorsed or verified by IELTS, IDP, the British Council or Cambridge.</div>
         <div className="rounded-3xl border border-slate-200 bg-white p-8 sm:p-12 shadow-sm text-center max-w-2xl mx-auto my-6">
           <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-amber-50 text-amber-700 mx-auto mb-5 border border-amber-200 shadow-xs">
             <Lock className="h-8 w-8" />
           </div>
           <span className="inline-flex items-center gap-1.5 rounded-full bg-red-100 px-3.5 py-1 text-xs font-black uppercase tracking-wider text-red-800 mb-3">
-            Certificate Provided Only After Test Completion
+            Practice report available after saved activity
           </span>
           <h2 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
             Vocabino Practice Report
@@ -749,7 +749,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
                 />
               </div>
 
-              {/* Read-Only Tamper-Proof Scores Display */}
+              {/* Read-only saved practice scores */}
               <div className="sm:col-span-2 lg:col-span-4 mt-2 rounded-xl border border-slate-200 bg-white p-4 shadow-2xs">
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-3 border-b border-slate-100 gap-2">
                   <div className="flex items-center gap-2">
