@@ -237,7 +237,10 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
         </div>
       )}
 
-      {/* Listening Audio Engine with Conversation Avatars, Girl/Boy Voices, and Timed Reading Pauses */}
+      <p className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-xs leading-relaxed text-amber-900">
+        Practice audio uses your browser’s text-to-speech voices. Voice, accent and pronunciation may vary; these are not official IELTS recordings.
+      </p>
+      {/* Browser-generated listening practice audio */}
       <ListeningAudioPlayer
         key={`audio-part-${activePart}`}
         script={currentPart.script}
