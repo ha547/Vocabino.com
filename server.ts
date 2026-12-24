@@ -141,6 +141,9 @@ app.get("/api/health", (req, res) => {
 
 app.post("/api/analyze-writing", async (req, res) => {
   try {
+    if (!req.body || typeof req.body !== "object" || Array.isArray(req.body)) {
+      return res.status(400).json({ error: "Request body must be a JSON object." });
+    }
     const {
       task = 2,
       question = "Writing Task Prompt",
@@ -320,7 +323,6 @@ Return ONLY raw JSON.`;
 
     res.status(500).json({
       error:
-        err.message ||
         "Failed to analyze writing response.",
     });
   }
@@ -332,6 +334,9 @@ Return ONLY raw JSON.`;
 
 app.post("/api/analyze-speaking", async (req, res) => {
   try {
+    if (!req.body || typeof req.body !== "object" || Array.isArray(req.body)) {
+      return res.status(400).json({ error: "Request body must be a JSON object." });
+    }
     const {
       question = "IELTS Speaking Prompt",
       transcript = "",
@@ -485,7 +490,6 @@ Return ONLY raw JSON.`;
 
     res.status(500).json({
       error:
-        err.message ||
         "Failed to analyze speaking response.",
     });
   }
@@ -497,6 +501,9 @@ Return ONLY raw JSON.`;
 
 app.post("/api/transcribe-and-evaluate-audio", async (req, res) => {
   try {
+    if (!req.body || typeof req.body !== "object" || Array.isArray(req.body)) {
+      return res.status(400).json({ error: "Request body must be a JSON object." });
+    }
     const {
       audioBase64,
       mimeType = "audio/webm",
@@ -514,13 +521,25 @@ app.post("/api/transcribe-and-evaluate-audio", async (req, res) => {
         (audioBase64 !== undefined && !isBoundedString(audioBase64, 10_500_000))) {
       return res.status(400).json({ error: "Invalid audio evaluation request or payload too large." });
     }
-    const allowedAudioTypes = ["audio/webm", "audio/wav", "audio/mpeg", "audio/mp3", "audio/ogg", "audio/mp4"];
+    const allowedAudioTypes = ["audio/webm", "audio/wav", "audio/x-wav", "audio/mpeg", "audio/mp3", "audio/ogg", "audio/mp4", "audio/flac", "audio/aac"];
     if (audioBase64 && !allowedAudioTypes.includes(mimeType.split(";")[0].toLowerCase())) {
       return res.status(415).json({ error: "Unsupported audio format." });
     }
 
+    const cleanBase64Audio = typeof audioBase64 === "string"
+      ? audioBase64.replace(/^data:audio\/[a-zA-Z0-9.+_-]+(?:;codecs=[^;,]+)?;base64,/i, "")
+      : "";
+    if (cleanBase64Audio && (!/^[A-Za-z0-9+/]*={0,2}$/.test(cleanBase64Audio) || cleanBase64Audio.length % 4 === 1)) {
+      return res.status(400).json({ error: "Audio data must be valid base64." });
+    }
+    const padding = cleanBase64Audio.endsWith("==") ? 2 : cleanBase64Audio.endsWith("=") ? 1 : 0;
+    const decodedAudioBytes = Math.floor(cleanBase64Audio.length * 3 / 4) - padding;
+    if (decodedAudioBytes > 7_500_000) {
+      return res.status(413).json({ error: "Audio recording exceeds the 7.5 MB limit." });
+    }
+
     const cleanTranscript = browserTranscript.trim();
-    const hasAudio = typeof audioBase64 === "string" && audioBase64.length > 800;
+    const hasAudio = cleanBase64Audio.length > 0;
 
     if (!hasAudio && !cleanTranscript) {
       const zeroResult = evaluateSpeakingWithBrain({
@@ -543,24 +562,16 @@ app.post("/api/transcribe-and-evaluate-audio", async (req, res) => {
 
     if (isGroqAvailable() && hasAudio) {
       try {
-        const cleanBase64 = audioBase64.replace(
-          /^data:audio\/[a-zA-Z0-9.+_-]+;base64,/,
-          ""
-        );
+        const audioBuffer = Buffer.from(cleanBase64Audio, "base64");
 
-        const audioBuffer = Buffer.from(
-          cleanBase64,
-          "base64"
-        );
-
+        const baseMimeType = mimeType.split(";")[0].toLowerCase();
         const extension =
-          mimeType.includes("webm")
-            ? "webm"
-            : mimeType.includes("wav")
-              ? "wav"
-              : mimeType.includes("mp3")
-                ? "mp3"
-                : "webm";
+          baseMimeType.includes("webm") ? "webm" :
+          baseMimeType.includes("wav") ? "wav" :
+          baseMimeType.includes("mpeg") || baseMimeType.includes("mp3") ? "mp3" :
+          baseMimeType.includes("mp4") || baseMimeType.includes("aac") ? "m4a" :
+          baseMimeType.includes("flac") ? "flac" :
+          baseMimeType.includes("ogg") ? "ogg" : "webm";
 
         const audioBlob = new Blob(
           [audioBuffer],
