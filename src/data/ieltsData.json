@@ -9178,6 +9178,296 @@
           ]
         }
       ]
+    },
+    {
+      "id": 10,
+      "title": "IELTS Listening Practice Test 10",
+      "parts": [
+        {
+          "part": 1,
+          "script": "Part 1. A conversation at Greenway Bicycle Hire. [pause] Staff: Greenway Bicycle Hire. Olivia: I'd like to reserve a bicycle for 12 and 13 October. My name is Olivia Grant, G-R-A-N-T. Staff: A standard city bicycle costs eighteen pounds per day. A helmet, lock and repair kit are included. Bring your own water bottle. Collection begins at eight thirty. Return it by six on Sunday. The depot is at 24 Mill Road, beside the railway bridge. Use the blue gate. Bring your driving licence or passport. A refundable deposit of fifty pounds is required. You can pay by card. Please book online by 3 October.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "The customer's family name is ______.",
+              "answer": "Grant"
+            },
+            {
+              "type": "completion",
+              "q": "The requested rental dates are in ______.",
+              "answer": "October"
+            },
+            {
+              "type": "completion",
+              "q": "Olivia chooses a standard city ______.",
+              "answer": "bicycle"
+            },
+            {
+              "type": "completion",
+              "q": "The rental rate is eighteen pounds per ______.",
+              "answer": "day"
+            },
+            {
+              "type": "completion",
+              "q": "A helmet, lock and repair ______ are included.",
+              "answer": "kit"
+            },
+            {
+              "type": "completion",
+              "q": "Customers should bring their own water ______.",
+              "answer": "bottle"
+            },
+            {
+              "type": "completion",
+              "q": "Collection begins at eight ______.",
+              "answer": "thirty"
+            },
+            {
+              "type": "completion",
+              "q": "The depot is at 24 ______ Road.",
+              "answer": "Mill"
+            },
+            {
+              "type": "completion",
+              "q": "The refundable deposit is fifty ______.",
+              "answer": "pounds"
+            },
+            {
+              "type": "completion",
+              "q": "The recommended booking deadline is 3 ______.",
+              "answer": "October"
+            }
+          ]
+        },
+        {
+          "part": 2,
+          "script": "Part 2. A guide welcomes visitors to Hillcrest Community Observatory. [pause] Welcome. I am Peter Walsh. The centre was opened by local volunteers twelve years ago. The main exhibition is on the first floor. The ground floor has the ticket desk, bookshop and accessible toilets. In winter, doors open at seven fifteen and telescope observation begins at seven forty-five on clear evenings. Check our website because clouds may cause cancellation. Visitors may handle the solar system model, but must not touch meteorite samples in the sealed cabinet. A film is shown hourly in the lecture room. It lasts fourteen minutes; the next showing is at eleven thirty. The picnic area is behind the building beside the pine trees. Food is not allowed in exhibition spaces. Hot drinks are available until four. Children can collect an activity sheet at reception. Completing all six activities earns an astronomy badge. The car park closes at nine thirty.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "Where is the main exhibition?",
+              "options": [
+                "On the first floor",
+                "In the lecture room",
+                "Behind the pine trees",
+                "Beside the car park"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "mcq",
+              "q": "When does winter telescope observation begin?",
+              "options": [
+                "Seven fifteen",
+                "Seven thirty",
+                "Seven forty-five",
+                "Eight fifteen"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "Why must visitors not touch the meteorite samples?",
+              "options": [
+                "They are too heavy",
+                "They are in conservation storage",
+                "They belong to a school",
+                "They are used in the film"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "Where is the space exploration film shown?",
+              "options": [
+                "The bookshop",
+                "The reception area",
+                "The lecture room",
+                "The picnic area"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "What do children receive after completing the activities?",
+              "options": [
+                "A telescope",
+                "A meal voucher",
+                "An astronomy badge",
+                "A bookshop discount"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "completion",
+              "q": "The observatory was opened by local ______.",
+              "answer": "volunteers"
+            },
+            {
+              "type": "completion",
+              "q": "The film lasts ______ minutes.",
+              "answer": "fourteen"
+            },
+            {
+              "type": "completion",
+              "q": "The next film begins at eleven ______.",
+              "answer": "thirty"
+            },
+            {
+              "type": "completion",
+              "q": "The picnic area is beside the ______ trees.",
+              "answer": "pine"
+            },
+            {
+              "type": "completion",
+              "q": "The car park closes at nine ______.",
+              "answer": "thirty"
+            }
+          ]
+        },
+        {
+          "part": 3,
+          "script": "Part 3. Students Aisha and Ben discuss a geography presentation about public transport. [pause] They will compare commuters using buses and trains in the northern part of the city. Cycling was excluded because it made the project too broad. They will survey passengers at two transport stations, asking about journey length, ticket type and reasons for choosing a service. They will not ask for home addresses. The tutor suggested sixty responses, but Ben proposes seventy-five. They will collect responses during the morning peak, between seven and nine. The bus operator cannot arrange an interview this month, but the railway station manager can speak next Wednesday. Aisha warns that people in a hurry may refuse, affecting the sample. Rain may also affect bus use, so they will record the weather. Ben will organise results in a spreadsheet. Aisha will prepare the route map. The presentation is on 21 November, and slides must be uploaded by 18 November.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "Which transport modes will the students compare?",
+              "options": [
+                "Buses and trains",
+                "Bicycles and taxis",
+                "Trams and underground trains",
+                "Cars and buses"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "mcq",
+              "q": "Where will the passenger survey take place?",
+              "options": [
+                "At two transport stations",
+                "In the university library",
+                "At city council offices",
+                "On long-distance coaches"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "mcq",
+              "q": "What response target does Ben suggest?",
+              "options": [
+                "Sixty",
+                "Sixty-five",
+                "Seventy",
+                "Seventy-five"
+              ],
+              "answer": 3
+            },
+            {
+              "type": "mcq",
+              "q": "Who has agreed to an interview next Wednesday?",
+              "options": [
+                "The bus operator",
+                "The railway station manager",
+                "The city mayor",
+                "The university librarian"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "What sampling problem does Aisha identify?",
+              "options": [
+                "People in a hurry may refuse",
+                "Only tourists will be available",
+                "Most passengers travel at night",
+                "The survey includes too many drivers"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "completion",
+              "q": "The students will ask about journey length, ticket type and ______ for choosing a service.",
+              "answer": "reasons"
+            },
+            {
+              "type": "completion",
+              "q": "Responses will be collected during the morning ______.",
+              "answer": "peak"
+            },
+            {
+              "type": "completion",
+              "q": "Ben will organise the results in a ______.",
+              "answer": "spreadsheet"
+            },
+            {
+              "type": "completion",
+              "q": "Aisha will prepare the route ______.",
+              "answer": "map"
+            },
+            {
+              "type": "completion",
+              "q": "The presentation takes place on 21 ______.",
+              "answer": "November"
+            }
+          ]
+        },
+        {
+          "part": 4,
+          "script": "Part 4. A lecture about public parks. [pause] Public parks provide places for exercise and social contact, support urban wildlife and help reduce high temperatures. Early municipal parks responded partly to crowded housing and poor sanitation. Modern planning begins by understanding who will use a space. Designers may consult residents before placing facilities. Native plants provide food and shelter for insects and birds. Planting a range of species reduces the risk that one pest or disease will damage the landscape. Permeable paths allow rain to soak into the ground. Rain gardens collect water temporarily after storms. Maintenance teams inspect trees, paths, play equipment and drainage. Inspections are important after severe weather, when fallen branches or damaged surfaces may create hazards. Visitor reports help staff identify problems, but technical repairs should be done by trained workers. Park quality is assessed by accessibility and how safe visitors feel. A successful park is a long-term public resource and needs a budget for upkeep.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "Parks provide places for exercise and social ______.",
+              "answer": "contact"
+            },
+            {
+              "type": "completion",
+              "q": "Early parks responded partly to poor ______.",
+              "answer": "sanitation"
+            },
+            {
+              "type": "completion",
+              "q": "Designers may consult local ______ before placing facilities.",
+              "answer": "residents"
+            },
+            {
+              "type": "completion",
+              "q": "Native plants provide food and ______ for wildlife.",
+              "answer": "shelter"
+            },
+            {
+              "type": "completion",
+              "q": "Plant diversity reduces the risk of damage from a pest or ______.",
+              "answer": "disease"
+            },
+            {
+              "type": "completion",
+              "q": "Paths that allow rain to soak through are called ______.",
+              "answer": "permeable"
+            },
+            {
+              "type": "completion",
+              "q": "Rain gardens collect water after ______.",
+              "answer": "storms"
+            },
+            {
+              "type": "completion",
+              "q": "Inspections are especially important after severe ______.",
+              "answer": "weather"
+            },
+            {
+              "type": "completion",
+              "q": "Technical repairs should be completed by trained ______.",
+              "answer": "workers"
+            },
+            {
+              "type": "completion",
+              "q": "A successful park needs a long-term budget for ______.",
+              "answer": "upkeep"
+            }
+          ]
+        }
+      ]
     }
   ],
   "writing": [
