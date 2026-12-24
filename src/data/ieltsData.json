@@ -10338,6 +10338,296 @@
           ]
         }
       ]
+    },
+    {
+      "id": 14,
+      "title": "IELTS Listening Practice Test 14",
+      "parts": [
+        {
+          "part": 1,
+          "script": "Part 1. You will hear a conversation at Northside Community Hall. [pause] Employee: Northside Community Hall. How can I help? Caller: I'd like to book a room for a photography club meeting. Employee: How many people will attend? Caller: Around eighteen. Employee: The Maple Room holds up to twenty-four people. Caller: Is it available on Friday 21 June? Employee: Yes, from six until eight in the evening. Caller: What is the cost? Employee: Thirty-six pounds for two hours, plus a refundable cleaning deposit of fifteen pounds. Caller: Does it have a projector? Employee: Yes, and a whiteboard. You can borrow a laptop from reception, but request it when booking. Caller: Is there parking? Employee: Twelve spaces are behind the building. The public car park is on Station Road. Caller: How do I confirm? Employee: Complete the online form and pay a twenty-pound advance payment. The balance is due on the day. Caller: Can we bring refreshments? Employee: Yes, but use the kitchen area and leave it clean.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "The caller is arranging a photography club ______.",
+              "answer": "meeting"
+            },
+            {
+              "type": "completion",
+              "q": "Approximately ______ people will attend.",
+              "answer": "eighteen | 18"
+            },
+            {
+              "type": "completion",
+              "q": "The room is called the ______ Room.",
+              "answer": "Maple"
+            },
+            {
+              "type": "completion",
+              "q": "The booking date is Friday 21 ______.",
+              "answer": "June"
+            },
+            {
+              "type": "completion",
+              "q": "The room is available until ______ in the evening.",
+              "answer": "eight"
+            },
+            {
+              "type": "completion",
+              "q": "The two-hour hire charge is thirty-six ______.",
+              "answer": "pounds"
+            },
+            {
+              "type": "completion",
+              "q": "The cleaning deposit is ______.",
+              "answer": "refundable"
+            },
+            {
+              "type": "completion",
+              "q": "A laptop can be borrowed from ______.",
+              "answer": "reception"
+            },
+            {
+              "type": "completion",
+              "q": "The public car park is on ______ Road.",
+              "answer": "Station"
+            },
+            {
+              "type": "completion",
+              "q": "The advance payment is twenty ______.",
+              "answer": "pounds"
+            }
+          ]
+        },
+        {
+          "part": 2,
+          "script": "Part 2. A guide introduces Hillcrest Botanical Garden. [pause] Welcome to Hillcrest Botanical Garden. The garden covers twelve hectares and is divided into themed areas. You are near the visitor centre, where maps and audio guides are available. The tropical greenhouse is the most popular attraction. It is beyond the central pond and maintains a warm, humid climate throughout the year. The herb garden is beside the education building. Labels identify each plant. Visitors may smell the leaves but must not pick them. Families may enjoy the discovery trail, which begins near the western gate. It takes about forty minutes and includes six activity stations. The rose collection is at the southern end and is usually at its best in late June and early July. A café next to the visitor centre closes at four thirty. Toilets and drinking-water fountains are behind the education building. Photography is permitted, although tripods are not allowed inside the greenhouse. Guided tours take place every Wednesday and Saturday at eleven. Meet beside the central pond ten minutes before the tour.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "How large is Hillcrest Botanical Garden?",
+              "options": [
+                "Eight hectares",
+                "Ten hectares",
+                "Twelve hectares",
+                "Fifteen hectares"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "Where is the tropical greenhouse?",
+              "options": [
+                "Beyond the central pond",
+                "Beside the western gate",
+                "Behind the café",
+                "Next to the rose collection"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "mcq",
+              "q": "What are visitors asked not to do in the herb garden?",
+              "options": [
+                "Read plant labels",
+                "Smell the leaves",
+                "Pick the plants",
+                "Walk along the paths"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "How long does the discovery trail take?",
+              "options": [
+                "Twenty minutes",
+                "Thirty minutes",
+                "Forty minutes",
+                "Fifty minutes"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "When is the rose collection usually at its best?",
+              "options": [
+                "Early May",
+                "Late June and early July",
+                "Late August",
+                "October"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "completion",
+              "q": "Maps and audio guides are available at the visitor ______.",
+              "answer": "centre"
+            },
+            {
+              "type": "completion",
+              "q": "The herb garden is beside the education ______.",
+              "answer": "building"
+            },
+            {
+              "type": "completion",
+              "q": "The discovery trail has six activity ______.",
+              "answer": "stations"
+            },
+            {
+              "type": "completion",
+              "q": "The café closes at four ______.",
+              "answer": "thirty"
+            },
+            {
+              "type": "completion",
+              "q": "Guided tours meet beside the central ______.",
+              "answer": "pond"
+            }
+          ]
+        },
+        {
+          "part": 3,
+          "script": "Part 3. Two students, Aisha and Ben, discuss a project evaluating bicycle-sharing schemes. [pause] Aisha: We need a clear question for our transport project. Ben: We could examine whether bicycle-sharing stations make short journeys easier for residents. Aisha: Let's focus on three neighbourhoods rather than the whole city. Ben: The council will provide station-use totals, but cannot share individual user information. Aisha: We should interview local shop owners to learn whether the stations affect access to their businesses. Ben: How many interviews can we manage? Aisha: The supervisor suggested twelve, six in each of two selected neighbourhoods. Ben: And the third neighbourhood? Aisha: We can compare its station-use data without interviews there. Ben: We should record the weather on observation days, since rain may influence bicycle use. Aisha: Also, some stations are close to bus stops, so journeys may combine transport types. Ben: I'll prepare the data charts. Could you arrange the interviews? Aisha: Yes. The risk assessment is due on 14 January. Field observations are planned for February, and the final report is due on 18 March.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "Which aspect of bicycle sharing will the students investigate?",
+              "options": [
+                "Its effect on short journeys",
+                "The cost of road construction",
+                "Long-distance cycling popularity",
+                "The history of public buses"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "mcq",
+              "q": "How many neighbourhoods will be included?",
+              "options": [
+                "Two",
+                "Three",
+                "Four",
+                "Six"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "What data will the council provide?",
+              "options": [
+                "Individual user names",
+                "Private payment details",
+                "Station-use totals",
+                "Home addresses"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "How many shop-owner interviews are planned?",
+              "options": [
+                "Six",
+                "Eight",
+                "Ten",
+                "Twelve"
+              ],
+              "answer": 3
+            },
+            {
+              "type": "mcq",
+              "q": "Why will weather be recorded?",
+              "options": [
+                "Rain may affect bicycle use",
+                "The council requires forecasts",
+                "Weather determines interview locations",
+                "Stations close during storms"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "completion",
+              "q": "The project will compare three ______.",
+              "answer": "neighbourhoods"
+            },
+            {
+              "type": "completion",
+              "q": "The students will interview local shop ______.",
+              "answer": "owners"
+            },
+            {
+              "type": "completion",
+              "q": "Weather will be recorded on observation ______.",
+              "answer": "days"
+            },
+            {
+              "type": "completion",
+              "q": "Ben is responsible for preparing data ______.",
+              "answer": "charts"
+            },
+            {
+              "type": "completion",
+              "q": "The risk assessment deadline is 14 ______.",
+              "answer": "January"
+            }
+          ]
+        },
+        {
+          "part": 4,
+          "script": "Part 4. A lecture about conserving historic bridges. [pause] Historic bridges are important as transport structures and records of engineering and local history. Their materials often reflect the resources available when they were built. Stone bridges may use locally quarried rock, while older iron bridges reveal the development of metalworking. Conservation begins with detailed inspection. Engineers look for cracks, movement in foundations and water damage. Vegetation between stones can weaken joints, although removing large roots carelessly may cause further damage. Specialists assess each problem before choosing treatment. Water is a major cause of deterioration. Poor drainage allows moisture to collect and can accelerate mortar breakdown. Repairs may involve replacing damaged stones, improving drainage and using mortar compatible with the original material. Modern cement is not always suitable because it can be harder and less permeable than traditional lime mortar. Traffic also places pressure on historic bridges. Heavy vehicles may be restricted or diverted. After repairs, sensors can measure movement and regular photographs help experts compare changes over time. Public access must be balanced with safety. Explanatory signs can help visitors understand temporary closures. Successful conservation combines engineering knowledge, careful maintenance and respect for historic character.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "Historic bridges provide records of engineering and local ______.",
+              "answer": "history"
+            },
+            {
+              "type": "completion",
+              "q": "Stone bridges may use locally quarried ______.",
+              "answer": "rock"
+            },
+            {
+              "type": "completion",
+              "q": "Engineers inspect movement in the ______.",
+              "answer": "foundations"
+            },
+            {
+              "type": "completion",
+              "q": "Vegetation between stones can weaken ______.",
+              "answer": "joints"
+            },
+            {
+              "type": "completion",
+              "q": "Poor drainage allows ______ to collect on surfaces.",
+              "answer": "moisture"
+            },
+            {
+              "type": "completion",
+              "q": "Repair work may include improving ______.",
+              "answer": "drainage"
+            },
+            {
+              "type": "completion",
+              "q": "Traditional bridges may require lime ______.",
+              "answer": "mortar"
+            },
+            {
+              "type": "completion",
+              "q": "Heavy vehicles may be restricted to protect the ______.",
+              "answer": "bridge"
+            },
+            {
+              "type": "completion",
+              "q": "Sensors measure movement and photographs record changes over ______.",
+              "answer": "time"
+            },
+            {
+              "type": "completion",
+              "q": "Conservation should respect the bridge's historic ______.",
+              "answer": "character"
+            }
+          ]
+        }
+      ]
     }
   ],
   "writing": [
