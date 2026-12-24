@@ -151,7 +151,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
       id: "listening",
       label: "Listening",
       band: listeningBand,
-      description: "Comprehends complex academic lectures, conversations, and nuanced audio cues without strain.",
+      description: "Practice activity recorded for the Listening module.",
     });
   }
   if (isReadingCompleted) {
@@ -159,7 +159,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
       id: "reading",
       label: "Reading",
       band: readingBand,
-      description: "Analyzes sophisticated academic argumentation, synthesis, and nuanced textual inference.",
+      description: "Practice activity recorded for the Reading module.",
     });
   }
   if (isWritingCompleted) {
@@ -167,7 +167,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
       id: "writing",
       label: "Writing",
       band: writingBand,
-      description: "Produces well-structured, coherent responses with high lexical accuracy and cohesive devices.",
+      description: "Practice activity recorded for the Writing module.",
     });
   }
   if (isSpeakingCompleted) {
@@ -175,7 +175,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
       id: "speaking",
       label: "Speaking",
       band: speakingBand,
-      description: "Speaks fluently with natural cadence, topical idiomatic resource, and intelligible phonetics.",
+      description: "Practice activity recorded for the Speaking module.",
     });
   }
 
@@ -216,25 +216,26 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
 
   const overallBand = calculateOverall();
 
-  // Cryptographic Secret Rule Pattern TRF Generation (no scanning criteria)
+  // Generate a local practice reference only after all four skills have recorded attempts.
   const trfSecurityData = generateTrfSecurityCode(
     candidateName.trim() || "Vocabino Learner",
     candidateId.trim() || "LOCAL-PRACTICE",
     testDate,
     centreNumber,
-    { 
-      listening: listeningBand > 0 ? listeningBand : (overallBand > 0 ? overallBand : 0.0), 
-      reading: readingBand > 0 ? readingBand : (overallBand > 0 ? overallBand : 0.0), 
-      writing: writingBand > 0 ? writingBand : (overallBand > 0 ? overallBand : 0.0), 
-      speaking: speakingBand > 0 ? speakingBand : (overallBand > 0 ? overallBand : 0.0) 
+    {
+      listening: listeningBand,
+      reading: readingBand,
+      writing: writingBand,
+      speaking: speakingBand
     }
   );
-  const trfNumber = trfSecurityData.trfNumber;
+  const trfNumber = isAllCompleted ? trfSecurityData.trfNumber : "";
   const candidateNumber = candidateId.trim() ? candidateId.trim().toUpperCase() : "LOCAL-PRACTICE";
 
 
   // Automatically register issued certificate in repository whenever state updates
   useEffect(() => {
+    if (!isAllCompleted || !trfNumber) return;
     registerIssuedCertificate({
       candidateName,
       candidateId,
@@ -272,6 +273,8 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
     writingBand,
     speakingBand,
     overallBand,
+    isAllCompleted,
+    trfNumber,
   ]);
 
   // Handle Photo Upload
@@ -332,7 +335,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
       // Format filename with candidate name and TRF number for direct identification and auto-verification
       const cleanCandidateName = candidateName.trim().replace(/[^a-zA-Z0-9_-]/g, "_") || "Candidate";
       const cleanTrf = trfNumber.replace(/[^a-zA-Z0-9_-]/g, "_");
-      const filename = `Vocabino_Practice_Report_${cleanCandidateName}_${cleanTrf}.png`;
+      const filename = `Vocabino_Practice_Report_${cleanCandidateName}_${cleanTrf || "partial"}.png`;
 
       // Download directly as an image file (PNG)
       const link = document.createElement("a");
@@ -588,7 +591,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
             {isEditOpen ? "Close Details Editor" : "Edit Candidate & Photo"}
           </button>
 
-          {onOpenVerificationPortal && (
+          {onOpenVerificationPortal && isAllCompleted && (
             <button
               onClick={() => onOpenVerificationPortal(trfNumber)}
               className="flex items-center gap-1.5 rounded-xl border border-blue-200 bg-blue-50 px-3.5 py-2 text-xs font-extrabold text-blue-700 hover:bg-blue-100 transition cursor-pointer"
@@ -793,7 +796,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
 
             <div className="mt-4 pt-3 border-t border-slate-200 flex items-center justify-between">
               <span className="text-xs font-mono text-slate-600">
-                Practice Record Reference: <strong className="text-blue-900">{trfNumber}</strong>
+                Practice Record Reference: <strong className="text-blue-900">{trfNumber || "Available after all four skills"}</strong>
               </span>
               <button
                 onClick={() => setIsEditOpen(false)}
@@ -834,7 +837,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
               <p className="text-xs font-semibold uppercase text-slate-500">Practice date</p>
               <p className="mt-1 text-base font-bold">{testDate}</p>
               <p className="mt-3 text-xs font-semibold uppercase text-slate-500">Vocabino record reference</p>
-              <p className="mt-1 break-all font-mono text-sm">{trfNumber}</p>
+              <p className="mt-1 break-all font-mono text-sm">{trfNumber || "Available after all four skills"}</p>
             </div>
           </div>
 
@@ -859,9 +862,9 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
               <p className="rounded-xl border border-dashed border-slate-300 p-5 text-sm text-slate-600">No completed practice attempts are recorded in this browser yet.</p>
             )}
             <div className="rounded-xl bg-blue-50 p-4">
-              <p className="text-xs font-semibold uppercase text-blue-800">{isAllCompleted ? "Estimated four-skill practice average" : "Estimated practice summary"}</p>
-              <p className="mt-1 text-3xl font-black text-blue-950">{overallBand > 0 ? overallBand.toFixed(1) : "—"}</p>
-              <p className="mt-1 text-xs text-blue-900">This estimate is calculated from recorded practice attempts. It is not an official IELTS band score.</p>
+              <p className="text-xs font-semibold uppercase text-blue-800">{isAllCompleted ? "Estimated four-skill practice average" : "Partial module summary"}</p>
+              <p className="mt-1 text-3xl font-black text-blue-950">{isAllCompleted && overallBand > 0 ? overallBand.toFixed(1) : "Not available"}</p>
+              <p className="mt-1 text-xs text-blue-900">{isAllCompleted ? "This estimate is calculated from four recorded practice attempts. It is not an official IELTS band score." : "Complete all four skills to calculate a combined practice estimate."}</p>
             </div>
           </section>
 
