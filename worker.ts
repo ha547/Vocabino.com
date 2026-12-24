@@ -1,8 +1,9 @@
-import { handleAsNodeRequest } from "cloudflare:node";
+import { httpServerHandler } from "cloudflare:node";
 import { app } from "./server";
 
 // Cloudflare Workers Express adapter with an edge-native API request limit.
 app.listen(8787);
+const nodeHandler = httpServerHandler({ port: 8787 });
 
 interface Env {
   AI_API_RATE_LIMITER: {
@@ -11,7 +12,7 @@ interface Env {
 }
 
 export default {
-  async fetch(request: Request, env: Env) {
+  async fetch(request: Request, env: Env, ctx: any) {
     const url = new URL(request.url);
 
     if (url.pathname.startsWith("/api/") && request.method === "POST") {
