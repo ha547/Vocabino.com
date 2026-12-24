@@ -181,7 +181,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           {/* Left Column: Value Proposition & CTAs */}
           <div className="lg:col-span-7 space-y-5">
-            {/* Vocabino Institute Badge */}
+            {/* Vocabino Badge */}
             <div className="inline-flex flex-wrap items-center gap-2 rounded-full border border-slate-200 bg-slate-50 px-4 py-1.5 text-xs font-bold text-slate-800 shadow-2xs">
               <span className="flex h-2.5 w-2.5 rounded-full bg-emerald-500 animate-pulse" />
               <span className="font-extrabold text-blue-950">Vocabino IELTS Preparation</span>
@@ -319,7 +319,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 </div>
                 <div className="min-w-0">
                   <span className="text-[11px] font-black text-amber-300 block truncate">
-                    Vocabino Institute
+                    Vocabino
                   </span>
                   <span className="text-[10px] text-slate-300 block truncate">
                     Independent learning resource • Created by Hamid Ali ↗
@@ -580,7 +580,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                       : "text-slate-600 hover:text-slate-900"
                   }`}
                 >
-                  {sec === "all" ? "All ({totalCount})" : sec}
+                  {sec === "all" ? `All (${totalCount})` : sec}
                 </button>
               ))}
             </div>
