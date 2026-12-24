@@ -44,7 +44,7 @@ jobs:
         run: test -f dist/index.html
 
       - name: Configure Groq secret
-        if: ${{ secrets.GROQ_API_KEY != '' }}
+        if: env.GROQ_API_KEY != ''
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
