@@ -274,7 +274,7 @@ export const Header: React.FC<HeaderProps> = ({
           <div className="mx-auto max-w-7xl flex items-center justify-between">
             {/* Left side: TRF, Direct Verification, Creator & Owner, and Menu Hub button for PC */}
             <div className="flex items-center gap-2.5">
-              {/* Official TRF Certificate Tab */}
+              {/* Vocabino Practice Report Tab */}
               <motion.button
                 whileHover={{ scale: 1.03 }}
                 whileTap={{ scale: 0.97 }}
@@ -286,7 +286,7 @@ export const Header: React.FC<HeaderProps> = ({
                 }`}
               >
                 <Award className="h-4 w-4 text-amber-500" />
-                <span>TRF Certificate</span>
+                <span>Practice Report</span>
               </motion.button>
 
               {/* Direct Verification */}
@@ -301,7 +301,7 @@ export const Header: React.FC<HeaderProps> = ({
                 }`}
               >
                 <ShieldCheck className="h-3.5 w-3.5 text-emerald-600" />
-                <span>Direct Verification</span>
+                <span>Practice Record Check</span>
               </motion.button>
 
               {/* Format Guide in Second Line */}
@@ -610,7 +610,7 @@ export const Header: React.FC<HeaderProps> = ({
           }`}
         >
           <Award className="h-3.5 w-3.5" />
-          TRF
+          Report
         </motion.button>
         <motion.button
           whileHover={{ scale: 1.05 }}
@@ -621,7 +621,7 @@ export const Header: React.FC<HeaderProps> = ({
           }`}
         >
           <ShieldCheck className="h-3.5 w-3.5" />
-          Verify
+          Check Record
         </motion.button>
         <motion.button
           whileHover={{ scale: 1.05 }}
