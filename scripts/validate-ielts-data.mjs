@@ -58,14 +58,23 @@ for (const test of readingTests) {
 assert(readingQuestionCount === 80, `Reading: expected 80 questions, found ${readingQuestionCount}.`);
 
 let listeningQuestionCount = 0;
+const listeningPrompts = new Set();
+const listeningScripts = new Set();
 for (const test of database.listening) {
   assert(Array.isArray(test.parts) && test.parts.length === 4, `Listening ${test.id}: expected four parts.`);
   for (const [partIndex, part] of test.parts.entries()) {
     assert(typeof part.script === "string" && part.script.trim().length > 0, `Listening ${test.id} Part ${partIndex + 1}: missing script.`);
+    const scriptKey = normalize(part.script);
+    assert(!listeningScripts.has(scriptKey), `Listening ${test.id} Part ${partIndex + 1}: duplicate script.`);
+    listeningScripts.add(scriptKey);
     assert(!/^Official IELTS Listening Practice/i.test(part.script), `Listening ${test.id} Part ${partIndex + 1}: must not claim official IELTS authorship.`);
     assert(Array.isArray(part.questions) && part.questions.length === 10, `Listening ${test.id} Part ${partIndex + 1}: expected 10 questions.`);
     for (const [questionIndex, question] of part.questions.entries()) {
       listeningQuestionCount += 1;
+      const listeningPrompt = normalize(question.q);
+      assert(listeningPrompt && !listeningPrompts.has(listeningPrompt), `Listening ${test.id} P${partIndex + 1} Q${questionIndex + 1}: duplicate or empty question prompt.`);
+      listeningPrompts.add(listeningPrompt);
+      assert(["completion", "mcq"].includes(question.type), `Listening ${test.id} P${partIndex + 1} Q${questionIndex + 1}: unsupported question type.`);
       assert(question.answer !== undefined && question.answer !== null && String(question.answer).trim() !== "", `Listening ${test.id} P${partIndex + 1} Q${questionIndex + 1}: missing answer key.`);
       if (question.type === "mcq") {
         assert(Array.isArray(question.options) && question.options.length >= 3, `Listening ${test.id} P${partIndex + 1} Q${questionIndex + 1}: MCQ needs at least three options.`);
@@ -75,6 +84,7 @@ for (const test of database.listening) {
   }
 }
 assert(listeningQuestionCount === 80, `Listening: expected 80 questions, found ${listeningQuestionCount}.`);
+assert(listeningPrompts.size === 80, `Listening: expected 80 distinct question prompts, found ${listeningPrompts.size}.`);
 
 const writingPrompts = new Set();
 const writingTask1Prompts = new Set();
