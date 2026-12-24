@@ -1982,5 +1982,276 @@ export const readingTests: ReadingTest[] = [
         "answer": "weather"
       }
     ]
+  },
+  {
+    "id": 8,
+    "title": "Academic Reading Practice Test 8 • Coastal Wetlands, Skill Learning & Community Libraries",
+    "passages": [
+      "[A] Many coastal communities depend on wetlands, yet these environments are often treated as empty land awaiting development. Salt marshes, mangrove forests and tidal flats support fish, birds and invertebrates while also reducing the force of waves. Their vegetation traps sediment, and their soils can store substantial quantities of carbon. The benefits are not identical across all wetland types, but together they make these habitats important components of coastal resilience.\n\n[B] A wetland's ability to reduce flooding depends on its shape and condition. Dense vegetation slows moving water, while channels distribute tidal flows across the marsh. If a road embankment or poorly designed barrier blocks these channels, water may be concentrated in a smaller area and erosion can increase. Restoration projects therefore begin with surveys of elevation, sediment movement and the routes through which water enters and leaves the site.\n\n[C] Some projects reintroduce native plants, but planting alone rarely solves the problem. If the ground is too low, seedlings may remain submerged for too long; if it is too high, the soil may not receive the tidal nutrients required by the ecosystem. Engineers may reshape small channels or remove barriers to restore natural water movement. The work is often adjusted gradually because a sudden change in tidal flow can damage nearby habitats.\n\n[D] Wetlands also respond to rising sea levels. In some locations, marsh surfaces accumulate sediment quickly enough to maintain their elevation. Elsewhere, hard coastal structures prevent the habitat from moving inland as the sea advances. This phenomenon, sometimes called coastal squeeze, can cause the wetland to become narrower. Planning policies that preserve space behind the existing shoreline may allow habitats to migrate naturally, although competing land uses can make such policies difficult to implement.\n\n[E] Measuring restoration success requires several indicators. Researchers may record plant cover, water quality, sediment depth and the presence of characteristic wildlife. A single increase in bird numbers does not necessarily demonstrate that a marsh is recovering, since birds may gather temporarily where food is unusually abundant. Long-term observations, compared with suitable reference sites, provide a stronger basis for judging whether ecological functions have returned.\n\n[F] Local communities can contribute to monitoring and management. Fishers may notice changes in nursery areas, while residents can report damaged channels or illegal dumping. Such observations complement scientific surveys, but projects need clear methods for recording them. When community knowledge is considered alongside ecological measurements, restoration plans are more likely to reflect both environmental processes and local priorities.",
+      "[A] The growth of online education has renewed interest in how people learn practical skills without sharing a physical classroom. A video can demonstrate a sequence of actions, but watching a procedure is not the same as performing it. Learners may believe they understand a technique until they attempt it and discover that timing, pressure or coordination is more difficult than it appeared on screen.\n\n[B] Researchers distinguish between passive exposure and deliberate practice. Passive exposure includes watching demonstrations or reading instructions, whereas deliberate practice requires a learner to perform a defined task, receive information about the result and try again. Short practice cycles can help learners identify errors before they become habits. The task must be sufficiently challenging to encourage improvement, but not so difficult that repeated failure prevents progress.\n\n[C] Feedback is especially important when a skill involves movement. A learner practising a musical passage, for example, may not notice an uneven rhythm while concentrating on the notes. A recording allows the performance to be reviewed from a different perspective. In other activities, sensors or software can provide immediate information about speed, accuracy or sequence. Automated feedback is useful for measurable features, although it may not recognise every aspect of quality or context.\n\n[D] The timing of feedback also matters. Immediate correction can prevent a repeated mistake, but constant interruption may break concentration. Some instructors allow learners to complete a short attempt before discussing what happened. Others use delayed feedback so that learners first evaluate their own performance. The most appropriate approach depends on the task, the learner's experience and the type of error being addressed.\n\n[E] Online practice can be limited by unequal access to equipment, reliable internet and quiet working space. A learner studying photography may need a camera, while someone practising a language conversation needs opportunities to interact with other speakers. Course designers can reduce some barriers by offering low-bandwidth materials, flexible deadlines and alternatives that use commonly available equipment. However, digital access alone cannot guarantee meaningful practice.\n\n[F] Studies of skill development often examine performance over time rather than relying on learners' confidence. Participants may complete the same task before and after instruction, with independent assessors using consistent criteria. Researchers also consider whether improvements transfer to unfamiliar situations. A learner who memorises one demonstration may perform well on the exact exercise but struggle when the environment or materials change.",
+      "[A] Public libraries are increasingly experimenting with ways to make their buildings useful beyond the traditional provision of books. Some host repair workshops, language exchanges, digital-skills sessions and local history projects. These activities reflect a broader view of the library as shared civic infrastructure: a place where people can access resources and meet others without being expected to make a purchase.\n\n[B] The shift creates practical challenges. A quiet reading room may not be suitable for a workshop involving tools or conversation, and a building designed decades ago may have limited storage or accessible entrances. Libraries often respond by zoning their spaces, using movable furniture and scheduling noisier activities at particular times. Such arrangements require staff to balance competing needs rather than assuming every activity can happen simultaneously.\n\n[C] Partnerships can expand what a library offers. A local college may provide tutors, a community group may organise oral-history interviews, and a technology charity may lend equipment. Successful partnerships depend on clear responsibilities. Libraries need to know who supervises participants, maintains borrowed equipment and handles personal information collected during activities. Without agreed procedures, a well-intentioned event can create additional work or expose visitors to avoidable risks.\n\n[D] Measuring the value of these programmes is not straightforward. Attendance figures show how many visits an activity attracts, but they reveal little about what participants learn or whether they feel more connected to their community. Feedback forms, follow-up interviews and observations can provide richer evidence. Even then, people who respond to surveys may not represent those who stopped attending or never felt comfortable joining in.\n\n[E] Some library systems have introduced membership cards that provide access to digital services and physical facilities. Digital lending can help people who cannot easily visit a branch, while online booking systems make meeting rooms available to community groups. Yet digital services may exclude residents with limited connectivity or confidence using technology. Staff support and accessible alternatives remain important, particularly when essential services move online.\n\n[F] The future of community libraries is likely to depend on local needs rather than a single national model. A rural branch may prioritise access to public computers and transport information, while a city library may focus on study areas and cultural events. Regular consultation can help institutions decide which services deserve space and funding. It also gives residents a role in shaping a public resource that belongs to the wider community."
+    ],
+    "questions": [
+      {
+        "type": "tfng",
+        "q": "All coastal wetlands provide exactly the same environmental benefits.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Wetland vegetation can slow moving water and help reduce wave energy.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Blocking tidal channels may increase erosion in some areas.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Planting native vegetation is always sufficient to restore a damaged wetland.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Coastal squeeze can occur when a wetland cannot move inland as sea levels rise.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "A temporary increase in bird numbers alone proves that a marsh has recovered.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "What should restoration teams examine before changing a wetland?",
+        "options": [
+          "Elevation, sediment movement and water routes",
+          "Only the number of nearby houses",
+          "The age of every tree in the region",
+          "The distance to the nearest airport"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Why might seedlings fail in an area that is too low?",
+        "options": [
+          "They may remain submerged for excessive periods",
+          "They receive too much wind",
+          "They cannot be reached by survey teams",
+          "They grow above the tidal zone"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Which approach gives stronger evidence of restoration success?",
+        "options": [
+          "Long-term observations using several indicators and reference sites",
+          "A single wildlife count on opening day",
+          "The number of visitors attending a launch event",
+          "A photograph taken immediately after planting"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "Wetland soils can store substantial quantities of ______.",
+        "answer": "carbon"
+      },
+      {
+        "type": "completion",
+        "q": "Restoration surveys may record sediment ______.",
+        "answer": "depth"
+      },
+      {
+        "type": "completion",
+        "q": "Fishers may notice changes in nursery ______.",
+        "answer": "areas"
+      },
+      {
+        "type": "tfng",
+        "q": "Watching a demonstration is always equivalent to performing the skill.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Deliberate practice involves performing a task and receiving information about the result.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "A task that is excessively difficult may discourage continued practice.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Automated feedback can recognise every aspect of quality and context.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Constant interruption may disrupt a learner's concentration.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Online learners always have equal access to equipment and quiet workspaces.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Researchers may test whether a skill transfers to unfamiliar situations.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "What distinguishes deliberate practice from passive exposure?",
+        "options": [
+          "The learner performs a task and uses feedback to improve",
+          "The learner watches longer videos",
+          "The learner avoids repeating difficult actions",
+          "The learner reads several unrelated articles"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Why might a recording help someone practising music?",
+        "options": [
+          "It allows the learner to review rhythm from another perspective",
+          "It automatically corrects every note",
+          "It removes the need to practise",
+          "It guarantees that the performance is accurate"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Why might an instructor delay feedback until an attempt is complete?",
+        "options": [
+          "To avoid interrupting concentration during the task",
+          "To prevent learners from evaluating their work",
+          "To make the task more difficult",
+          "To eliminate the need for instruction"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "How do researchers assess whether learning has transferred?",
+        "options": [
+          "They examine performance in unfamiliar situations",
+          "They ask only whether learners enjoyed the course",
+          "They count the number of videos watched",
+          "They compare learners' internet speeds"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "Short practice cycles can help learners identify ______ early.",
+        "answer": "errors"
+      },
+      {
+        "type": "completion",
+        "q": "Sensors may provide information about speed, accuracy or ______.",
+        "answer": "sequence"
+      },
+      {
+        "type": "completion",
+        "q": "Course designers may offer low-______ materials for limited internet access.",
+        "answer": "bandwidth"
+      },
+      {
+        "type": "completion",
+        "q": "Independent assessors may use consistent ______ to judge performance.",
+        "answer": "criteria"
+      },
+      {
+        "type": "tfng",
+        "q": "Libraries are increasingly used for activities beyond borrowing books.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Every library building can host noisy workshops without any changes.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Partnerships require clear responsibilities for equipment and participant supervision.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Attendance figures alone reveal everything participants learn from a programme.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Digital services may exclude people with limited connectivity or technical confidence.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "The passage argues that all libraries should provide an identical range of services.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "How do libraries manage activities with different noise levels?",
+        "options": [
+          "By zoning spaces and scheduling activities",
+          "By closing all reading rooms",
+          "By requiring every visitor to attend workshops",
+          "By removing movable furniture"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What is one risk of a poorly defined partnership?",
+        "options": [
+          "Unclear responsibility for equipment or personal information",
+          "A guaranteed increase in library funding",
+          "An automatic reduction in staff workload",
+          "The removal of all community activities"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Why are follow-up interviews useful when evaluating programmes?",
+        "options": [
+          "They can reveal effects that attendance figures do not show",
+          "They guarantee that every resident participates",
+          "They replace the need for staff",
+          "They measure only building maintenance costs"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "Movable furniture can help libraries divide their available ______.",
+        "answer": "spaces"
+      },
+      {
+        "type": "completion",
+        "q": "A local college may provide ______ for a learning programme.",
+        "answer": "tutors"
+      },
+      {
+        "type": "completion",
+        "q": "Digital lending can support people who cannot easily visit a ______.",
+        "answer": "branch"
+      },
+      {
+        "type": "completion",
+        "q": "Regular consultation allows residents to help shape a public ______.",
+        "answer": "resource"
+      }
+    ]
   }
 ];
