@@ -104,16 +104,16 @@ export const IeltsVideoHub: React.FC<IeltsVideoHubProps> = ({ onNavigateToTest }
         bgHover: "hover:border-amber-400"
       },
       {
-        title: `Examiner Scoring Secrets: "${q}"`,
-        query: `IELTS Examiner Secrets ${q}`,
-        tag: "Examiner Breakdown",
+        title: `IELTS Scoring Explanations: "${q}"`,
+        query: `IELTS scoring guidance ${q}`,
+        tag: "Scoring guidance",
         iconColor: "text-purple-400",
         bgHover: "hover:border-purple-400"
       },
       {
-        title: `Cambridge Practice: "${q}"`,
+        title: `Cambridge IELTS learning search: "${q}"`,
         query: `Cambridge IELTS ${q} Solved`,
-        tag: "Cambridge Official",
+        tag: "Cambridge IELTS search",
         iconColor: "text-blue-400",
         bgHover: "hover:border-blue-400"
       },
@@ -143,7 +143,7 @@ export const IeltsVideoHub: React.FC<IeltsVideoHubProps> = ({ onNavigateToTest }
         <div className="relative z-10 max-w-3xl space-y-4">
           <div className="inline-flex items-center gap-2 rounded-full border border-red-500/30 bg-red-500/20 px-3.5 py-1 text-xs font-bold text-red-300 backdrop-blur-md">
             <Youtube className="h-4 w-4 text-red-400 fill-red-400" />
-            <span>Official IELTS YouTube Search Directory</span>
+            <span>IELTS Learning Video Search</span>
             <span className="text-slate-400">•</span>
             <span>Top Trending Topics</span>
           </div>
@@ -153,7 +153,7 @@ export const IeltsVideoHub: React.FC<IeltsVideoHubProps> = ({ onNavigateToTest }
           </h1>
 
           <p className="text-sm sm:text-base text-slate-300 leading-relaxed max-w-2xl">
-            No video playback delays — only curated high-yield trending IELTS topics and image briefings. Click any card or relevant search box to open real-time lessons, tutorials, and examiner walkthroughs directly on YouTube.
+            Use the search tools to find publicly available IELTS lessons and tutorials on YouTube. Video titles, creators and qualifications are provided by YouTube and the individual channels.
           </p>
 
           {/* Quick Stats Grid with Interactive Animation */}
@@ -495,7 +495,7 @@ export const IeltsVideoHub: React.FC<IeltsVideoHubProps> = ({ onNavigateToTest }
               Watch High-Band Mocks
             </h4>
             <p className="leading-relaxed">
-              Use the Speaking Band 9 and Cambridge Walkthrough queries to observe candidates responding naturally without rehearsed or robotic pauses.
+              Use the speaking and Cambridge IELTS search links to find example responses and learning walkthroughs. Check each video's source and context.
             </p>
           </motion.div>
 
@@ -505,10 +505,10 @@ export const IeltsVideoHub: React.FC<IeltsVideoHubProps> = ({ onNavigateToTest }
           >
             <h4 className="font-bold text-slate-800 text-sm flex items-center gap-1.5">
               <span className="flex h-5 w-5 items-center justify-center rounded-full bg-red-100 text-red-600 text-xs font-black">2</span>
-              Understand Official Descriptors
+              Understand IELTS Band Descriptors
             </h4>
             <p className="leading-relaxed">
-              Former British Council and IDP examiners explain the subtle differences between Band 6.5 and Band 7.0 that students often miss.
+              Find explanations of the publicly available IELTS band descriptors and compare how different educators interpret them.
             </p>
           </motion.div>
 
@@ -518,7 +518,7 @@ export const IeltsVideoHub: React.FC<IeltsVideoHubProps> = ({ onNavigateToTest }
           >
             <h4 className="font-bold text-slate-800 text-sm flex items-center gap-1.5">
               <span className="flex h-5 w-5 items-center justify-center rounded-full bg-red-100 text-red-600 text-xs font-black">3</span>
-              Practice Real Tests on Lingofi
+              Practise with Vocabino
             </h4>
             <p className="leading-relaxed">
               After researching strategies on YouTube, reinforce your skills immediately by taking the 20 full computer-delivered mock tests on Lingofi.
