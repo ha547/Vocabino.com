@@ -131,9 +131,9 @@ export function isAnswerCorrect(userAnswer: string | number | undefined, expecte
     return String(userAnswer).trim() !== "" && Number(userAnswer) === expectedAnswer;
   }
 
-  const normalizedUser = normalizeAnswer(userAnswer).replace(/-/g, " ").replace(/\\s+/g, " ").trim();
+  const normalizedUser = normalizeAnswer(userAnswer).replace(/-/g, " ").replace(/\s+/g, " ").trim();
   if (!normalizedUser) return false;
-  const possibleAnswers = String(expectedAnswer).split("|").map(value => normalizeAnswer(value).replace(/-/g, " ").replace(/\\s+/g, " ").trim());
+  const possibleAnswers = String(expectedAnswer).split("|").map(value => normalizeAnswer(value).replace(/-/g, " ").replace(/\s+/g, " ").trim());
   if (possibleAnswers.includes(normalizedUser)) return true;
   if (possibleAnswers.some(answer => answersEquivalent(normalizedUser, answer))) return true;
 
