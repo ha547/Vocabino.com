@@ -333,7 +333,7 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
             <div className="flex items-center gap-2 mb-2">
               <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/20 border border-emerald-400/40 px-3 py-0.5 text-xs font-bold text-emerald-200 uppercase tracking-wide">
                 <ShieldCheck className="h-3.5 w-3.5 text-emerald-400" />
-                Certificate verified through manual check is original verification
+                This code matches a Vocabino practice record
               </span>
               <span className="text-xs text-slate-300">Direct Institutional Protocol</span>
             </div>
@@ -449,7 +449,7 @@ export const CertificateVerificationPortal: React.FC<CertificateVerificationPort
               <label className="text-[11px] font-bold text-slate-700 uppercase flex items-center justify-between">
                 <span className="flex items-center gap-1.5">
                   <Hash className="h-3.5 w-3.5 text-blue-600" />
-                  Cryptographic TRF Code (Required)
+                  Vocabino Practice-Record Code (Required)
                 </span>
                 <span className="text-[10px] text-slate-400 font-mono">LF-YYMM-PERS-BAND-PART</span>
               </label>
@@ -814,7 +814,7 @@ const VerificationDossierCard: React.FC<{
           <BadgeCheck className="h-5 w-5 text-emerald-700 shrink-0 mt-0.5" />
           <div>
             <div className="text-xs font-black uppercase tracking-wide text-emerald-900">
-              Certificate verified through manual check is original verification.
+              This code matches a Vocabino practice record.
             </div>
             <p className="text-[11px] text-emerald-800 mt-0.5 leading-relaxed">
               This credential has passed manual candidate identity confirmation, personal token checking, and cryptographic pattern validation against central assessment records.
@@ -1140,7 +1140,7 @@ const VerificationDossierCard: React.FC<{
                 All Patterns Matched
               </span>
               <h4 className="mt-1 text-sm font-black text-emerald-950">
-                A certificate verified through manual check is original verification
+                This code matches a Vocabino practice record
               </h4>
             </div>
             <span className="text-[11px] font-bold text-emerald-800 bg-emerald-100 px-2.5 py-1 rounded-md border border-emerald-300">
@@ -1229,7 +1229,7 @@ const VerificationDossierCard: React.FC<{
                 CRITICAL NOTICE: If you lose a pattern key your certificate won't be regenerated.
               </span>
               <p className="text-[11px] text-amber-900 leading-relaxed">
-                When taking or saving your certificate for the first time, make sure to keep your pattern key (<span className="font-mono font-bold text-amber-950">{result.trfNumber}</span>) safely recorded. Under Lingofi examination regulations: if you lose a pattern key your certificate won't be regenerated. It can be verified at lingofi.
+                When taking or saving your certificate for the first time, make sure to keep your pattern key (<span className="font-mono font-bold text-amber-950">{result.trfNumber}</span>) safely recorded. For your records: if you lose a pattern key your certificate won't be regenerated. It can be verified at lingofi.
               </p>
             </div>
           </div>
