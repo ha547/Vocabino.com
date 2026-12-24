@@ -423,7 +423,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
   if (!hasCompletedAny) {
     return (
       <div className="flex flex-col gap-6">
-        <div role="note" className="rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed text-blue-950"><strong>Important:</strong> This is a Vocabino-generated practice report based on platform activity. It is not an official IELTS Test Report Form and is not issued, endorsed or verified by IELTS, IDP, the British Council or Cambridge.</div>
+        <div role="note" className="rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed text-blue-950"><strong>Important:</strong> This is a Vocabino-generated practice report based on platform activity. It is not an official IELTS Practice Report and is not issued, endorsed or verified by IELTS, IDP, the British Council or Cambridge.</div>
         <div className="rounded-3xl border border-slate-200 bg-white p-8 sm:p-12 shadow-sm text-center max-w-2xl mx-auto my-6">
           <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-amber-50 text-amber-700 mx-auto mb-5 border border-amber-200 shadow-xs">
             <Lock className="h-8 w-8" />
@@ -452,7 +452,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
                 All Tests Completed
               </span>
               <p className="text-xs text-slate-600 leading-relaxed">
-                If you complete all 4 module tests or take a Full Mock Test, a complete 4-skill Academic TRF with an Overall Band Score will be generated.
+                If you complete all four module tests or a full mock, Vocabino can generate a four-skill practice report with an estimated overall band.
               </p>
             </div>
           </div>
@@ -511,7 +511,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
 
   return (
     <div className="flex flex-col gap-6">
-      <div role="note" className="rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed text-blue-950"><strong>Important:</strong> This is a Vocabino-generated practice report based on platform activity. It is not an official IELTS Test Report Form and is not issued, endorsed or verified by IELTS, IDP, the British Council or Cambridge.</div>
+      <div role="note" className="rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed text-blue-950"><strong>Important:</strong> This is a Vocabino-generated practice report based on platform activity. It is not an official IELTS Practice Report and is not issued, endorsed or verified by IELTS, IDP, the British Council or Cambridge.</div>
       {/* Hidden File Input for Photo Upload */}
       <input
         type="file"
@@ -536,7 +536,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
             CRITICAL SECURITY NOTICE: If you lose a pattern key your certificate won't be regenerated.
           </p>
           <p className="mt-0.5 text-xs text-amber-900 leading-relaxed">
-            Your certificate is cryptographically signed with your unique pattern key (<span className="font-mono font-black text-amber-950">{trfNumber}</span>). Under Vocabino examination regulations: if you lose a pattern key your certificate won't be regenerated. Please download or print your practice report now and store your key safely. It can be verified at Vocabino.
+            Your practice report is linked to a unique platform reference code (<span className="font-mono font-black text-amber-950">{trfNumber}</span>). For your records: if you lose a pattern key your certificate won't be regenerated. Please download or print your practice report now and store your key safely. It can be verified at Vocabino.
           </p>
         </div>
       </div>
@@ -546,14 +546,14 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
         <div className="rounded-2xl border border-blue-200 bg-blue-50/70 p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shadow-2xs">
           <div className="flex items-center gap-2.5">
             <span className="inline-flex items-center gap-1 rounded-full bg-blue-600 px-3 py-0.5 text-[11px] font-black text-white uppercase tracking-wide">
-              MODULAR SKILL TRF
+              MODULAR PRACTICE REPORT
             </span>
             <span className="text-xs font-bold text-blue-950">
               Certified for: <span className="text-blue-700">{completedSkillNames.join(", ").toUpperCase()}</span> ({completedSkillsCount} of 4 Modules Completed)
             </span>
           </div>
           <span className="text-xs text-slate-600">
-            Complete all 4 modules to earn an all-skills Academic TRF with an estimated four-skill practice band.
+            Complete all four modules to generate an all-skills practice report with an estimated four-skill band.
           </span>
         </div>
       )}
@@ -876,7 +876,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
                     {isAllCompleted ? "ACADEMIC" : "MODULAR SKILL"}
                   </div>
                   <h2 className="font-serif text-lg font-bold text-slate-800 mt-1">
-                    Test Report Form
+                    Practice Report
                   </h2>
                   {!isAllCompleted && (
                     <span className="text-[9px] font-bold text-amber-800 block">
@@ -987,7 +987,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
                               Vocabino BIOMETRICS
                             </span>
                             <span className="text-[7px] font-black font-sans text-red-700 uppercase">
-                              * VERIFIED *
+                              * PRACTICE RECORD *
                             </span>
                             <span className="text-[5px] font-mono font-bold text-red-700">
                               {testDate}
@@ -1091,7 +1091,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
                     </span>
                   </div>
                   <p className="text-[8px] text-slate-600 leading-tight">
-                    <strong>No physical signature required.</strong> Generated by Vocabino as a practice record; this is not an official certification.
+                    <strong>No physical signature is required. This document is a Vocabino practice record, not an official IELTS certificate.
                   </p>
                   <div className="mt-2 pt-1 border-t border-slate-200 text-[7px] font-mono text-slate-400">
                     FINGERPRINT: {shaFingerprint}
@@ -1108,7 +1108,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
                     Recognizing universities and employers verify directly:
                   </p>
                   <div className="font-mono text-[10px] font-black text-blue-950 mt-1 bg-white py-1 px-3 rounded border border-blue-200 inline-block uppercase tracking-wider">
-                    Verified at Vocabino Institute (vocabino.com)
+                    Generated by Vocabino (vocabino.com)
                   </div>
                   <p className="text-[7.5px] text-slate-500 mt-1">
                     Enter the dynamic pattern key below to check this Vocabino practice record:
@@ -1145,7 +1145,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
                 </div>
 
                 <div className="text-right max-w-md text-[7.5px] leading-tight text-slate-400">
-                  The validity of this IELTS Test Report Form can be verified directly. It can be verified at Vocabino without bar/QR code scanning. Any modification of document bits, candidate biometrics, or cryptographic codes constitutes document forgery.
+                  This Vocabino practice report can be checked using its platform reference code. This check confirms only that the record matches Vocabino's own practice data; it does not authenticate an official IELTS result or credential.
                 </div>
               </div>
             </div>
