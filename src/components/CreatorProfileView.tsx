@@ -169,7 +169,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
               className="hidden xs:flex items-center gap-1.5 rounded-xl border border-slate-300 bg-white px-3 py-1.5 text-xs font-black text-slate-800 hover:bg-slate-50 transition shadow-2xs cursor-pointer"
             >
               <ShieldCheck className="h-3.5 w-3.5 text-emerald-600" />
-              <span>Verify TRF</span>
+              <span>Check practice record</span>
             </motion.button>
           )}
         </div>
