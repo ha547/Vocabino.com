@@ -1301,7 +1301,7 @@ const VerificationDossierCard: React.FC<{
         {result.sha256Fingerprint && (
           <div className="mt-3 bg-slate-50 p-2 rounded-lg text-[9px] text-slate-500 font-mono flex items-center justify-between">
             <span>FINGERPRINT: {result.sha256Fingerprint}</span>
-            <span className="text-emerald-700 font-bold">ACCURACY CONFIRMED BY LINGOFI</span>
+            <span className="text-emerald-700 font-bold">PRACTICE RECORD MATCH CONFIRMED</span>
           </div>
         )}
       </div>
