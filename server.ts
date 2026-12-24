@@ -1,4 +1,5 @@
 import express from "express";
+import path from "node:path";
 import {
   evaluateSpeakingWithBrain,
   evaluateWritingWithBrain,
@@ -14,6 +15,26 @@ const GROQ_WHISPER_MODEL = "whisper-large-v3";
 
 app.use(express.json({ limit: "15mb" }));
 app.use(express.urlencoded({ extended: true, limit: "15mb" }));
+
+// Serve public publisher disclosures and educational guides as real static pages.
+// These explicit routes keep them accessible even when the SPA fallback is active.
+const publisherPublicFiles = [
+  "about.html",
+  "privacy-policy.html",
+  "terms.html",
+  "ielts-academic-reading-guide.html",
+  "ielts-academic-listening-guide.html",
+  "ielts-academic-writing-guide.html",
+  "ielts-speaking-guide.html",
+  "ads.txt",
+  "robots.txt",
+  "sitemap.xml",
+];
+for (const file of publisherPublicFiles) {
+  app.get(`/${file}`, (_req, res) => {
+    res.sendFile(path.resolve(process.cwd(), "public", file));
+  });
+}
 
 // ---------------------------------------------------------
 // GROQ HELPERS
