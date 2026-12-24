@@ -58,7 +58,7 @@ export interface FullIeltsTest {
   listeningId: number;
   writingId: number;
   speakingId: number;
-  difficulty: "Standard Academic" | "High Stakes Academic" | "Official Cambridge Simulation";
+  difficulty: "Standard Academic Practice" | "Advanced Academic Practice";
   estimatedTime: string;
 }
 

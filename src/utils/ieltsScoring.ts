@@ -1,4 +1,4 @@
-// Official IELTS Academic Reading and Listening Band Conversion Tables
+// Approximate IELTS-style Reading and Listening practice band conversion tables. Actual official scores may differ.
 
 export function getReadingBand(score: number): string {
   if (score >= 39) return "9.0";
@@ -57,46 +57,40 @@ export function normalizeAnswer(str: string | number | undefined | null): string
   return String(str)
     .toLowerCase()
     .replace(/[£$€]/g, "")
-    .replace(/["'“”‘’.,!?;:()[\]{}]/g, "")
+    // Preserve decimal points between digits (for example, 25.50).
+    .replace(/(?<!\d)\.|\.(?!\d)/g, "")
+    .replace(/[\"'“”‘’,!?;:()[\]{}]/g, "")
     .replace(/\s+/g, " ")
     .trim();
 }
 
 export function isAnswerCorrect(userAnswer: string | number | undefined, expectedAnswer: string | number): boolean {
   if (userAnswer === undefined || userAnswer === null) return false;
-  
-  // MCQ index comparison
+
   if (typeof expectedAnswer === "number") {
-    return Number(userAnswer) === expectedAnswer;
+    return String(userAnswer).trim() !== "" && Number(userAnswer) === expectedAnswer;
   }
 
   const normalizedUser = normalizeAnswer(userAnswer);
   if (!normalizedUser) return false;
-
-  const rawExpectedList = String(expectedAnswer).split("|");
-  const possibleAnswers = rawExpectedList.map(ans => normalizeAnswer(ans));
-
-  // Direct match
+  const possibleAnswers = String(expectedAnswer).split("|").map(normalizeAnswer);
   if (possibleAnswers.includes(normalizedUser)) return true;
 
-  // Space-collapsed comparison (useful for phone numbers like "07700 900342" vs "07700900342")
   const noSpaceUser = normalizedUser.replace(/\s+/g, "");
-  if (possibleAnswers.some(ans => ans.replace(/\s+/g, "") === noSpaceUser)) return true;
+  if (possibleAnswers.some((answer) => answer.replace(/\s+/g, "") === noSpaceUser)) return true;
 
-  // Numerical comparison (e.g., "25" vs "25 pounds")
-  const userNum = parseFloat(normalizedUser);
-  if (!isNaN(userNum)) {
-    for (const ans of possibleAnswers) {
-      const ansNum = parseFloat(ans);
-      if (!isNaN(ansNum) && userNum === ansNum && normalizedUser.includes(String(ansNum))) {
-        return true;
-      }
+  // Accept a numeric response against an answer such as "25 pounds", but
+  // do not accept malformed values such as "25abc".
+  const userNumericMatch = normalizedUser.match(/^[+-]?(?:\d+\.?\d*|\.\d+)$/);
+  if (userNumericMatch) {
+    const userNum = Number(userNumericMatch[0]);
+    for (const answer of possibleAnswers) {
+      const answerNumericMatch = answer.match(/^[+-]?(?:\d+\.?\d*|\.\d+)/);
+      if (answerNumericMatch && userNum === Number(answerNumericMatch[0])) return true;
     }
   }
-
   return false;
 }
-
 export function getBandDescription(band: string): string {
   const num = parseFloat(band);
   if (num >= 9.0) return "Expert User: Has fully operational command of the language with complete understanding.";

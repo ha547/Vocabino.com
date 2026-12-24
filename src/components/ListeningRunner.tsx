@@ -22,6 +22,7 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
     } catch {}
     return {};
   });
+  const userAnswersRef = useRef(userAnswers);
   const [flagged, setFlagged] = useState<Record<string, boolean>>({});
   const [secondsRemaining, setSecondsRemaining] = useState<number>(30 * 60);
   const [isTimerRunning, setIsTimerRunning] = useState<boolean>(true);
@@ -66,6 +67,7 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
     if (isSubmitted) return;
     setUserAnswers(prev => {
       const next = { ...prev, [qKey]: val };
+      userAnswersRef.current = next;
       try {
         localStorage.setItem(`ielts_listening_draft_${test.id}`, JSON.stringify(next));
       } catch {}
@@ -82,7 +84,7 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
     test.parts.forEach((p, pIdx) => {
       p.questions.forEach((q, qIdx) => {
         const key = `p${pIdx}-q${qIdx}`;
-        const userVal = userAnswers[key];
+        const userVal = userAnswersRef.current[key];
         if (isAnswerCorrect(userVal, q.answer)) {
           score++;
         }
@@ -194,6 +196,8 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
                 onClick={() => {
                   setIsSubmitted(false);
                   setUserAnswers({});
+                  userAnswersRef.current = {};
+                  localStorage.removeItem(`ielts_listening_draft_${test.id}`);
                   setSecondsRemaining(30 * 60);
                   setIsTimerRunning(true);
                 }}
@@ -217,10 +221,10 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
                 Listening Test Evaluated
               </span>
               <h3 className="mt-1 text-2xl font-black text-slate-900">
-                Official Result: <span className="text-emerald-700">{score} / 40</span> • Estimated Band <span className="text-cyan-800">{band}</span>
+                Practice Result: <span className="text-emerald-700">{score} / 40</span> • Estimated Band <span className="text-cyan-800">{band}</span>
               </h3>
               <p className="mt-1 text-xs text-slate-600">
-                Review your answers below. Correct answers are indicated in green, and full audio transcripts are unlocked for review.
+                This is an estimated practice score, not an official IELTS result. Review your answers below; correct answers are indicated in green, and transcripts are available for review.
               </p>
             </div>
             <button
@@ -233,7 +237,10 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
         </div>
       )}
 
-      {/* Listening Audio Engine with Conversation Avatars, Girl/Boy Voices, and Timed Reading Pauses */}
+      <p className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-xs leading-relaxed text-amber-900">
+        Practice audio uses your browser’s text-to-speech voices. Voice, accent and pronunciation may vary; these are not official IELTS recordings.
+      </p>
+      {/* Browser-generated listening practice audio */}
       <ListeningAudioPlayer
         key={`audio-part-${activePart}`}
         script={currentPart.script}

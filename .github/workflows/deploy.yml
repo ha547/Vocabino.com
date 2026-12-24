@@ -35,6 +35,15 @@ jobs:
       - name: Install Dependencies
         run: npm ci
 
+      - name: TypeScript check
+        run: npm run lint
+
+      - name: Scoring unit tests
+        run: npm test
+
+      - name: IELTS data integrity
+        run: npm run test:data
+
       - name: Build React Frontend
         run: npm run build:worker
 
