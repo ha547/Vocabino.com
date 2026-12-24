@@ -44,12 +44,16 @@ jobs:
         run: npm run build:worker
 
       - name: Verify Cloudflare output
-        run: test -f dist/index.html
+        run: |
+          test -f dist/index.html
+          test -s dist/index.html
+          grep -q '/src/main.tsx' dist/index.html
 
   deploy:
     name: Deploy Vocabino to Cloudflare Workers
     needs: verify
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     env:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
@@ -85,3 +89,58 @@ jobs:
       - name: Warn when Groq AI secret is not configured
         if: ${{ env.GROQ_API_KEY == '' }}
         run: echo "::warning::Cloudflare deployment is live, but AI evaluation is disabled until GROQ_API_KEY is added to GitHub Actions secrets."
+
+      - name: Install Playwright browser for live-page verification
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+
+      - name: Verify the deployed page actually renders
+        run: |
+          node --input-type=module <<'NODE'
+          import { chromium } from 'playwright';
+          const browser = await chromium.launch({ headless: true });
+          const page = await browser.newPage();
+          const pageErrors = [];
+          const consoleErrors = [];
+          const failedRequests = [];
+          page.on('pageerror', error => pageErrors.push(error.message));
+          page.on('console', message => {
+            if (message.type() === 'error') consoleErrors.push(message.text());
+          });
+          page.on('requestfailed', request => failedRequests.push(
+            `${request.url()} :: ${request.failure()?.errorText || 'request failed'}`
+          ));
+          try {
+            const response = await page.goto('https://vocabino.com/', {
+              waitUntil: 'domcontentloaded',
+              timeout: 60000
+            });
+            console.log('HTTP status:', response?.status());
+            await page.waitForTimeout(12000);
+            const result = await page.evaluate(() => ({
+              title: document.title,
+              rootChildren: document.querySelector('#root')?.children.length ?? 0,
+              rootText: document.querySelector('#root')?.innerText?.slice(0, 1500) ?? '',
+              bodyText: document.body.innerText.slice(0, 2000),
+              scripts: [...document.scripts].map(s => s.src).filter(Boolean),
+              styles: [...document.querySelectorAll('link[rel="stylesheet"]')].map(s => s.href)
+            }));
+            console.log('Rendered page:', JSON.stringify(result, null, 2));
+            console.log('Browser page errors:', JSON.stringify(pageErrors));
+            console.log('Browser console errors:', JSON.stringify(consoleErrors));
+            console.log('Failed requests:', JSON.stringify(failedRequests));
+            await page.screenshot({ path: 'vocabino-live-smoke.png', fullPage: true });
+            if (!response?.ok()) throw new Error(`Homepage returned HTTP ${response?.status()}`);
+            if (result.rootChildren === 0 || !result.rootText.trim()) {
+              throw new Error('The homepage loaded but the React root is blank.');
+            }
+            if (pageErrors.length) throw new Error('Browser JavaScript errors detected: ' + pageErrors.join(' | '));
+            if (!/Academic Reading|IELTS|Practice/i.test(result.rootText)) {
+              throw new Error('The page rendered, but expected Vocabino dashboard content was not found.');
+            }
+            console.log('LIVE BROWSER SMOKE TEST PASSED');
+          } finally {
+            await browser.close();
+          }
+          NODE
