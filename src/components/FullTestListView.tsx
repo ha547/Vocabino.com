@@ -45,7 +45,7 @@ export const FullTestListView: React.FC<FullTestListViewProps> = ({
               20 Complete IELTS Academic Practice Tests
             </h1>
             <p className="mt-2 text-sm text-slate-300 max-w-2xl leading-relaxed">
-              Practise in a timed, computer-delivered learning environment. Each full practice session includes all four skills in sequence: 
+              Use a timed practice environment. Each complete examination integrates all 4 skills in sequence: 
               <strong> 40 Listening questions, 40 Reading questions, Writing Tasks 1 & 2, and 3-part Speaking interview</strong>. 
               At the conclusion, you can download a Vocabino practice report. It is not an official IELTS Test Report Form (TRF).
             </p>
@@ -56,7 +56,7 @@ export const FullTestListView: React.FC<FullTestListViewProps> = ({
             className="flex items-center gap-2 rounded-xl bg-red-600 px-5 py-3 text-xs font-black text-white hover:bg-red-700 transition shadow-md shrink-0 cursor-pointer"
           >
             <Award className="h-4 w-4" />
-            View Test Report Form (TRF)
+            View Vocabino practice report
           </button>
         </div>
 
