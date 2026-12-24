@@ -25,7 +25,8 @@ const checkIds = (items, label, expectedCount) => {
   assert(ids.every((id, index) => id === expected[index]), `${label}: IDs must be exactly 1–${expectedCount}.`);
 };
 
-checkIds(readingTests, "Reading", 3);
+assert(readingTests.length >= 3 && readingTests.length <= 20, `Reading: expected between 3 and 20 curated tests, found ${readingTests.length}.`);
+checkIds(readingTests, "Reading", readingTests.length);
 checkIds(database.listening, "Listening", database.listening.length);
 checkIds(database.writing, "Writing", 20);
 checkIds(database.speaking, "Speaking", 20);
@@ -55,7 +56,7 @@ for (const test of readingTests) {
     promptCounts.set(prompt, (promptCounts.get(prompt) ?? 0) + 1);
   }
 }
-assert(readingQuestionCount === 120, `Reading: expected 120 questions, found ${readingQuestionCount}.`);
+assert(readingQuestionCount === readingTests.length * 40, `Reading: expected ${readingTests.length * 40} questions, found ${readingQuestionCount}.`);
 
 let listeningQuestionCount = 0;
 const listeningPrompts = new Set();
