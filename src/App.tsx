@@ -4,6 +4,7 @@ import { ieltsDatabase } from "./data/ieltsData";
 import { loadProgress, resetSectionProgress, ProgressState } from "./utils/storage";
 import { Header, NavTab } from "./components/Header";
 import { Dashboard } from "./components/Dashboard";
+import { OfflineDownloadButton } from "./components/OfflineDownloadButton";
 const SectionListView = React.lazy(() => import("./components/SectionListView").then(m => ({ default: m.SectionListView })));
 const ReadingRunner = React.lazy(() => import("./components/ReadingRunner").then(m => ({ default: m.ReadingRunner })));
 const ListeningRunner = React.lazy(() => import("./components/ListeningRunner").then(m => ({ default: m.ListeningRunner })));
@@ -27,6 +28,14 @@ export default function App() {
   const [activeFullTest, setActiveFullTest] = useState<FullIeltsTest | null>(null);
   const [verificationTrfCode, setVerificationTrfCode] = useState<string>("");
   const [progress, setProgress] = useState<ProgressState>({ completed: {}, attempts: {} });
+
+  useEffect(() => {
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("/sw.js").catch(error => {
+        console.warn("Vocabino offline support could not be registered:", error);
+      });
+    }
+  }, []);
 
   useEffect(() => {
     setProgress(loadProgress());
@@ -210,6 +219,7 @@ export default function App() {
 
       {/* Main Content Area */}
       <main className="mx-auto w-full max-w-7xl flex-1 px-3 py-4 sm:px-6 sm:py-6">
+        <OfflineDownloadButton />
         <React.Suspense fallback={
           <div role="status" aria-live="polite" className="flex min-h-[30vh] items-center justify-center text-sm font-medium text-slate-500">
             Loading practice module…
