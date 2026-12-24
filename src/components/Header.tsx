@@ -32,7 +32,7 @@ import {
   Megaphone
 } from "lucide-react";
 
-export type NavTab = "dashboard" | TestSection | "guide" | "certificate" | "fulltests" | "verify" | "blog" | "videos" | "creator" | "promotions";
+export type NavTab = "dashboard" | TestSection | "guide" | "certificate" | "fulltests" | "verify" | "videos" | "creator" | "promotions";
 
 interface HeaderProps {
   currentTab: NavTab;
@@ -232,22 +232,6 @@ export const Header: React.FC<HeaderProps> = ({
             >
               <Mic className="h-4 w-4" />
               Speaking
-            </motion.button>
-
-            {/* Stories & Blogs Tab (110+ In-Depth Guides) */}
-            <motion.button
-              whileHover={{ scale: 1.04 }}
-              whileTap={{ scale: 0.96 }}
-              onClick={() => handleNavClick("blog")}
-              className={`flex items-center gap-1.5 rounded-lg px-2.5 py-2 text-xs font-bold transition-all cursor-pointer ${
-                currentTab === "blog"
-                  ? "bg-indigo-900 text-white shadow-xs"
-                  : "text-indigo-900 bg-indigo-50/80 hover:bg-indigo-100 border border-indigo-200/60"
-              }`}
-              title="IELTS learning articles, worked examples and study guidance"
-            >
-              <Newspaper className="h-4 w-4 text-indigo-600" />
-              <span>Stories (110+)</span>
             </motion.button>
 
             {/* YouTube Trends Tab */}
@@ -622,17 +606,6 @@ export const Header: React.FC<HeaderProps> = ({
         >
           <ShieldCheck className="h-3.5 w-3.5" />
           Check Record
-        </motion.button>
-        <motion.button
-          whileHover={{ scale: 1.05 }}
-          whileTap={{ scale: 0.95 }}
-          onClick={() => handleNavClick("blog")}
-          className={`flex shrink-0 items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-black transition-all cursor-pointer ${
-            currentTab === "blog" ? "bg-indigo-900 text-white shadow-2xs" : "bg-indigo-50 text-indigo-900 border border-indigo-200"
-          }`}
-        >
-          <Newspaper className="h-3.5 w-3.5" />
-          Stories (110+)
         </motion.button>
         <motion.button
           whileHover={{ scale: 1.05 }}
