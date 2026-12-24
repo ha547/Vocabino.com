@@ -1,36 +1,25 @@
 import React, { useState, useRef, useEffect } from "react";
 import { ProgressState, loadProgress } from "../utils/storage";
 import { UserTestAttempt } from "../types/ielts";
-import { 
-  Award, 
-  Download, 
-  Printer, 
-  ShieldCheck, 
-  User, 
-  FileCheck, 
-  RefreshCw, 
-  Edit3, 
-  Upload, 
-  Check, 
-  Search, 
+import {
+  Printer,
+  ShieldCheck,
+  FileCheck,
+  RefreshCw,
+  Edit3,
+  Check,
+  Search,
   FileSearch,
-  Camera,
-  BadgeCheck,
-  Building,
-  Key,
   AlertTriangle,
   Lock,
-  FileImage,
-  Image as ImageIcon
+  FileImage
 } from "lucide-react";
 import html2canvas from "html2canvas-pro";
 import { toPng } from "html-to-image";
 import { motion, AnimatePresence } from "motion/react";
-import { 
-  generateTrfSecurityCode, 
-  registerIssuedCertificate, 
-  getCefrFromBand, 
-  generateCertificateFingerprint 
+import {
+  generateTrfSecurityCode,
+  registerIssuedCertificate
 } from "../utils/trfSecurity";
 
 interface CertificateTRFProps {
