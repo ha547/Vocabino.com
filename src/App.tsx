@@ -334,12 +334,15 @@ export default function App() {
             <button onClick={() => { setCurrentTab("verify"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-emerald-700 hover:underline cursor-pointer">Practice Record Check</button>
             <button onClick={() => { setCurrentTab("creator"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-amber-900 font-extrabold hover:underline cursor-pointer">About Creator: Hamid Ali</button>
             <button onClick={() => { setCurrentTab("guide"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-slate-900 cursor-pointer">Exam Format Guide</button>
+            <a href="/about.html" className="hover:text-slate-900">About</a>
+            <a href="/privacy-policy.html" className="hover:text-slate-900">Privacy</a>
+            <a href="/terms.html" className="hover:text-slate-900">Terms</a>
           </div>
 
           <div className="flex flex-col sm:flex-row items-center justify-between gap-3 pt-3 border-t border-slate-100">
             <div className="flex flex-col sm:flex-row sm:items-center gap-2">
               <span className="font-bold text-slate-800">
-                Vocabino • Official IELTS Academic Examination Institute
+                Vocabino • Independent IELTS Academic Practice Platform
               </span>
               <span className="hidden sm:inline text-slate-300">•</span>
               <button
