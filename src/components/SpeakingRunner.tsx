@@ -444,7 +444,7 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
         section: "speaking",
         testId: test.id,
         completedAt: new Date().toISOString(),
-        speakingTranscript: "No spoken answer was captured. No band score was assigned.",
+        speakingTranscript: "Speaking response was not scored. Retry the recording or evaluation to receive feedback.",
       });
       setIsSaved(true);
     }
