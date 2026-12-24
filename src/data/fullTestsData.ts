@@ -1,8 +1,49 @@
 import { FullIeltsTest } from "../types/ielts";
+import { ieltsDatabase } from "./ieltsData";
 
-// Three complete simulations; each links to its own published section set.
-export const fullIeltsTests: FullIeltsTest[] = [
-  { id: 1, title: "Four-Skill Practice Simulation 1", subTitle: "Roman engineering, marine biology, urban development and communication", readingId: 1, listeningId: 1, writingId: 1, speakingId: 1, difficulty: "Advanced Academic Practice", estimatedTime: "2 hrs 45 mins" },
-  { id: 2, title: "Four-Skill Practice Simulation 2", subTitle: "Historical trade, renewable energy, neuroscience and cultural exchange", readingId: 2, listeningId: 2, writingId: 2, speakingId: 2, difficulty: "Advanced Academic Practice", estimatedTime: "2 hrs 45 mins" },
-  { id: 3, title: "Four-Skill Practice Simulation 3", subTitle: "Peatland recovery, connected transport, seed conservation and community research", readingId: 3, listeningId: 3, writingId: 3, speakingId: 3, difficulty: "Advanced Academic Practice", estimatedTime: "2 hrs 45 mins" },
-];
+/**
+ * Build full mocks by matching the exact numeric test ID across all four skills.
+ * This prevents a full mock from accidentally combining different module numbers.
+ */
+const sectionIds = {
+  reading: new Set(ieltsDatabase.reading.map(test => test.id)),
+  listening: new Set(ieltsDatabase.listening.map(test => test.id)),
+  writing: new Set(ieltsDatabase.writing.map(test => test.id)),
+  speaking: new Set(ieltsDatabase.speaking.map(test => test.id)),
+};
+
+const allIds = [...new Set([
+  ...ieltsDatabase.reading.map(test => test.id),
+  ...ieltsDatabase.listening.map(test => test.id),
+  ...ieltsDatabase.writing.map(test => test.id),
+  ...ieltsDatabase.speaking.map(test => test.id),
+])].sort((a, b) => a - b);
+
+const missingPairs = allIds.flatMap(id => (
+  (Object.keys(sectionIds) as Array<keyof typeof sectionIds>)
+    .filter(section => !sectionIds[section].has(id))
+    .map(section => `Full Mock Test ${id}: missing ${section} test ${id}`)
+));
+
+if (missingPairs.length > 0) {
+  throw new Error(`Cannot assemble full mock tests. ${missingPairs.join("; ")}`);
+}
+
+export const fullIeltsTests: FullIeltsTest[] = allIds.map(id => {
+  const reading = ieltsDatabase.reading.find(test => test.id === id)!;
+  const listening = ieltsDatabase.listening.find(test => test.id === id)!;
+  const writing = ieltsDatabase.writing.find(test => test.id === id)!;
+  const speaking = ieltsDatabase.speaking.find(test => test.id === id)!;
+
+  return {
+    id,
+    title: `Full Mock Test ${String(id).padStart(2, "0")}`,
+    subTitle: `Reading ${reading.id} • Listening ${listening.id} • Writing ${writing.id} • Speaking ${speaking.id}`,
+    readingId: reading.id,
+    listeningId: listening.id,
+    writingId: writing.id,
+    speakingId: speaking.id,
+    difficulty: "Advanced Academic Practice",
+    estimatedTime: "2 hrs 45 mins",
+  };
+});
