@@ -9468,6 +9468,296 @@
           ]
         }
       ]
+    },
+    {
+      "id": 11,
+      "title": "IELTS Listening Practice Test 11",
+      "parts": [
+        {
+          "part": 1,
+          "script": "Part 1. You will hear a telephone conversation between a customer and a staff member at Westbrook Language Centre. [pause] Staff: Westbrook Language Centre. How can I help? Customer: I'd like to enrol in an evening Spanish course. Staff: Certainly. May I take your name? Customer: Laura Bennett, B-E-N-N-E-T-T. Staff: Thank you. Are you a complete beginner? Customer: I studied a little at school, but that was several years ago. Staff: We recommend the elementary class, which starts on Monday 7 April. Customer: Which evenings does it meet? Staff: Mondays and Wednesdays, from six thirty until eight. Customer: Where are the lessons held? Staff: In Room  fourteen, on the second floor. The lift is beside reception. Customer: How many students are in the group? Staff: We limit each class to twelve. Customer: What is the course fee? Staff: One hundred and forty pounds for the ten-week term. The textbook is not included. Customer: Can I borrow one? Staff: The library has two copies, but we recommend buying your own. Customer: What should I do to register? Staff: Complete the online form by 28 March. Then bring proof of identity to the first lesson. Customer: Thank you. Staff: You're welcome.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "The student's full name is Laura ______.",
+              "answer": "Bennett"
+            },
+            {
+              "type": "completion",
+              "q": "She wants to study ______.",
+              "answer": "Spanish"
+            },
+            {
+              "type": "completion",
+              "q": "The recommended class is at ______ level.",
+              "answer": "elementary"
+            },
+            {
+              "type": "completion",
+              "q": "The course begins on Monday 7 ______.",
+              "answer": "April"
+            },
+            {
+              "type": "completion",
+              "q": "Lessons take place on Mondays and ______.",
+              "answer": "Wednesdays"
+            },
+            {
+              "type": "completion",
+              "q": "The class starts at six ______.",
+              "answer": "thirty"
+            },
+            {
+              "type": "completion",
+              "q": "Lessons are held in Room ______.",
+              "answer": "14 | fourteen"
+            },
+            {
+              "type": "completion",
+              "q": "Each class is limited to ______ students.",
+              "answer": "12 | twelve"
+            },
+            {
+              "type": "completion",
+              "q": "The ten-week course costs one hundred and forty ______.",
+              "answer": "pounds"
+            },
+            {
+              "type": "completion",
+              "q": "The online registration deadline is 28 ______.",
+              "answer": "March"
+            }
+          ]
+        },
+        {
+          "part": 2,
+          "script": "Part 2. You will hear a manager describing facilities at the newly renovated Lakeside Sports Centre. [pause] Good afternoon, and welcome to Lakeside Sports Centre. The renovation has added several facilities while keeping the original swimming pool. The main entrance is now on Garden Street, opposite the public library. Members can collect their access cards from the reception desk. The fitness studio is on the first floor, above the swimming pool. It offers cycling and stretching sessions throughout the week. The indoor courts are at the rear of the building and can be booked in one-hour blocks. Please make court reservations through the centre's website rather than by telephone. A small café has opened beside the pool viewing area. It serves hot meals until two thirty and drinks until five. Lockers are available in both changing rooms. They operate with a two-pound coin, which is returned when the locker is opened. On Saturdays, a free introductory fitness class begins at nine fifteen. Participants should arrive ten minutes early and bring a clean pair of indoor trainers. The centre also offers swimming lessons for children aged six to eleven. Parents can register at reception. Finally, please note that the car park entrance is on Willow Lane, not Garden Street.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "Where is the renovated centre's main entrance?",
+              "options": [
+                "Garden Street",
+                "Willow Lane",
+                "Behind the library",
+                "Beside the café"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "mcq",
+              "q": "Where is the fitness studio located?",
+              "options": [
+                "On the ground floor",
+                "On the first floor",
+                "At the rear of the building",
+                "Beside reception"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "How should customers reserve an indoor court?",
+              "options": [
+                "By telephone",
+                "At the café",
+                "Through the website",
+                "By email to the manager"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "Until what time are hot meals served?",
+              "options": [
+                "1:30",
+                "2:00",
+                "2:30",
+                "5:00"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "What should people bring to the Saturday introductory class?",
+              "options": [
+                "A towel",
+                "Indoor trainers",
+                "A swimming cap",
+                "A membership card"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "completion",
+              "q": "Members collect their access cards from the ______ desk.",
+              "answer": "reception"
+            },
+            {
+              "type": "completion",
+              "q": "Indoor courts can be reserved in one-hour ______.",
+              "answer": "blocks"
+            },
+            {
+              "type": "completion",
+              "q": "The lockers require a two-pound ______.",
+              "answer": "coin"
+            },
+            {
+              "type": "completion",
+              "q": "The free fitness class starts at nine ______.",
+              "answer": "fifteen"
+            },
+            {
+              "type": "completion",
+              "q": "Children's swimming lessons are for ages six to ______.",
+              "answer": "eleven"
+            }
+          ]
+        },
+        {
+          "part": 3,
+          "script": "Part 3. You will hear two postgraduate students, Ravi and Emma, discussing a project on the use of reusable packaging by local cafés. [pause] Emma: Have you finalised the research question? Ravi: We want to understand why some cafés have adopted reusable takeaway containers while others still use disposable packaging. Emma: We should compare independent cafés with larger chains. Ravi: Yes, but let's include only businesses within the town centre so that the sample is manageable. Emma: How many cafés should we contact? Ravi: The supervisor suggested twenty. We have identified twenty-four, so we can invite all of them and hope at least fifteen agree. Emma: What information will we collect? Ravi: We can interview café managers about costs, customer responses and washing arrangements. We should also observe how containers are returned. Emma: We need to be careful not to photograph customers without permission. Ravi: Agreed. We can record the number of returns without collecting personal details. Emma: What might make the findings difficult to interpret? Ravi: Cafés may have different customer numbers, so comparing the total number of returned containers would be misleading. We should calculate a return rate relative to the number distributed. Emma: Who will analyse the interviews? Ravi: I'll code the comments by topic. Could you prepare the observation table? Emma: Certainly. We have to submit the ethics form by 12 May. The fieldwork will take place in June, and the final report is due on 10 July.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "What is the main subject of the students' project?",
+              "options": [
+                "Reusable takeaway packaging in cafés",
+                "Food prices in supermarkets",
+                "Customer loyalty schemes",
+                "The design of café interiors"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "mcq",
+              "q": "Which businesses will be included in the study?",
+              "options": [
+                "All restaurants in the region",
+                "Town-centre cafés",
+                "Only international chains",
+                "Cafés near the university"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "How many cafés have the students identified?",
+              "options": [
+                "15",
+                "20",
+                "24",
+                "30"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "What will the students observe directly?",
+              "options": [
+                "How containers are returned",
+                "How meals are prepared",
+                "How staff are recruited",
+                "How suppliers deliver food"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "mcq",
+              "q": "Why will they calculate a return rate?",
+              "options": [
+                "Cafés have different customer numbers",
+                "Some containers are made of glass",
+                "The interviews are too short",
+                "The town centre has limited parking"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "completion",
+              "q": "Managers will be asked about costs, customer responses and washing ______.",
+              "answer": "arrangements"
+            },
+            {
+              "type": "completion",
+              "q": "The researchers will avoid collecting personal ______.",
+              "answer": "details"
+            },
+            {
+              "type": "completion",
+              "q": "Ravi will code interview comments by ______.",
+              "answer": "topic"
+            },
+            {
+              "type": "completion",
+              "q": "The ethics form must be submitted by 12 ______.",
+              "answer": "May"
+            },
+            {
+              "type": "completion",
+              "q": "The final report is due on 10 ______.",
+              "answer": "July"
+            }
+          ]
+        },
+        {
+          "part": 4,
+          "script": "Part 4. You will hear a lecture about the role of urban wetlands in managing rainfall. [pause] Urban wetlands are areas where water collects naturally or is deliberately retained. They can be found beside rivers, around lakes and within city parks. In recent years, planners have paid greater attention to wetlands because heavy rainfall can overwhelm conventional drainage systems. A wetland acts as a temporary storage area. Water enters slowly, spreads across shallow ground and is released gradually. This can reduce the peak flow reaching nearby drains and rivers. Plants also play an important role. Their stems slow moving water, while roots help hold soil in place. The vegetation can trap some pollutants carried by road runoff, although wetlands should not be treated as a substitute for proper waste management. The design of a wetland depends on local conditions. Engineers examine the slope of the land, the type of soil and the amount of water likely to arrive during storms. Some sites include a shallow basin with a deeper channel to guide excess water safely. Maintenance is essential. Staff remove litter, check inlets and outlets, and control invasive plants that may crowd out native species. Water levels are monitored after major rainfall events. Wetlands can also support biodiversity by providing habitats for insects, frogs and water birds. However, public access must be planned carefully. Paths and viewing points allow people to enjoy the site without trampling sensitive vegetation. A well-designed urban wetland therefore combines flood management, ecological value and public education.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "Urban wetlands may be located beside rivers and around ______.",
+              "answer": "lakes"
+            },
+            {
+              "type": "completion",
+              "q": "Wetlands provide temporary water ______.",
+              "answer": "storage"
+            },
+            {
+              "type": "completion",
+              "q": "Water is released from a wetland ______.",
+              "answer": "gradually"
+            },
+            {
+              "type": "completion",
+              "q": "Plant stems slow the movement of ______.",
+              "answer": "water"
+            },
+            {
+              "type": "completion",
+              "q": "Roots help hold the ______ in place.",
+              "answer": "soil"
+            },
+            {
+              "type": "completion",
+              "q": "Engineers examine the slope, soil type and expected storm ______.",
+              "answer": "water"
+            },
+            {
+              "type": "completion",
+              "q": "Maintenance staff remove litter and check inlets and ______.",
+              "answer": "outlets"
+            },
+            {
+              "type": "completion",
+              "q": "Invasive plants may crowd out ______ species.",
+              "answer": "native"
+            },
+            {
+              "type": "completion",
+              "q": "Wetlands provide habitats for insects, frogs and water ______.",
+              "answer": "birds"
+            },
+            {
+              "type": "completion",
+              "q": "Paths help visitors avoid trampling sensitive ______.",
+              "answer": "vegetation"
+            }
+          ]
+        }
+      ]
     }
   ],
   "writing": [
