@@ -916,31 +916,6 @@ export const Header: React.FC<HeaderProps> = ({
                     </span>
                   </motion.button>
 
-                  {/* IELTS Learning Articles (110+) */}
-                  <motion.button
-                    whileHover={{ scale: 1.02, y: -2 }}
-                    whileTap={{ scale: 0.98 }}
-                    onClick={() => handleNavClick("blog")}
-                    className={`flex items-center justify-between p-3.5 rounded-2xl border text-xs font-bold transition-all cursor-pointer ${
-                      currentTab === "blog"
-                        ? "bg-indigo-600 text-white border-indigo-400 shadow-md"
-                        : "bg-slate-900/80 text-slate-200 border-slate-800 hover:bg-slate-800 hover:border-indigo-800"
-                    }`}
-                  >
-                    <div className="flex items-center gap-3">
-                      <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-indigo-500/20 text-indigo-400">
-                        <Newspaper className="h-4 w-4" />
-                      </div>
-                      <div className="text-left">
-                        <div className="font-extrabold">IELTS Learning Articles</div>
-                        <div className="text-[10px] text-slate-400">Band 9 Guides & Tips</div>
-                      </div>
-                    </div>
-                    <span className="rounded bg-indigo-500/30 text-indigo-200 px-1.5 py-0.5 text-[10px] font-black">
-                      110+ Posts
-                    </span>
-                  </motion.button>
-
                   {/* YouTube Trends */}
                   <motion.button
                     whileHover={{ scale: 1.02, y: -2 }}
