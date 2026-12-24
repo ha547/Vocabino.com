@@ -251,10 +251,10 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
                       Examination Completed
                     </span>
                     <h2 className="text-xl font-black text-slate-900 mt-0.5">
-                      Candidate Details & Biometric Photo Verification
+                      Practice Report Details
                     </h2>
                     <p className="text-xs text-slate-500">
-                      Please enter your candidate credentials and upload your passport photo to generate your Vocabino practice report.
+                      Add your name and an optional profile photo to personalize your Vocabino practice report.
                     </p>
                   </div>
                 </div>
@@ -281,9 +281,9 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
                       className="mt-4 flex items-center gap-1.5 rounded-xl bg-[#002d62] px-4 py-2 text-xs font-bold text-white hover:bg-blue-950 transition cursor-pointer"
                     >
                       <Upload className="h-3.5 w-3.5" />
-                      {photoUrl ? "Change Photo" : "Upload Passport Photo"}
+                      {photoUrl ? "Change Photo" : "Upload Profile Photo"}
                     </button>
-                    <span className="text-[10px] text-slate-400 mt-1">PNG or JPG (standard passport ratio)</span>
+                    <span className="text-[10px] text-slate-400 mt-1">PNG or JPG portrait image</span>
                   </div>
 
                   {/* Form Details */}
@@ -302,17 +302,17 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
 
                     <div>
                       <label className="text-[11px] font-bold text-slate-600 uppercase">
-                        Passport Number (Candidate Number)
+                        Optional Candidate Reference
                       </label>
                       <input
                         type="text"
                         value={candidateId}
                         onChange={e => setCandidateId(e.target.value.toUpperCase())}
-                        placeholder="e.g. P98421049B"
+                        placeholder="e.g. VOC-2026-001"
                         className="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-xs font-bold text-slate-900 focus:border-red-500 focus:outline-none"
                       />
                       <span className="text-[10px] text-slate-400 mt-1 block">
-                        Your passport number is used as your practice record ID on the TRF certificate.
+                        Use a non-sensitive reference only. Do not enter a passport number or government ID.
                       </span>
                     </div>
 
