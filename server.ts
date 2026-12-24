@@ -784,6 +784,51 @@ Return ONLY raw JSON.`;
   }
 });
 
+// ---------------------------------------------------------
+// FOUR-SKILL MODEL ANSWERS (post-submission learning review)
+// ---------------------------------------------------------
+app.post("/api/generate-model-answers", async (req, res) => {
+  try {
+    const body = req.body;
+    if (!body || typeof body !== "object" || Array.isArray(body)) {
+      return res.status(400).json({ error: "A valid model-answer request is required." });
+    }
+    const { writingTask1, writingTask1Type, writingVisual, writingTask2, speakingPart1, speakingPart2, speakingPart3 } = body;
+    const validPrompt = (value: unknown, max = 4000) => typeof value === "string" && value.trim().length > 0 && value.length <= max;
+    if (!validPrompt(writingTask1) || !validPrompt(writingTask2) ||
+        !validPrompt(speakingPart2) || !Array.isArray(speakingPart1) ||
+        !Array.isArray(speakingPart3) || speakingPart1.length > 12 || speakingPart3.length > 12 ||
+        !speakingPart1.every((q: unknown) => validPrompt(q, 1000)) ||
+        !speakingPart3.every((q: unknown) => validPrompt(q, 1000))) {
+      return res.status(400).json({ error: "One or more test prompts are invalid." });
+    }
+    if (!isGroqAvailable()) {
+      return res.status(503).json({ error: "Model answers are temporarily unavailable. Please try again later." });
+    }
+    const prompt = `Create high-quality IELTS Academic model responses for the exact prompts below. These are illustrative high-band learning examples, not official answers and not the only acceptable responses.
+Writing Task 1: write at least 150 words, accurately describe only the supplied visual information, include a clear overview, and do not invent data. Task type: ${String(writingTask1Type || "Academic Task 1")}. Visual data: ${JSON.stringify(writingVisual ?? null)}. Prompt: ${writingTask1}
+Writing Task 2: write at least 250 words, directly address every part of the question, develop a clear position, and use natural academic language. Prompt: ${writingTask2}
+Speaking Part 1: provide one natural, personal-sounding but non-fabricated sample answer for EACH question, about 2–4 sentences each. Questions: ${JSON.stringify(speakingPart1)}
+Speaking Part 2: write a coherent spoken-style response suitable for approximately 1–2 minutes, covering all cue-card bullets. Cue card: ${speakingPart2}
+Speaking Part 3: provide one developed spoken response for EACH question, about 4–6 sentences each, with reasons and examples. Questions: ${JSON.stringify(speakingPart3)}
+Return only valid JSON with exactly these string properties: writingTask1, writingTask2, speakingPart1, speakingPart2, speakingPart3. Separate each Part 1 and Part 3 answer with exactly one blank line. Do not omit any prompt.`;
+    const raw = await groqChat(prompt);
+    if (!raw) return res.status(502).json({ error: "The model-answer service did not return a response. Please retry." });
+    let modelAnswers: any;
+    try { modelAnswers = JSON.parse(raw); } catch {
+      return res.status(502).json({ error: "The model-answer service returned an unreadable response. Please retry." });
+    }
+    const required = ["writingTask1", "writingTask2", "speakingPart1", "speakingPart2", "speakingPart3"];
+    if (!required.every(key => typeof modelAnswers[key] === "string" && modelAnswers[key].trim())) {
+      return res.status(502).json({ error: "The model-answer response was incomplete. Please retry." });
+    }
+    return res.json({ modelAnswers, isAiGenerated: true, isOfficial: false });
+  } catch (error) {
+    console.error("Model answer generation failed:", error);
+    return res.status(500).json({ error: "Could not generate model answers." });
+  }
+});
+
 // Return safe client errors for malformed or oversized request bodies.
 app.use((err: any, _req: any, res: any, _next: any) => {
   if (err?.type === "entity.too.large") {
