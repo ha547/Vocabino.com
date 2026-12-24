@@ -351,7 +351,7 @@ export default function App() {
                 Created & Owned by Hamid Ali (IIUI)
               </button>
             </div>
-            <span>62 Published Practice Activities • 2 Four-Skill Simulations • 8 Original Learning Guides • Video Search</span>
+            <span>{totalPracticeActivities} Published Practice Activities • 2 Four-Skill Simulations • 8 Original Learning Guides • Video Search</span>
           </div>
         </div>
       </footer>
