@@ -7,6 +7,7 @@ import { ListeningRunner } from "./ListeningRunner";
 import { WritingRunner } from "./WritingRunner";
 import { SpeakingRunner } from "./SpeakingRunner";
 import { CertificateTRF } from "./CertificateTRF";
+import { AnswerReview } from "./AnswerReview";
 import { 
   ArrowLeft, 
   CheckCircle2, 
@@ -31,7 +32,7 @@ interface FullTestRunnerProps {
   onOpenVerificationPortal?: (trfCode?: string) => void;
 }
 
-type StepType = "listening" | "reading" | "writing" | "speaking" | "certification";
+type StepType = "listening" | "reading" | "writing" | "speaking" | "answer-review" | "certification";
 
 export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
   test,
@@ -84,7 +85,8 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
     { id: "reading" as StepType, label: "2. Reading", icon: BookOpen, done: isReadingDone },
     { id: "writing" as StepType, label: "3. Writing", icon: PenTool, done: isWritingDone },
     { id: "speaking" as StepType, label: "4. Speaking", icon: Mic, done: isSpeakingDone },
-    { id: "certification" as StepType, label: "5. Practice Report", icon: Award, done: isCertificateReady },
+    { id: "answer-review" as StepType, label: "5. Answer Review", icon: CheckCircle2, done: false },
+    { id: "certification" as StepType, label: "6. Practice Report", icon: Award, done: isCertificateReady },
   ];
 
   if (!listeningTest || !readingTest || !writingTest || !speakingTest) {
@@ -122,12 +124,12 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
 
           <div className="flex items-center gap-2 text-xs font-semibold text-slate-500">
             <span>Practice sequence:</span>
-            <span className="font-mono font-bold text-[#002d62]">Listening → Reading → Writing → Speaking → Practice report</span>
+            <span className="font-mono font-bold text-[#002d62]">Listening → Reading → Writing → Speaking → Complete Answer Review → Practice report</span>
           </div>
         </div>
 
         {/* Stepper Buttons */}
-        <div className="mt-3 grid grid-cols-2 sm:grid-cols-5 gap-2">
+        <div className="mt-3 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2">
           {steps.map(step => {
             const Icon = step.icon;
             const isActive = currentStep === step.id;
@@ -200,11 +202,7 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
             onComplete={() => {
               stopAllActiveMedia();
               onComplete();
-              if (onOpenCertificate) {
-                onOpenCertificate();
-              } else {
-                handleStepTransition("certification");
-              }
+              handleStepTransition("answer-review");
             }}
             onOpenCertificate={() => {
               stopAllActiveMedia();
@@ -217,7 +215,26 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
           />
         )}
 
-        {/* Step 5: Vocabino Practice Report */}
+        {currentStep === "answer-review" && (
+          <div className="space-y-4">
+            <AnswerReview
+              reading={readingTest}
+              listening={listeningTest}
+              writing={writingTest}
+              speaking={speakingTest}
+            />
+            <div className="flex flex-wrap justify-end gap-3">
+              <button
+                onClick={() => handleStepTransition("certification")}
+                className="rounded-xl bg-[#002d62] px-5 py-3 text-sm font-bold text-white hover:bg-blue-900"
+              >
+                Continue to Practice Report <ChevronRight className="ml-1 inline h-4 w-4" />
+              </button>
+            </div>
+          </div>
+        )}
+
+        {/* Step 6: Vocabino Practice Report */}
         {currentStep === "certification" && (
           <div className="flex flex-col gap-6">
             {!isCertificateReady ? (
