@@ -47,7 +47,8 @@ jobs:
         run: |
           test -f dist/index.html
           test -s dist/index.html
-          grep -q '/src/main.tsx' dist/index.html
+          grep -q 'assets/index-' dist/index.html
+          grep -q 'assets/index-' dist/index.html
 
   deploy:
     name: Deploy Vocabino to Cloudflare Workers
