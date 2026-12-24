@@ -11208,6 +11208,296 @@
           ]
         }
       ]
+    },
+    {
+      "id": 17,
+      "title": "IELTS Listening Practice Test 17",
+      "parts": [
+        {
+          "part": 1,
+          "script": "Part 1. A caller books a pottery course at Westbrook Adult Learning Centre. The beginners' course starts on 9 September. Lessons are held on Tuesday evenings from seven until nine and continue for eight weeks, with the final class on 28 October. The fee is ninety-six pounds and includes basic clay. Students should bring an apron and a small towel. Shared tools are available in the studio. The studio is in the annex building behind reception. The visitor car park is free after six thirty. To register, Sophie Bennett must complete an online form by Friday and pay a twenty-pound deposit. The remaining fee can be paid on the first evening.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "The caller wants to join a ______ course.",
+              "answer": "pottery"
+            },
+            {
+              "type": "completion",
+              "q": "The course begins on 9 ______.",
+              "answer": "September"
+            },
+            {
+              "type": "completion",
+              "q": "Lessons are scheduled for ______ evenings.",
+              "answer": "Tuesday"
+            },
+            {
+              "type": "completion",
+              "q": "Each lesson lasts for ______ hours.",
+              "answer": "two | 2"
+            },
+            {
+              "type": "completion",
+              "q": "There are ______ classes in the course.",
+              "answer": "eight | 8"
+            },
+            {
+              "type": "completion",
+              "q": "The total fee is ______ pounds.",
+              "answer": "ninety-six | 96"
+            },
+            {
+              "type": "completion",
+              "q": "Students should bring an apron and a ______.",
+              "answer": "towel"
+            },
+            {
+              "type": "completion",
+              "q": "The teaching studio is in the ______ building.",
+              "answer": "annex"
+            },
+            {
+              "type": "completion",
+              "q": "Parking is free after six ______.",
+              "answer": "thirty"
+            },
+            {
+              "type": "completion",
+              "q": "A ______-pound deposit is needed to secure a place.",
+              "answer": "twenty | 20"
+            }
+          ]
+        },
+        {
+          "part": 2,
+          "script": "Part 2. A town officer describes the Bellford Riverside Cycle Route. The six-kilometre path links the railway station with the eastern nature reserve. It starts outside the station's south entrance. The first section follows Market Street, where cyclists must dismount in the pedestrian shopping area. Beyond the old mill, the route follows a traffic-free track beside the river. A drinking-water fountain stands beside the community sports ground, roughly halfway along the route. Repair stands with pumps and basic tools are located at the station and nature reserve entrance. Families can choose a shorter three-kilometre loop around Willow Park. After heavy rain, the riverside path may become slippery. During winter, the council checks lighting once a month. Printed leaflets can be collected from the library.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "What is the length of the main cycle route?",
+              "options": [
+                "Three kilometres",
+                "Four kilometres",
+                "Six kilometres",
+                "Eight kilometres"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "Where is the route's starting point?",
+              "options": [
+                "At the nature reserve",
+                "Outside the station's south entrance",
+                "Beside the sports ground",
+                "At Willow Park"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "What must cyclists do in the shopping area?",
+              "options": [
+                "Ride on the pavement",
+                "Dismount",
+                "Use a different road",
+                "Wait for an attendant"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "Where is the water fountain situated?",
+              "options": [
+                "Near the old mill",
+                "At the station",
+                "Beside the community sports ground",
+                "Inside Willow Park"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "How frequently is winter lighting checked?",
+              "options": [
+                "Weekly",
+                "Twice monthly",
+                "Monthly",
+                "Every three months"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "completion",
+              "q": "The path links the station to an eastern nature ______.",
+              "answer": "reserve"
+            },
+            {
+              "type": "completion",
+              "q": "The opening street on the route is ______ Street.",
+              "answer": "Market"
+            },
+            {
+              "type": "completion",
+              "q": "The traffic-free section runs beside the ______.",
+              "answer": "river"
+            },
+            {
+              "type": "completion",
+              "q": "The Willow Park loop covers ______ kilometres.",
+              "answer": "three | 3"
+            },
+            {
+              "type": "completion",
+              "q": "Visitors can collect printed leaflets from the ______.",
+              "answer": "library"
+            }
+          ]
+        },
+        {
+          "part": 3,
+          "script": "Part 3. Elena and Marcus are preparing a presentation about school rooftop gardens. Elena collected information from five schools. Three have vegetable gardens and two use their roofs mainly for outdoor lessons. Teachers reported that pupils asked more questions about insects, soil and plant growth, but there were no formal test results, so the students will not claim that academic achievement increased. The largest installation expense was safe access and protective railings. Planting containers were inexpensive when schools reused materials. Some gardens struggled in summer because nobody was available to water plants. One school introduced a watering rota involving families and staff. The students also discuss accessibility: pupils who cannot manage stairs may be excluded, so one school has added a ground-floor garden. Elena will prepare the educational benefits and limitations section. Marcus will compare installation costs and maintenance. Slides are due on 14 March, and the presentation is on 18 March.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "How many schools in the study have vegetable gardens?",
+              "options": [
+                "One",
+                "Two",
+                "Three",
+                "Five"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "What change did teachers observe among pupils?",
+              "options": [
+                "Higher test scores",
+                "More questions about nature",
+                "Improved attendance",
+                "Less interest in science"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "What was the biggest installation cost?",
+              "options": [
+                "Seeds and compost",
+                "Planting containers",
+                "Safe access and protective railings",
+                "Watering equipment"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "What summer problem affected some gardens?",
+              "options": [
+                "Bird damage",
+                "Poor soil quality",
+                "Nobody was available to water plants",
+                "Too many visitors"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "What did one school add to improve accessibility?",
+              "options": [
+                "A larger lift",
+                "A ground-floor garden",
+                "An indoor classroom",
+                "A second staircase"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "completion",
+              "q": "Two schools use their roofs mainly for outdoor ______.",
+              "answer": "lessons"
+            },
+            {
+              "type": "completion",
+              "q": "The students cannot claim that academic ______ increased.",
+              "answer": "achievement"
+            },
+            {
+              "type": "completion",
+              "q": "Some schools reused ______ to make planting containers.",
+              "answer": "materials"
+            },
+            {
+              "type": "completion",
+              "q": "A watering ______ was organised with families and staff.",
+              "answer": "rota"
+            },
+            {
+              "type": "completion",
+              "q": "The presentation takes place on 18 ______.",
+              "answer": "March"
+            }
+          ]
+        },
+        {
+          "part": 4,
+          "script": "Part 4. A lecture explains the conservation of historic buildings. Historic structures reveal how communities lived and developed. Their conservation requires knowledge of original materials and construction methods. Traditional buildings may contain lime mortar, timber and natural stone. Lime mortar allows moisture to escape through joints, whereas hard cement can trap moisture and damage softer stone. Before repairs, specialists survey the building, record cracks, identify earlier repairs and investigate damp. Photographs and measured drawings provide a reference for later monitoring. Repair work should use compatible materials and retain as much original fabric as possible. Owners should maintain a schedule: clear gutters, inspect roof coverings after storms and remove vegetation from vulnerable masonry. Insulation can sometimes be improved, but careless work may cause condensation. Effective conservation depends on cooperation between architects, craftspeople, local authorities and owners. Public education can build support for protecting historic places for future generations.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "Historic structures reveal how communities lived and ______.",
+              "answer": "developed"
+            },
+            {
+              "type": "completion",
+              "q": "Traditional buildings may contain lime mortar, timber and natural ______.",
+              "answer": "stone"
+            },
+            {
+              "type": "completion",
+              "q": "Lime mortar allows ______ to escape through joints.",
+              "answer": "moisture"
+            },
+            {
+              "type": "completion",
+              "q": "Hard cement may trap moisture and harm softer ______.",
+              "answer": "stone"
+            },
+            {
+              "type": "completion",
+              "q": "Specialists investigate cracks and sources of ______.",
+              "answer": "damp"
+            },
+            {
+              "type": "completion",
+              "q": "Measured ______ help document a building before repairs.",
+              "answer": "drawings"
+            },
+            {
+              "type": "completion",
+              "q": "Repairs should preserve original building ______ wherever possible.",
+              "answer": "fabric"
+            },
+            {
+              "type": "completion",
+              "q": "Owners should regularly clear roof ______.",
+              "answer": "gutters"
+            },
+            {
+              "type": "completion",
+              "q": "Poorly planned insulation can cause ______.",
+              "answer": "condensation"
+            },
+            {
+              "type": "completion",
+              "q": "Conservation protects historic places for future ______.",
+              "answer": "generations"
+            }
+          ]
+        }
+      ]
     }
   ],
   "writing": [
