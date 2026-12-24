@@ -25,7 +25,7 @@ export const FormatGuide: React.FC = () => {
       {/* Header */}
       <div>
         <span className="rounded-full bg-blue-100 px-3 py-1 text-xs font-bold text-blue-800 uppercase tracking-wider">
-          Official IELTS Standards
+          IELTS Format Reference
         </span>
         <h1 className="mt-2 font-serif text-3xl font-bold text-slate-900 sm:text-4xl">
           Format Specifications & Band Calculator
@@ -160,7 +160,7 @@ export const FormatGuide: React.FC = () => {
           <ul className="space-y-2 text-xs text-slate-600">
             <li className="flex items-start gap-2">
               <CheckCircle2 className="h-4 w-4 text-emerald-500 shrink-0 mt-0.5" />
-              <span><strong>3 Authentic Passages:</strong> Total of 2,150–2,750 words taken from journals, books, and magazines.</span>
+              <span><strong>Three passages:</strong> The Academic Reading test uses three passages. Vocabino's published practice library currently contains two curated sets with original practice passages.</span>
             </li>
             <li className="flex items-start gap-2">
               <CheckCircle2 className="h-4 w-4 text-emerald-500 shrink-0 mt-0.5" />
@@ -240,7 +240,7 @@ export const FormatGuide: React.FC = () => {
         </div>
       </section>
 
-      {/* Official Band Descriptors */}
+      {/* IELTS Band Descriptors */}
       <section className="rounded-xl border border-slate-200 bg-white p-6 shadow-xs space-y-4">
         <h3 className="font-bold text-slate-900 text-base">IELTS 9-Band Scale Overview</h3>
         <div className="space-y-3">
