@@ -307,7 +307,7 @@ export const AutonomousExaminerRoom: React.FC<AutonomousExaminerRoomProps> = ({
   const processAndAdvance = async (qIndex: number, audioBlob: Blob) => {
     setIsEvaluating(true);
     const questionText = questions[qIndex];
-    const candidateTranscript = speechTranscript || "Candidate completed spoken response.";
+    const candidateTranscript = speechTranscript.trim();
 
     try {
       let audioBase64 = "";
@@ -335,7 +335,8 @@ export const AutonomousExaminerRoom: React.FC<AutonomousExaminerRoomProps> = ({
       });
 
       const data = await res.json();
-      const finalTranscript = data.transcript || candidateTranscript;
+      if (!res.ok) throw new Error(data.error || "Speaking evaluation failed.");
+      const finalTranscript = (data.transcript || candidateTranscript).trim();
 
       onQuestionEvaluated(activePart === 3 ? 3 : 1, qIndex, {
         transcript: finalTranscript,
@@ -344,9 +345,9 @@ export const AutonomousExaminerRoom: React.FC<AutonomousExaminerRoomProps> = ({
       });
     } catch (e) {
       console.warn("Evaluation fetch warning:", e);
+      setStatusMessage("This answer could not be evaluated. Please retry when the connection is restored.");
       onQuestionEvaluated(activePart === 3 ? 3 : 1, qIndex, {
         transcript: candidateTranscript,
-        estimatedBand: "6.5",
         analysis: null,
       });
     } finally {
