@@ -356,7 +356,7 @@ export const AutonomousExaminerRoom: React.FC<AutonomousExaminerRoomProps> = ({
       // STEP 5: Automatically advance to the next question!
       const nextIdx = qIndex + 1;
       if (nextIdx < questions.length) {
-        setStatusMessage(`Answer saved! Moving to Question ${nextIdx + 1}...`);
+        setStatusMessage(`Moving to Question ${nextIdx + 1}...`);
         setTimeout(() => {
           askQuestion(nextIdx);
         }, 1500);
