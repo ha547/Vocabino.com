@@ -33,6 +33,11 @@ app.use("/api", (req, res, next) => {
     for (const [bucketKey, value] of apiRateBuckets) {
       if (now - value.windowStart >= 60_000) apiRateBuckets.delete(bucketKey);
     }
+    while (apiRateBuckets.size > 5000) {
+      const oldestKey = apiRateBuckets.keys().next().value;
+      if (oldestKey === undefined) break;
+      apiRateBuckets.delete(oldestKey);
+    }
   }
   next();
 });
