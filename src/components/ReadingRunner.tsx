@@ -127,6 +127,7 @@ export const ReadingRunner: React.FC<ReadingRunnerProps> = ({ test, onBack, onCo
       completedAt: new Date().toISOString(),
       score,
       band,
+      answers: userAnswers,
     });
     if (isFullMock) onComplete();
   };
