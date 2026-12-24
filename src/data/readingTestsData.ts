@@ -3084,5 +3084,282 @@ export const readingTests: ReadingTest[] = [
         "answer": "study"
       }
     ]
+  },
+  {
+    "id": 12,
+    "title": "Academic Reading Practice Test 12 • Public Clocks, Animal Migration & Soil Microorganisms",
+    "passages": [
+      "THE DEVELOPMENT OF PUBLIC CLOCKS\n\n[A] Before mechanical clocks became common, communities relied on several ways to organise the day. Bells, sundials and the changing position of the sun provided shared signals, but these were not equally useful in every season or weather condition. In medieval European towns, the installation of a large public clock represented more than a technical improvement. It created a visible reference that could coordinate trading, religious observance and civic administration. The clock was often placed in a tower where its face or bell could be heard across a substantial part of the settlement.\n\n[B] Early public clocks were expensive and required specialist knowledge. Their mechanisms used weights, gears and an escapement that regulated the release of energy. The escapement was essential because it converted a continuous pull from the driving weight into a sequence of controlled movements. Early examples were not especially accurate by modern standards. They could lose or gain significant time, and their performance was affected by wear, temperature and the quality of their construction. Nevertheless, a clock that was consistently wrong by a small amount could still provide a useful common schedule.\n\n[C] Public timekeeping also changed social expectations. When work was organised around daylight and seasonal tasks, people could adjust their activities to local conditions. A town clock made it easier for authorities and employers to announce a fixed starting time. Markets could establish opening hours, courts could schedule proceedings and workshops could coordinate shifts. Historians caution, however, against assuming that every resident immediately followed the clock. Rural labour, domestic work and informal exchange often continued according to flexible routines long after urban institutions had adopted more regular timetables.\n\n[D] The spread of railways increased the demand for more precise time. In the early railway era, towns sometimes maintained different local times based on the sun's position. This created confusion when passengers read timetables or when trains crossed regions. Railway companies began using a common standard for their networks, and governments later formalised time zones. Public clocks were adjusted to reflect these standards, although the transition could be gradual. The railway timetable thus helped transform time from a primarily local convention into an increasingly coordinated national and international system.\n\n[E] Electric technology altered the maintenance of public clocks. Some mechanisms were connected to a central master clock, while others received electrical impulses that kept them synchronised. This reduced the need for each tower to be wound and adjusted independently. Later, inexpensive quartz devices offered greater accuracy with less mechanical complexity. Yet many historic clocks continued to operate through traditional mechanisms because communities valued their craftsmanship and sound. Conservation projects now face the challenge of keeping these clocks functional without erasing evidence of earlier repairs or replacing distinctive components unnecessarily.\n\n[F] Today, public clocks coexist with phones, computers and networked displays that update automatically. Their practical role has diminished, but they remain important landmarks and symbols of shared civic life. A clock tower may help residents navigate a town or provide a focus for ceremonies. Its continued presence also raises questions about heritage: should restoration aim for perfect accuracy, preserve the original mechanism, or retain the audible character that people associate with the building? The answer often depends on local priorities, but successful projects generally document interventions and explain why particular choices were made.",
+      "HOW ANIMAL MIGRATION IS TRACKED\n\n[A] The movement of migratory animals has long fascinated naturalists, but observing a journey across a continent or ocean presents considerable difficulties. A bird seen at a breeding site may travel thousands of kilometres before it is observed again. Traditional methods relied on direct sightings, field notes and the marking of individual animals. These approaches established important patterns, yet they could not always reveal the precise route taken between two locations. Modern tracking technologies have expanded the range of questions researchers can investigate.\n\n[B] One established technique is ringing, also known as banding in some countries. A small, individually numbered ring is attached to a bird's leg before it is released. If the bird is later captured or found, the number can connect the new observation to the original record. Large ringing programmes have produced valuable information about survival, migration timing and the distances travelled by particular populations. Their weakness is that a ring provides no continuous location data. Researchers depend on another person finding the bird, and recoveries are unevenly distributed because some places have more observers than others.\n\n[C] Radio tracking uses a small transmitter that emits a signal detected by receivers. In some studies, researchers follow an animal with a portable antenna; in others, automated stations record signals when tagged animals pass nearby. The method can provide detailed information about local movements, nesting behaviour or the use of particular habitats. Its effectiveness depends on the distance over which signals can be detected, the availability of receivers and the weight of the equipment. For small species, even a modest transmitter may be too heavy or may affect normal behaviour, so researchers must consider animal welfare as well as technical performance.\n\n[D] Satellite tags and global positioning devices can record locations over much larger areas. Some units transmit data through satellites, while others store information until the animal comes within range of a receiver or is recaptured. These systems have revealed routes used by sea turtles, large fish and seabirds. However, devices can be expensive, and battery life places limits on how frequently positions can be recorded. A location estimate also has a margin of error. Researchers therefore avoid treating every point as an exact representation of an animal's position and may combine tracking data with observations of weather, habitat and ocean conditions.\n\n[E] Newer approaches sometimes use technology that does not require attaching a device to every animal. Automated cameras can identify individuals through distinctive markings, while acoustic monitoring records calls or other sounds. Genetic samples collected from feathers, hair or environmental material can help establish relationships between populations and identify areas used at different stages of a life cycle. These methods may reduce handling, but they produce different kinds of evidence. A camera records an animal only when it passes within view, and a sound recorder may fail to detect a species that is silent or calling outside the device's range.\n\n[F] Tracking information is increasingly used in conservation planning. If a migration route crosses several national boundaries, protecting a breeding site alone may not be enough. Animals may depend on stopover wetlands, feeding grounds or safe corridors between habitats. Researchers share data with governments and local organisations to identify important areas and assess threats such as fishing activity, roads or habitat loss. Nevertheless, tracking does not automatically lead to protection. Decisions also depend on funding, land use, community interests and the ability of institutions in different countries to cooperate over many years.",
+      "THE ROLE OF SOIL MICROORGANISMS\n\n[A] Soil is often described as a physical mixture of minerals, water, air and decaying organic matter. Yet this description overlooks the enormous community of living organisms within it. Bacteria, fungi and other microorganisms participate in processes that make nutrients available to plants and influence the structure of the ground. Their activity varies with moisture, temperature, acidity and the type of material present. A handful of soil can contain a complex biological network whose members compete, cooperate and respond to changes in their surroundings.\n\n[B] Decomposition is one of the most familiar functions of soil microorganisms. Dead leaves, roots and animal remains contain compounds that plants cannot directly reuse. Fungi and bacteria release enzymes that break complex materials into simpler substances. As decomposition proceeds, nutrients such as nitrogen and phosphorus can enter forms that plants absorb. The process is not always rapid: material rich in resistant compounds may persist for long periods, while warm and moist conditions can encourage faster microbial activity. The balance affects how much organic carbon remains stored in the soil.\n\n[C] Some microorganisms form close relationships with plant roots. Mycorrhizal fungi extend thread-like structures into the soil and connect with roots, increasing the area from which plants can obtain water and minerals, particularly phosphorus. In return, the plant supplies the fungus with carbon compounds produced through photosynthesis. The relationship is often beneficial to both partners, but its effects depend on the species involved and environmental conditions. It should not be assumed that every fungal association improves plant growth under every circumstance.\n\n[D] Nitrogen fixation is another important microbial process. Certain bacteria can convert nitrogen gas from the atmosphere into compounds that plants can use. Some live freely in soil, while others form associations with the roots of particular plants, including many legumes. In root nodules, the bacteria receive energy from the plant and provide fixed nitrogen in return. This natural process can reduce the need for industrial nitrogen fertiliser in some agricultural systems. However, fixation rates vary with soil conditions, plant health and the availability of other nutrients.\n\n[E] Agricultural practices can alter microbial communities. Repeated intensive tillage breaks apart soil aggregates and may disturb fungal networks. Excessive fertiliser or pesticide use can change the balance of organisms, although the effects differ among chemicals, soils and application rates. Practices such as crop rotation, reduced disturbance and the addition of organic matter may support a more varied community. Scientists warn that no single method is suitable everywhere: a technique that improves soil structure in one climate or soil type may have limited benefits in another.\n\n[F] Studying soil life is challenging because many microorganisms cannot easily be grown in laboratory culture. DNA-based methods allow researchers to detect genetic material from a much wider range of organisms and estimate how communities differ between sites. These methods do not always show what each organism is doing at the moment a sample is taken, so scientists combine genetic evidence with chemical measurements and field experiments. A fuller understanding of soil biology could improve farming and ecosystem restoration, but it requires long-term observation rather than relying on a single measurement."
+    ],
+    "questions": [
+      {
+        "type": "tfng",
+        "q": "Public clocks initially served purposes beyond simply displaying the time.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Sundials were equally reliable in all weather conditions.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "Why was the escapement important in early mechanical clocks?",
+        "options": [
+          "It regulated the release of energy",
+          "It powered the clock with electricity",
+          "It automatically corrected seasonal calendars",
+          "It measured the temperature of the tower"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "Early clocks commonly used weights, gears and an _____.",
+        "answer": "escapement"
+      },
+      {
+        "type": "tfng",
+        "q": "Early public clocks were always accurate by modern standards.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "Which activity could become easier to coordinate through a town clock?",
+        "options": [
+          "Market opening hours",
+          "Ocean tides",
+          "The annual rainfall total",
+          "The age of a building"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "The adoption of fixed schedules immediately changed every form of rural labour.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "completion",
+        "q": "Railway companies sought a common time standard to reduce timetable _____.",
+        "answer": "confusion"
+      },
+      {
+        "type": "tfng",
+        "q": "Railway networks contributed to the development of formal time zones.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "What was one advantage of connecting clocks to a master clock?",
+        "options": [
+          "It reduced the need for independent adjustment",
+          "It removed the need for any power source",
+          "It made every historic clock identical",
+          "It prevented all mechanical wear"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "All historic public clocks have been replaced by quartz mechanisms.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "completion",
+        "q": "Restoration projects should document their _____.",
+        "answer": "interventions"
+      },
+      {
+        "type": "tfng",
+        "q": "Traditional sightings could reveal every stage of a long migration route.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "What information can a numbered bird ring provide when the bird is found again?",
+        "options": [
+          "A link to an earlier individual record",
+          "A continuous record of its exact route",
+          "Its complete diet throughout the year",
+          "The weather at every point of travel"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Ringing programmes have contributed information about survival and migration timing.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "completion",
+        "q": "A ring is attached to a bird's _____.",
+        "answer": "leg"
+      },
+      {
+        "type": "tfng",
+        "q": "Radio transmitters are suitable for every animal regardless of body size.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "What is one use of automated radio receiver stations?",
+        "options": [
+          "Recording tagged animals when they pass nearby",
+          "Measuring the depth of every river",
+          "Identifying an animal's age from its call",
+          "Providing food to migrating animals"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "The weight of tracking equipment can affect the behaviour of small animals.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "completion",
+        "q": "Satellite tags may have their recording frequency limited by _____.",
+        "answer": "battery life"
+      },
+      {
+        "type": "mcq",
+        "q": "Why do researchers treat location estimates cautiously?",
+        "options": [
+          "Each estimate has a margin of error",
+          "Satellite systems always record the same point",
+          "Animals never move while being tracked",
+          "Weather data cannot be collected alongside them"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Automated cameras can sometimes identify animals by distinctive markings.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "completion",
+        "q": "Acoustic monitoring records animal _____.",
+        "answer": "calls"
+      },
+      {
+        "type": "tfng",
+        "q": "Genetic samples always reveal the precise route taken by an individual animal.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "Why might protecting only a breeding site be insufficient?",
+        "options": [
+          "Migrants may also depend on stopover and feeding areas",
+          "Animals never return to breeding sites",
+          "Breeding areas are always outside national borders",
+          "Tracking data cannot identify migration corridors"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "Conservation planning may require cooperation across national _____.",
+        "answer": "boundaries"
+      },
+      {
+        "type": "tfng",
+        "q": "Soil microorganisms influence nutrient availability and soil structure.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "What role do microbial enzymes play in decomposition?",
+        "options": [
+          "They break complex materials into simpler substances",
+          "They prevent all organic matter from decaying",
+          "They convert minerals directly into sunlight",
+          "They remove every form of nitrogen from soil"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Warm and moist conditions can encourage faster microbial decomposition.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "completion",
+        "q": "Plants can absorb nutrients such as nitrogen and _____.",
+        "answer": "phosphorus"
+      },
+      {
+        "type": "tfng",
+        "q": "Mycorrhizal fungi can increase the area from which roots obtain water and minerals.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "What does a plant provide to mycorrhizal fungi?",
+        "options": [
+          "Carbon compounds produced through photosynthesis",
+          "A continuous supply of atmospheric nitrogen gas",
+          "Mineral particles from the bedrock",
+          "Protection from all soil predators"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Every fungal association improves plant growth under all environmental conditions.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "completion",
+        "q": "Some nitrogen-fixing bacteria live in root _____.",
+        "answer": "nodules"
+      },
+      {
+        "type": "tfng",
+        "q": "Nitrogen fixation can reduce the need for industrial fertiliser in some systems.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "Which agricultural practice may disturb fungal networks by breaking soil aggregates?",
+        "options": [
+          "Repeated intensive tillage",
+          "Rotating crops",
+          "Adding organic matter",
+          "Reducing soil disturbance"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "The effects of fertilisers and pesticides are identical in every soil.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "completion",
+        "q": "Crop rotation and reduced disturbance may support a more _____ microbial community.",
+        "answer": "varied"
+      },
+      {
+        "type": "tfng",
+        "q": "Most soil microorganisms can easily be grown in laboratory culture.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "Why do scientists combine DNA evidence with chemical measurements and field experiments?",
+        "options": [
+          "Genetic data alone may not show what organisms are doing",
+          "DNA methods cannot detect any soil organisms",
+          "Chemical measurements identify every species exactly",
+          "Field experiments make laboratory work unnecessary"
+        ],
+        "answer": 0
+      }
+    ]
   }
 ];
