@@ -231,7 +231,7 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
                 onClick={() => handleStepTransition("certification")}
                 className="rounded-xl bg-[#002d62] px-5 py-3 text-sm font-bold text-white hover:bg-blue-900"
               >
-                Continue to Practice Report <ChevronRight className="ml-1 inline h-4 w-4" />
+                Continue with certificate <ChevronRight className="ml-1 inline h-4 w-4" />
               </button>
             </div>
           </div>
