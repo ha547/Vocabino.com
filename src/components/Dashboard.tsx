@@ -106,7 +106,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
       color: "border-slate-200 bg-white hover:border-slate-400 hover:shadow-md",
       badgeColor: "bg-slate-100 text-slate-800 border-slate-200",
       time: "30 mins • 4 parts • 40 Qs",
-      description: "Twenty listening practice sets with scripted conversations and answer keys.",
+      description: "Two newly authored listening practice sets with distinct social and academic scenarios.",
       count: database.listening.length,
       highlight: "Chronological audio playback engine",
     },
@@ -301,28 +301,10 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 </div>
               </div>
 
-              {/* Floating Badge 1: Top Right High Scorer Badge */}
-              <motion.div 
-                initial={{ scale: 0.9, opacity: 0 }}
-                animate={{ scale: 1, opacity: 1 }}
-                transition={{ delay: 0.2 }}
-                className="absolute -top-3 -right-3 sm:-right-4 rounded-2xl border border-slate-200 bg-white/95 p-3 shadow-lg backdrop-blur-md flex items-center gap-3"
-              >
-                <img 
-                  src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80" 
-                  alt="Student portrait" 
-                  className="h-10 w-10 rounded-full object-cover border-2 border-emerald-400"
-                />
-                <div>
-                  <div className="flex items-center gap-1">
-                    <span className="text-xs font-extrabold text-slate-900">Sophia L.</span>
-                    <span className="rounded bg-emerald-100 px-1.5 py-0.2 text-[9px] font-black text-emerald-800">
-                      Band 8.5
-                    </span>
-                  </div>
-                  <span className="text-[10px] text-slate-500 font-medium">Listening 9.0 • Reading 8.5</span>
-                </div>
-              </motion.div>
+              <div className="absolute -top-3 -right-3 sm:-right-4 rounded-2xl border border-slate-200 bg-white/95 p-3 shadow-lg backdrop-blur-md">
+                <div className="text-xs font-extrabold text-slate-900">Practice with purpose</div>
+                <span className="text-[10px] text-slate-500 font-medium">Review answers • Track progress • Build skills</span>
+              </div>
 
               {/* Floating Badge 2: Bottom Left Vocabino Institute Accreditation */}
               <motion.div 
@@ -377,10 +359,10 @@ export const Dashboard: React.FC<DashboardProps> = ({
           {sectionsInfo.map(sec => {
             const Icon = sec.icon;
             let secDone = 0;
-            for (let i = 1; i <= 20; i++) {
+            for (let i = 1; i <= sec.count; i++) {
               if (progress.completed[`${sec.key}-${i}`]) secDone++;
             }
-            const secPct = Math.round((secDone / 20) * 100);
+            const secPct = sec.count ? Math.round((secDone / sec.count) * 100) : 0;
 
             return (
               <div
@@ -394,7 +376,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                       <Icon className="h-5 w-5 text-slate-700 group-hover:text-amber-400 transition-colors" />
                     </div>
                     <span className={`rounded-md px-2 py-0.5 text-xs font-bold border ${sec.badgeColor}`}>
-                      {secDone}/20 done
+                      {secDone}/{sec.count} done
                     </span>
                   </div>
 
@@ -417,7 +399,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
 
                 <div className="mt-5 border-t border-slate-100 pt-3">
                   <div className="flex items-center justify-between text-xs font-bold text-slate-900 group-hover:text-amber-600 transition-colors">
-                    <span>Practice Tests 1–20</span>
+                    <span>View {sec.count} practice sets</span>
                     <ArrowRight className="h-3.5 w-3.5 group-hover:translate-x-1 transition-transform" />
                   </div>
                   {/* Progress bar */}
@@ -598,7 +580,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                       : "text-slate-600 hover:text-slate-900"
                   }`}
                 >
-                  {sec === "all" ? "All (80)" : sec}
+                  {sec === "all" ? "All ({totalCount})" : sec}
                 </button>
               ))}
             </div>
