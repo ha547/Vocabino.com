@@ -104,16 +104,16 @@ export const IeltsVideoHub: React.FC<IeltsVideoHubProps> = ({ onNavigateToTest }
         bgHover: "hover:border-amber-400"
       },
       {
-        title: `Examiner Scoring Secrets: "${q}"`,
-        query: `IELTS Examiner Secrets ${q}`,
+        title: `Scoring criteria explanations: "${q}"`,
+        query: `IELTS scoring criteria explanations ${q}`,
         tag: "Examiner Breakdown",
         iconColor: "text-purple-400",
         bgHover: "hover:border-purple-400"
       },
       {
-        title: `Cambridge Practice: "${q}"`,
+        title: `Cambridge-related search: "${q}"`,
         query: `Cambridge IELTS ${q} Solved`,
-        tag: "Cambridge Official",
+        tag: "Cambridge-related search",
         iconColor: "text-blue-400",
         bgHover: "hover:border-blue-400"
       },
@@ -440,10 +440,10 @@ export const IeltsVideoHub: React.FC<IeltsVideoHubProps> = ({ onNavigateToTest }
           >
             <h4 className="font-bold text-slate-800 text-sm flex items-center gap-1.5">
               <span className="flex h-5 w-5 items-center justify-center rounded-full bg-red-100 text-red-600 text-xs font-black">1</span>
-              Watch High-Band Mocks
+              Compare practice examples
             </h4>
             <p className="leading-relaxed">
-              Use the Speaking Band 9 and Cambridge Walkthrough queries to observe candidates responding naturally without rehearsed or robotic pauses.
+              Use the topic searches to compare different explanations and examples. Check the source and date of any video before relying on its advice.
             </p>
           </motion.div>
 
