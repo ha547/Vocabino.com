@@ -59,7 +59,8 @@ export function normalizeAnswer(str: string | number | undefined | null): string
     .replace(/[£$€]/g, "")
     // Preserve decimal points between digits (for example, 25.50).
     .replace(/(?<!\d)\.|\.(?!\d)/g, "")
-    .replace(/[\"'“”‘’,!?;:()[\]{}]/g, "")
+    .replace(/["'“”‘’,!?;()[\]{}]/g, "")
+    .replace(/(?<!\d):|:(?!\d)/g, "")
     .replace(/\s+/g, " ")
     .trim();
 }
