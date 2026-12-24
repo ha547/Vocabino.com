@@ -215,11 +215,11 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
       testDate,
       candidateNumber,
       scores: {
-        listening: listeningBand,
-        reading: readingBand,
-        writing: writingBand,
-        speaking: speakingBand,
-        overall: overallBand,
+        listening: listeningBand ?? 0,
+        reading: readingBand ?? 0,
+        writing: writingBand ?? 0,
+        speaking: speakingBand ?? 0,
+        overall: overallBand ?? 0,
       },
     });
   }, [
