@@ -8598,6 +8598,296 @@
           ]
         }
       ]
+    },
+    {
+      "id": 8,
+      "title": "IELTS Listening Practice Test 8",
+      "parts": [
+        {
+          "part": 1,
+          "script": "Part 1. You will hear a telephone conversation between Daniel Reed and an employee at Northbank Bicycle Workshop. Daniel is arranging a repair.\n[pause]\nEmployee: Northbank Bicycle Workshop. How can I help?\nDaniel: Hello. I need to book my bicycle in for a repair. The rear wheel has started making a clicking sound.\nEmployee: Certainly. Can I take your name?\nDaniel: Daniel Reed. Reed is R-E-E-D.\nEmployee: Is this a road bike or a mountain bike?\nDaniel: It is a hybrid bicycle, mainly for commuting.\nEmployee: We can inspect it on Thursday. Would you prefer morning or afternoon?\nDaniel: Afternoon, please. I have a meeting in the morning.\nEmployee: We have an appointment at two forty-five.\nDaniel: That is fine. How long will the inspection take?\nEmployee: About forty minutes. If we need to order a part, the full repair may take longer.\nDaniel: What is the likely inspection charge?\nEmployee: The standard inspection costs eighteen pounds. We will tell you the repair price before doing any additional work.\nDaniel: Should I bring anything?\nEmployee: Please bring the small key for your bicycle lock. We may need to move the bike into the service area.\nDaniel: Where exactly are you?\nEmployee: We are at 42 Mill Lane, opposite the public library. The entrance is beside the blue sign.\nDaniel: Can I pay by card?\nEmployee: Yes, card or cash. We close at six, so please collect the bicycle before then if the work is completed.\nDaniel: Excellent. Thank you.\nEmployee: You are welcome. We will see you on Thursday.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "What family name should appear on the booking form? ______",
+              "answer": "Reed"
+            },
+            {
+              "type": "completion",
+              "q": "The bicycle is a ______ model, used mainly for commuting.",
+              "answer": "hybrid"
+            },
+            {
+              "type": "completion",
+              "q": "The clicking noise comes from the ______ wheel.",
+              "answer": "rear"
+            },
+            {
+              "type": "completion",
+              "q": "The workshop can inspect the bicycle on ______.",
+              "answer": "Thursday"
+            },
+            {
+              "type": "completion",
+              "q": "The agreed appointment is at ______ in the afternoon.",
+              "answer": "2:45 | 2.45 | two forty-five"
+            },
+            {
+              "type": "completion",
+              "q": "The inspection is expected to last approximately ______ minutes.",
+              "answer": "40 | forty"
+            },
+            {
+              "type": "completion",
+              "q": "The standard inspection costs ______ pounds.",
+              "answer": "18 | eighteen"
+            },
+            {
+              "type": "completion",
+              "q": "Daniel must bring the small key for his bicycle ______.",
+              "answer": "lock"
+            },
+            {
+              "type": "completion",
+              "q": "The workshop's address is 42 ______ Lane.",
+              "answer": "Mill"
+            },
+            {
+              "type": "completion",
+              "q": "Customers must collect completed bicycles before ______.",
+              "answer": "6 | six"
+            }
+          ]
+        },
+        {
+          "part": 2,
+          "script": "Part 2. You will hear a coordinator giving information about the guided walking programme at Marshfield Nature Reserve.\n[pause]\nGood morning, and welcome to the visitor centre at Marshfield Nature Reserve. I am Elena, the education coordinator. I would like to explain our guided walks and a few facilities that will help you plan your visit.\nOur most popular walk is the Reedbed Route. It takes approximately fifty minutes and is suitable for visitors who prefer level paths. The longer Woodland Loop takes about ninety minutes. It includes a short slope near the old observation tower, so sturdy footwear is recommended.\nAll guided walks begin outside the visitor centre, next to the large map board. Please arrive ten minutes before the advertised starting time so that the guide can check the group list. The morning walk leaves at 9:20, while the afternoon walk begins at 1:40.\nIf you arrive by car, use the eastern car park. The smaller western area is reserved for staff and delivery vehicles. Bicycle racks are available near the main gate, and visitors arriving by bus should get off at Marshfield Bridge; the reserve entrance is a short walk from that stop.\nYou are welcome to take photographs, but please do not use a flash near nesting areas. Dogs are allowed only on the outer path and must remain on a lead. We ask visitors not to feed the birds, as human food can harm their health.\nThe café serves hot drinks and light lunches until three o'clock. The small shop sells local wildlife guides, postcards and reusable water bottles. Toilets, including an accessible facility, are located behind the café.\nFinally, if heavy rain makes the boardwalk unsafe, the guide may replace the Reedbed Route with a shorter walk through the visitor garden. Please check the noticeboard before setting off.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "Which walk is suitable for people who want level paths?",
+              "options": [
+                "The Woodland Loop",
+                "The Reedbed Route",
+                "The Tower Trail",
+                "The River Path"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "What is the approximate duration of the Woodland Loop?",
+              "options": [
+                "50 minutes",
+                "70 minutes",
+                "90 minutes",
+                "110 minutes"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "What landmark marks the meeting point for every guided walk?",
+              "options": [
+                "The eastern car park",
+                "The large map board",
+                "Marshfield Bridge",
+                "The café counter"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "Which parking area is intended for visitors arriving by car?",
+              "options": [
+                "The western area",
+                "The staff delivery bay",
+                "The eastern car park",
+                "The observation tower"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "Where may dogs accompany their owners?",
+              "options": [
+                "On the outer path",
+                "Inside the nesting areas",
+                "On every boardwalk",
+                "In the visitor centre"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "completion",
+              "q": "Walk participants should arrive ______ minutes early.",
+              "answer": "10 | ten"
+            },
+            {
+              "type": "completion",
+              "q": "The first guided walk departs at ______.",
+              "answer": "9:20 | 9.20 | nine twenty"
+            },
+            {
+              "type": "completion",
+              "q": "Bus passengers should leave the bus at Marshfield ______.",
+              "answer": "Bridge"
+            },
+            {
+              "type": "completion",
+              "q": "The café stops serving at ______ o'clock.",
+              "answer": "3 | three"
+            },
+            {
+              "type": "completion",
+              "q": "In unsafe weather, a shorter route through the visitor ______ may be used.",
+              "answer": "garden"
+            }
+          ]
+        },
+        {
+          "part": 3,
+          "script": "Part 3. You will hear postgraduate students Leila and Marcus discussing a study of repair cafés with their supervisor.\n[pause]\nSupervisor: I have looked at your outline. Can you remind me of the purpose of the study?\nLeila: We want to understand whether community repair cafés help people keep household items for longer instead of replacing them.\nMarcus: We are focusing on small electrical appliances and clothing, rather than furniture, because those are the two categories most commonly brought to the events we visited.\nSupervisor: How many cafés are you including?\nLeila: Four. We selected them from different parts of the city so that the sample includes both central and suburban communities.\nSupervisor: And what information will you collect?\nMarcus: We will record the type of item, the reported fault and whether it was successfully repaired. We also plan short interviews with visitors about what they learned.\nSupervisor: Have you decided how to measure success?\nLeila: At first we thought we could count every item brought in, but that would include things that volunteers only inspected. We now plan to count completed repairs separately.\nSupervisor: Good distinction. What is your biggest practical challenge?\nMarcus: The events do not all use the same registration form. One records the visitor's age group, while another does not collect demographic information at all.\nSupervisor: You should avoid comparing those figures directly. Could you agree on a common form for the remaining visits?\nLeila: Yes. We have drafted a one-page form and the organisers at all four cafés have approved it.\nSupervisor: How will you handle the interviews?\nMarcus: We will invite twelve visitors to take part, aiming for a mix of first-time and returning participants. Each interview should last no more than ten minutes.\nSupervisor: And when will you finish?\nLeila: The visits will be completed by the end of March. We will analyse the results in April and submit the report on 22 May.\nSupervisor: Remember to discuss the limits of a small sample and the fact that people who attend repair cafés may already be interested in sustainability.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "What is the central aim of the research?",
+              "options": [
+                "Compare prices of new appliances",
+                "Find out whether repair cafés prolong the use of household goods",
+                "Train volunteers in electrical engineering",
+                "Measure domestic energy consumption"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "Which pair of item types will be examined?",
+              "options": [
+                "Furniture and bicycles",
+                "Books and toys",
+                "Small electrical appliances and clothing",
+                "Garden tools and computers"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "How many community repair cafés are in the sample?",
+              "options": [
+                "Three",
+                "Four",
+                "Five",
+                "Six"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "How will the students define a completed success?",
+              "options": [
+                "Count completed repairs separately",
+                "Count only expensive objects",
+                "Exclude all clothing",
+                "Record volunteer working hours"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "mcq",
+              "q": "What document have all four organisers accepted?",
+              "options": [
+                "A new interview schedule",
+                "A one-page registration form",
+                "A volunteer training manual",
+                "A public information leaflet"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "completion",
+              "q": "The planned interview sample contains ______ visitors.",
+              "answer": "12 | twelve"
+            },
+            {
+              "type": "completion",
+              "q": "The maximum length of each interview is ______ minutes.",
+              "answer": "10 | ten"
+            },
+            {
+              "type": "completion",
+              "q": "The visits should be finished by the end of ______.",
+              "answer": "March"
+            },
+            {
+              "type": "completion",
+              "q": "The analysis is scheduled for the month of ______.",
+              "answer": "April"
+            },
+            {
+              "type": "completion",
+              "q": "The report submission date is 22 ______.",
+              "answer": "May"
+            }
+          ]
+        },
+        {
+          "part": 4,
+          "script": "Part 4. You will hear a lecture about acoustic monitoring of wildlife.\n[pause]\nIn this lecture, I will introduce acoustic monitoring, a method that uses recorded sound to study animals and their habitats. It is especially useful when researchers cannot easily observe a species directly, for example in dense forests or at night.\nA typical monitoring station contains a microphone, a small recording unit and a power source. Some stations are fixed to trees, while others are placed on poles in open areas. The equipment can be programmed to record at selected intervals, which helps conserve battery power and reduces the amount of audio that researchers must analyse.\nThe recordings may contain bird calls, frog calls, insect sounds and the background noise of wind or rain. Researchers first identify useful sections of audio. They may then listen manually or use computer software to detect patterns. Automated systems can process large collections quickly, but they need carefully labelled examples for training and should not be treated as completely reliable.\nOne important challenge is that different species can produce similar calls. Sound can also travel differently depending on vegetation, distance and weather. For this reason, researchers often combine acoustic records with field observations. A trained observer may visit a site to confirm whether a species is present.\nAcoustic monitoring can reveal changes over time. For instance, recordings made at the same location each spring can help researchers examine whether the arrival of migratory birds is shifting. It can also help identify areas where human noise is affecting communication between animals.\nHowever, recording equipment does not explain why a population has changed. A decline in detected calls might reflect fewer animals, but it could also result from a damaged microphone or unusually noisy conditions. Equipment checks and consistent recording methods are therefore essential.\nWhen studies are shared, researchers should publish the recording dates, locations at an appropriate level of detail and the methods used to classify sounds. This allows other teams to assess the findings and repeat the work. Acoustic monitoring is most powerful when it supports, rather than replaces, careful ecological research.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "This technique is valuable when animals cannot easily be observed ______.",
+              "answer": "directly"
+            },
+            {
+              "type": "completion",
+              "q": "A monitoring station needs a microphone, a recorder and a power ______.",
+              "answer": "source"
+            },
+            {
+              "type": "completion",
+              "q": "Scheduled recording intervals help save battery ______.",
+              "answer": "power"
+            },
+            {
+              "type": "completion",
+              "q": "The recordings may contain ______ sounds as well as bird and frog calls.",
+              "answer": "insect"
+            },
+            {
+              "type": "completion",
+              "q": "Automated recognition tools need labelled examples for ______.",
+              "answer": "training"
+            },
+            {
+              "type": "completion",
+              "q": "Sound records are often checked against field ______.",
+              "answer": "observations"
+            },
+            {
+              "type": "completion",
+              "q": "The timing of ______ birds' arrival can be studied over successive springs.",
+              "answer": "migratory"
+            },
+            {
+              "type": "completion",
+              "q": "Noise from people may interfere with communication between ______.",
+              "answer": "animals"
+            },
+            {
+              "type": "completion",
+              "q": "A faulty ______ could explain a reduction in recorded calls.",
+              "answer": "microphone"
+            },
+            {
+              "type": "completion",
+              "q": "The method is intended to complement, rather than ______, ecological research.",
+              "answer": "replace"
+            }
+          ]
+        }
+      ]
     }
   ],
   "writing": [
