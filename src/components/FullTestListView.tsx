@@ -38,7 +38,7 @@ export const FullTestListView: React.FC<FullTestListViewProps> = ({
                 Full 4-Skill Academic Battery
               </span>
               <span className="text-xs text-slate-300 font-medium">
-                20 Original IELTS-style Academic Practice Tests
+                {fullIeltsTests.length} Original IELTS-style Academic Practice Tests
               </span>
             </div>
             <h1 className="text-2xl sm:text-3xl font-black tracking-tight text-white">
