@@ -10,9 +10,10 @@ interface ListeningRunnerProps {
   test: ListeningTest;
   onBack: () => void;
   onComplete: () => void;
+  isFullMock?: boolean;
 }
 
-export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, onComplete }) => {
+export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, onComplete, isFullMock = false }) => {
   const [activePart, setActivePart] = useState<number>(0);
   const [submittedSections, setSubmittedSections] = useState<Record<number, boolean>>({});
   const [userAnswers, setUserAnswers] = useState<Record<string, string>>(() => {
@@ -146,7 +147,7 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
       score,
       band,
     });
-    onComplete();
+    if (isFullMock) onComplete();
   };
 
   const score = isSubmitted ? calculateScore() : 0;
