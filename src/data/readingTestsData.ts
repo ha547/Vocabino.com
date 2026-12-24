@@ -2807,5 +2807,291 @@ export const readingTests: ReadingTest[] = [
         "answer": "species"
       }
     ]
+  },
+  {
+    "id": 11,
+    "title": "Academic Reading Practice Test 11 • Night Trains, Changing Rivers & Painting Conservation",
+    "passages": [
+      {
+        "title": "The Return of the Night Train",
+        "content": "THE RETURN OF THE NIGHT TRAIN\n\n[A] For much of the twentieth century, overnight passenger trains were treated as an inconvenient remnant of an earlier transport system. Faster daytime services, inexpensive flights and expanding motorway networks persuaded many governments to reduce sleeper routes. Yet in recent years the night train has reappeared in transport debates. Its supporters describe it as a practical way to connect distant cities while reducing the need for short-haul flights. The revival, however, is not simply a matter of restoring old carriages. It requires new operating models, reliable infrastructure and a clearer understanding of what passengers value.\n\n[B] A sleeper service is unusually demanding to organise. A train may travel through several regions while its locomotive, carriages and crew are subject to different rules. Track access charges can be high, and maintenance windows are often scheduled at night, precisely when sleeper trains need to use the network. Border procedures also matter. Even where formal passport checks have become less common, railway companies must coordinate staff, safety standards and passenger information across national systems. A delay early in the journey can disrupt connections many hours later.\n\n[C] The economics are equally complicated. A conventional daytime train can carry many passengers through repeated short journeys. A sleeper carriage, by contrast, may make only one long trip each night. It also requires beds, linen, cleaning and staff who remain available while passengers sleep. Operators therefore cannot rely on the same revenue assumptions used for ordinary intercity services. Some have experimented with dynamic pricing, selling basic reclining seats alongside private compartments. Others have formed partnerships with hotels or tourism organisations to attract customers who value the journey as part of a holiday.\n\n[D] Passenger expectations have changed since the first generation of sleepers. Travellers increasingly expect dependable wireless access, clear digital updates and accessible facilities. At the same time, they may choose a night train precisely because it offers a break from constant connectivity. Designers are consequently exploring quiet zones, better sound insulation and lighting that changes gradually as morning approaches. Privacy is another concern: shared compartments can be economical, but they may be unsuitable for some families, solo travellers or people with particular accessibility needs.\n\n[E] Environmental comparisons require care. Rail travel generally produces fewer emissions per passenger than aviation, especially when trains are well occupied and electricity comes from low-carbon sources. Nevertheless, a lightly used sleeper service with heavy carriages may perform less favourably than promotional material suggests. The relevant comparison is not an ideal train against an average aircraft, but realistic alternatives for the same journey. Researchers also point out that the construction of new rolling stock has an environmental cost, although vehicles can operate for decades if maintained properly.\n\n[F] The strongest case for night trains may therefore be their role within a wider transport network. They can connect smaller cities to major hubs, allow passengers to avoid a hotel night and make long-distance travel possible without taking an entire day away from work. Their success depends less on nostalgia than on coordination: suitable timetables, cross-border agreements, comfortable equipment and transparent public funding. A route that looks attractive on a map will not endure if it repeatedly arrives too late for onward connections."
+      },
+      {
+        "title": "When Rivers Change Their Course",
+        "content": "WHEN RIVERS CHANGE THEIR COURSE\n\n[A] Rivers are often represented on maps as stable lines, but their channels are dynamic features of the landscape. A river may shift gradually across a floodplain, divide into several branches or abandon an older channel altogether. These changes occur through erosion, sediment deposition and variations in the amount of water flowing through the system. The process is especially visible in low-gradient rivers, where small changes in slope can influence the position of the main channel over long distances.\n\n[B] One common pattern is meander migration. Water moves more rapidly along the outside of a bend, where it can erode the bank, while slower water on the inside allows sand and gravel to accumulate. Over time, the bend becomes more pronounced and may eventually be cut off during a flood. The abandoned loop can remain as an oxbow lake. Such lakes may gradually fill with fine sediment and vegetation, creating wetland habitats that differ from those beside the active river.\n\n[C] Human engineering has altered many river systems. Levees are built to keep floodwater away from settlements, while embankments and concrete channels are intended to protect roads, farmland or industrial sites. These structures can reduce local flood risk, but they may also confine water to a narrower corridor and increase its speed. Sediment that would once have spread across a floodplain is carried downstream instead. As a result, a project that protects one neighbourhood can change erosion or flood conditions elsewhere.\n\n[D] Dams create a different set of effects. Water stored behind a dam allows suspended material to settle, so the river below may carry less sediment than it did previously. This sediment shortage can encourage the channel to erode its bed or banks. Downstream wetlands and deltas may receive less material to replace what waves and currents remove. Some dam operators now release controlled flows intended to imitate parts of a natural flood cycle, although the timing and volume of these releases must be balanced against electricity generation, water supply and safety.\n\n[E] Scientists use several methods to reconstruct channel change. Historical maps and aerial photographs can reveal where a river once flowed, while satellite images make it possible to compare large areas repeatedly. Field teams measure bank positions, sediment size and water levels. In some projects, researchers analyse tree rings from vegetation growing on newly formed bars or abandoned channels. Each method has limitations: old maps may be imprecise, satellite images can be obscured by clouds, and a short field survey may miss changes that occur only during rare floods.\n\n[F] River restoration increasingly recognises that a channel cannot always be returned to one fixed historical shape. Some projects remove obsolete barriers or reconnect a river to parts of its floodplain. Others create room for the river to move within a managed corridor, reducing the pressure to defend every metre of bank. Such approaches can improve habitat and store floodwater, but they require land, long-term monitoring and agreement among communities. The aim is often to restore ecological processes rather than reproduce an exact picture of the past."
+      },
+      {
+        "title": "The Science of Repairing Old Paintings",
+        "content": "THE SCIENCE OF REPAIRING OLD PAINTINGS\n\n[A] The conservation of a painting is not simply a matter of making an old image look new. A work of art is a physical object whose materials have changed through age, handling, light and environmental conditions. Conservators must decide which changes are part of its history and which threaten its survival. Their decisions are guided by evidence, professional ethics and an understanding that future researchers may have access to methods that do not yet exist.\n\n[B] Before treatment begins, specialists examine the surface under different kinds of illumination. Normal visible light reveals colour and texture, while ultraviolet illumination can make some later coatings or retouching appear differently from the original paint. Infrared imaging may reveal underdrawing or changes made by the artist during composition. X-ray images can show the distribution of certain pigments and structural features beneath the surface. No single technique provides a complete account, so findings are compared rather than interpreted in isolation.\n\n[C] Paintings are layered objects. A typical work may include a support, a preparation layer, several paint layers and a protective varnish. Each material responds differently to humidity, temperature and light. Wooden panels can expand and contract as moisture levels change; canvas may loosen or become distorted; varnish can yellow or become cloudy. A treatment suitable for one layer may damage another. Conservators therefore test proposed cleaning materials on tiny areas and observe how the surface responds before proceeding more widely.\n\n[D] Cleaning is among the most visible and controversial forms of treatment. Over time, varnish may darken and obscure the colours beneath it. Removing it can improve visibility, but the process is difficult to reverse and may expose fragile paint. In the past, some restorations removed too much original material or added extensive repainting. Modern practice tends to favour careful testing, limited intervention and detailed documentation. Where losses need to be visually integrated, retouching materials are often selected so that they can be distinguished under close examination.\n\n[E] The environment in which a painting is displayed can be as important as direct treatment. Rapid fluctuations in relative humidity may cause materials to expand and contract, while excessive light can contribute to fading. Museums increasingly use sensors to record environmental conditions and adjust display arrangements. However, perfect stability is not always practical, particularly in historic buildings. Conservation plans must balance preventive measures with the needs of visitors, lenders and the architecture that houses the collection.\n\n[F] Digital imaging has widened access to conservation research. High-resolution photographs allow specialists in different countries to compare details without repeatedly transporting fragile objects. Three-dimensional recording can document surface deformations, and digital models can help explain how a painting may have changed. These records do not replace the original object: colour calibration, surface gloss and material depth remain difficult to reproduce completely. Their value lies in supporting comparison, transparency and future study, especially when every physical intervention is recorded."
+      }
+    ],
+    "questions": [
+      {
+        "type": "tfng",
+        "q": "Early reductions in sleeper services were partly encouraged by the growth of road and air travel.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "All European sleeper routes were closed during the twentieth century.",
+        "answer": "NOT GIVEN"
+      },
+      {
+        "type": "tfng",
+        "q": "Track maintenance is often scheduled at times that overlap with sleeper operations.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "What operational difficulty can arise when a sleeper crosses several regions?",
+        "options": [
+          "Different systems must coordinate rules and staff",
+          "Passengers must change beds at every border",
+          "Locomotives are prohibited from travelling at night",
+          "All track charges are waived"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "A delay near the beginning of a journey can affect later _____.",
+        "answer": "connections"
+      },
+      {
+        "type": "tfng",
+        "q": "Sleeper carriages usually complete several short journeys every day.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "Why can sleeper services have higher operating costs than ordinary daytime trains?",
+        "options": [
+          "They require beds, cleaning and overnight staff",
+          "They use only privately owned tracks",
+          "They cannot sell tickets in advance",
+          "They must carry fewer than ten passengers"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Every operator has adopted partnerships with hotels.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "completion",
+        "q": "Some operators use _____ pricing to vary ticket costs.",
+        "answer": "dynamic"
+      },
+      {
+        "type": "mcq",
+        "q": "Which design feature is being explored to improve the sleeping environment?",
+        "options": [
+          "Lighting that changes gradually towards morning",
+          "Louder announcements in compartments",
+          "Brighter screens throughout the night",
+          "Removing all sound insulation"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "The passage suggests that shared compartments suit every traveller equally well.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "completion",
+        "q": "Environmental comparisons should consider realistic _____ for the same journey.",
+        "answer": "alternatives"
+      },
+      {
+        "type": "tfng",
+        "q": "Meander migration involves erosion on the outside of a bend and deposition on the inside.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Oxbow lakes always remain permanently free of vegetation.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "How can an oxbow lake form?",
+        "options": [
+          "A bend is cut off from the main channel",
+          "A dam releases water into a valley",
+          "A river deposits sediment at its source",
+          "A levee prevents all channel movement"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "Fine sediment and vegetation may gradually fill an abandoned river _____.",
+        "answer": "loop"
+      },
+      {
+        "type": "tfng",
+        "q": "Levees can influence conditions beyond the neighbourhood they were built to protect.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "What may happen when a river is confined to a narrower corridor?",
+        "options": [
+          "Water may move faster",
+          "All sediment immediately disappears",
+          "Flooding becomes impossible",
+          "The river stops eroding its bed"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Dams generally increase the amount of sediment delivered to downstream deltas.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "completion",
+        "q": "Sediment can settle in water stored behind a _____.",
+        "answer": "dam"
+      },
+      {
+        "type": "mcq",
+        "q": "Which method can help researchers identify former river channels?",
+        "options": [
+          "Historical maps and aerial photographs",
+          "Interviews with shipping companies only",
+          "Measurements of ocean salinity alone",
+          "Daily counts of passing vehicles"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Satellite images are never affected by weather conditions.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "completion",
+        "q": "Tree rings may be examined in vegetation growing on newly formed _____.",
+        "answer": "bars"
+      },
+      {
+        "type": "tfng",
+        "q": "Modern restoration always attempts to recreate one exact historical channel shape.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "What is a central aim of some contemporary restoration projects?",
+        "options": [
+          "Restore ecological processes and allow managed movement",
+          "Prevent all contact between rivers and floodplains",
+          "Replace natural channels with concrete",
+          "Remove the need for community agreement"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "Restoration projects may require long-term _____.",
+        "answer": "monitoring"
+      },
+      {
+        "type": "tfng",
+        "q": "Conservators consider whether some visible changes form part of an artwork's history.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "What can ultraviolet illumination help reveal?",
+        "options": [
+          "Certain coatings or later retouching",
+          "The exact age of every pigment",
+          "The artist's spoken instructions",
+          "The weight of the wooden frame"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Infrared imaging may provide information about underdrawing.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "completion",
+        "q": "X-ray images can show the distribution of certain _____.",
+        "answer": "pigments"
+      },
+      {
+        "type": "tfng",
+        "q": "A painting consists only of a support and a single paint layer.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "Why are cleaning materials tested on small areas first?",
+        "options": [
+          "Different layers may react differently",
+          "The whole painting must be made wet",
+          "Testing makes the varnish permanently darker",
+          "Small tests determine the artist's identity"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Removing darkened varnish is always completely reversible.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "completion",
+        "q": "Modern conservation generally favours limited intervention and detailed _____.",
+        "answer": "documentation"
+      },
+      {
+        "type": "mcq",
+        "q": "How may retouching materials be selected?",
+        "options": [
+          "So they can be distinguished under close examination",
+          "So they permanently cover all original paint",
+          "So they react strongly to humidity",
+          "So they cannot be recorded"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Environmental monitoring can help museums adjust display arrangements.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "completion",
+        "q": "Rapid changes in relative _____ may cause materials to expand and contract.",
+        "answer": "humidity"
+      },
+      {
+        "type": "tfng",
+        "q": "Digital models fully reproduce every property of an original painting.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "What is one benefit of high-resolution digital photographs?",
+        "options": [
+          "Specialists can compare details without repeated transport",
+          "They eliminate the need to preserve the object",
+          "They reveal every material with equal accuracy",
+          "They automatically repair surface damage"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "Digital records support comparison, transparency and future _____.",
+        "answer": "study"
+      }
+    ]
   }
 ];
