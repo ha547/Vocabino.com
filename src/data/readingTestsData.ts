@@ -754,7 +754,7 @@ export const readingTests: ReadingTest[] = [
       {
         "type": "completion",
         "q": "Planners examine whether transport benefits are distributed across ______.",
-        "answer": "neighbourhoods"
+        "answer": "districts"
       },
       {
         "type": "mcq",
