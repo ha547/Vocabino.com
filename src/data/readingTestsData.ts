@@ -4842,5 +4842,300 @@ export const readingTests: ReadingTest[] = [
         "answer": "watershed"
       }
     ]
+  },
+  {
+    "id": 18,
+    "title": "Academic Reading Practice Test 18 • Lichen Monitoring, Standard Time & Biomimetic Buildings",
+    "passages": [
+      "Lichens as Living Instruments\n\nA lichen is not a single organism in the conventional sense. It is a stable partnership in which a fungus provides much of the physical structure while a photosynthetic partner, usually an alga or cyanobacterium, supplies carbohydrates. Some lichens also host additional microorganisms, and researchers continue to investigate how these communities contribute to the partnership. Their slow growth and ability to survive on exposed surfaces have made lichens familiar features of rocks, walls and tree bark. Less visibly, their sensitivity to particular environmental conditions has made them useful in ecological monitoring.\n\nMany lichens absorb water and dissolved substances directly across their surfaces rather than relying on roots. This allows them to obtain nutrients from rain, dust and the surrounding air, but it also means that airborne pollutants can accumulate in their tissues. Certain species are particularly sensitive to sulphur dioxide, nitrogen compounds or metal particles. Where pollution levels rise, sensitive species may decline or disappear, while more tolerant species remain. A change in the community can therefore provide evidence of altered environmental conditions.\n\nResearchers use two broad approaches. In active monitoring, a known lichen species is collected from a relatively clean site and placed at selected locations for a defined period. Scientists later analyse the material for accumulated substances. This method offers greater control over the organism being compared, although handling and transport can affect results. In passive monitoring, investigators record the species already growing at a site. The presence, absence and abundance of particular lichens can reveal patterns over longer periods, but interpretation requires knowledge of local climate, tree species and habitat history.\n\nNeither method is a simple substitute for an instrument that measures pollution in the air. A lichen sample may integrate exposure over weeks or months, whereas an electronic monitor can record short-term fluctuations. Moreover, the same pollutant may affect different lichen species in different ways. Temperature, humidity, sunlight and the acidity of bark can also influence which species thrive. A lichen-rich wall is not automatically evidence of clean air: some species tolerate conditions that others cannot.\n\nThe value of lichen monitoring lies partly in its geographical reach. Specialist air-monitoring stations are expensive to install and maintain, so they are often concentrated in cities or near major industrial facilities. Lichens, by contrast, grow in many rural and remote environments. Trained volunteers can map them across large areas, creating a network of observations that would be costly for a small research team to collect. Such projects are most reliable when participants use standard identification guides, photograph uncertain specimens and record the type of surface on which each lichen was found.\n\nNew analytical techniques are extending the field. Portable chemical instruments can identify elements in collected samples, while genetic methods help distinguish species that look almost identical. These advances do not remove the need for careful fieldwork. A chemical result without a record of where and how a sample was collected may be difficult to interpret. Equally, a map of species distributions needs to be considered alongside local weather and land-use information.\n\nLichens are therefore best understood as biological indicators rather than miniature pollution meters. They can show where environmental conditions differ, help identify areas that deserve closer investigation and reveal long-term ecological change. Their evidence becomes particularly powerful when combined with direct measurements, historical records and observations from local communities.",
+      "How Standard Time Became Standard\n\nFor much of history, communities set their clocks according to the apparent position of the Sun. Noon was the moment when the Sun reached its highest point in the local sky. This arrangement was practical when most journeys were slow and communication between distant settlements was limited. It also meant that the time in one town could differ by several minutes from the time in another, even when both used clocks that were working accurately.\n\nThe expansion of railways made these local differences increasingly inconvenient. A train travelling east or west passed through many towns, each of which might publish its own timetable. Railway companies initially responded by adopting a common time within their networks. This reduced confusion for staff and passengers, but separate companies could still use different standards. Telegraph lines, which transmitted messages far faster than trains could travel, made it possible to distribute time signals over long distances and strengthened the case for coordination.\n\nThe technical problem was not simply to choose a convenient hour. Timekeepers needed a dependable reference. Astronomical observatories could determine local time by observing the positions of stars and other celestial objects. They then transmitted signals to clocks elsewhere. In some places, a visible signal such as a dropped ball allowed ships and nearby residents to set their watches. Later, electrical signals and radio broadcasts made distribution more precise and less dependent on a person seeing a distant landmark.\n\nDuring the nineteenth century, proposals for international time zones gained support. The basic idea was to divide the world into broad regions, each using a common standard time, while allowing local clocks to differ from neighbouring zones by a manageable amount. An international conference in 1884 recommended a global reference based on the meridian passing through Greenwich in England. The recommendation did not instantly make every country adopt the same system. Governments and railway authorities changed their practices at different rates, and some regions retained unusual offsets for political, commercial or geographical reasons.\n\nTime zones are often described as neat bands on a map, but their boundaries are administrative decisions rather than purely astronomical facts. A country may choose to keep one time across a wide territory to simplify government and business. Another may use several zones because its east-west distance is considerable. Borders can also bend around political boundaries, meaning that two nearby communities may follow different clocks despite sharing similar daylight conditions.\n\nThe reference itself has changed as measurement has improved. The Earth's rotation is not perfectly uniform: tidal friction, movements within the planet and exchanges of angular momentum with the atmosphere can cause small variations. Modern timekeeping therefore relies on atomic clocks, which measure highly regular transitions in atoms. Coordinated Universal Time, commonly abbreviated UTC, is maintained through an international system of atomic timekeeping, with adjustments historically used to keep it close to Earth's rotation.\n\nThis does not mean that the Sun has become irrelevant. Civil time remains a human arrangement designed to coordinate activity, while daylight continues to shape sleep, work and seasonal routines. Debates about changing clocks, including seasonal clock adjustments, demonstrate that a technically consistent standard can still have social consequences. The history of standard time is thus not merely a story of better clocks. It is also an account of how transport, communications, scientific measurement and political decisions reshaped everyday coordination.",
+      "Buildings That Borrow from Nature\n\nArchitects and engineers increasingly study natural structures when designing materials and buildings. This approach, often called biomimicry, does not mean copying an animal or plant simply because its appearance is striking. Instead, researchers examine how biological systems solve practical problems, such as controlling heat, moving water, resisting damage or using limited resources. The challenge is to translate a principle that evolved in one environment into a safe and economical design for another.\n\nOne influential example comes from termite mounds. Some species construct large structures containing networks of channels and chambers. Air moves through these passages as temperature and pressure conditions change, helping to moderate the environment inside the mound. The details vary among species and sites, and the structures do not operate like simple mechanical air conditioners. Nevertheless, they have encouraged architects to investigate how building form, ventilation openings and thermal mass can reduce dependence on powered cooling.\n\nAnother source of inspiration is the lotus leaf. Its surface contains microscopic structures that limit the area in which water droplets make contact. Water tends to form beads and roll away, carrying some dirt with it. Materials scientists have used this principle to develop water-repellent coatings for glass, textiles and other surfaces. Such coatings can reduce cleaning requirements in certain applications, although performance depends on abrasion, contamination and the angle of the surface. A coating that works well on a sheltered panel may deteriorate quickly when exposed to heavy use.\n\nNature also offers examples of strength achieved with relatively little material. The internal structure of bones combines dense outer layers with a more open interior. This arrangement distributes forces while avoiding the weight of a completely solid structure. Engineers study similar principles in lightweight components, where internal patterns can be varied according to the stresses expected in different regions. Computer-controlled manufacturing makes some complex geometries easier to produce, but the design still needs testing under realistic loads.\n\nA further area of research concerns colour and temperature. Certain desert organisms have surfaces that reflect a substantial proportion of incoming sunlight, while some insects and birds possess microscopic structures that influence how light is reflected. Researchers investigate whether comparable surface designs could help buildings remain cooler or reduce the need for energy-intensive finishes. However, a material's behaviour in a laboratory does not guarantee the same result on a large building. Dust, weathering, installation quality and local climate can all change performance.\n\nBiomimetic design also raises questions about how success should be measured. A product may imitate a natural surface but require rare ingredients or a complicated manufacturing process. If its production consumes more energy than it saves during use, the environmental advantage may be limited. Life-cycle assessment helps compare the resources used in extraction, manufacture, transport, maintenance and disposal. This broader calculation can prevent a visually impressive innovation from being labelled sustainable without sufficient evidence.\n\nThe field works best when biologists, engineers, architects and manufacturers collaborate from the beginning. Biologists can explain what a natural system actually does; engineers can identify which principles are transferable; and manufacturers can assess whether a proposed solution can be produced consistently. Local knowledge matters too, because a design suitable for a humid coastal climate may perform poorly in a dry inland region.\n\nBiomimicry is not a guarantee that buildings will become cheaper, stronger or more sustainable. It is a research strategy that expands the range of possible solutions. Its most useful lessons often concern relationships—between shape and airflow, surface and water, or structure and force—rather than the reproduction of a natural object."
+    ],
+    "questions": [
+      {
+        "type": "tfng",
+        "q": "Lichens obtain all their nutrients through underground roots.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "What usually provides much of a lichen's physical structure?",
+        "options": [
+          "A fungus",
+          "A tree root",
+          "A mineral crust",
+          "A bacterial colony"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "The photosynthetic partner supplies ______ to the partnership.",
+        "answer": "carbohydrates"
+      },
+      {
+        "type": "tfng",
+        "q": "All lichen species respond identically to airborne pollutants.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "Why can pollutants accumulate in lichen tissues?",
+        "options": [
+          "They absorb water and dissolved substances across their surfaces",
+          "They draw substances through deep roots",
+          "They actively manufacture airborne metals",
+          "They feed exclusively on polluted bark"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "In active monitoring, a known lichen species is placed at selected ______.",
+        "answer": "locations"
+      },
+      {
+        "type": "tfng",
+        "q": "Passive monitoring records lichens already growing at a site.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "What is one limitation of passive monitoring?",
+        "options": [
+          "Local habitat and climate can complicate interpretation",
+          "It cannot record species abundance",
+          "It always requires transporting lichens",
+          "It only works inside laboratories"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "Electronic monitors can record short-term ______ in pollution.",
+        "answer": "fluctuations"
+      },
+      {
+        "type": "tfng",
+        "q": "A lichen-rich wall necessarily proves that the air is clean.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "Why are volunteers useful in lichen projects?",
+        "options": [
+          "They can collect observations across large areas",
+          "They can replace every chemical laboratory",
+          "They can make all species easy to identify",
+          "They can prevent environmental change"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "Lichen evidence is strongest when combined with direct ______.",
+        "answer": "measurements"
+      },
+      {
+        "type": "mcq",
+        "q": "What defined local noon in many historical communities?",
+        "options": [
+          "The Sun's highest apparent position in the sky",
+          "The arrival of the first railway",
+          "A signal sent by a radio station",
+          "The opening of the town market"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Local time differences became more problematic as railway travel expanded.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "completion",
+        "q": "Railway companies adopted a common time within their ______.",
+        "answer": "networks"
+      },
+      {
+        "type": "mcq",
+        "q": "What made it possible to transmit time signals over long distances quickly?",
+        "options": [
+          "Telegraph lines",
+          "Printed calendars",
+          "Mechanical odometers",
+          "Road milestones"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Astronomical observatories helped establish dependable time references.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "completion",
+        "q": "A visible time signal in some ports was a dropped ______.",
+        "answer": "ball"
+      },
+      {
+        "type": "mcq",
+        "q": "Which meridian was recommended as the basis for a global reference in 1884?",
+        "options": [
+          "Greenwich",
+          "Paris",
+          "Rome",
+          "New York"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Every country immediately adopted the 1884 recommendation.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "completion",
+        "q": "Time-zone boundaries are partly ______ decisions.",
+        "answer": "administrative"
+      },
+      {
+        "type": "mcq",
+        "q": "Why might a country use one time across a very wide territory?",
+        "options": [
+          "To simplify government and business",
+          "To make sunrise occur simultaneously everywhere",
+          "To eliminate seasonal changes",
+          "To keep all clocks linked to local noon"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "The Earth's rotation is perfectly uniform.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "completion",
+        "q": "Modern timekeeping uses highly regular transitions in ______.",
+        "answer": "atoms"
+      },
+      {
+        "type": "mcq",
+        "q": "What does UTC stand for in common usage?",
+        "options": [
+          "Coordinated Universal Time",
+          "Central Universal Calendar",
+          "Common Unified Timing",
+          "Continental Universal Time"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "The Sun has become irrelevant to people's daily routines because atomic clocks exist.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "What is the central aim of biomimicry in building design?",
+        "options": [
+          "Transferring useful principles from biological systems",
+          "Reproducing animal shapes for decoration",
+          "Replacing all manufactured materials with plants",
+          "Making every building resemble a natural habitat"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "The passage describes termite mounds as operating exactly like mechanical air conditioners.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "completion",
+        "q": "Termite mound channels and chambers can help moderate the internal ______.",
+        "answer": "environment"
+      },
+      {
+        "type": "mcq",
+        "q": "What feature of lotus leaves inspired water-repellent coatings?",
+        "options": [
+          "Microscopic structures that reduce water contact",
+          "Deep channels that absorb rainfall",
+          "A thick layer of natural oil",
+          "Large pores that store dirt"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "A coating that performs well in a sheltered location will always perform equally well under heavy use.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "completion",
+        "q": "The internal structure of bones combines dense outer layers with a more ______ interior.",
+        "answer": "open"
+      },
+      {
+        "type": "mcq",
+        "q": "What makes some complex lightweight geometries easier to manufacture today?",
+        "options": [
+          "Computer-controlled manufacturing",
+          "Hand-carved wooden moulds",
+          "Traditional stone cutting",
+          "Natural weathering"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "Laboratory results alone guarantee a material's performance on a large building.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "completion",
+        "q": "Dust and weathering can change a material's ______.",
+        "answer": "performance"
+      },
+      {
+        "type": "mcq",
+        "q": "What does life-cycle assessment compare?",
+        "options": [
+          "Resources used from extraction through disposal",
+          "Only the purchase price of a finished product",
+          "The visual similarity between a product and an organism",
+          "Only the energy used during installation"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "A biomimetic product is automatically sustainable because its design is inspired by nature.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "completion",
+        "q": "Biologists, engineers, architects and ______ are identified as useful collaborators.",
+        "answer": "manufacturers"
+      },
+      {
+        "type": "mcq",
+        "q": "According to the passage, the most transferable lessons often concern relationships between:",
+        "options": [
+          "Shape, surfaces, airflow, water and force",
+          "Animal names and building colours",
+          "Decorative patterns and historical styles",
+          "Plant locations and property prices"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "tfng",
+        "q": "The passage presents biomimicry as a research strategy rather than a guarantee of success.",
+        "answer": "TRUE"
+      }
+    ]
   }
 ];
