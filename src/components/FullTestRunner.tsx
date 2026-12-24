@@ -242,11 +242,6 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
                 initialCandidateDetails={{
                   candidateName,
                   candidateId,
-                  dob,
-                  sex,
-                  countryOrigin,
-                  firstLanguage,
-                  photoUrl: photoUrl || undefined,
                 }}
               />
             )}
