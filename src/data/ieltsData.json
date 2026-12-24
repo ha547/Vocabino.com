@@ -10048,6 +10048,296 @@
           ]
         }
       ]
+    },
+    {
+      "id": 13,
+      "title": "IELTS Listening Practice Test 13",
+      "parts": [
+        {
+          "part": 1,
+          "script": "Part 1. You will hear a conversation at Harbourview Self-Storage. [pause] Staff: Harbourview Self-Storage. How can I help? Customer: I need a small unit while my flat is being renovated. Staff: How long will you need it? Customer: About three months, starting on 1 June. Staff: Our smallest unit measures two metres by three metres and suits boxes and some furniture. Customer: What is the price? Staff: Seventy-two pounds per month, plus a refundable key deposit of twenty pounds. Customer: Is access available daily? Staff: Yes, from six in the morning until ten at night, seven days a week. Customer: Do you provide packing materials? Staff: We sell boxes and tape at reception, but you arrange your own transport. Customer: What documents are required? Staff: Photo identification and a recent utility bill showing your address. Customer: Where are you? Staff: Unit 8, Dockside Industrial Estate, behind the garden centre. Customer: Can I reserve online? Staff: Yes. Complete the form and pay the first month's charge before collecting your key.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "The customer needs storage while a flat is being ______.",
+              "answer": "renovated"
+            },
+            {
+              "type": "completion",
+              "q": "The expected rental period is ______ months.",
+              "answer": "three | 3"
+            },
+            {
+              "type": "completion",
+              "q": "The rental begins on 1 ______.",
+              "answer": "June"
+            },
+            {
+              "type": "completion",
+              "q": "The unit measures two metres by ______ metres.",
+              "answer": "three | 3"
+            },
+            {
+              "type": "completion",
+              "q": "The monthly charge is seventy-two ______.",
+              "answer": "pounds"
+            },
+            {
+              "type": "completion",
+              "q": "The refundable key deposit is twenty ______.",
+              "answer": "pounds"
+            },
+            {
+              "type": "completion",
+              "q": "Daily access begins at six in the ______.",
+              "answer": "morning"
+            },
+            {
+              "type": "completion",
+              "q": "Packing materials are sold at ______.",
+              "answer": "reception"
+            },
+            {
+              "type": "completion",
+              "q": "Customers must bring photo identification and a utility ______.",
+              "answer": "bill"
+            },
+            {
+              "type": "completion",
+              "q": "The facility is in Dockside Industrial ______.",
+              "answer": "Estate"
+            }
+          ]
+        },
+        {
+          "part": 2,
+          "script": "Part 2. A council officer describes improvements to the Meadowfield walking trail. [pause] Good morning. I'm Sarah Mills from the parks department. The Meadowfield trail follows the old canal for nearly four kilometres. The main entrance is beside the stone bridge on Mill Lane. A second access point is near the community garden. New signs have been installed at every junction, and each sign displays the distance to the next rest point. There are three resting areas. The first has benches and drinking water, the second has a covered picnic table, and the final one has bicycle stands. The surface has been repaired along most of the trail, but a short section near the eastern field remains uneven. Wheelchair users may prefer the western entrance, where the path is wider. Dogs are welcome but must be kept on a lead near the wildlife pond. Fishing is not permitted because the pond is a protected habitat. A guided nature walk takes place on the first Sunday of each month. It begins at nine thirty outside the community garden gate. Maps are free from the council office or can be downloaded from our website. Please take rubbish home with you.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "How long is the Meadowfield trail?",
+              "options": [
+                "Nearly two kilometres",
+                "Nearly three kilometres",
+                "Nearly four kilometres",
+                "Nearly five kilometres"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "Where is the main entrance?",
+              "options": [
+                "Beside the stone bridge",
+                "At the eastern field",
+                "Inside the council office",
+                "Near the wildlife pond"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "mcq",
+              "q": "What is provided at the second resting area?",
+              "options": [
+                "Drinking water",
+                "A covered picnic table",
+                "Bicycle stands",
+                "A playground"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "Which entrance is recommended for wheelchair users?",
+              "options": [
+                "The eastern entrance",
+                "The western entrance",
+                "The canal entrance",
+                "The garden's rear gate"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "Why is fishing prohibited in the pond?",
+              "options": [
+                "The water is too shallow",
+                "It is a protected habitat",
+                "The pond is privately owned",
+                "The fish are being counted"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "completion",
+              "q": "The canal trail has three resting ______.",
+              "answer": "areas"
+            },
+            {
+              "type": "completion",
+              "q": "The uneven section is near the eastern ______.",
+              "answer": "field"
+            },
+            {
+              "type": "completion",
+              "q": "Dogs must be kept on a ______ near the pond.",
+              "answer": "lead"
+            },
+            {
+              "type": "completion",
+              "q": "The guided walk begins at nine ______.",
+              "answer": "thirty"
+            },
+            {
+              "type": "completion",
+              "q": "Free maps can be collected from the council ______.",
+              "answer": "office"
+            }
+          ]
+        },
+        {
+          "part": 3,
+          "script": "Part 3. Two students, Farah and Luke, discuss a business studies assignment on independent food shops. [pause] Luke: What will our case study examine? Farah: How small food shops compete with large supermarkets. Luke: Let's focus on customer service and product choice rather than every aspect of business. Farah: I contacted six shops, and four owners are willing to participate. Luke: How will we collect information? Farah: Short interviews with owners and observations of the products on display. We should visit at different times because the selection may change during the day. Luke: Can we ask for sales figures? Farah: One owner said the figures are commercially sensitive, so they should not be essential to the study. Luke: What about customer opinions? Farah: We can offer a voluntary questionnaire, but must not interrupt people in a hurry. Luke: Which limitation should we mention? Farah: All four participating shops are near the town centre, so our conclusions may not apply to rural businesses. Luke: Who will prepare the interview questions? Farah: I'll do that. Could you organise the observation notes? Luke: Yes. We also need a consent form for each owner. The project outline is due on 9 September. The final presentation is on 22 October.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "What is the main focus of the assignment?",
+              "options": [
+                "How independent food shops compete with supermarkets",
+                "How supermarkets select suppliers",
+                "The history of food production",
+                "The cost of opening a restaurant"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "mcq",
+              "q": "How many shop owners have agreed to participate?",
+              "options": [
+                "Two",
+                "Three",
+                "Four",
+                "Six"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "Why will sales figures not be essential?",
+              "options": [
+                "The owners consider them commercially sensitive",
+                "The figures are held by the council",
+                "The students cannot use numbers",
+                "The shops do not record sales"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "mcq",
+              "q": "Which weakness in the sample do the students acknowledge?",
+              "options": [
+                "All participating shops are near the town centre",
+                "The shops sell identical products",
+                "No owners agreed to interviews",
+                "The survey includes only supermarkets"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "mcq",
+              "q": "What will Luke organise?",
+              "options": [
+                "Interview questions",
+                "Consent forms",
+                "Observation notes",
+                "The final presentation"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "completion",
+              "q": "The study will focus on customer service and product ______.",
+              "answer": "choice"
+            },
+            {
+              "type": "completion",
+              "q": "The students plan to interview shop ______.",
+              "answer": "owners"
+            },
+            {
+              "type": "completion",
+              "q": "They will visit shops at different times during the ______.",
+              "answer": "day"
+            },
+            {
+              "type": "completion",
+              "q": "Each participating owner will receive a consent ______.",
+              "answer": "form"
+            },
+            {
+              "type": "completion",
+              "q": "The project outline is due on 9 ______.",
+              "answer": "September"
+            }
+          ]
+        },
+        {
+          "part": 4,
+          "script": "Part 4. A lecture about acoustic design in public buildings. [pause] Acoustic design shapes indoor spaces so sound is suitable for the activities taking place there. It matters in schools, hospitals, offices and performance venues. In a classroom, excessive reverberation can make a teacher difficult to understand. Reverberation occurs when sound continues to reflect around a room after the original source has stopped. Hard surfaces such as glass and concrete reflect sound strongly, while soft materials absorb some energy. Designers may install acoustic panels on walls or ceilings to reduce unwanted reflections. The position of these panels matters because sound does not reach every part of a room in the same way. Large halls need enough reflection to make music sound full, but not so much that individual notes become unclear. Architects consider ceiling shape, balcony arrangement and floor materials. Noise from outside must also be controlled. Double-glazed windows reduce traffic noise, while entrance lobbies create an additional barrier between busy streets and quiet interiors. Mechanical systems such as ventilation equipment should be selected and maintained to avoid unnecessary noise. After construction, specialists measure how long sound takes to decay and may use speech tests to assess clarity. Feedback from users is also valuable. Good acoustic design combines measurement, material choice and understanding how people use a space.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "Acoustic design makes sound suitable for indoor ______.",
+              "answer": "activities"
+            },
+            {
+              "type": "completion",
+              "q": "Excessive reverberation can make a teacher difficult to ______.",
+              "answer": "understand"
+            },
+            {
+              "type": "completion",
+              "q": "Reverberation occurs when sound continues to ______ around a room.",
+              "answer": "reflect"
+            },
+            {
+              "type": "completion",
+              "q": "Glass and concrete are examples of hard ______.",
+              "answer": "surfaces"
+            },
+            {
+              "type": "completion",
+              "q": "Soft materials absorb some sound ______.",
+              "answer": "energy"
+            },
+            {
+              "type": "completion",
+              "q": "Acoustic panels may be installed on walls or ______.",
+              "answer": "ceilings"
+            },
+            {
+              "type": "completion",
+              "q": "Double-glazed windows reduce ______ noise.",
+              "answer": "traffic"
+            },
+            {
+              "type": "completion",
+              "q": "Entrance lobbies create an additional ______ against outside noise.",
+              "answer": "barrier"
+            },
+            {
+              "type": "completion",
+              "q": "Specialists measure how long sound takes to ______.",
+              "answer": "decay"
+            },
+            {
+              "type": "completion",
+              "q": "Good acoustic design requires understanding how people use a ______.",
+              "answer": "space"
+            }
+          ]
+        }
+      ]
     }
   ],
   "writing": [
