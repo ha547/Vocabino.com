@@ -16,14 +16,14 @@ export function loadProgress(): ProgressState {
     const attempts = { ...(parsed.attempts || {}) };
     // Migrate legacy underscore keys while preserving existing learner progress.
     for (const [key, value] of Object.entries(attempts)) {
-      const match = key.match(/^(reading|listening|writing|speaking)_(\\d+)$/);
+      const match = key.match(/^(reading|listening|writing|speaking)_(\d+)$/);
       if (match) {
         const canonicalKey = `${match[1]}-${match[2]}`;
         if (!attempts[canonicalKey]) attempts[canonicalKey] = value;
       }
     }
     for (const [key, value] of Object.entries(completed)) {
-      const match = key.match(/^(reading|listening|writing|speaking)_(\\d+)$/);
+      const match = key.match(/^(reading|listening|writing|speaking)_(\d+)$/);
       if (match) {
         const canonicalKey = `${match[1]}-${match[2]}`;
         if (completed[canonicalKey] === undefined) completed[canonicalKey] = value;
