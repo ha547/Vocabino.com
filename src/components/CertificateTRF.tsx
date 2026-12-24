@@ -99,17 +99,12 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
     completedKeys.some(k => k.startsWith("speaking-"))
   );
 
-  const getHighestBand = (section: "reading" | "listening" | "writing" | "speaking"): number => {
-    let best = 0;
-    if (initialCandidateDetails?.scores?.[section] !== undefined) {
-      best = initialCandidateDetails.scores[section]!;
-    }
+  const getHighestBand = (section: "reading" | "listening" | "writing" | "speaking"): number | null => {
+    let best: number | null = initialCandidateDetails?.scores?.[section] ?? null;
     const attempt = getSectionHighestAttempt(section);
-    if (attempt && attempt.band) {
+    if (attempt?.band) {
       const parsed = parseFloat(attempt.band);
-      if (!isNaN(parsed) && parsed > best) {
-        best = parsed;
-      }
+      if (Number.isFinite(parsed) && (best === null || parsed > best)) best = parsed;
     }
     return best;
   };
@@ -124,7 +119,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
   interface ActiveSkillItem {
     id: "listening" | "reading" | "writing" | "speaking";
     label: string;
-    band: number;
+    band: number | null;
     description: string;
   }
 
@@ -164,6 +159,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
 
   const completedSkillsCount = activeSkills.length;
   const isAllCompleted = activeSkills.length === 4;
+  const isAllScored = isAllCompleted && activeSkills.every(skill => skill.band !== null);
   const hasCompletedAny = activeSkills.length > 0;
   const completedSkillNames: string[] = activeSkills.map(s => s.label);
 
@@ -180,11 +176,10 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
 
 
   // Calculate an estimated practice band using the IELTS rounding convention
-  const calculateOverall = (): number => {
-    if (activeSkills.length === 0) return 0.0;
-    if (activeSkills.length === 1) return activeSkills[0].band;
-
-    const avg = activeSkills.reduce((a, b) => a + b.band, 0) / activeSkills.length;
+  const calculateOverall = (): number | null => {
+    if (!isAllScored) return null;
+    const scoredBands = activeSkills.map(skill => skill.band as number);
+    const avg = scoredBands.reduce((sum, band) => sum + band, 0) / scoredBands.length;
     const decimal = avg - Math.floor(avg);
     if (decimal < 0.25) return Math.floor(avg);
     if (decimal < 0.75) return Math.floor(avg) + 0.5;
@@ -200,19 +195,19 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
     testDate,
     centreNumber,
     {
-      listening: listeningBand,
-      reading: readingBand,
-      writing: writingBand,
-      speaking: speakingBand
+      listening: listeningBand ?? 0,
+      reading: readingBand ?? 0,
+      writing: writingBand ?? 0,
+      speaking: speakingBand ?? 0
     }
   );
-  const trfNumber = isAllCompleted ? trfSecurityData.trfNumber : "";
+  const trfNumber = isAllScored ? trfSecurityData.trfNumber : "";
   const candidateNumber = candidateId.trim() ? candidateId.trim().toUpperCase() : "LOCAL-PRACTICE";
 
 
   // Automatically register issued certificate in repository whenever state updates
   useEffect(() => {
-    if (!isAllCompleted || !trfNumber) return;
+    if (!isAllScored || overallBand === null || !trfNumber) return;
     registerIssuedCertificate({
       candidateName,
       candidateId,
@@ -664,7 +659,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
                   <div key={skill.id} className="rounded-xl border border-slate-200 p-4">
                     <div className="flex items-center justify-between gap-2">
                       <span className="font-semibold">{skill.label}</span>
-                      <span className="text-xl font-black text-blue-900">{skill.band.toFixed(1)}</span>
+                      <span className="text-xl font-black text-blue-900">{skill.band === null ? "Not scored" : skill.band.toFixed(1)}</span>
                     </div>
                     <p className="mt-2 text-xs leading-5 text-slate-600">{skill.description}</p>
                   </div>
@@ -675,8 +670,8 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
             )}
             <div className="rounded-xl bg-blue-50 p-4">
               <p className="text-xs font-semibold uppercase text-blue-800">{isAllCompleted ? "Estimated four-skill practice average" : "Partial module summary"}</p>
-              <p className="mt-1 text-3xl font-black text-blue-950">{isAllCompleted && overallBand > 0 ? overallBand.toFixed(1) : "Not available"}</p>
-              <p className="mt-1 text-xs text-blue-900">{isAllCompleted ? "This estimate is calculated from four recorded practice attempts. It is not an official IELTS band score." : "Complete all four skills to calculate a combined practice estimate."}</p>
+              <p className="mt-1 text-3xl font-black text-blue-950">{isAllScored && overallBand !== null && overallBand > 0 ? overallBand.toFixed(1) : "Not available"}</p>
+              <p className="mt-1 text-xs text-blue-900">{isAllScored ? "This estimate is calculated from four recorded practice attempts. It is not an official IELTS band score." : "Complete all four skills and run the required evaluations to calculate a combined practice estimate."}</p>
             </div>
           </section>
 
