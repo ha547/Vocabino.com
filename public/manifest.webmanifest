@@ -1,0 +1,18 @@
+{
+  "name": "Vocabino — IELTS Academic Practice",
+  "short_name": "Vocabino",
+  "description": "IELTS Academic Reading, Listening, Writing and Speaking practice.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#0b2548",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
