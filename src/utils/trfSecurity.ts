@@ -8,15 +8,9 @@
 export interface CandidateTrfDetails {
   candidateName: string;
   candidateId: string;
-  dob: string;
-  sex: "M" | "F";
-  countryOrigin: string;
-  nationality: string;
-  firstLanguage: string;
   centreNumber: string;
-  testDate: string; // e.g. "05/SEP/2026"
-  candidateNumber: string;
-  photoUrl?: string;
+  testDate: string;
+  candidateNumber?: string;
   scores: {
     listening: number;
     reading: number;
