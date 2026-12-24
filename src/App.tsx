@@ -327,6 +327,10 @@ export default function App() {
             <a href="/about.html" className="hover:text-slate-900">About</a>
             <a href="/privacy-policy.html" className="hover:text-slate-900">Privacy</a>
             <a href="/terms.html" className="hover:text-slate-900">Terms</a>
+            <a href="/ielts-academic-reading-guide.html" className="hover:text-slate-900">Reading Guide</a>
+            <a href="/ielts-academic-listening-guide.html" className="hover:text-slate-900">Listening Guide</a>
+            <a href="/ielts-academic-writing-guide.html" className="hover:text-slate-900">Writing Guide</a>
+            <a href="/ielts-speaking-guide.html" className="hover:text-slate-900">Speaking Guide</a>
           </div>
 
           <div className="flex flex-col sm:flex-row items-center justify-between gap-3 pt-3 border-t border-slate-100">
