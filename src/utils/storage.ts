@@ -11,7 +11,25 @@ export function loadProgress(): ProgressState {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (!raw) return { completed: {}, attempts: {} };
-    return JSON.parse(raw);
+    const parsed = JSON.parse(raw) as Partial<ProgressState>;
+    const completed = { ...(parsed.completed || {}) };
+    const attempts = { ...(parsed.attempts || {}) };
+    // Migrate legacy underscore keys while preserving existing learner progress.
+    for (const [key, value] of Object.entries(attempts)) {
+      const match = key.match(/^(reading|listening|writing|speaking)_(\\d+)$/);
+      if (match) {
+        const canonicalKey = `${match[1]}-${match[2]}`;
+        if (!attempts[canonicalKey]) attempts[canonicalKey] = value;
+      }
+    }
+    for (const [key, value] of Object.entries(completed)) {
+      const match = key.match(/^(reading|listening|writing|speaking)_(\\d+)$/);
+      if (match) {
+        const canonicalKey = `${match[1]}-${match[2]}`;
+        if (completed[canonicalKey] === undefined) completed[canonicalKey] = value;
+      }
+    }
+    return { completed, attempts };
   } catch {
     return { completed: {}, attempts: {} };
   }
@@ -31,7 +49,7 @@ export function saveAttempt(attempt: UserTestAttempt): void {
 
 export function getAttempt(section: TestSection, testId: number): UserTestAttempt | undefined {
   const current = loadProgress();
-  return current.attempts[`${section}-${testId}`];
+  return current.attempts[`${section}-${testId}`] || current.attempts[`${section}_${testId}`];
 }
 
 /**
