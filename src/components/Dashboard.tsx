@@ -32,6 +32,7 @@ import {
   User
 } from "lucide-react";
 import { motion } from "motion/react";
+import { fullIeltsTests } from "../data/fullTestsData";
 
 interface DashboardProps {
   database: IeltsDatabase;
@@ -71,8 +72,10 @@ export const Dashboard: React.FC<DashboardProps> = ({
   };
 
   const completedCount = Object.keys(progress.completed).length;
-  const totalCount = 80;
-  const overallPercentage = Math.round((completedCount / totalCount) * 100);
+  const totalCount = database.reading.length + database.listening.length + database.writing.length + database.speaking.length;
+  const fullMockCount = fullIeltsTests.length;
+  const visibleCompletedCount = Math.min(completedCount, totalCount);
+  const overallPercentage = totalCount ? Math.round((visibleCompletedCount / totalCount) * 100) : 0;
 
   const sectionsInfo: {
     key: TestSection;
@@ -92,7 +95,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
       color: "border-slate-200 bg-white hover:border-slate-400 hover:shadow-md",
       badgeColor: "bg-slate-100 text-slate-800 border-slate-200",
       time: "60 mins • 3 passages • 40 Qs",
-      description: "Original academic-style reading passages, TFNG, matching headings, and sentence completions with instant answer analysis.",
+      description: "Two curated academic reading sets with multiple-choice, TRUE/FALSE/NOT GIVEN and completion questions.",
       count: database.reading.length,
       highlight: "Split-view passage & question layout",
     },
@@ -103,7 +106,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
       color: "border-slate-200 bg-white hover:border-slate-400 hover:shadow-md",
       badgeColor: "bg-slate-100 text-slate-800 border-slate-200",
       time: "30 mins • 4 parts • 40 Qs",
-      description: "High-clarity audio simulations ranging from daily social dialogues to university tutorials with auto-scoring.",
+      description: "Twenty listening practice sets with scripted conversations and answer keys.",
       count: database.listening.length,
       highlight: "Chronological audio playback engine",
     },
@@ -193,7 +196,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
             </h1>
 
             <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-2xl">
-              Engineered for high-stakes test takers aiming for Band 7.5+. Practice with <strong>80 practice activities</strong> across Reading, Listening, Writing, and Speaking, plus <strong>20 four-skill practice simulations</strong> with live speech analysis and downloadable practice reports.
+              Build your IELTS Academic skills with <strong>{totalCount} published practice activities</strong> across four skills and <strong>{fullMockCount} four-skill practice simulations</strong>. Practice scores and automated feedback are learning estimates, not official IELTS results.
             </p>
 
             {/* CTAs - BEAUTIFUL, MODERN BUTTONS WITH REFINED SHADOWS & HOVER STATES */}
@@ -208,7 +211,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                   <span className="flex h-6 w-6 items-center justify-center rounded-lg bg-white/10 ring-1 ring-white/20 group-hover:rotate-6 transition-transform">
                     <Layers className="h-4 w-4 text-amber-400" />
                   </span>
-                  <span className="tracking-wide">Start 20 Full Mock Tests</span>
+                  <span className="tracking-wide">Start {fullMockCount} Full Mock Tests</span>
                   <ArrowRight className="h-4 w-4 text-amber-400 group-hover:translate-x-1 transition-transform" />
                 </motion.button>
               )}
@@ -259,9 +262,9 @@ export const Dashboard: React.FC<DashboardProps> = ({
 
               <div className="border-l border-slate-200 pl-3">
                 <div className="flex items-center gap-1 text-slate-900 font-black text-xl sm:text-2xl tracking-tight">
-                  <span>80 Activities</span>
+                  <span>{totalCount} Activities</span>
                 </div>
-                <p className="text-[11px] sm:text-xs text-slate-500 font-medium">20 practice activities per skill</p>
+                <p className="text-[11px] sm:text-xs text-slate-500 font-medium">Reading {database.reading.length} · Listening {database.listening.length} · Writing {database.writing.length} · Speaking {database.speaking.length}</p>
               </div>
 
               <div className="border-l border-slate-200 pl-3">
@@ -353,18 +356,18 @@ export const Dashboard: React.FC<DashboardProps> = ({
             <div className="flex items-center gap-2">
               <h2 className="text-xl sm:text-2xl font-black text-slate-900">Core Skill Practice Hub</h2>
               <span className="rounded-full bg-blue-100 px-2.5 py-0.5 text-xs font-bold text-blue-800">
-                80 Tests Total
+                {totalCount} Activities
               </span>
             </div>
             <p className="text-xs text-slate-500 mt-0.5">
-              Choose a section to practice individual 20-activity practice banks with timed practice and answer feedback
+              Choose a section to explore the published practice activities for that skill
             </p>
           </div>
 
           <div className="flex items-center gap-2">
             <span className="text-xs font-bold text-slate-600">Progress:</span>
             <span className="rounded-md bg-slate-100 px-2 py-1 text-xs font-bold text-slate-800">
-              {completedCount}/80 completed ({overallPercentage}%)
+              {visibleCompletedCount}/{totalCount} completed ({overallPercentage}%)
             </span>
           </div>
         </div>
@@ -440,15 +443,15 @@ export const Dashboard: React.FC<DashboardProps> = ({
               Complete Computer-Delivered Exam Simulation
             </div>
             <h3 className="text-2xl sm:text-3xl font-black text-white leading-tight">
-              20 Full Academic IELTS Mock Tests with AI Scoring
+              {fullMockCount} Four-Skill Practice Simulations
             </h3>
             <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-              Experience the full 2 hour 45 minute exam: <strong>Listening (40 Qs) → Reading (40 Qs) → Writing (Tasks 1 & 2) → Speaking (Parts 1-3)</strong>. 
+              Complete a timed four-skill practice sequence: <strong>Listening (40 Qs) → Reading (40 Qs) → Writing (Tasks 1 & 2) → Speaking (Parts 1-3)</strong>. 
               Scores are automatically recorded from your highest achieved attempt and included in your Vocabino practice report.
             </p>
             <div className="flex flex-wrap items-center gap-4 text-xs text-amber-300 font-semibold pt-1">
               <span className="flex items-center gap-1"><Check className="h-3.5 w-3.5 text-emerald-400" /> Timed practice sessions</span>
-              <span className="flex items-center gap-1"><Check className="h-3.5 w-3.5 text-emerald-400" /> Speech & Essay AI Feedback</span>
+              <span className="flex items-center gap-1"><Check className="h-3.5 w-3.5 text-emerald-400" /> Automated writing and speaking feedback (estimate)</span>
               <span className="flex items-center gap-1"><Check className="h-3.5 w-3.5 text-emerald-400" /> Non-Editable Highest Scores</span>
             </div>
           </div>
@@ -462,7 +465,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 className="group flex items-center justify-center gap-2 rounded-2xl bg-amber-400 hover:bg-amber-300 px-7 py-4 text-sm font-black text-slate-950 shadow-md transition-all cursor-pointer"
               >
                 <Layers className="h-4 w-4 group-hover:rotate-6 transition-transform" />
-                <span>Browse 20 Full Tests</span>
+                <span>Browse {fullMockCount} Full Tests</span>
                 <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
               </motion.button>
             )}
@@ -566,7 +569,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
       <section className="space-y-4">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <div>
-            <h2 className="text-xl font-bold text-slate-900">All 80 Practice Tests Directory</h2>
+            <h2 className="text-xl font-bold text-slate-900">All {totalCount} Published Practice Activities</h2>
             <p className="text-xs text-slate-500">Filter by skill section or search by academic topic</p>
           </div>
 
