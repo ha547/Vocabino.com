@@ -80,7 +80,7 @@ export function resetSectionProgress(section: TestSection): void {
   try {
     const current = loadProgress();
     Object.keys(current.completed).forEach(key => {
-      if (key.startsWith(`${section}-`)) {
+      if (key.startsWith(`${section}-`) || key.startsWith(`${section}_`)) {
         delete current.completed[key];
         delete current.attempts[key];
       }
