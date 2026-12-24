@@ -611,7 +611,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                           : "bg-emerald-50 text-emerald-800 border border-emerald-200"
                       }`}
                     >
-                      {t.section} #{t.id}
+                      {t.section} Test {t.id}
                     </span>
                     {isDone && (
                       <span className="flex items-center gap-1 text-[11px] font-bold text-emerald-600">
