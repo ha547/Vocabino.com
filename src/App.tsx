@@ -343,7 +343,7 @@ export default function App() {
                 Created & Owned by Hamid Ali (IIUI)
               </button>
             </div>
-            <span>80 Practice Tests • 20 Full Mock Simulations • 110+ High-Engagement Stories • YouTube Search Trends</span>
+            <span>80 Practice Tests • 20 Full Mock Simulations • Learning Resources • YouTube Video Search</span>
           </div>
         </div>
       </footer>
