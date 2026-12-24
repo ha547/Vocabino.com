@@ -31,6 +31,11 @@ export const PromotionsView: React.FC = () => {
     } else {
       renderAd();
     }
+    return () => {
+      if (script.dataset.vocabinoPromotions === "true") {
+        script.remove();
+      }
+    };
   }, []);
 
   return (
