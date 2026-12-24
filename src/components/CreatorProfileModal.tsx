@@ -114,10 +114,10 @@ export const CreatorProfileModal: React.FC<CreatorProfileModalProps> = ({
             {/* Biography Narrative */}
             <div className="space-y-3.5 text-sm sm:text-[15px] leading-relaxed text-slate-600">
               <p>
-                <strong className="text-slate-900 font-bold">Hamid Ali</strong> is a Pakistani developer, IELTS educator, writer and researcher associated with the <strong className="text-slate-900">International Islamic University Islamabad (IIUI)</strong>. Born in 2003, he has combined his interests in <span className="font-bold text-slate-800">English language, education, literature and technology</span> to develop digital learning solutions for students.
+                <strong className="text-slate-900 font-bold">Hamid Ali</strong> is a Pakistani developer, IELTS educator, writer and researcher associated with the <strong className="text-slate-900">International Islamic University Islamabad (IIUI)</strong>. He combines his interests in <span className="font-bold text-slate-800">English language, education, literature and technology</span> to develop digital learning solutions for students.
               </p>
               <p>
-                He is the <strong className="text-blue-900 font-extrabold">creator and developer of this IELTS testing platform (Vocabino)</strong>, an independent educational technology project designed to provide students worldwide with a structured environment for authentic IELTS practice and computer-delivered examination simulations.
+                He is the <strong className="text-blue-900 font-extrabold">creator and developer of this IELTS testing platform (Vocabino)</strong>, an independent educational technology project designed to provide students worldwide with a structured environment for IELTS-style practice and computer-based learning activities.
               </p>
               <p>
                 Alongside technology and education, Hamid Ali has developed a body of literary work. He is the author of <em className="text-slate-900 font-semibold">A Day Below the Line</em>, <em className="text-slate-900 font-semibold">The Lost Happiness</em>, <em className="text-slate-900 font-semibold">Factual Shift to Adventures</em> and other literary and educational works.
