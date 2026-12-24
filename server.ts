@@ -778,9 +778,7 @@ Return ONLY raw JSON.`;
     );
 
     res.status(500).json({
-      error:
-        err.message ||
-        "Failed to process audio recording.",
+      error: "Failed to process audio recording.",
     });
   }
 });
