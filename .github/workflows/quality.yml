@@ -33,6 +33,11 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Dependency security report
+        run: |
+          npm audit --json > npm-audit.json || true
+          node -e 'const report = require("./npm-audit.json"); for (const [name, item] of Object.entries(report.vulnerabilities || {})) console.log(JSON.stringify({ name, severity: item.severity, range: item.range, via: item.via.map(v => typeof v === "string" ? v : v.title), fixAvailable: item.fixAvailable }));'
+
       - name: TypeScript check
         run: npm run lint
 
