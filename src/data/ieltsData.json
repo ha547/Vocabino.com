@@ -11788,6 +11788,296 @@
           ]
         }
       ]
+    },
+    {
+      "id": 19,
+      "title": "IELTS Listening Practice Test 19",
+      "parts": [
+        {
+          "part": 1,
+          "script": "Leila phones the Riverside Theatre to volunteer during its autumn season. It opens on 12 September and runs for eight weeks. Volunteers are needed on Thursday and Saturday evenings. A normal shift begins at six thirty and finishes at ten. New volunteers attend induction on 5 September at half past two in Studio B, reached through the side entrance on Mill Lane. Volunteers wear dark trousers and a plain shirt; badges are provided. Travel expenses cannot be reimbursed, but a light meal is available during the interval. Leila has helped at a school concert, so she joins the audience welcome team. A handbook will be emailed. Anyone unable to attend must notify the duty manager at least twenty-four hours in advance. The volunteer office number is 01632 447820.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "Leila wants to volunteer at the Riverside ______.",
+              "answer": "Theatre"
+            },
+            {
+              "type": "completion",
+              "q": "The autumn season opens on 12 ______.",
+              "answer": "September"
+            },
+            {
+              "type": "completion",
+              "q": "The season continues for ______ weeks.",
+              "answer": "eight | 8"
+            },
+            {
+              "type": "completion",
+              "q": "Volunteers are needed on Thursday and ______ evenings.",
+              "answer": "Saturday"
+            },
+            {
+              "type": "completion",
+              "q": "A normal shift starts at six ______.",
+              "answer": "thirty"
+            },
+            {
+              "type": "completion",
+              "q": "The induction session is held in Studio ______.",
+              "answer": "B"
+            },
+            {
+              "type": "completion",
+              "q": "The side entrance is on ______ Lane.",
+              "answer": "Mill"
+            },
+            {
+              "type": "completion",
+              "q": "Volunteers should wear dark trousers and a plain ______.",
+              "answer": "shirt"
+            },
+            {
+              "type": "completion",
+              "q": "Leila joins the audience ______ team.",
+              "answer": "welcome"
+            },
+            {
+              "type": "completion",
+              "q": "Absences must be reported twenty-four hours in ______.",
+              "answer": "advance"
+            }
+          ]
+        },
+        {
+          "part": 2,
+          "script": "Welcome to Northpoint Coastal Discovery Centre. It is open Tuesday to Sunday, nine in the morning until five in the afternoon, and closed Mondays for maintenance. The ground-floor gallery introduces local sea habitats; the upper floor explores historic fishing communities. Families collect a free activity sheet at reception. A short film is shown in the Harbour Room every hour, beginning at twenty past. The outdoor viewing platform is accessible by lift; check the wind notice before going outside. The café serves hot meals until two thirty and drinks until four thirty. School groups must book ten working days before arrival. Coaches use marked bays beside the eastern gate, not the public car park. Photography is permitted, but flash must be switched off in galleries. Staff-led rock-pool visits take place Fridays at eleven, subject to safe sea conditions. Return borrowed audio guides to reception.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "On which day is the centre closed?",
+              "options": [
+                "Sunday",
+                "Monday",
+                "Tuesday",
+                "Friday"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "What can visitors find on the upper floor?",
+              "options": [
+                "A sea-habitat gallery",
+                "An exhibition about fishing communities",
+                "A children's play area",
+                "A café"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "Where are free activity sheets available?",
+              "options": [
+                "At reception",
+                "In the Harbour Room",
+                "At the viewing platform",
+                "In the café"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "mcq",
+              "q": "When does the short film begin each hour?",
+              "options": [
+                "At ten past",
+                "At twenty past",
+                "At half past",
+                "At fifty past"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "Where should coaches park?",
+              "options": [
+                "In the public car park",
+                "Beside the western entrance",
+                "In marked bays by the eastern gate",
+                "Outside the café"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "completion",
+              "q": "The centre opens at nine in the ______.",
+              "answer": "morning"
+            },
+            {
+              "type": "completion",
+              "q": "Hot food is available until two ______.",
+              "answer": "thirty"
+            },
+            {
+              "type": "completion",
+              "q": "School groups should book before their ______.",
+              "answer": "arrival"
+            },
+            {
+              "type": "completion",
+              "q": "Photography is allowed, but camera ______ must be off.",
+              "answer": "flash"
+            },
+            {
+              "type": "completion",
+              "q": "Borrowed audio guides should be returned to ______.",
+              "answer": "reception"
+            }
+          ]
+        },
+        {
+          "part": 3,
+          "script": "Maya and Daniel are planning a university study of how sleep affects vocabulary learning. They first intended to recruit sixty participants, but their tutor recommends a pilot with twenty-four students. Each participant learns unfamiliar words in the evening and completes a recall task the following morning. Maya suggests words from several languages, but Daniel notes participants may already recognise some. They choose invented words with consistent pronunciation rules. Vocabulary is divided into two groups: one reviewed immediately before sleep, the other earlier in the evening. Sleep duration is recorded in a short diary rather than a phone application, because not everyone wants to share personal device data. Their tutor asks them to control room temperature and keep testing instructions identical. Maya prepares word lists and consent forms. Daniel designs the recall sheet and organises the data table. They plan the pilot for the first week of November and will discuss findings at a seminar on 18 November.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "How many participants does the tutor recommend?",
+              "options": [
+                "12",
+                "24",
+                "40",
+                "60"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "Why reject words from several languages?",
+              "options": [
+                "They are difficult to pronounce",
+                "Participants may already know some",
+                "There are not enough recordings",
+                "The tutor forbids them"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "What vocabulary will be used?",
+              "options": [
+                "Invented words",
+                "Technical abbreviations",
+                "Names of cities",
+                "Textbook words"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "mcq",
+              "q": "Why record sleep in a diary?",
+              "options": [
+                "It is quicker to analyse",
+                "It avoids collecting personal device data",
+                "It measures room temperature",
+                "It sends reminders"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "What must remain identical during testing?",
+              "options": [
+                "Participants' bedtime",
+                "Seminar length",
+                "Testing instructions",
+                "Students' word lists"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "completion",
+              "q": "The recall task takes place the following ______.",
+              "answer": "morning"
+            },
+            {
+              "type": "completion",
+              "q": "The vocabulary is divided into two ______.",
+              "answer": "groups"
+            },
+            {
+              "type": "completion",
+              "q": "The students will control room ______.",
+              "answer": "temperature"
+            },
+            {
+              "type": "completion",
+              "q": "Maya prepares the consent ______.",
+              "answer": "forms"
+            },
+            {
+              "type": "completion",
+              "q": "The seminar takes place on 18 ______.",
+              "answer": "November"
+            }
+          ]
+        },
+        {
+          "part": 4,
+          "script": "This lecture examines pollinator corridors in towns and cities. Bees, hoverflies and butterflies need food throughout the growing season, but urban green spaces are separated by roads and buildings. A corridor connects small habitats so insects can move between them. Councils may plant native wildflowers along road verges, railway edges and public-park borders. Native species are preferred because local insects have evolved alongside them. A successful plan includes flowers blooming at different times, providing continuous nectar and pollen. Organisers should avoid pesticides and leave bare soil for ground-nesting bees. Gardeners can create shallow water stations with stones providing safe landing places. Before work begins, teams map green spaces and identify barriers such as busy roads. They agree maintenance responsibilities with landowners. Monitoring can count visits to selected flowers and record insect groups. Results should be collected at the same sites in comparable weather. Corridors cannot solve habitat loss alone, but improve connectivity alongside larger protected areas.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "Pollinators need food throughout the growing ______.",
+              "answer": "season"
+            },
+            {
+              "type": "completion",
+              "q": "A corridor links separate urban ______.",
+              "answer": "habitats"
+            },
+            {
+              "type": "completion",
+              "q": "Councils may plant flowers along road ______.",
+              "answer": "verges"
+            },
+            {
+              "type": "completion",
+              "q": "Flowers should bloom at different ______.",
+              "answer": "times"
+            },
+            {
+              "type": "completion",
+              "q": "A continuous supply of nectar and ______ is important.",
+              "answer": "pollen"
+            },
+            {
+              "type": "completion",
+              "q": "Bare ______ should remain for ground-nesting bees.",
+              "answer": "soil"
+            },
+            {
+              "type": "completion",
+              "q": "Stones provide safe landing ______ at water stations.",
+              "answer": "places"
+            },
+            {
+              "type": "completion",
+              "q": "Teams identify barriers such as busy ______.",
+              "answer": "roads"
+            },
+            {
+              "type": "completion",
+              "q": "Monitoring may count visits to selected ______.",
+              "answer": "flowers"
+            },
+            {
+              "type": "completion",
+              "q": "Corridors complement larger protected ______.",
+              "answer": "areas"
+            }
+          ]
+        }
+      ]
     }
   ],
   "writing": [
