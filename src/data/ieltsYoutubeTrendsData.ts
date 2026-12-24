@@ -11,15 +11,15 @@ export interface IeltsTrendingTopic {
 
 export const IELTS_TRENDING_CATEGORIES = [
   "All Categories",
-  "Speaking Band 9",
+  "Speaking Examples",
   "Writing Task 2",
   "Writing Task 1",
   "Reading Techniques",
   "Listening 40/40",
-  "Cambridge Full Tests",
-  "Examiner Scoring",
+  "Published Practice Book Walkthroughs",
+  "Assessment Criteria",
   "Vocabulary & Idioms",
-  "Grammar for Band 8+"
+  "Grammar & Vocabulary"
 ] as const;
 
 export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
@@ -27,10 +27,10 @@ export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
   {
     id: "spk-1",
     rank: 1,
-    title: "Speaking Band 9 Mock Test with British Council Senior Examiner",
-    query: "IELTS Speaking Band 9 Mock Test with Examiner",
-    category: "Speaking Band 9",
-    keyFocus: "Full Part 1, 2, and 3 authentic test with real-time scoring breakdown",
+    title: "Speaking Examples Mock Test with British Council Senior Examiner",
+    query: "IELTS Speaking Examples Mock Test with Examiner",
+    category: "Speaking Examples",
+    keyFocus: "Sample prompts and explanations for all three speaking parts.",
     image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=600&q=80",
     recommendedFor: "All Candidates"
   },
@@ -39,7 +39,7 @@ export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
     rank: 2,
     title: "Speaking Part 2 Cue Card: How to Speak for 2 Minutes Without Pausing",
     query: "IELTS Speaking Part 2 Cue Card 2 minutes fluency tips",
-    category: "Speaking Band 9",
+    category: "Speaking Examples",
     keyFocus: "1-minute prep method using past-present-future storytelling structure",
     image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80",
     recommendedFor: "Part 2 Fluency"
@@ -49,7 +49,7 @@ export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
     rank: 3,
     title: "Part 3 Abstract Discussion: The IDEA Formula for Band 9",
     query: "IELTS Speaking Part 3 high band answers formula",
-    category: "Speaking Band 9",
+    category: "Speaking Examples",
     keyFocus: "Handling difficult philosophical, societal, and technological questions",
     image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80",
     recommendedFor: "Band 7.5 to 9.0"
@@ -59,7 +59,7 @@ export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
     rank: 4,
     title: "Natural English Idioms and Collocations for Speaking (No Slang)",
     query: "IELTS Speaking idiomatic expressions band 9 Keith",
-    category: "Speaking Band 9",
+    category: "Speaking Examples",
     keyFocus: "Phrasal verbs, informal academic collocations, natural discourse markers",
     image: "https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=600&q=80",
     recommendedFor: "Vocabulary Boost"
@@ -69,7 +69,7 @@ export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
     rank: 5,
     title: "How to Stop Saying 'Umm' and Hesitating in IELTS Speaking",
     query: "How to stop hesitating in IELTS Speaking fluency drills",
-    category: "Speaking Band 9",
+    category: "Speaking Examples",
     keyFocus: "Filler eradication, shadow speaking technique, intonation linking",
     image: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=600&q=80",
     recommendedFor: "Overcoming Anxiety"
@@ -79,7 +79,7 @@ export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
     rank: 6,
     title: "Latest 2026 IELTS Speaking Cue Cards & Forecast Questions",
     query: "IELTS Speaking actual questions and answers 2026",
-    category: "Speaking Band 9",
+    category: "Speaking Examples",
     keyFocus: "Recently reported candidate prompts from India, Vietnam, and Iran",
     image: "https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=600&q=80",
     recommendedFor: "Exam Week Prep"
@@ -89,7 +89,7 @@ export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
     rank: 7,
     title: "Speaking Part 1: How to Answer Naturally Without Short Answers",
     query: "IELTS Speaking Part 1 questions and band 9 answers",
-    category: "Speaking Band 9",
+    category: "Speaking Examples",
     keyFocus: "3-sentence expansion formula for hobbies, hometown, work, and studies",
     image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80",
     recommendedFor: "Quick Scoring"
@@ -99,7 +99,7 @@ export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
     rank: 8,
     title: "English Pronunciation & Accent in IELTS: What Actually Counts",
     query: "IELTS Speaking pronunciation score criteria connected speech",
-    category: "Speaking Band 9",
+    category: "Speaking Examples",
     keyFocus: "Intonation curves, sentence stress, weak forms, and clarity",
     image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=600&q=80",
     recommendedFor: "Pronunciation 9.0"
@@ -109,7 +109,7 @@ export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
     rank: 9,
     title: "Speaking Band 6.0 vs Band 8.5 Direct Side-by-Side Comparison",
     query: "IELTS Speaking Band 6 vs Band 8 comparison video",
-    category: "Speaking Band 9",
+    category: "Speaking Examples",
     keyFocus: "Hear exact difference in lexical choice, speed, and grammatical range",
     image: "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=600&q=80",
     recommendedFor: "Diagnostic Review"
@@ -119,7 +119,7 @@ export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
     rank: 10,
     title: "What to Say When You Don't Know Anything About the Speaking Topic",
     query: "What to do if you get an unfamiliar IELTS speaking cue card",
-    category: "Speaking Band 9",
+    category: "Speaking Examples",
     keyFocus: "Hypothetical structures, polite clarification, and pivot phrases",
     image: "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=600&q=80",
     recommendedFor: "Emergency Tactics"
@@ -189,7 +189,7 @@ export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
   {
     id: "wt2-7",
     rank: 7,
-    title: "Top 10 Essay Examples That Actually Convinced Examiners",
+    title: "IELTS Writing Task 2: Sample Essays and Feedback",
     query: "How to write good examples in IELTS Writing Task 2",
     category: "Writing Task 2",
     keyFocus: "Crafting specific, plausible examples instead of fake personal anecdotes",
@@ -396,7 +396,7 @@ export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
     title: "Top 25 Synonym Pairs That Repeatedly Appear on IELTS Reading",
     query: "Top 25 IELTS Reading synonyms and paraphrasing list",
     category: "Reading Techniques",
-    keyFocus: "Recognizing official Cambridge parallel expressions immediately",
+    keyFocus: "Recognising paraphrased expressions in published practice-book passages.",
     image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80",
     recommendedFor: "Synonym Bank"
   },
@@ -507,19 +507,19 @@ export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
   {
     id: "cam-1",
     rank: 1,
-    title: "Cambridge IELTS 19 Academic: Test 1 Full Walkthrough Solved",
+    title: "Cambridge IELTS 19 Academic: Practice Test Walkthrough Search",
     query: "Cambridge IELTS 19 Academic Test 1 full solution explanation",
-    category: "Cambridge Full Tests",
-    keyFocus: "Authentic recent Cambridge papers with question-by-question explanations",
+    category: "Published Practice Book Walkthroughs",
+    keyFocus: "Find third-party walkthroughs for published practice-book passages and check the source.",
     image: "https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&w=600&q=80",
-    recommendedFor: "Official Cambridge"
+    recommendedFor: "Published practice-book resources"
   },
   {
     id: "cam-2",
     rank: 2,
     title: "Cambridge IELTS 18 Academic: Reading Passage 3 Step-by-Step",
     query: "Cambridge IELTS 18 Academic Reading test walkthrough",
-    category: "Cambridge Full Tests",
+    category: "Published Practice Book Walkthroughs",
     keyFocus: "Solving the hardest Cambridge academic texts with expert commentary",
     image: "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=600&q=80",
     recommendedFor: "Reading Practice"
@@ -529,8 +529,8 @@ export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
     rank: 3,
     title: "Cambridge IELTS 17 Listening Full Audio with Answers",
     query: "Cambridge IELTS 17 Listening test with answers and audio",
-    category: "Cambridge Full Tests",
-    keyFocus: "40 audio questions timed exactly to the official test format",
+    category: "Published Practice Book Walkthroughs",
+    keyFocus: "Search for listening practice walkthroughs and explanations.",
     image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=600&q=80",
     recommendedFor: "Listening Practice"
   },
@@ -539,7 +539,7 @@ export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
     rank: 4,
     title: "Computer-Delivered IELTS vs Paper-Based: Which One is Easier?",
     query: "Computer delivered IELTS vs paper based which is better",
-    category: "Cambridge Full Tests",
+    category: "Published Practice Book Walkthroughs",
     keyFocus: "Typing speed, highlight tool, copy-paste feature, and score turnaround",
     image: "https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=600&q=80",
     recommendedFor: "Exam Selection"
@@ -549,7 +549,7 @@ export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
     rank: 5,
     title: "Full 2.5-Hour Real Exam Simulation: Taking a Complete Mock",
     query: "Full IELTS mock test 2 hours real exam conditions simulation",
-    category: "Cambridge Full Tests",
+    category: "Published Practice Book Walkthroughs",
     keyFocus: "Building psychological stamina for the consecutive 4-skill testing battery",
     image: "https://images.unsplash.com/photo-1460518451285-97b6aa326961?auto=format&fit=crop&w=600&q=80",
     recommendedFor: "Pre-Exam Week"
@@ -559,8 +559,8 @@ export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
     rank: 6,
     title: "Cambridge IELTS 19 Academic Writing Tasks 1 & 2 Solved",
     query: "Cambridge 19 Academic writing task 1 and 2 model answers",
-    category: "Cambridge Full Tests",
-    keyFocus: "Full examiner band 9 model answers for the newest test collection",
+    category: "Published Practice Book Walkthroughs",
+    keyFocus: "Search for sample responses and compare them with published assessment descriptors.",
     image: "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=600&q=80",
     recommendedFor: "Model Essays"
   },
@@ -569,7 +569,7 @@ export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
     rank: 7,
     title: "Cambridge IELTS 16 Academic Full Reading Test Analysis",
     query: "Cambridge 16 reading test 1 complete analysis",
-    category: "Cambridge Full Tests",
+    category: "Published Practice Book Walkthroughs",
     keyFocus: "Detailed paragraph-by-paragraph evidence locator walkthrough",
     image: "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=600&q=80",
     recommendedFor: "Error Breakdown"
@@ -579,7 +579,7 @@ export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
     rank: 8,
     title: "The Ultimate Cambridge IELTS Practice Routine: How Many to Do",
     query: "How to use Cambridge IELTS books effectively for self study",
-    category: "Cambridge Full Tests",
+    category: "Published Practice Book Walkthroughs",
     keyFocus: "Why reviewing errors 3 times matters more than doing 50 new tests",
     image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=600&q=80",
     recommendedFor: "Self-Study Strategy"
@@ -591,7 +591,7 @@ export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
     rank: 1,
     title: "Inside the Examiner Room: How the 9 Band Descriptors are Applied",
     query: "IELTS Examiner marking criteria public band descriptors explained",
-    category: "Examiner Scoring",
+    category: "Assessment Criteria",
     keyFocus: "What examiners look for in Task Achievement, Coherence, Lexicon, and Grammar",
     image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80",
     recommendedFor: "Scoring Rubrics"
@@ -601,7 +601,7 @@ export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
     rank: 2,
     title: "The 'Bombastic Vocabulary' Trap: Why Memorized C2 Words Hurt Your Score",
     query: "Why bombastic words decrease IELTS score lexical resource",
-    category: "Examiner Scoring",
+    category: "Assessment Criteria",
     keyFocus: "Using natural academic English instead of archaic or inappropriate synonyms",
     image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80",
     recommendedFor: "Vocabulary Accuracy"
@@ -611,7 +611,7 @@ export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
     rank: 3,
     title: "Enquiry on Results (EOR): When is it Worth Paying for Remarking?",
     query: "IELTS Enquiry on Results EOR remarking success rate",
-    category: "Examiner Scoring",
+    category: "Assessment Criteria",
     keyFocus: "Statistical probability of winning a 0.5 band increase in Writing or Speaking",
     image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=600&q=80",
     recommendedFor: "Score Disputes"
@@ -621,7 +621,7 @@ export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
     rank: 4,
     title: "How Senior Examiners Grade Fluency in Real Time During Speaking",
     query: "How IELTS examiners grade speaking fluency and coherence",
-    category: "Examiner Scoring",
+    category: "Assessment Criteria",
     keyFocus: "The difference between content hesitation vs language search pauses",
     image: "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=600&q=80",
     recommendedFor: "Speaking Rubric"
@@ -631,7 +631,7 @@ export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
     rank: 5,
     title: "Task Achievement Demystified: Why Good Essays Fail at Band 6.5",
     query: "IELTS Task Achievement band 9 criteria fully answering all parts",
-    category: "Examiner Scoring",
+    category: "Assessment Criteria",
     keyFocus: "Failing to address all parts of prompt or presenting unsupported claims",
     image: "https://images.unsplash.com/photo-1455849318743-b2233052fcff?auto=format&fit=crop&w=600&q=80",
     recommendedFor: "Band 7.0+ Writing"
@@ -639,9 +639,9 @@ export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
   {
     id: "ex-6",
     rank: 6,
-    title: "British Council & IDP Standardization: How Examiners are Checked",
+    title: "IELTS Assessment Criteria: Public Explanations",
     query: "How IELTS examiners are standardized British Council IDP",
-    category: "Examiner Scoring",
+    category: "Assessment Criteria",
     keyFocus: "Double-marking, blind evaluations, and global calibration sessions",
     image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80",
     recommendedFor: "Exam Integrity"
@@ -651,7 +651,7 @@ export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
     rank: 7,
     title: "Grammatical Accuracy vs Range: Which One Penalizes You Harder?",
     query: "IELTS Grammatical range and accuracy error frequency tolerance",
-    category: "Examiner Scoring",
+    category: "Assessment Criteria",
     keyFocus: "Why error-free basic complex sentences beat tangled broken C2 structures",
     image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80",
     recommendedFor: "Grammar Band 8"
@@ -735,7 +735,7 @@ export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
     rank: 1,
     title: "The Top Inverted Conditionals That Instantly Score Band 8+",
     query: "IELTS grammar inverted conditionals Had I known Were it not for",
-    category: "Grammar for Band 8+",
+    category: "Grammar & Vocabulary",
     keyFocus: "Had the government intervened..., Were institutions to mandate...",
     image: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=600&q=80",
     recommendedFor: "Grammatical Range"
@@ -745,7 +745,7 @@ export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
     rank: 2,
     title: "Nominalization in Academic Writing: Making Your Sentences Sound Scholarly",
     query: "Nominalization in IELTS Writing Task 2 band 9 grammar",
-    category: "Grammar for Band 8+",
+    category: "Grammar & Vocabulary",
     keyFocus: "Turning weak verbs into concise, academic noun phrases",
     image: "https://images.unsplash.com/photo-1455849318743-b2233052fcff?auto=format&fit=crop&w=600&q=80",
     recommendedFor: "Dense Writing"
@@ -755,7 +755,7 @@ export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
     rank: 3,
     title: "Complex Sentences Without Errors: Relative Clauses & Concessions",
     query: "How to write complex sentences for IELTS Writing Band 7 8",
-    category: "Grammar for Band 8+",
+    category: "Grammar & Vocabulary",
     keyFocus: "Although, despite, whereas, while, participle clauses with zero comma splices",
     image: "https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=600&q=80",
     recommendedFor: "Grammar Accuracy"
@@ -765,7 +765,7 @@ export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
     rank: 4,
     title: "Modal Verbs of Hedging: Writing with Academic Caution",
     query: "Hedging in IELTS Writing Task 2 cautious language",
-    category: "Grammar for Band 8+",
+    category: "Grammar & Vocabulary",
     keyFocus: "Appears to suggest, tends to corroborate, is arguably the primary factor",
     image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80",
     recommendedFor: "Task 2 Tone"
@@ -775,7 +775,7 @@ export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
     rank: 5,
     title: "Punctuation Precision: Semicolons, Colons, and Hyphens in IELTS",
     query: "Punctuation rules for IELTS Writing semicolon colon comma splice",
-    category: "Grammar for Band 8+",
+    category: "Grammar & Vocabulary",
     keyFocus: "Eliminating comma splices, using semicolons for contrast, compound adjectives",
     image: "https://images.unsplash.com/photo-1488190211105-8b0e65b80b4e?auto=format&fit=crop&w=600&q=80",
     recommendedFor: "Punctuation Score"
@@ -785,7 +785,7 @@ export const allIeltsYoutubeTrends: IeltsTrendingTopic[] = [
     rank: 6,
     title: "Mastering Articles (A, An, The) in Academic IELTS Writing",
     query: "Definite and indefinite articles in IELTS Writing rules mistakes",
-    category: "Grammar for Band 8+",
+    category: "Grammar & Vocabulary",
     keyFocus: "When to use 'the' with countries, institutions, superlatives, and plurals",
     image: "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=600&q=80",
     recommendedFor: "Zero Article Errors"
