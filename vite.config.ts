@@ -1,6 +1,7 @@
 import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import path from 'path';
+import { readdirSync, statSync } from 'node:fs';
 import { defineConfig } from 'vite';
 
 export default defineConfig(() => ({
@@ -16,6 +17,17 @@ export default defineConfig(() => ({
           .filter(fileName => /\.(js|css|woff2?|ttf|otf|svg|png|jpe?g|webp|ico|mp3|m4a|aac|wav|ogg|oga|flac|mp4|webm)$/i.test(fileName))
           .map(fileName => `/${fileName}`);
         assets.push('/index.html', '/favicon.svg', '/manifest.webmanifest');
+
+        // Include every public file (including future audio/video files) in the
+        // offline pack, not only files emitted through JavaScript imports.
+        const publicDir = path.resolve(__dirname, 'public');
+        const collectPublicFiles = (directory: string): string[] =>
+          readdirSync(directory).flatMap(name => {
+            const absolutePath = path.join(directory, name);
+            if (statSync(absolutePath).isDirectory()) return collectPublicFiles(absolutePath);
+            return [`/${path.relative(publicDir, absolutePath).split(path.sep).join('/')}`];
+          });
+        assets.push(...collectPublicFiles(publicDir));
         this.emitFile({
           type: 'asset',
           fileName: 'offline-assets.json',
