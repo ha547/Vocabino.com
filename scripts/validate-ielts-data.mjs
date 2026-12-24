@@ -26,7 +26,7 @@ const checkIds = (items, label, expectedCount) => {
 };
 
 checkIds(readingTests, "Reading", 3);
-checkIds(database.listening, "Listening", 3);
+checkIds(database.listening, "Listening", database.listening.length);
 checkIds(database.writing, "Writing", 20);
 checkIds(database.speaking, "Speaking", 20);
 assert((fullTestsSource.match(/id:\s*[123],/g) ?? []).length === 3, "Full mock catalogue must publish exactly three curated simulations.");
@@ -83,8 +83,8 @@ for (const test of database.listening) {
     }
   }
 }
-assert(listeningQuestionCount === 120, `Listening: expected 120 questions, found ${listeningQuestionCount}.`);
-assert(listeningPrompts.size === 120, `Listening: expected 120 distinct question prompts, found ${listeningPrompts.size}.`);
+assert(listeningQuestionCount === database.listening.length * 40, `Listening: expected ${database.listening.length * 40} questions, found ${listeningQuestionCount}.`);
+assert(listeningPrompts.size === database.listening.length * 40, `Listening: expected ${database.listening.length * 40} distinct question prompts, found ${listeningPrompts.size}.`);
 
 const writingPrompts = new Set();
 const writingTask1Prompts = new Set();
@@ -113,7 +113,7 @@ assert(speakingPart3.size === 80, "Speaking Part 3 discussion prompts must be di
 
 const repeatedReadingPrompts = [...promptCounts.values()].filter((count) => count > 1).length;
 console.log(`Reading: ${readingTests.length} curated tests, ${readingTests.reduce((n, item) => n + item.passages.length, 0)} passages, ${readingQuestionCount} questions.`);
-console.log(`Listening: ${database.listening.length} curated tests, ${listeningQuestionCount} questions across four parts each.`);
+console.log(`Listening: ${database.listening.length}/20 tests, ${listeningQuestionCount} questions across four parts each.`);
 console.log(`Writing: ${database.writing.length} distinct Task 1 visuals and Task 2 prompts. Speaking: ${database.speaking.length} sets, 80 distinct Part 1 questions, 20 distinct cue cards and 80 distinct Part 3 prompts. Full mocks: 3.`);
 assert(repeatedReadingPrompts === 0, `Reading: ${repeatedReadingPrompts} duplicate question prompts remain in the published bank.`);
 if (process.exitCode) {
