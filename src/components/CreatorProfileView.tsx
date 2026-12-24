@@ -1,8 +1,7 @@
-import React, { useState, useEffect, useRef } from "react";
+import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import {
   ArrowLeft,
-  Award,
   BookOpen,
   Calendar,
   CheckCircle2,
@@ -15,7 +14,6 @@ import {
   UserCheck,
   Maximize2,
   X,
-  Upload,
   Heart,
   Globe2,
   FileText,
@@ -43,65 +41,8 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
     caption: string;
   } | null>(null);
 
-  // Local storage cache for user-uploaded custom photos if selected directly in browser
-  const [customPortrait, setCustomPortrait] = useState<string | null>(() => {
-    try {
-      return localStorage.getItem("vocabino_creator_pic_1") || null;
-    } catch {
-      return null;
-    }
-  });
-
-  const [customFullPhoto, setCustomFullPhoto] = useState<string | null>(() => {
-    try {
-      return localStorage.getItem("vocabino_creator_pic_2") || null;
-    } catch {
-      return null;
-    }
-  });
-
-  const fileInputRef1 = useRef<HTMLInputElement>(null);
-  const fileInputRef2 = useRef<HTMLInputElement>(null);
-
-  // Handle local photo upload if the user wants to upload directly into browser
-  const handleFileUpload = (
-    e: React.ChangeEvent<HTMLInputElement>,
-    targetSlot: 1 | 2
-  ) => {
-    const file = e.target.files?.[0];
-    if (!file) return;
-
-    const reader = new FileReader();
-    reader.onload = (event) => {
-      const dataUrl = event.target?.result as string;
-      if (targetSlot === 1) {
-        setCustomPortrait(dataUrl);
-        try {
-          localStorage.setItem("vocabino_creator_pic_1", dataUrl);
-        } catch (err) {
-          console.warn("Storage quota exceeded", err);
-        }
-      } else {
-        setCustomFullPhoto(dataUrl);
-        try {
-          localStorage.setItem("vocabino_creator_pic_2", dataUrl);
-        } catch (err) {
-          console.warn("Storage quota exceeded", err);
-        }
-      }
-    };
-    reader.readAsDataURL(file);
-  };
-
-  // Primary source paths: uses the permanent portrait asset, with fallback to public static path or local upload
-  const pic1Src = customPortrait || defaultCreatorPortrait || "/creator-portrait.jpg";
-  const pic2Src = customFullPhoto || defaultCreatorPortrait || "/creator-portrait.jpg";
-
-  // State to track if image load encountered network 404 (fallback gracefully)
-  const [pic1Loaded, setPic1Loaded] = useState(false);
-  const [pic1Error, setPic1Error] = useState(false);
-  const [pic2Loaded, setPic2Loaded] = useState(false);
-  const [pic2Error, setPic2Error] = useState(false);
+  // Use one permanent creator portrait throughout the profile.
+  const pic1Src = defaultCreatorPortrait;
 
   // Keyboard shortcut: Esc to return to catalog
   useEffect(() => {
@@ -288,225 +229,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
         </div>
       </div>
 
-      {/* 3. THE CREATOR PICTURES SHOWCASE */}
-      <section className="space-y-4">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <div>
-            <div className="inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-wider text-amber-700">
-              <Award className="h-4 w-4 text-amber-600" />
-              <span>Authentic Visual Archives</span>
-            </div>
-            <h2 className="font-serif text-2xl sm:text-3xl font-black text-slate-900">
-              Creator Photographic Gallery
-            </h2>
-            <p className="text-xs sm:text-sm text-slate-600">
-              Preserved in original fidelity without alteration or filters, exactly as provided.
-            </p>
-          </div>
-
-          {/* Hidden file inputs for local direct uploads */}
-          <input
-            type="file"
-            ref={fileInputRef1}
-            onChange={(e) => handleFileUpload(e, 1)}
-            accept="image/*"
-            className="hidden"
-          />
-          <input
-            type="file"
-            ref={fileInputRef2}
-            onChange={(e) => handleFileUpload(e, 2)}
-            accept="image/*"
-            className="hidden"
-          />
-
-          <div className="flex items-center gap-2">
-            <button
-              onClick={() => fileInputRef1.current?.click()}
-              className="inline-flex items-center gap-1.5 rounded-xl border border-slate-300 bg-white px-3 py-1.5 text-xs font-bold text-slate-700 hover:bg-slate-50 transition shadow-2xs cursor-pointer"
-              title="Select custom portrait photo from device"
-            >
-              <Upload className="h-3.5 w-3.5 text-slate-500" />
-              <span>Update Portrait</span>
-            </button>
-            <button
-              onClick={() => fileInputRef2.current?.click()}
-              className="inline-flex items-center gap-1.5 rounded-xl border border-slate-300 bg-white px-3 py-1.5 text-xs font-bold text-slate-700 hover:bg-slate-50 transition shadow-2xs cursor-pointer"
-              title="Select custom campus photo from device"
-            >
-              <Upload className="h-3.5 w-3.5 text-slate-500" />
-              <span>Update Campus Photo</span>
-            </button>
-          </div>
-        </div>
-
-        {/* Two Photo Frames Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {/* PHOTO 1: Creator portrait */}
-          <div className="group relative rounded-3xl border border-slate-200 bg-white p-4 shadow-md transition-all hover:shadow-lg">
-            <div className="relative overflow-hidden rounded-2xl bg-slate-900 min-h-[380px] sm:min-h-[440px] flex items-center justify-center">
-              <img
-                src={pic1Src}
-                alt="Hamid Ali - Founder & Academic Director, Vocabino"
-                referrerPolicy="no-referrer"
-                onLoad={() => {
-                  setPic1Loaded(true);
-                  setPic1Error(false);
-                }}
-                onError={() => {
-                  setPic1Error(true);
-                  setPic1Loaded(false);
-                }}
-                className={`max-h-[500px] w-full object-contain transition-transform duration-300 group-hover:scale-[1.01] ${
-                  pic1Error ? "hidden" : "block"
-                }`}
-              />
-
-              {/* Fallback Display if image file is not loaded */}
-              {pic1Error && (
-                <div className="flex flex-col items-center justify-center p-8 text-center space-y-4">
-                  <div className="flex h-24 w-24 items-center justify-center rounded-3xl bg-gradient-to-tr from-amber-400 to-yellow-300 font-serif font-black text-4xl text-slate-950 shadow-xl ring-4 ring-white/10">
-                    HA
-                  </div>
-                  <div className="space-y-1">
-                    <h4 className="text-base font-bold text-white">Hamid Ali</h4>
-                    <p className="text-xs text-slate-300 max-w-xs">
-                      Primary Portrait Profile • Developer & Author of <em>The Lost Happiness</em>
-                    </p>
-                  </div>
-                  <button
-                    onClick={() => fileInputRef1.current?.click()}
-                    className="inline-flex items-center gap-1.5 rounded-xl bg-amber-400 px-4 py-2 text-xs font-black text-slate-950 hover:bg-amber-300 transition cursor-pointer shadow-md"
-                  >
-                    <Upload className="h-4 w-4" />
-                    <span>Upload Portrait Photo</span>
-                  </button>
-                </div>
-              )}
-
-              {/* Lightbox Trigger Button */}
-              {!pic1Error && (
-                <button
-                  onClick={() =>
-                    setActivePhotoModal({
-                      src: pic1Src,
-                      title: "Hamid Ali — Creator portrait",
-                      caption:
-                        "Founder, Lead Architect & Platform Owner of Vocabino. Student of English Language & Literature at IIUI.",
-                    })
-                  }
-                  aria-label="View photo full size"
-                  className="absolute bottom-4 right-4 flex h-10 w-10 items-center justify-center rounded-xl bg-slate-950/80 text-white backdrop-blur-md hover:bg-slate-900 active:scale-95 transition shadow-lg cursor-pointer ring-1 ring-white/20"
-                >
-                  <Maximize2 className="h-4 w-4" />
-                </button>
-              )}
-            </div>
-
-            {/* Photo Metadata Footer */}
-            <div className="pt-4 px-1 space-y-1.5">
-              <div className="flex items-center justify-between">
-                <span className="text-xs font-black uppercase tracking-wider text-blue-900">
-                  Portrait Profile
-                </span>
-                <span className="rounded-md bg-amber-50 px-2.5 py-0.5 text-[10px] font-black text-amber-900 border border-amber-200">
-                  Creator portrait
-                </span>
-              </div>
-              <h3 className="font-serif text-lg font-bold text-slate-900">
-                Hamid Ali — Academic Technologist & Educator
-              </h3>
-              <p className="text-xs text-slate-600 leading-relaxed">
-                Primary creator portrait. Leading the development of computer-delivered IELTS simulation software, automated scoring algorithms, and open learning platforms.
-              </p>
-            </div>
-          </div>
-
-          {/* PHOTO 2: Campus & Research Archive */}
-          <div className="group relative rounded-3xl border border-slate-200 bg-white p-4 shadow-md transition-all hover:shadow-lg">
-            <div className="relative overflow-hidden rounded-2xl bg-slate-900 min-h-[380px] sm:min-h-[440px] flex items-center justify-center">
-              <img
-                src={pic2Src}
-                alt="Hamid Ali - Campus & Evening Study, Islamabad"
-                referrerPolicy="no-referrer"
-                onLoad={() => {
-                  setPic2Loaded(true);
-                  setPic2Error(false);
-                }}
-                onError={() => {
-                  setPic2Error(true);
-                  setPic2Loaded(false);
-                }}
-                className={`max-h-[500px] w-full object-contain transition-transform duration-300 group-hover:scale-[1.01] ${
-                  pic2Error ? "hidden" : "block"
-                }`}
-              />
-
-              {/* Fallback Display if image file is not loaded */}
-              {pic2Error && (
-                <div className="flex flex-col items-center justify-center p-8 text-center space-y-4">
-                  <div className="flex h-24 w-24 items-center justify-center rounded-3xl bg-gradient-to-tr from-blue-600 to-indigo-500 font-serif font-black text-4xl text-white shadow-xl ring-4 ring-white/10">
-                    HA
-                  </div>
-                  <div className="space-y-1">
-                    <h4 className="text-base font-bold text-white">
-                      Campus & Evening Study
-                    </h4>
-                    <p className="text-xs text-slate-300 max-w-xs">
-                      Campus Life & Research Environment • Islamabad / Rawalpindi
-                    </p>
-                  </div>
-                  <button
-                    onClick={() => fileInputRef2.current?.click()}
-                    className="inline-flex items-center gap-1.5 rounded-xl bg-blue-500 px-4 py-2 text-xs font-black text-white hover:bg-blue-600 transition cursor-pointer shadow-md"
-                  >
-                    <Upload className="h-4 w-4" />
-                    <span>Upload Campus Photo</span>
-                  </button>
-                </div>
-              )}
-
-              {/* Lightbox Trigger Button */}
-              {!pic2Error && (
-                <button
-                  onClick={() =>
-                    setActivePhotoModal({
-                      src: pic2Src,
-                      title: "Hamid Ali — Campus & Evening Study",
-                      caption:
-                        "Authentic candid photo taken on campus in Islamabad. Preserved completely in original aspect ratio and resolution without edits.",
-                    })
-                  }
-                  aria-label="View photo full size"
-                  className="absolute bottom-4 right-4 flex h-10 w-10 items-center justify-center rounded-xl bg-slate-950/80 text-white backdrop-blur-md hover:bg-slate-900 active:scale-95 transition shadow-lg cursor-pointer ring-1 ring-white/20"
-                >
-                  <Maximize2 className="h-4 w-4" />
-                </button>
-              )}
-            </div>
-
-            {/* Photo Metadata Footer */}
-            <div className="pt-4 px-1 space-y-1.5">
-              <div className="flex items-center justify-between">
-                <span className="text-xs font-black uppercase tracking-wider text-emerald-900">
-                  Campus Environment
-                </span>
-                <span className="rounded-md bg-emerald-50 px-2.5 py-0.5 text-[10px] font-bold text-emerald-800 border border-emerald-200">
-                  Islamabad / Rawalpindi
-                </span>
-              </div>
-              <h3 className="font-serif text-lg font-bold text-slate-900">
-                Hamid Ali on Campus in Islamabad
-              </h3>
-              <p className="text-xs text-slate-600 leading-relaxed">
-                Full-length evening photograph at the International Islamic University Islamabad. Embodying the intersection of student life, literary thought, and educational engineering.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 4. IN-DEPTH BIOGRAPHY & ACADEMIC BACKGROUND */}
+      {/* 3. IN-DEPTH BIOGRAPHY & ACADEMIC BACKGROUND */}
       <section className="rounded-3xl border border-slate-200 bg-white p-6 sm:p-10 shadow-xs space-y-6">
         <div className="space-y-1 border-b border-slate-100 pb-4">
           <div className="inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-wider text-blue-900">
