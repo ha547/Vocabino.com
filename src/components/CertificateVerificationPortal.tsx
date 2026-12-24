@@ -1229,7 +1229,7 @@ const VerificationDossierCard: React.FC<{
                 CRITICAL NOTICE: If you lose a pattern key your certificate won't be regenerated.
               </span>
               <p className="text-[11px] text-amber-900 leading-relaxed">
-                When taking or saving your certificate for the first time, make sure to keep your pattern key (<span className="font-mono font-bold text-amber-950">{result.trfNumber}</span>) safely recorded. For your records: if you lose a pattern key your certificate won't be regenerated. It can be verified at lingofi.
+                When taking or saving your certificate for the first time, make sure to keep your pattern key (<span className="font-mono font-bold text-amber-950">{result.trfNumber}</span>) safely recorded. For your records: if you lose a pattern key your certificate won't be regenerated. It can be checked within Vocabino.
               </p>
             </div>
           </div>
