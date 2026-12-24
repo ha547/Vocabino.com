@@ -185,21 +185,21 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
   const completedSkillNames: string[] = activeSkills.map(s => s.label);
 
   // Candidate Details state
-  const [candidateName, setCandidateName] = useState(initialCandidateDetails?.candidateName || "ALEXANDER MORGAN");
-  const [candidateId, setCandidateId] = useState(initialCandidateDetails?.candidateId || "P98421049B");
-  const [dob, setDob] = useState(initialCandidateDetails?.dob || "18/05/1997");
+  const [candidateName, setCandidateName] = useState(initialCandidateDetails?.candidateName || "");
+  const [candidateId, setCandidateId] = useState(initialCandidateDetails?.candidateId || "");
+  const [dob, setDob] = useState(initialCandidateDetails?.dob || "");
   const [sex, setSex] = useState<"M" | "F">(initialCandidateDetails?.sex || "M");
-  const [countryOrigin, setCountryOrigin] = useState(initialCandidateDetails?.countryOrigin || "UNITED KINGDOM");
-  const [nationality, setNationality] = useState("BRITISH");
-  const [firstLanguage, setFirstLanguage] = useState(initialCandidateDetails?.firstLanguage || "ENGLISH");
-  const [centreNumber, setCentreNumber] = useState("LF084");
+  const [countryOrigin, setCountryOrigin] = useState(initialCandidateDetails?.countryOrigin || "");
+  const [nationality, setNationality] = useState("");
+  const [firstLanguage, setFirstLanguage] = useState(initialCandidateDetails?.firstLanguage || "");
+  const [centreNumber, setCentreNumber] = useState("VBP");
   const [testDate, setTestDate] = useState(() => {
     const d = new Date();
     const months = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
     return `${String(d.getDate()).padStart(2, "0")}/${months[d.getMonth()]}/${d.getFullYear()}`;
   });
   // Practice report reference is supplied by the candidate and should not contain sensitive identifiers
-  const candidateNumber = candidateId ? candidateId.trim().toUpperCase() : "P98421049B";
+
   const [candidatePhoto, setCandidatePhoto] = useState<string | null>(initialCandidateDetails?.photoUrl || null);
 
   // Calculate an estimated practice band using the IELTS rounding convention
@@ -218,8 +218,8 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
 
   // Cryptographic Secret Rule Pattern TRF Generation (no scanning criteria)
   const trfSecurityData = generateTrfSecurityCode(
-    candidateName,
-    candidateId,
+    candidateName.trim() || "Vocabino Learner",
+    candidateId.trim() || "LOCAL-PRACTICE",
     testDate,
     centreNumber,
     { 
@@ -230,7 +230,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
     }
   );
   const trfNumber = trfSecurityData.trfNumber;
-  const shaFingerprint = generateCertificateFingerprint(trfNumber, candidateName, overallBand);
+
 
   // Automatically register issued certificate in repository whenever state updates
   useEffect(() => {
@@ -423,7 +423,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
   if (!hasCompletedAny) {
     return (
       <div className="flex flex-col gap-6">
-        <div role="note" className="rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed text-blue-950"><strong>Important:</strong> This is a Vocabino-generated practice report based on platform activity. It is not an official IELTS Test Report Form and is not issued, endorsed or verified by IELTS, IDP, the British Council or Cambridge.</div>
+        <div role="note" className="rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed text-blue-950"><strong>Important:</strong> This is a Vocabino-generated practice report based on platform activity. It is not an official IELTS Practice Progress Report and is not issued, endorsed or verified by IELTS, IDP, the British Council or Cambridge.</div>
         <div className="rounded-3xl border border-slate-200 bg-white p-8 sm:p-12 shadow-sm text-center max-w-2xl mx-auto my-6">
           <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-amber-50 text-amber-700 mx-auto mb-5 border border-amber-200 shadow-xs">
             <Lock className="h-8 w-8" />
@@ -511,7 +511,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
 
   return (
     <div className="flex flex-col gap-6">
-      <div role="note" className="rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed text-blue-950"><strong>Important:</strong> This is a Vocabino-generated practice report based on platform activity. It is not an official IELTS Test Report Form and is not issued, endorsed or verified by IELTS, IDP, the British Council or Cambridge.</div>
+      <div role="note" className="rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed text-blue-950"><strong>Important:</strong> This is a Vocabino-generated practice report based on platform activity. It is not an official IELTS Practice Progress Report and is not issued, endorsed or verified by IELTS, IDP, the British Council or Cambridge.</div>
       {/* Hidden File Input for Photo Upload */}
       <input
         type="file"
@@ -533,10 +533,10 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
             </span>
           </div>
           <p className="mt-1 text-xs font-black text-amber-950 leading-relaxed">
-            PRACTICE RECORD NOTICE: If you lose a pattern key your certificate won't be regenerated.
+            PRACTICE RECORD NOTICE:
           </p>
           <p className="mt-0.5 text-xs text-amber-900 leading-relaxed">
-            Your practice report includes an internal reference code (<span className="font-mono font-black text-amber-950">{trfNumber}</span>). Keep a copy of your practice report if you want to retain this local reference. Please download or print your practice report now and store your key safely. Its reference can be checked within Vocabino.
+            Your practice report includes an internal reference code (<span className="font-mono font-black text-amber-950">{trfNumber}</span>). Keep a copy of this practice summary if you want to retain it. The reference is for a local Vocabino lookup only.
           </p>
         </div>
       </div>
@@ -567,7 +567,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
               Vocabino Practice Report
             </span>
             <span className="text-xs text-slate-500 font-medium">
-              British Council & IDP Aligned Standards • Direct Institutional Verification
+              Independent practice summary • Local browser data
             </span>
           </div>
           <h2 className="mt-1 text-2xl font-extrabold text-slate-900 tracking-tight">
@@ -740,7 +740,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
               </div>
 
               <div>
-                <label className="text-[11px] font-bold text-slate-600 uppercase">Test Date</label>
+                <label className="text-[11px] font-bold text-slate-600 uppercase">Practice Date</label>
                 <input
                   type="text"
                   value={testDate}
@@ -798,7 +798,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
                 onClick={() => setIsEditOpen(false)}
                 className="rounded-lg bg-blue-700 px-4 py-1.5 text-xs font-bold text-white hover:bg-blue-800 cursor-pointer"
               >
-                Apply & Save To Certificate
+                Save Practice Report Details
               </button>
             </div>
           </motion.div>
@@ -807,350 +807,73 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
 
       {/* Main Certificate Display Canvas */}
       <div className="overflow-x-auto pb-4">
-        <div className="min-w-[850px] max-w-[950px] mx-auto bg-white p-8 shadow-2xl rounded-sm border border-slate-300">
-          
-          {/* Printable TRF Card Container */}
-          <div
-            ref={certificateRef}
-            id="official-trf-canvas"
-            className="relative bg-white p-8 border-4 border-[#002d62] text-slate-900 select-none overflow-hidden"
-            style={{ minHeight: "1150px" }}
-          >
-            {/* Fine Guilloche Pattern Background Security Watermark */}
-            <div 
-              className="absolute inset-0 opacity-[0.035] pointer-events-none"
-              style={{
-                backgroundImage: `radial-gradient(circle at 50% 50%, #002d62 1px, transparent 1px), radial-gradient(circle at 0% 0%, #dc2626 1px, transparent 1px)`,
-                backgroundSize: "24px 24px"
-              }}
-            />
-
-            {/* Central Watermark Eagle/Rosette Emblem */}
-            <div className="absolute inset-0 flex items-center justify-center pointer-events-none opacity-[0.04]">
-              <div className="h-[480px] w-[480px] rounded-full border-[18px] border-[#002d62] flex items-center justify-center">
-                <span className="font-serif font-black text-6xl text-[#002d62] tracking-widest uppercase">
-                  Vocabino
-                </span>
-              </div>
-            </div>
-
-            {/* Top Corner Security Guilloche Badges */}
-            <div className="absolute top-2 left-2 text-[8px] font-sans text-slate-400 font-mono tracking-widest">
-              DOC SEC: {shaFingerprint.slice(0, 16)}
-            </div>
-            <div className="absolute top-2 right-2 text-[8px] font-sans text-slate-400 font-mono tracking-widest">
-              DIRECT INSTITUTIONAL LEDGER • NO SCANNING CRITERIA
-            </div>
-
-            {/* 1. Header Section */}
+        <div className="mx-auto w-full max-w-4xl rounded-2xl border border-slate-200 bg-white p-5 sm:p-8 shadow-sm">
+        <div
+          ref={certificateRef}
+          id="vocabino-practice-report"
+          className="space-y-6 rounded-xl border-2 border-blue-900 bg-white p-5 sm:p-8 text-slate-900"
+        >
+          <header className="flex flex-col gap-3 border-b border-slate-200 pb-5 sm:flex-row sm:items-start sm:justify-between">
             <div>
-              <div className="flex items-start justify-between border-b-2 border-[#002d62] pb-4">
-                {/* Brand Logo & Authority */}
-                <div className="flex items-center gap-3.5">
-                  <div className="flex h-14 w-14 items-center justify-center rounded-xl bg-[#002d62] text-white shadow-md">
-                    <span className="font-sans font-extrabold text-2xl tracking-tighter">LF</span>
-                  </div>
-                  <div>
-                    <h1 className="font-sans text-2xl font-black tracking-tight text-[#002d62] uppercase leading-none">
-                      vocabino
-                    </h1>
-                    <p className="font-sans text-[11px] font-bold tracking-wider text-blue-900 uppercase mt-0.5">
-                      Vocabino Institute of Language & Testing
-                    </p>
-                    <p className="font-sans text-[9px] text-slate-600 tracking-wide mt-0.5">
-                      Independent IELTS-style practice • Vocabino-generated record
-                    </p>
-                  </div>
-                </div>
-
-                {/* Right Side Partner Emblems */}
-                <div className="text-right">
-                  <div className="flex items-center justify-end gap-1.5 mb-1">
-                    <span className="rounded bg-blue-100 px-2 py-0.5 text-[8.5px] font-bold text-blue-900 border border-blue-200">
-                      Vocabino Institute
-                    </span>
-                  </div>
-                  <div className={`inline-block rounded-md px-3 py-1 text-[11px] font-sans font-black tracking-widest text-white uppercase ${
-                    isAllCompleted ? "bg-[#002d62]" : "bg-amber-700"
-                  }`}>
-                    {isAllCompleted ? "ACADEMIC" : "MODULAR SKILL"}
-                  </div>
-                  <h2 className="font-serif text-lg font-bold text-slate-800 mt-1">
-                    Test Report Form
-                  </h2>
-                  {!isAllCompleted && (
-                    <span className="text-[9px] font-bold text-amber-800 block">
-                      Recorded: {completedSkillNames.join(", ").toUpperCase()}
-                    </span>
-                  )}
-                  <span className="font-mono text-[10px] text-slate-600 font-semibold">
-                    Practice Record Reference: <strong className="text-[#002d62]">{trfNumber}</strong>
-                  </span>
-                </div>
-              </div>
-
-              {/* Advisory note */}
-              <div className="my-2 bg-slate-50 border-l-2 border-red-600 p-2 text-[9px] font-sans text-slate-600 leading-snug">
-                <strong>NOTE:</strong> Admission to undergraduate and postgraduate courses should be based on the ACADEMIC Reading and Writing Modules. 
-                GENERAL TRAINING Reading and Writing Modules are not designed to test the full range of language skills required for academic purposes.
-              </div>
-
-              {/* 2. Centre and Candidate Metadata Grid */}
-              <div className="mt-4 border border-slate-300 font-sans text-xs">
-                <div className="grid grid-cols-4 bg-slate-100/90 border-b border-slate-300 font-bold text-slate-700 text-[10px] uppercase">
-                  <div className="p-1.5 border-r border-slate-300">Centre Number</div>
-                  <div className="p-1.5 border-r border-slate-300">Date of Examination</div>
-                  <div className="p-1.5 border-r border-slate-300">Candidate Number</div>
-                  <div className="p-1.5">Assessment Protocol</div>
-                </div>
-                <div className="grid grid-cols-4 border-b border-slate-300 font-mono text-[11px] font-semibold text-slate-900 bg-white">
-                  <div className="p-2 border-r border-slate-300">{centreNumber}</div>
-                  <div className="p-2 border-r border-slate-300">{testDate}</div>
-                  <div className="p-2 border-r border-slate-300">{candidateNumber}</div>
-                  <div className="p-2 font-sans text-[10px] text-slate-700">ISO/IEC 27001 Recorded</div>
-                </div>
-              </div>
-
-              {/* 3. Candidate Details Section with Photograph Box */}
-              <div className="mt-3 border border-slate-300 font-sans">
-                <div className="bg-[#002d62] px-3 py-1 text-[10px] font-bold text-white uppercase tracking-wider">
-                  Candidate Details & Biometric Record
-                </div>
-
-                <div className="grid grid-cols-12 gap-0 bg-white">
-                  {/* Left: Info table (9 cols) */}
-                  <div className="col-span-9 border-r border-slate-300 text-xs">
-                    <div className="grid grid-cols-12 border-b border-slate-200">
-                      <div className="col-span-4 bg-slate-50 p-2 font-bold text-[10px] text-slate-600 uppercase">Family Name</div>
-                      <div className="col-span-8 p-2 font-mono font-bold text-slate-900 uppercase">
-                        {candidateName.split(" ").slice(-1)[0] || "MORGAN"}
-                      </div>
-                    </div>
-
-                    <div className="grid grid-cols-12 border-b border-slate-200">
-                      <div className="col-span-4 bg-slate-50 p-2 font-bold text-[10px] text-slate-600 uppercase">First Name(s)</div>
-                      <div className="col-span-8 p-2 font-mono font-bold text-slate-900 uppercase">
-                        {candidateName.split(" ").slice(0, -1).join(" ") || "ALEXANDER"}
-                      </div>
-                    </div>
-
-                    <div className="grid grid-cols-12 border-b border-slate-200">
-                      <div className="col-span-4 bg-slate-50 p-2 font-bold text-[10px] text-slate-600 uppercase">Candidate Reference</div>
-                      <div className="col-span-8 p-2 font-mono font-bold text-slate-900">{candidateId}</div>
-                    </div>
-
-                    <div className="grid grid-cols-12 border-b border-slate-200">
-                      <div className="col-span-4 bg-slate-50 p-2 font-bold text-[10px] text-slate-600 uppercase">Date of Birth</div>
-                      <div className="col-span-4 p-2 font-mono text-slate-900 border-r border-slate-200">{dob}</div>
-                      <div className="col-span-2 bg-slate-50 p-2 font-bold text-[10px] text-slate-600 uppercase">Sex (M/F)</div>
-                      <div className="col-span-2 p-2 font-mono font-bold text-slate-900">{sex}</div>
-                    </div>
-
-                    <div className="grid grid-cols-12 border-b border-slate-200">
-                      <div className="col-span-4 bg-slate-50 p-2 font-bold text-[10px] text-slate-600 uppercase">Scheme Code</div>
-                      <div className="col-span-8 p-2 font-mono text-slate-900">Private Candidate Academic</div>
-                    </div>
-
-                    <div className="grid grid-cols-12 border-b border-slate-200">
-                      <div className="col-span-4 bg-slate-50 p-2 font-bold text-[10px] text-slate-600 uppercase">Country / Region</div>
-                      <div className="col-span-8 p-2 font-mono font-bold text-slate-900 uppercase">{countryOrigin}</div>
-                    </div>
-
-                    <div className="grid grid-cols-12">
-                      <div className="col-span-4 bg-slate-50 p-2 font-bold text-[10px] text-slate-600 uppercase">First Language</div>
-                      <div className="col-span-8 p-2 font-mono font-bold text-slate-900 uppercase">{firstLanguage}</div>
-                    </div>
-                  </div>
-
-                  {/* Right: Candidate Photograph with Biometric Security Stamp (3 cols) */}
-                  <div className="col-span-3 p-3 flex flex-col items-center justify-center bg-slate-50 relative">
-                    <div className="relative h-34 w-28 rounded border-2 border-slate-400 bg-slate-200 flex flex-col items-center justify-center overflow-hidden shadow-xs">
-                      {candidatePhoto ? (
-                        <img 
-                          src={candidatePhoto} 
-                          alt="Candidate" 
-                          className="h-full w-full object-cover" 
-                        />
-                      ) : (
-                        <div className="flex flex-col items-center justify-center">
-                          <User className="h-14 w-14 text-slate-400" />
-                          <span className="text-[8px] font-sans font-bold text-slate-500 uppercase mt-0.5">CANDIDATE</span>
-                          <span className="text-[7px] font-mono text-slate-400">{candidateNumber}</span>
-                        </div>
-                      )}
-
-                      {/* Vocabino Practice Report Mark */}
-                      <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-                        <div className="h-24 w-24 rounded-full border-2 border-red-700/80 p-0.5 rotate-12 flex items-center justify-center text-center">
-                          <div className="h-full w-full rounded-full border border-dashed border-red-700/70 flex flex-col items-center justify-center">
-                            <span className="text-[6px] font-black font-sans text-red-700 uppercase tracking-tighter">
-                              Vocabino BIOMETRICS
-                            </span>
-                            <span className="text-[7px] font-black font-sans text-red-700 uppercase">
-                              * PRACTICE RECORD *
-                            </span>
-                            <span className="text-[5px] font-mono font-bold text-red-700">
-                              {testDate}
-                            </span>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <span className="text-[7.5px] font-sans text-slate-500 mt-1 font-semibold uppercase tracking-tight text-center">
-                      Candidate Photograph
-                    </span>
-                  </div>
-                </div>
-              </div>
-
-              {/* 4. Test Results Table (The Core IELTS Scores) */}
-              <div className="mt-4 border-2 border-[#002d62] font-sans">
-                <div className="bg-[#002d62] px-3 py-1.5 flex items-center justify-between text-white">
-                  <span className="text-[11px] font-extrabold uppercase tracking-wider">
-                    {isAllCompleted ? "Test Results" : "Modular Examination Results"}
-                  </span>
-                  <span className="text-[10px] font-semibold text-blue-200">
-                    {isAllCompleted ? "IELTS 9-Band Scale Standard Alignment" : `Recorded Modules: ${completedSkillNames.join(", ").toUpperCase()}`}
-                  </span>
-                </div>
-
-                <div className={`grid ${
-                  activeSkills.length === 1 ? "grid-cols-3" :
-                  activeSkills.length === 2 ? "grid-cols-4" :
-                  activeSkills.length === 3 ? "grid-cols-5" :
-                  "grid-cols-6"
-                } border-b border-slate-300 bg-slate-100 text-center font-bold text-[10px] text-slate-700 uppercase`}>
-                  {activeSkills.map(s => (
-                    <div key={s.id} className="p-2 border-r border-slate-300">
-                      {s.label}
-                    </div>
-                  ))}
-                  <div className="p-2 border-r border-slate-300 bg-red-50 text-red-900 font-black">
-                    {isAllCompleted ? "Overall Band" : activeSkills.length === 1 ? "Modular Band" : "Modular Avg"}
-                  </div>
-                  <div className="p-2 bg-blue-50 text-[#002d62] font-black">CEFR Level</div>
-                </div>
-
-                <div className={`grid ${
-                  activeSkills.length === 1 ? "grid-cols-3" :
-                  activeSkills.length === 2 ? "grid-cols-4" :
-                  activeSkills.length === 3 ? "grid-cols-5" :
-                  "grid-cols-6"
-                } text-center font-mono text-base font-black text-slate-900 bg-white divide-x divide-slate-300`}>
-                  {activeSkills.map(s => (
-                    <div key={s.id} className="p-3 flex flex-col items-center justify-center">
-                      <span>{s.band.toFixed(1)}</span>
-                      <span className="text-[7.5px] font-sans font-bold text-emerald-700 uppercase">Recorded</span>
-                    </div>
-                  ))}
-
-                  <div className="p-2.5 bg-red-50/50 text-red-700 flex flex-col items-center justify-center">
-                    <span className="text-xl font-black">{overallBand.toFixed(1)}</span>
-                    <span className="text-[7px] font-sans font-bold uppercase text-red-800">
-                      {overallBand === 0 ? "No Attempt" : isAllCompleted ? "Overall Band" : activeSkills.length === 1 ? "Single Skill" : "Modular Avg"}
-                    </span>
-                  </div>
-
-                  <div className="p-3.5 bg-blue-50/50 text-[#002d62] text-sm font-black flex items-center justify-center font-sans">
-                    {getCefrFromBand(overallBand)}
-                  </div>
-                </div>
-              </div>
-
-              {/* Diagnostic Assessment Breakdown */}
-              <div className="mt-3 border border-slate-300 p-2.5 bg-slate-50/60 font-sans text-[9px] text-slate-600">
-                <div className="font-bold text-slate-800 uppercase tracking-wide mb-1 flex items-center gap-1.5">
-                  <ShieldCheck className="h-3.5 w-3.5 text-emerald-600" />
-                  Estimated Practice Band
-                </div>
-                <div className={`grid ${
-                  activeSkills.length === 1 ? "grid-cols-1" :
-                  activeSkills.length === 2 ? "grid-cols-2" :
-                  activeSkills.length === 3 ? "grid-cols-3" :
-                  "grid-cols-4"
-                } gap-2 text-slate-700`}>
-                  {activeSkills.map((s, idx) => (
-                    <div key={s.id} className={idx < activeSkills.length - 1 ? "border-r border-slate-200 pr-2" : ""}>
-                      <span className="font-bold text-slate-900">{s.label} ({s.band.toFixed(1)}):</span> {s.description}
-                    </div>
-                  ))}
-                </div>
-              </div>
+              <p className="text-xs font-black uppercase tracking-widest text-blue-800">Vocabino · Independent IELTS preparation</p>
+              <h2 className="mt-2 text-2xl font-black tracking-tight">Practice Progress Report</h2>
+              <p className="mt-1 text-sm text-slate-600">A summary of practice activity saved in this browser.</p>
             </div>
+            <span className="inline-flex w-fit rounded-lg border border-amber-300 bg-amber-50 px-3 py-2 text-xs font-bold text-amber-900">PRACTICE ONLY · NOT AN IELTS RESULT</span>
+          </header>
 
-            {/* 5. Vocabino Practice Record Details */}
-            <div className="mt-6 border-t-2 border-[#002d62] pt-4 font-sans">
-              <div className="grid grid-cols-12 gap-4 items-center">
-                
-                {/* Left: Direct Issuance Badge (No Manual Signature Required) */}
-                <div className="col-span-4 border border-slate-200 bg-slate-50/70 p-3 rounded">
-                  <div className="flex items-center gap-2 mb-1">
-                    <BadgeCheck className="h-4 w-4 text-blue-700" />
-                    <span className="text-[9px] font-black text-slate-800 uppercase tracking-wider">
-                      DIRECT DIGITAL ISSUANCE
-                    </span>
-                  </div>
-                  <p className="text-[8px] text-slate-600 leading-tight">
-                    <strong>No physical signature required.</strong> Generated by Vocabino as a practice record; this is not an official certification.
-                  </p>
-                  <div className="mt-2 pt-1 border-t border-slate-200 text-[7px] font-mono text-slate-400">
-                    FINGERPRINT: {shaFingerprint}
-                  </div>
-                </div>
-
-                {/* Middle: Direct Organization Verification Notice (NO SCANNING CRITERIA) */}
-                <div className="col-span-5 border-2 border-blue-200 bg-blue-50/50 p-3 rounded text-center">
-                  <div className="flex items-center justify-center gap-1.5 text-blue-900 font-extrabold text-[10px] uppercase tracking-wide">
-                    <ShieldCheck className="h-4 w-4 text-blue-700" />
-                    DIRECT VERIFICATION • NO SCANNING CRITERIA
-                  </div>
-                  <p className="text-[8px] text-slate-600 mt-1 leading-snug">
-                    Recognizing universities and employers verify directly:
-                  </p>
-                  <div className="font-mono text-[10px] font-black text-blue-950 mt-1 bg-white py-1 px-3 rounded border border-blue-200 inline-block uppercase tracking-wider">
-                    Generated by Vocabino (vocabino.com)
-                  </div>
-                  <p className="text-[7.5px] text-slate-500 mt-1">
-                    Enter the dynamic pattern key below to check this Vocabino practice record:
-                  </p>
-                  <div className="mt-1 font-mono text-[11px] font-black tracking-wider text-red-700 bg-red-50/80 py-0.5 px-2 rounded border border-red-200">
-                    {trfNumber}
-                  </div>
-                </div>
-
-                {/* Right: Vocabino Practice Report Mark */}
-                <div className="col-span-3 flex flex-col items-center">
-                  <div className="relative flex items-center justify-center">
-                    <div className="h-16 w-16 rounded-full bg-gradient-to-br from-amber-300 via-amber-500 to-yellow-600 p-0.5 shadow-md flex items-center justify-center text-center">
-                      <div className="h-full w-full rounded-full border border-amber-200 flex flex-col items-center justify-center p-1 bg-gradient-to-tr from-amber-500 via-amber-400 to-amber-200">
-                        <Award className="h-6 w-6 text-amber-950 drop-shadow-xs" />
-                        <span className="text-[6px] font-black font-sans text-amber-950 uppercase tracking-tighter leading-none mt-0.5">
-                          Vocabino SEAL
-                        </span>
-                        <span className="text-[5px] font-bold font-sans text-amber-900 leading-none">
-                          PRACTICE REPORT
-                        </span>
-                      </div>
-                    </div>
-                  </div>
-                  <p className="text-[9px] font-bold text-slate-700 uppercase mt-1">Central Authority Stamp</p>
-                  <p className="text-[8px] text-slate-500">Date of Issue: {testDate}</p>
-                </div>
-              </div>
-
-              {/* Bottom Security Bitmask & Legal Notice */}
-              <div className="mt-4 pt-2 border-t border-slate-200 flex items-center justify-between text-[7.5px] text-slate-500">
-                <div className="font-mono text-[8px] text-slate-600">
-                  DYNAMIC PATTERN KEY: LF::{trfSecurityData.personalEmbed}::{trfSecurityData.bandCode}::{trfSecurityData.secretChecksum}
-                </div>
-
-                <div className="text-right max-w-md text-[7.5px] leading-tight text-slate-400">
-                  The validity of this IELTS Test Report Form can be verified directly. Its reference can be checked within Vocabino without bar/QR code scanning. Any modification of document bits, candidate biometrics, or cryptographic codes constitutes document forgery.
-                </div>
-              </div>
+          <div className="grid gap-4 sm:grid-cols-2">
+            <div className="rounded-xl bg-slate-50 p-4">
+              <p className="text-xs font-semibold uppercase text-slate-500">Learner name</p>
+              <p className="mt-1 text-base font-bold">{candidateName.trim() || "Not provided"}</p>
+              <p className="mt-3 text-xs font-semibold uppercase text-slate-500">Learner reference</p>
+              <p className="mt-1 break-all font-mono text-sm">{candidateId.trim() || "Not provided"}</p>
             </div>
-
+            <div className="rounded-xl bg-slate-50 p-4">
+              <p className="text-xs font-semibold uppercase text-slate-500">Practice date</p>
+              <p className="mt-1 text-base font-bold">{testDate}</p>
+              <p className="mt-3 text-xs font-semibold uppercase text-slate-500">Vocabino record reference</p>
+              <p className="mt-1 break-all font-mono text-sm">{trfNumber}</p>
+            </div>
           </div>
+
+          <section className="space-y-3">
+            <div className="flex flex-wrap items-end justify-between gap-2">
+              <h3 className="text-lg font-bold">Recorded practice activity</h3>
+              <p className="text-xs text-slate-500">{completedSkillsCount} of 4 skills with saved attempts</p>
+            </div>
+            {activeSkills.length ? (
+              <div className="grid gap-3 sm:grid-cols-2">
+                {activeSkills.map(skill => (
+                  <div key={skill.id} className="rounded-xl border border-slate-200 p-4">
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="font-semibold">{skill.label}</span>
+                      <span className="text-xl font-black text-blue-900">{skill.band.toFixed(1)}</span>
+                    </div>
+                    <p className="mt-2 text-xs leading-5 text-slate-600">{skill.description}</p>
+                  </div>
+                ))}
+              </div>
+            ) : (
+              <p className="rounded-xl border border-dashed border-slate-300 p-5 text-sm text-slate-600">No completed practice attempts are recorded in this browser yet.</p>
+            )}
+            <div className="rounded-xl bg-blue-50 p-4">
+              <p className="text-xs font-semibold uppercase text-blue-800">{isAllCompleted ? "Estimated four-skill practice average" : "Estimated practice summary"}</p>
+              <p className="mt-1 text-3xl font-black text-blue-950">{overallBand > 0 ? overallBand.toFixed(1) : "—"}</p>
+              <p className="mt-1 text-xs text-blue-900">This estimate is calculated from recorded practice attempts. It is not an official IELTS band score.</p>
+            </div>
+          </section>
+
+          {candidatePhoto && (
+            <div className="flex items-center gap-3 border-t border-slate-200 pt-4">
+              <img src={candidatePhoto} alt="Learner supplied profile" className="h-14 w-14 rounded-full object-cover" />
+              <p className="text-xs text-slate-500">Optional profile image supplied by the learner. It is not an identity check.</p>
+            </div>
+          )}
+
+          <footer className="border-t border-slate-200 pt-4 text-xs leading-6 text-slate-600">
+            <strong>Important:</strong> Vocabino is an independent preparation resource. This downloadable practice summary is generated from activity stored in your browser. It is not issued, endorsed, authenticated or verified by IELTS, the British Council, IDP or Cambridge University Press &amp; Assessment. Do not use it as proof of an IELTS result.
+          </footer>
         </div>
       </div>
 
@@ -1161,9 +884,9 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
             <FileCheck className="h-5 w-5" />
           </div>
           <div>
-            <h4 className="text-sm font-bold text-slate-900">How Direct Verification Works for Organizations</h4>
+            <h4 className="text-sm font-bold text-slate-900">How Vocabino practice-record lookup works</h4>
             <p className="text-xs text-slate-600 mt-0.5">
-              This certificate carries <strong>no scanning criteria</strong>. This practice report can be checked within Vocabino. It is not an official IELTS credential and must not be used as proof of an IELTS result.
+              This internal reference can be checked against a Vocabino practice record saved in this browser. It is not an external verification service or an official IELTS credential.
             </p>
           </div>
         </div>
