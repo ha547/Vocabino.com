@@ -2530,5 +2530,282 @@ export const readingTests: ReadingTest[] = [
         "answer": "well"
       }
     ]
+  },
+  {
+    "id": 10,
+    "title": "Academic Reading Practice Test 10 • Mountain Observatories, Food Fermentation & Urban Tree Canopies",
+    "passages": [
+      "[A] High mountain regions attract astronomers because their air is often thinner, drier and less turbulent than air at lower elevations. Starlight passing through the atmosphere is distorted by moving pockets of air, making distant objects appear to shimmer. At a suitable mountain site, reduced atmospheric disturbance can produce sharper observations. The advantage is not simply that a telescope is physically closer to space; it is that less atmosphere lies between the instrument and the object being studied.\n\n[B] Dry conditions are particularly valuable for observations at infrared and some radio wavelengths. Water vapour absorbs or interferes with parts of the electromagnetic spectrum, preventing certain signals from reaching instruments clearly. A high, dry site can reduce this problem, although no location is ideal for every wavelength. Radio astronomers may also need to avoid interference from human technology, while optical astronomers require many cloud-free nights. Site selection therefore involves measuring several environmental conditions over extended periods.\n\n[C] The construction of a mountain observatory brings logistical difficulties. Heavy equipment must be transported along roads that may be narrow, steep or exposed to severe weather. Buildings need foundations that remain stable when temperatures change, and instruments require protection from dust, ice and strong winds. Workers may experience reduced oxygen levels and fatigue at high altitude. Some facilities use remote operation so researchers can control instruments from offices at lower elevations, limiting the need for continuous staffing on the summit.\n\n[D] Remote operation does not eliminate the need for maintenance. Sensors, motors and computer systems can fail, and snow or ice may prevent access to equipment. Observatory teams plan service visits around weather forecasts and keep essential replacement components on site. Automated monitoring can identify unusual readings, but technicians still need to interpret the cause. A change in instrument temperature, for example, may reflect a mechanical problem or simply a shift in outside conditions.\n\n[E] Mountain observatories can affect nearby environments and communities. Construction may disturb fragile vegetation, alter drainage or increase traffic on access roads. Some sites are located on land with cultural significance, making consultation with local communities important before expansion. Lighting is another concern: artificial illumination can reduce the quality of night observations and disturb wildlife. Observatory operators may use shielded lamps and restrict outdoor lighting to essential tasks.\n\n[F] Choosing a site is a long-term decision. Researchers compare atmospheric measurements, accessibility, operating costs and environmental responsibilities. A location that performs exceptionally well in one season may be less useful during another. Climate patterns can also change over the decades for which an observatory is expected to operate. Continued monitoring helps institutions decide whether existing facilities remain suitable and how future instruments should be designed. The best site is not necessarily the highest mountain, but the place where scientific performance and practical responsibilities can be balanced. Observatory planners also need to explain proposed changes to nearby residents. Public meetings and accessible feedback channels can reveal concerns that technical surveys do not capture. Consultation cannot replace engineering analysis, but it may identify local routines and environmental sensitivities. The final choice should be reviewed over time because access conditions, operating costs and climate patterns may change.",
+      "[A] Fermentation is one of the oldest methods used to transform and preserve food. It occurs when microorganisms such as bacteria, yeasts or moulds convert substances in food into other compounds. In vegetable fermentation, naturally occurring or deliberately added microorganisms use available sugars and produce acids. The resulting increase in acidity can make conditions less favourable for many organisms associated with spoilage. Fermentation is not simply food left to decay; it is a process that depends on particular organisms and controlled conditions.\n\n[B] Salt plays several roles in many vegetable ferments. It draws water from plant tissues, helping to create a liquid in which microorganisms can develop. Salt also influences which organisms are able to grow. The appropriate concentration varies with the recipe, temperature and type of vegetable. Too little salt may allow undesirable organisms to compete, while an excessive amount can slow the activity of useful bacteria. Producers therefore measure ingredients rather than relying entirely on guesswork.\n\n[C] Temperature affects the speed and character of fermentation. Warmer conditions generally accelerate microbial activity, but they can also favour organisms that produce unwanted flavours or textures. Cooler fermentation often proceeds more slowly and may produce a different balance of compounds. The aim is not always to make the process as fast as possible. Producers may choose a temperature range that encourages a predictable result and then allow enough time for the desired acidity and flavour to develop.\n\n[D] Fermentation vessels are designed to manage contact with air. Many vegetable ferments are kept beneath their liquid because some undesirable organisms grow more readily when exposed to oxygen. A weight can hold pieces below the surface, while a lid or airlock allows gases to escape without admitting much outside air. These arrangements reduce certain risks, but they do not make hygiene unnecessary. Containers, utensils and hands must still be cleaned appropriately before preparation.\n\n[E] The microbial community can change during fermentation. Early stages may include a range of organisms, followed by an increase in acid-producing bacteria as conditions become more acidic. Researchers studying these changes use sampling and laboratory analysis to identify microorganisms and measure chemical products. The precise sequence is influenced by raw ingredients, temperature, salt concentration and the organisms initially present. Two batches made from apparently similar vegetables may therefore develop somewhat different characteristics.\n\n[F] Interest in fermented foods has encouraged scientific investigation, but broad health claims require careful interpretation. Some fermented foods contain live microorganisms when consumed, while others are heated or processed in ways that reduce their numbers. The composition of a food does not establish that it will have the same effect on every person. Researchers distinguish between evidence about a particular product, evidence about a microbial strain and general claims about fermentation as a whole. This distinction helps prevent results from small or specialised studies being applied too widely.\n\n[G] Commercial production introduces further requirements. Manufacturers need consistent flavour, texture and safety across batches, so they monitor acidity, temperature and processing conditions. A product that continues fermenting after packaging may develop gas or change in taste during storage. Producers may slow microbial activity through refrigeration or other approved processing methods. Quality control is therefore part of fermentation itself, not merely a final inspection after the food has been made.",
+      "[A] Urban tree canopies are often described as a natural form of infrastructure. Trees shade pavements and buildings, intercept rainfall and provide habitat for birds and insects. Their cooling effect is especially noticeable during hot weather, when shaded surfaces absorb less solar energy than exposed ones. Trees also release water vapour through transpiration, which can cool the surrounding air. The size of these benefits depends on species, canopy density, local climate and the amount of available soil moisture.\n\n[B] The distribution of trees within a city is rarely even. Older, wealthier neighbourhoods may have mature avenues, private gardens and larger parks, while districts with dense housing and extensive paved surfaces may have little shade. This pattern can contribute to differences in exposure to heat. City authorities increasingly map canopy cover alongside indicators such as population density, age and access to public green space. Such maps can help identify where planting may offer the greatest public benefit, although they do not explain every local condition.\n\n[C] Planting a tree is only the beginning of a long process. Young trees need water while their root systems become established, and compacted soil can restrict their growth. Pavements, underground cables and pipes limit the space available for roots. A species selected for a wide park may be unsuitable for a narrow street where branches could interfere with buildings or overhead lines. Urban foresters therefore consider mature size, drought tolerance, root behaviour and maintenance needs before choosing what to plant.\n\n[D] Tree survival is also affected by the design of the planting site. Small pits surrounded by impermeable paving may provide too little soil and allow very little rainfall to reach the roots. Larger connected soil areas can give roots more room and improve water infiltration. Some cities install systems that direct runoff from roads into planted areas, reducing pressure on drains while supplying trees with water. These systems need careful design because road runoff may contain pollutants that should not accumulate in sensitive soils.\n\n[E] Measuring the value of an urban canopy requires more than counting newly planted trees. Survival rates, canopy growth and the distribution of shade are important indicators. A programme may report a large number of saplings planted but achieve little lasting cover if many die during their first summers. Researchers may also compare surface temperatures in shaded and exposed locations, while considering differences in building materials and wind. Long-term records reveal whether investment has produced durable benefits.\n\n[F] Residents can help protect trees by reporting damage, watering young plantings during agreed periods and taking part in local planning. However, community participation should complement rather than replace professional maintenance. Unequal access to time, equipment and water can make volunteer schemes unreliable if authorities assume that every neighbourhood can contribute in the same way. Public agencies remain responsible for ensuring that trees in less affluent districts receive adequate care.\n\n[G] Urban forestry must also prepare for changing climate conditions. A species that has performed well under historical temperatures may struggle during more frequent heatwaves or prolonged drought. Planting a diverse range of suitable species can reduce the risk that one pest or disease will damage the entire urban canopy. Diversity does not mean selecting trees without regard to local ecology; it means avoiding excessive dependence on a narrow set of species while matching each choice to the conditions of its site."
+    ],
+    "questions": [
+      {
+        "type": "tfng",
+        "q": "Mountain observatories can benefit from reduced atmospheric disturbance.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Mountain telescopes are physically closer to space than all other telescopes.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Water vapour can interfere with observations at some wavelengths.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Every mountain observatory is suitable for all types of astronomy.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Remote operation removes the need for equipment maintenance.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "All mountain sites experience identical cloud patterns.",
+        "answer": "NOT GIVEN"
+      },
+      {
+        "type": "mcq",
+        "q": "Why can high mountain sites produce sharper optical observations?",
+        "options": [
+          "Less atmospheric disturbance affects incoming starlight",
+          "Telescopes become larger at altitude",
+          "Stars are closer to the mountain",
+          "Clouds increase stellar brightness"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Why may radio astronomers avoid human settlements?",
+        "options": [
+          "To reduce interference from technology",
+          "To obtain warmer temperatures",
+          "To increase water vapour",
+          "To make road access easier"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What remains necessary despite remote operation?",
+        "options": [
+          "Maintaining and repairing instruments",
+          "Building new roads each season",
+          "Keeping every researcher on the summit",
+          "Eliminating automated monitoring"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "Water vapour interferes with parts of the electromagnetic ______.",
+        "answer": "spectrum"
+      },
+      {
+        "type": "completion",
+        "q": "A weight can hold fermenting vegetables beneath their ______.",
+        "answer": "liquid"
+      },
+      {
+        "type": "completion",
+        "q": "The best observatory site balances science with practical ______.",
+        "answer": "responsibilities"
+      },
+      {
+        "type": "tfng",
+        "q": "Fermentation involves microorganisms converting substances in food.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "The passage describes fermentation as food simply being left to decay.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Salt can influence which microorganisms grow during vegetable fermentation.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Too much salt can slow useful bacterial activity.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Warmer temperatures always produce the best flavour.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Many vegetable ferments are kept beneath liquid to limit oxygen exposure.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Every fermented food contains live microorganisms when eaten.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "What is one function of salt in vegetable fermentation?",
+        "options": [
+          "It draws water from plant tissues",
+          "It removes all microorganisms",
+          "It prevents acidity",
+          "It guarantees identical flavour"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Why might producers choose cooler fermentation conditions?",
+        "options": [
+          "To encourage a different and potentially predictable balance of compounds",
+          "To ensure no microorganisms remain active",
+          "To finish the process instantly",
+          "To eliminate cleaning"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Why are airlocks used in some fermentation vessels?",
+        "options": [
+          "They allow gases to escape while limiting outside air",
+          "They increase oxygen exposure",
+          "They replace salt",
+          "They measure vegetable weight"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What can influence the microbial sequence during fermentation?",
+        "options": [
+          "Ingredients, temperature, salt and initially present organisms",
+          "The room colour only",
+          "Distance to a supermarket",
+          "The manufacturer's logo"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "Microorganisms convert food substances into other ______.",
+        "answer": "compounds"
+      },
+      {
+        "type": "completion",
+        "q": "Manufacturers monitor acidity, temperature and processing ______.",
+        "answer": "conditions"
+      },
+      {
+        "type": "completion",
+        "q": "Some products may be kept under ______ to slow microbial activity.",
+        "answer": "refrigeration"
+      },
+      {
+        "type": "tfng",
+        "q": "Urban trees can intercept rainfall and provide habitat for wildlife.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "The distribution of trees is always even across a city.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Canopy maps can be considered alongside population and green-space indicators.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "A tree suitable for a large park will always suit a narrow street.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Compacted soil can restrict young trees' growth.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Small planting pits surrounded by impermeable paving may limit water reaching roots.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Volunteers should replace professional tree maintenance.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "How can trees cool urban areas?",
+        "options": [
+          "By providing shade and releasing water vapour",
+          "By increasing solar energy absorbed by pavements",
+          "By preventing all rainfall",
+          "By reducing nearby building heights"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Why do city authorities map canopy cover?",
+        "options": [
+          "To identify areas where planting may provide greater public benefit",
+          "To determine every resident's age",
+          "To replace climate measurements",
+          "To identify streets with most shops"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What should urban foresters consider when selecting a species?",
+        "options": [
+          "Mature size, drought tolerance and root behaviour",
+          "Only flower colour",
+          "Distance to an airport",
+          "Greenhouse growth speed"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Why are long-term records useful for evaluating planting programmes?",
+        "options": [
+          "They show whether trees survive and produce lasting canopy benefits",
+          "They guarantee every tree stays healthy",
+          "They measure only volunteer numbers",
+          "They remove the need for site inspections"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "Trees release water vapour through a process called ______.",
+        "answer": "transpiration"
+      },
+      {
+        "type": "completion",
+        "q": "Connected soil areas can improve water ______.",
+        "answer": "infiltration"
+      },
+      {
+        "type": "completion",
+        "q": "A diverse canopy avoids dependence on a narrow set of ______.",
+        "answer": "species"
+      }
+    ]
   }
 ];
