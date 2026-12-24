@@ -890,7 +890,7 @@ const VerificationDossierCard: React.FC<{
               }`}
             >
               {result.scoreConfirmation.allClaimedScoresMatch
-                ? "SCORES MATCH: CONFIRMED (REAL)"
+                ? "PRACTICE ESTIMATES MATCH"
                 : "PRACTICE SCORE DOES NOT MATCH"}
             </span>
           </div>
