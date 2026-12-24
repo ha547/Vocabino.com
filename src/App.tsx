@@ -163,7 +163,7 @@ export default function App() {
               <span>Back to Practice Hub</span>
             </button>
             <span className="rounded-md bg-white border border-blue-200/80 px-2 py-0.5 text-[10px] font-black text-blue-800">
-              {activeFullTest ? "Full Mock" : `${activeTest?.section.toUpperCase()} #${activeTest?.id}`}
+              {activeFullTest ? "Full Mock" : `${activeTest?.section.toUpperCase()} Test ${activeTest?.id}`}
             </span>
           </div>
         )}
