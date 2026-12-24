@@ -30,5 +30,15 @@
       "pattern": "www.vocabino.com",
       "custom_domain": true
     }
+  ],
+  "ratelimits": [
+    {
+      "name": "AI_API_RATE_LIMITER",
+      "namespace_id": "2026122501",
+      "simple": {
+        "limit": 20,
+        "period": 60
+      }
+    }
   ]
 }
