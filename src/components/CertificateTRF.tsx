@@ -230,6 +230,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
     }
   );
   const trfNumber = trfSecurityData.trfNumber;
+  const candidateNumber = candidateId.trim() ? candidateId.trim().toUpperCase() : "LOCAL-PRACTICE";
 
 
   // Automatically register issued certificate in repository whenever state updates
