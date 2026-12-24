@@ -313,12 +313,12 @@ export default function App() {
         <div className="mx-auto max-w-7xl px-4 space-y-4">
           <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs font-bold text-slate-700">
             <button onClick={() => { setCurrentTab("dashboard"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Overview</button>
-            <button onClick={() => { setCurrentTab("fulltests"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">20 Full Mocks</button>
-            <button onClick={() => { setCurrentTab("reading"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Reading Bank (20)</button>
-            <button onClick={() => { setCurrentTab("listening"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Listening Lab (20)</button>
-            <button onClick={() => { setCurrentTab("writing"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Writing Grader (20)</button>
-            <button onClick={() => { setCurrentTab("speaking"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Speaking Coach (20)</button>
-            <button onClick={() => { setCurrentTab("videos"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-red-600 hover:underline cursor-pointer">YouTube IELTS Trends Hub</button>
+            <button onClick={() => { setCurrentTab("fulltests"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Full Mock Practice</button>
+            <button onClick={() => { setCurrentTab("reading"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Reading Practice</button>
+            <button onClick={() => { setCurrentTab("listening"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Listening Practice</button>
+            <button onClick={() => { setCurrentTab("writing"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Writing Practice</button>
+            <button onClick={() => { setCurrentTab("speaking"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Speaking Practice</button>
+            <button onClick={() => { setCurrentTab("videos"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-red-600 hover:underline cursor-pointer">IELTS Video Search</button>
             <button onClick={() => { setCurrentTab("promotions"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-amber-700 hover:underline cursor-pointer">Promotions</button>
             <button onClick={() => { setCurrentTab("certificate"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Practice Report</button>
             <button onClick={() => { setCurrentTab("verify"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-emerald-700 hover:underline cursor-pointer">Practice Record Check</button>
@@ -327,6 +327,8 @@ export default function App() {
             <a href="/about.html" className="hover:text-slate-900">About</a>
             <a href="/privacy-policy.html" className="hover:text-slate-900">Privacy</a>
             <a href="/terms.html" className="hover:text-slate-900">Terms</a>
+            <a href="/editorial-policy.html" className="hover:text-slate-900">Editorial Policy</a>
+            <a href="/contact.html" className="hover:text-slate-900">Contact</a>
             <a href="/ielts-academic-reading-guide.html" className="hover:text-slate-900">Reading Guide</a>
             <a href="/ielts-academic-listening-guide.html" className="hover:text-slate-900">Listening Guide</a>
             <a href="/ielts-academic-writing-guide.html" className="hover:text-slate-900">Writing Guide</a>
@@ -347,7 +349,7 @@ export default function App() {
                 Created & Owned by Hamid Ali (IIUI)
               </button>
             </div>
-            <span>80 Practice Tests • 20 Full Mock Simulations • Learning Resources • YouTube Video Search</span>
+            <span>62 Published Practice Activities • 2 Four-Skill Simulations • 8 Original Learning Guides • Video Search</span>
           </div>
         </div>
       </footer>
