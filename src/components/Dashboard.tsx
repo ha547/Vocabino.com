@@ -261,7 +261,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 <div className="flex items-center gap-1 text-slate-900 font-black text-xl sm:text-2xl tracking-tight">
                   <span>80 Full Tests</span>
                 </div>
-                <p className="text-[11px] sm:text-xs text-slate-500 font-medium">20 per Skill • 100% Authentic</p>
+                <p className="text-[11px] sm:text-xs text-slate-500 font-medium">20 per skill • structured practice sets</p>
               </div>
 
               <div className="border-l border-slate-200 pl-3">
@@ -357,7 +357,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
               </span>
             </div>
             <p className="text-xs text-slate-500 mt-0.5">
-              Choose a section to practice individual authentic 20-test banks with official timer and instant scoring
+              Choose a section to practice individual 20-test practice banks with timed sessions and instant feedback
             </p>
           </div>
 
@@ -444,7 +444,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
             </h3>
             <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
               Experience the full 2 hour 45 minute exam: <strong>Listening (40 Qs) → Reading (40 Qs) → Writing (Tasks 1 & 2) → Speaking (Parts 1-3)</strong>. 
-              Scores are automatically recorded from your highest achieved attempt and encrypted onto your official Test Report Form.
+              Scores are automatically recorded from your highest achieved attempt and saved in your Vocabino practice report.
             </p>
             <div className="flex flex-wrap items-center gap-4 text-xs text-amber-300 font-semibold pt-1">
               <span className="flex items-center gap-1"><Check className="h-3.5 w-3.5 text-emerald-400" /> Genuine British Council Timers</span>
@@ -553,11 +553,11 @@ export const Dashboard: React.FC<DashboardProps> = ({
             </div>
 
             <h3 className="text-xl sm:text-2xl font-black text-white leading-snug">
-              Candidate Stories, Band 9 Breakthroughs & Examiner Deconstructions
+              IELTS Learning Articles, Worked Examples & Explanations
             </h3>
 
             <p className="text-xs sm:text-sm text-indigo-200/90 leading-relaxed">
-              Read real test journeys from Band 6.0 to 8.5+, official Band 9 sample essays with examiner commentary, and curated C1/C2 academic vocabulary banks.
+              Explore IELTS learning articles, worked examples, writing guidance and curated C1/C2 academic vocabulary.
             </p>
           </div>
 
@@ -589,11 +589,11 @@ export const Dashboard: React.FC<DashboardProps> = ({
             </div>
 
             <h3 className="text-xl sm:text-2xl font-black text-white leading-snug">
-              Watch Official IELTS Video Lessons & Search Any YouTube Topic
+              Explore IELTS Video Lessons & Search YouTube Topics
             </h3>
 
             <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-              Stream curated lectures by former examiners and top educators for all 4 skills. Search all YouTube IELTS tutorials or paste any link to watch directly in Vocabino.
+              Explore publicly available IELTS learning videos from YouTube. Video creators and their credentials are identified by their own channels.
             </p>
           </div>
 
