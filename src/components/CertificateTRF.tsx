@@ -641,9 +641,9 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
           >
             <div className="flex flex-wrap items-center justify-between pb-3 border-b border-slate-200 gap-2">
               <div>
-                <h3 className="text-sm font-bold text-slate-800">Candidate Details & Biometric Photograph</h3>
+                <h3 className="text-sm font-bold text-slate-800">Learner details and optional profile image</h3>
                 <p className="text-xs text-slate-500">
-                  Verify your candidate identity details and upload a photo for your Vocabino practice report.
+                  Add optional learner details and a profile image to your Vocabino practice report.
                 </p>
               </div>
               <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-bold">
