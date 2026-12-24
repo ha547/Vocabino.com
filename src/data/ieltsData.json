@@ -8888,6 +8888,296 @@
           ]
         }
       ]
+    },
+    {
+      "id": 9,
+      "title": "IELTS Listening Practice Test 9",
+      "parts": [
+        {
+          "part": 1,
+          "script": "Part 1. You will hear a conversation between Priya Shah and an administrator at Eastfield Swimming Centre. Priya wants to enrol in an adult swimming course.\n[pause]\nAdministrator: Eastfield Swimming Centre. How may I help?\nPriya: Hello. I would like to ask about your beginner swimming lessons for adults.\nAdministrator: Certainly. We have a new course starting in September. May I have your name?\nPriya: Priya Shah. Shah is S-H-A-H.\nAdministrator: Thank you. Have you taken lessons before?\nPriya: I had a few when I was younger, but I would still describe myself as a beginner.\nAdministrator: That is fine. The group meets on Wednesday evenings.\nPriya: What time does the lesson begin?\nAdministrator: It starts at seven twenty and lasts for forty-five minutes.\nPriya: How many weeks is the course?\nAdministrator: Six weeks. The total fee is sixty-two pounds, and that includes pool access.\nPriya: Do I need to bring my own equipment?\nAdministrator: Please bring a towel and swimming goggles. We can lend you a swimming cap if you need one.\nPriya: Where should I meet the instructor?\nAdministrator: At reception, beside the main changing-room corridor. Please arrive fifteen minutes early for your first lesson.\nPriya: Is there somewhere to leave my bag?\nAdministrator: Yes, lockers are available. You will need a one-pound coin, which is returned when you open the locker.\nPriya: Can I register online?\nAdministrator: You can complete the form on our website, but payment must be made at reception by card.\nPriya: That is clear. Thank you.\nAdministrator: You are welcome. We look forward to seeing you.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "What family name should be entered on the enrolment form? ______",
+              "answer": "Shah"
+            },
+            {
+              "type": "completion",
+              "q": "Priya describes her current ability as ______ level.",
+              "answer": "beginner"
+            },
+            {
+              "type": "completion",
+              "q": "The adult group has its weekly session on ______.",
+              "answer": "Wednesday"
+            },
+            {
+              "type": "completion",
+              "q": "The class begins at ______ in the evening.",
+              "answer": "7:20 | 7.20 | seven twenty"
+            },
+            {
+              "type": "completion",
+              "q": "A single lesson lasts for ______ minutes.",
+              "answer": "45 | forty-five | forty five"
+            },
+            {
+              "type": "completion",
+              "q": "The programme consists of a total of ______ lessons.",
+              "answer": "six | 6"
+            },
+            {
+              "type": "completion",
+              "q": "The enrolment fee is sixty-two ______.",
+              "answer": "pounds"
+            },
+            {
+              "type": "completion",
+              "q": "Priya is asked to bring swimming ______.",
+              "answer": "goggles"
+            },
+            {
+              "type": "completion",
+              "q": "The first meeting point is the centre's ______ desk.",
+              "answer": "reception"
+            },
+            {
+              "type": "completion",
+              "q": "A returned deposit is obtained by inserting a one-pound ______ in the locker.",
+              "answer": "coin"
+            }
+          ]
+        },
+        {
+          "part": 2,
+          "script": "Part 2. You will hear a project officer explaining a rooftop garden scheme at Westhaven Public Library.\n[pause]\nWelcome to the information session about the new rooftop garden at Westhaven Public Library. I am Martin, the project officer. The garden is being created to provide a quiet outdoor space and to demonstrate how unused roof areas can support urban nature.\nAccess is through the library's second-floor study area. Please do not use the staircase marked for maintenance staff, even if the main lift is busy. The garden is open from 10 in the morning until 5 in the afternoon, Tuesday to Saturday. It is closed on Mondays for routine maintenance.\nVisitors can explore the herb beds, read at the sheltered tables or join a short guided tour. The tours begin at half past eleven on Thursdays and Saturdays. Each tour lasts about twenty-five minutes and starts beside the water collection tank.\nThe garden uses rainwater gathered from the roof. It is stored in a covered tank and used mainly during dry periods. Volunteers check the water level every Friday. The library provides gloves and hand tools, but volunteers should bring their own drinking water.\nChildren are welcome when accompanied by an adult. The raised beds are designed to be accessible, and a wide path connects the entrance with the seating area. Please avoid stepping onto the growing beds, even where the soil looks firm.\nThere is no charge to visit the garden. However, places on the monthly planting workshop must be booked in advance. The next workshop is on 18 October, and the booking form is available from the library desk.\nIf the weather is particularly windy, the garden may close temporarily. Notices will be placed at the main entrance and on the library website. Thank you for helping us keep this shared space safe and enjoyable.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "Which part of the library provides access to the garden?",
+              "options": [
+                "The second-floor study area",
+                "The maintenance staircase",
+                "The basement café",
+                "The car park roof"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "mcq",
+              "q": "On which weekday is the garden unavailable?",
+              "options": [
+                "Tuesday",
+                "Thursday",
+                "Monday",
+                "Saturday"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "At what time do the guided visits get under way?",
+              "options": [
+                "10:00",
+                "11:30",
+                "12:30",
+                "2:00"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "What feature is used as the tour starting point?",
+              "options": [
+                "The sheltered tables",
+                "The herb beds",
+                "The main lift",
+                "The water collection tank"
+              ],
+              "answer": 3
+            },
+            {
+              "type": "mcq",
+              "q": "Which item should volunteers supply for themselves?",
+              "options": [
+                "Hand tools",
+                "Gardening gloves",
+                "Drinking water",
+                "A rainwater container"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "completion",
+              "q": "The public can remain in the garden until ______ p.m.",
+              "answer": "5 | five"
+            },
+            {
+              "type": "completion",
+              "q": "The volunteer team inspects the tank level on ______.",
+              "answer": "Friday"
+            },
+            {
+              "type": "completion",
+              "q": "The upcoming planting session is scheduled for 18 ______.",
+              "answer": "October"
+            },
+            {
+              "type": "completion",
+              "q": "Attendance at the planting workshop requires booking in ______.",
+              "answer": "advance"
+            },
+            {
+              "type": "completion",
+              "q": "Wind-related closure announcements will also be posted on the library ______.",
+              "answer": "website"
+            }
+          ]
+        },
+        {
+          "part": 3,
+          "script": "Part 3. You will hear students Hannah and Yusuf discussing a research assignment about digital and handwritten note-taking with their lecturer.\n[pause]\nLecturer: How is the planning for your study going?\nHannah: We have narrowed the topic to how students organise lecture notes when they use digital devices or paper notebooks.\nYusuf: We initially wanted to compare exam results, but that would require access to confidential academic records. We have decided to focus on students' reported study habits instead.\nLecturer: What methods will you use?\nHannah: A short online questionnaire will give us general patterns. Then we will interview a smaller group to understand why they choose one method.\nLecturer: How many questionnaire responses are you aiming for?\nYusuf: At least eighty. We can distribute the link through the student portal, but we will also put a notice on the department noticeboard.\nLecturer: And the interviews?\nHannah: Ten students, selected from people who volunteer at the end of the questionnaire. We will try to include students from different year groups.\nLecturer: Have you considered the limitations?\nYusuf: Yes. People may report what they think is a good study habit rather than what they actually do. Also, students who respond online may be more comfortable with technology.\nLecturer: How will you protect participants?\nHannah: We will not collect student numbers or names. Each interview will be assigned a code, and the audio files will be deleted after transcription.\nLecturer: Good. What is your timetable?\nYusuf: We will pilot the questionnaire next week. The main survey will run for three weeks in November, and interviews will take place in early December.\nLecturer: When is the report due?\nHannah: The deadline is 16 January. We plan to finish the analysis before the winter break.\nLecturer: Remember to explain that your results describe preferences, not proof that one note-taking method produces better grades.",
+          "questions": [
+            {
+              "type": "mcq",
+              "q": "What is the precise subject of the students' investigation?",
+              "options": [
+                "The effect of note-taking on lecturers' workload",
+                "How students organise notes on devices or paper",
+                "The price of university textbooks",
+                "The link between sleep and memory"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "Why was a comparison of examination marks rejected?",
+              "options": [
+                "The sample was too large",
+                "The academic records are confidential",
+                "The lecturer prohibited questionnaires",
+                "The findings were already published"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "mcq",
+              "q": "What minimum number of completed questionnaires is the target?",
+              "options": [
+                "40",
+                "60",
+                "80",
+                "100"
+              ],
+              "answer": 2
+            },
+            {
+              "type": "mcq",
+              "q": "How will interviewees be identified?",
+              "options": [
+                "From volunteers at the end of the questionnaire",
+                "Through lecturer nominations",
+                "By newspaper advertisement",
+                "Only from first-year classes"
+              ],
+              "answer": 0
+            },
+            {
+              "type": "mcq",
+              "q": "Which possible bias do the researchers acknowledge?",
+              "options": [
+                "The questionnaire is too expensive",
+                "Online respondents may be more comfortable with technology",
+                "Audio files cannot be transcribed",
+                "Students cannot use paper notebooks"
+              ],
+              "answer": 1
+            },
+            {
+              "type": "completion",
+              "q": "A notice will be displayed on the department ______ as well as the student portal.",
+              "answer": "noticeboard"
+            },
+            {
+              "type": "completion",
+              "q": "The researchers intend to interview ______ students.",
+              "answer": "10 | ten"
+            },
+            {
+              "type": "completion",
+              "q": "Interview audio will be erased once ______ is complete.",
+              "answer": "transcription"
+            },
+            {
+              "type": "completion",
+              "q": "The three-week main survey is planned for ______.",
+              "answer": "November"
+            },
+            {
+              "type": "completion",
+              "q": "The written assignment must be handed in on 16 ______.",
+              "answer": "January"
+            }
+          ]
+        },
+        {
+          "part": 4,
+          "script": "Part 4. You will hear a lecture about managing urban trees.\n[pause]\nUrban trees provide shade, support wildlife and can reduce the temperature of streets during hot weather. However, planting a tree is only the beginning of a much longer management process. Cities need to select suitable species, provide enough space for roots and plan for regular care.\nOne common mistake is choosing a tree because it grows quickly without considering its mature size. A large crown may eventually interfere with overhead cables, while shallow roots can damage nearby paving. Urban planners therefore assess the width of the available planting area as well as the height of nearby buildings.\nSoil conditions are another important factor. Roadside soil is often compacted by vehicles and construction work. Compacted soil contains fewer air spaces, making it harder for roots to obtain oxygen and water. Before planting, teams may loosen the soil and add organic matter to improve its structure.\nYoung trees need particular attention during their first two years. In dry weather, slow and deep watering encourages roots to grow downwards. A layer of mulch can help retain moisture, but it should be kept away from direct contact with the trunk to reduce the risk of decay.\nMonitoring should continue after the establishment period. Inspectors look for broken branches, signs of disease and damage caused by road works. Residents can help by reporting problems, although decisions about pruning should be made by trained staff. Cutting branches without a clear plan can weaken a tree or create hazards.\nA good city tree programme also considers diversity. If many streets contain only one species, a disease that affects that species could cause widespread loss. Planting a mixture of species makes the urban tree population more resilient.\nFinally, councils should publish clear maintenance schedules and record the condition of trees over time. This information helps them direct limited resources to places where shade and healthy trees are most needed.",
+          "questions": [
+            {
+              "type": "completion",
+              "q": "During hot periods, street trees lower temperatures by providing ______.",
+              "answer": "shade"
+            },
+            {
+              "type": "completion",
+              "q": "Tree selection should take account of its eventual ______ size.",
+              "answer": "mature"
+            },
+            {
+              "type": "completion",
+              "q": "In heavily pressed soil, there are fewer air ______.",
+              "answer": "spaces"
+            },
+            {
+              "type": "completion",
+              "q": "The root system requires both oxygen and ______.",
+              "answer": "water"
+            },
+            {
+              "type": "completion",
+              "q": "The first ______ years are especially important for young trees.",
+              "answer": "two | 2"
+            },
+            {
+              "type": "completion",
+              "q": "Slow, deep watering encourages root growth in a ______ direction.",
+              "answer": "downwards"
+            },
+            {
+              "type": "completion",
+              "q": "To prevent decay, mulch must be kept clear of the ______.",
+              "answer": "trunk"
+            },
+            {
+              "type": "completion",
+              "q": "Local people are encouraged to ______ any problems they notice.",
+              "answer": "reporting | report"
+            },
+            {
+              "type": "completion",
+              "q": "A varied selection of species improves the population's ______.",
+              "answer": "resilient"
+            },
+            {
+              "type": "completion",
+              "q": "Long-term records should describe the ______ of each tree.",
+              "answer": "condition"
+            }
+          ]
+        }
+      ]
     }
   ],
   "writing": [
