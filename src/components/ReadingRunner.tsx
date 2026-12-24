@@ -26,6 +26,7 @@ export const ReadingRunner: React.FC<ReadingRunnerProps> = ({ test, onBack, onCo
   const [isTimerRunning, setIsTimerRunning] = useState<boolean>(true);
   const [isSubmitted, setIsSubmitted] = useState<boolean>(false);
   const [fontSize, setFontSize] = useState<"sm" | "base" | "lg">("base");
+  const pendingQuestionRef = useRef<number | null>(null);
 
   // Stop any lingering media on unmount
   useEffect(() => {
@@ -33,6 +34,14 @@ export const ReadingRunner: React.FC<ReadingRunnerProps> = ({ test, onBack, onCo
       stopAllActiveMedia();
     };
   }, []);
+
+  // Complete question-jump navigation after the selected passage has rendered.
+  useEffect(() => {
+    if (pendingQuestionRef.current === null) return;
+    const questionIndex = pendingQuestionRef.current;
+    pendingQuestionRef.current = null;
+    document.getElementById(`q-${questionIndex}`)?.scrollIntoView({ behavior: "smooth", block: "center" });
+  }, [activePassage]);
 
   // Timer effect
   useEffect(() => {
@@ -221,6 +230,25 @@ export const ReadingRunner: React.FC<ReadingRunnerProps> = ({ test, onBack, onCo
         </div>
       </div>
 
+      {/* Live answer progress */}
+      {!isSubmitted && (
+        <section aria-label="Test progress" className="rounded-xl border border-slate-200 bg-white px-4 py-3 shadow-xs">
+          <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
+            <div className="flex items-center gap-2 text-xs font-bold text-slate-700">
+              <span>Answer progress</span>
+              <span className="rounded-full bg-blue-50 px-2 py-0.5 text-blue-800">{answeredCount}/40 answered</span>
+            </div>
+            <div className="flex items-center gap-3 text-[11px] font-semibold text-slate-500">
+              <span>{40 - answeredCount} remaining</span>
+              <span className="inline-flex items-center gap-1 text-amber-700"><Flag className="h-3 w-3" /> {Object.values(flagged).filter(Boolean).length} flagged</span>
+            </div>
+          </div>
+          <div className="h-2 overflow-hidden rounded-full bg-slate-100" role="progressbar" aria-valuemin={0} aria-valuemax={40} aria-valuenow={answeredCount} aria-label={`${answeredCount} of 40 questions answered`}>
+            <div className="h-full rounded-full bg-gradient-to-r from-blue-600 to-cyan-500 transition-all duration-300" style={{ width: `${(answeredCount / 40) * 100}%` }} />
+          </div>
+        </section>
+      )}
+
       {/* Submitted Result Banner */}
       {isSubmitted && (
         <div className="rounded-xl border border-emerald-200 bg-gradient-to-r from-emerald-50 to-teal-50 p-5 shadow-xs">
@@ -257,6 +285,7 @@ export const ReadingRunner: React.FC<ReadingRunnerProps> = ({ test, onBack, onCo
                 <button
                   key={idx}
                   onClick={() => setActivePassage(idx)}
+                  aria-pressed={activePassage === idx}
                   className={`rounded-lg px-3 py-1.5 text-xs font-bold transition-colors ${
                     activePassage === idx
                       ? "bg-blue-600 text-white shadow-2xs"
@@ -498,14 +527,15 @@ export const ReadingRunner: React.FC<ReadingRunnerProps> = ({ test, onBack, onCo
                   <button
                     key={i}
                     onClick={() => {
-                      // switch passage if needed
-                      if (i <= 13) setActivePassage(0);
-                      else if (i <= 27) setActivePassage(1);
-                      else setActivePassage(2);
-
-                      const el = document.getElementById(`q-${i}`);
-                      if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+                      const targetPassage = i <= 13 ? 0 : i <= 27 ? 1 : 2;
+                      if (targetPassage === activePassage) {
+                        document.getElementById(`q-${i}`)?.scrollIntoView({ behavior: "smooth", block: "center" });
+                      } else {
+                        pendingQuestionRef.current = i;
+                        setActivePassage(targetPassage);
+                      }
                     }}
+                    aria-label={`Go to question ${i + 1}${hasAnswer ? ", answered" : ", unanswered"}${isFlag ? ", flagged for review" : ""}`}
                     className={`h-7 rounded text-[11px] font-bold border transition-all ${btnStyle} ${
                       isCurrentPassage ? "ring-2 ring-blue-300 ring-offset-1" : ""
                     }`}
