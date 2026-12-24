@@ -439,7 +439,7 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
       });
       setIsSaved(true);
     } else {
-      // Official IELTS rule: No attempt recorded = Band 0.0
+      // Practice scoring note: no recorded response receives no practice credit.
       saveAttempt({
         section: "speaking",
         testId: test.id,
@@ -535,7 +535,7 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
               className="flex items-center gap-1 rounded-lg border border-red-200 bg-red-50 px-3 py-1.5 text-xs font-extrabold text-red-700 hover:bg-red-100 transition cursor-pointer"
             >
               <ShieldCheck className="h-3.5 w-3.5 text-red-600" />
-              View Official TRF Certificate
+              View Vocabino practice report
             </button>
           )}
         </div>
@@ -660,7 +660,7 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
                 Part 1: Interview on Familiar Topics
               </span>
               <p className="mt-1 text-xs text-slate-500">
-                The examiner introduces themselves and asks questions on familiar topics (home, work, studies, free time).
+                In the IELTS test, the examiner asks questions on familiar topics such as home, work, studies and free time.
               </p>
             </div>
 
@@ -675,7 +675,7 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
                 }`}
               >
                 <Zap className="h-3.5 w-3.5 text-amber-300" />
-                Auto-Examiner (Ask & 30s Record)
+                Practice partner (Ask & 30s Record)
               </button>
               <button
                 onClick={() => setInterviewMode("cards")}
@@ -720,7 +720,7 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
           )}
 
           <div className="rounded-lg bg-emerald-50/60 border border-emerald-200 p-4 text-xs text-slate-700 space-y-1">
-            <span className="font-bold text-emerald-900 block">Band 7.0+ Examiner Advice:</span>
+            <span className="font-bold text-emerald-900 block">Speaking practice advice:</span>
             <p>• Avoid one-word answers ("Yes" or "No"). Always extend your answers with 2–3 sentences giving a reason or example.</p>
             <p>• Speak naturally at a steady pace without memorizing responses.</p>
           </div>
@@ -801,7 +801,7 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
                 <div className="flex items-center justify-between border-b border-slate-100 pb-3">
                   <div>
                     <h3 className="text-sm font-bold text-slate-900">Voice Recording & Multimodal Transcription</h3>
-                    <span className="text-xs text-slate-500">Official IELTS Part 2 Speech Lab • 1:30–2:00 min target</span>
+                    <span className="text-xs text-slate-500">IELTS-style Part 2 practice • 1:30–2:00 min target</span>
                   </div>
 
                   {/* 2-Min Timer */}
@@ -951,8 +951,8 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
                         LF
                       </div>
                       <div>
-                        <h4 className="text-sm font-extrabold text-slate-900">Lingofi Speaking Examiner Assessment</h4>
-                        <span className="text-[11px] text-slate-500">Official British Council & IDP Assessment Rubric</span>
+                        <h4 className="text-sm font-extrabold text-slate-900">Automated Speaking Practice Feedback</h4>
+                        <span className="text-[11px] text-slate-500">IELTS-style speaking criteria · automated estimate only</span>
                       </div>
                     </div>
 
@@ -963,7 +963,7 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
                           className="flex items-center gap-1.5 rounded-lg border border-red-200 bg-red-50 px-3 py-1.5 text-xs font-extrabold text-red-800 hover:bg-red-100 transition shadow-2xs"
                         >
                           <Award className="h-3.5 w-3.5 text-red-700" />
-                          View Official TRF Certificate
+                          View Vocabino practice report
                         </button>
                       )}
 
@@ -1099,7 +1099,7 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
                 }`}
               >
                 <Zap className="h-3.5 w-3.5 text-amber-300" />
-                Auto-Examiner (Ask & 30s Record)
+                Practice partner (Ask & 30s Record)
               </button>
               <button
                 onClick={() => setInterviewMode("cards")}
@@ -1168,7 +1168,7 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
                   className="flex items-center gap-1.5 rounded-xl border border-red-200 bg-red-50 px-4 py-2 text-xs font-bold text-red-700 hover:bg-red-100 transition cursor-pointer"
                 >
                   <ShieldCheck className="h-4 w-4 text-red-600" />
-                  View TRF Certificate
+                  View practice report
                 </button>
               )}
             </div>
