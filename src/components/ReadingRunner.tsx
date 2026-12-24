@@ -330,8 +330,14 @@ export const ReadingRunner: React.FC<ReadingRunnerProps> = ({ test, onBack, onCo
               const isFlagged = !!flagged[idx];
 
               return (
+                <React.Fragment key={idx}>
+                {isSubmitted && passageQuestionRanges.some((range, passageIdx) => range.start === idx && (
+                  <div className="rounded-lg border border-blue-200 bg-blue-50 px-4 py-3 text-sm font-extrabold text-blue-900">
+                    Passage {passageIdx + 1} — Answer Key
+                  </div>
+                ))}
+
                 <div
-                  key={idx}
                   id={`q-${idx}`}
                   className={`rounded-xl border p-4 transition-all ${
                     isSubmitted
@@ -451,6 +457,7 @@ export const ReadingRunner: React.FC<ReadingRunnerProps> = ({ test, onBack, onCo
                     </div>
                   )}
                 </div>
+                </React.Fragment>
               );
             })}
           </div>
