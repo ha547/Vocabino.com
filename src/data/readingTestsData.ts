@@ -1431,4 +1431,288 @@ export const readingTests: ReadingTest[] = [
     }
   ]
 }
+  ,
+{
+  "id": 6,
+  "title": "Academic Reading Practice Test 6 • Archaeological Mapping, Pollinator Navigation & Desalination",
+  "passages": [
+    "[A] Archaeologists have traditionally relied on excavation to reveal remains of past settlements. Excavation provides detailed evidence about buildings, tools and everyday activities, but it is destructive: once a layer has been removed, its original position cannot be reconstructed exactly. Researchers increasingly combine limited excavation with non-invasive survey methods that help identify promising locations before digging begins.\n\n[B] Aerial photography can identify features difficult to see from the ground. Differences in crop growth may reveal buried walls or ditches, while shadows can make low earthworks visible at particular times of day. Laser scanning from aircraft enables teams to map ground surfaces beneath some types of vegetation. The technique records reflected laser pulses and produces detailed elevation models, although dense canopy and difficult terrain can still affect data quality.\n\n[C] Geophysical methods provide another source of information. Ground-penetrating radar sends electromagnetic pulses into soil and records reflections from boundaries between materials. Magnetometry measures small variations in the Earth's magnetic field that may be caused by fired structures, pits or ditches. Each technique has strengths and limitations. Radar performance depends on soil conditions, while magnetic surveys may be affected by modern metal objects, fences and buried services.\n\n[D] Survey results are not direct pictures of the past. A strong radar reflection may indicate a buried feature, but it does not automatically reveal whether that feature is a wall, a natural deposit or a modern disturbance. Archaeologists compare different data sources, examine patterns and sometimes excavate a small sample to test an interpretation. Recording uncertainty is important because later researchers may have improved instruments or different analytical methods.\n\n[E] Digital maps also raise questions about long-term preservation. Survey data may be stored in formats that become difficult to open as software changes. Research teams therefore document equipment settings, coordinate systems and processing decisions, and keep copies in more than one secure location. Sharing data supports comparison between sites, but sensitive information about vulnerable archaeological locations may need controlled access to reduce the risk of looting.",
+    "[A] Many insects use visual information to navigate between feeding sites and their nests. Foraging bees learn the position of landmarks and can use patterns in the sky to maintain a direction of travel. Their navigation is not simply a matter of following a scent trail: it involves combining several sources of information and updating a route as the environment changes.\n\n[B] The sun provides a useful directional reference, but it moves across the sky during the day. Bees compensate with an internal timekeeping mechanism that helps them interpret its changing position. On overcast days, some species use patterns of polarised light, which remain detectable even when the solar disc is hidden. These cues are processed alongside visual landmarks such as trees, buildings and distinctive landscape shapes.\n\n[C] Experiments show that bees can learn routes through artificial environments. Researchers may move a landmark or alter a visual pattern and observe whether insects adjust their flight paths. Such studies suggest that bees form memories of spatial relationships among features rather than memorising only a sequence of turns. However, how far results from controlled laboratory settings apply to complex natural landscapes remains an active research question.\n\n[D] Navigation changes with experience. Young foragers may make orientation flights near the nest, gradually learning the appearance of the surrounding area. Experienced bees can travel farther and return using familiar routes, but unexpected obstacles or changed landmarks may cause temporary confusion. Some species also communicate food locations through movements indicating direction and distance, allowing nest-mates to search more efficiently.\n\n[E] Understanding insect navigation has practical implications. Habitat corridors and flower-rich patches may be more useful when connected by recognisable features, while uniform landscapes can make orientation harder. Artificial lighting at night may disrupt the behaviour of some insects, although effects vary by species. Conservation planners need to consider not only the amount of habitat available but also how easily insects move between feeding and nesting areas.",
+    "[A] Desalination removes dissolved salts from seawater or brackish water to produce water suitable for particular uses. It can provide an additional supply for coastal regions where rainfall is unreliable, but it is not a universal solution to water scarcity. Plants require energy, specialised equipment and regular maintenance, and their environmental effects depend on how intake water and concentrated waste are managed.\n\n[B] Two broad approaches are widely used. Thermal desalination heats saline water so fresh water evaporates and is later condensed, leaving most dissolved salts behind. Reverse osmosis uses pressure to force water through a semi-permeable membrane that restricts the passage of salts. Reverse-osmosis systems have become common because they can use less energy than many traditional thermal processes, although performance depends on membrane condition and incoming water quality.\n\n[C] Before water enters a desalination plant, it usually passes through pre-treatment stages. Screens remove larger debris, while filtration reduces suspended particles that could damage equipment or block membranes. Operators may adjust chemical conditions to control scaling and biological growth. Even with careful preparation, membranes gradually become fouled and require cleaning or replacement, adding to operating costs.\n\n[D] The concentrated brine left after desalination presents a separate challenge. If discharged without suitable controls, it can increase salinity near the release point and affect marine organisms. Some facilities dilute brine or release it through engineered outlets designed to improve mixing. The environmental outcome depends on local currents, water depth, discharge design and the sensitivity of nearby habitats. Monitoring is needed because conditions can change over time.\n\n[E] Researchers are exploring ways to improve desalination efficiency. Renewable electricity can reduce emissions associated with energy use, while energy-recovery devices capture pressure from the concentrated stream in reverse-osmosis systems. Some projects investigate extracting useful minerals from brine, but commercial viability varies and recovery can require additional processing. Demand management, leakage reduction and wastewater reuse remain important because producing more water does not remove the need to use it efficiently."
+  ],
+  "questions": [
+    {
+      "type": "tfng",
+      "q": "Excavation can permanently alter the position of archaeological layers.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "tfng",
+      "q": "Non-invasive surveys are used only after every excavation has been completed.",
+      "answer": "FALSE"
+    },
+    {
+      "type": "tfng",
+      "q": "Crop growth differences can sometimes indicate buried archaeological features.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "tfng",
+      "q": "Laser scanning can produce detailed models of ground elevation.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "tfng",
+      "q": "Dense vegetation has no effect on the quality of airborne laser data.",
+      "answer": "FALSE"
+    },
+    {
+      "type": "tfng",
+      "q": "Ground-penetrating radar records reflections from boundaries between materials.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "tfng",
+      "q": "Magnetometry is never affected by modern objects.",
+      "answer": "FALSE"
+    },
+    {
+      "type": "mcq",
+      "q": "Why do archaeologists combine several survey methods?",
+      "options": [
+        "Each method reveals different evidence and has limitations",
+        "All methods produce identical results",
+        "They eliminate the need to interpret findings",
+        "They guarantee every buried object is located"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "What may archaeologists do to test an interpretation of survey data?",
+      "options": [
+        "Remove all vegetation",
+        "Excavate a small sample",
+        "Discard original measurements",
+        "Replace the survey with photographs"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Why might access to some archaeological data be restricted?",
+      "options": [
+        "To reduce looting risks at vulnerable sites",
+        "To prevent comparison between sites",
+        "Because digital maps cannot be copied",
+        "To avoid recording equipment settings"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "What is the main point of paragraph D?",
+      "options": [
+        "Survey results require interpretation and may remain uncertain",
+        "Radar always identifies the exact age of a wall",
+        "Excavation is no longer used",
+        "Magnetic surveys are always more reliable"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "completion",
+      "q": "Aerial shadows can reveal low ______ at certain times of day.",
+      "answer": "earthworks"
+    },
+    {
+      "type": "completion",
+      "q": "Magnetometry measures variations in the Earth's magnetic ______.",
+      "answer": "field"
+    },
+    {
+      "type": "completion",
+      "q": "Survey teams should record equipment settings and coordinate ______.",
+      "answer": "systems"
+    },
+    {
+      "type": "tfng",
+      "q": "Bees can use information from the sky as well as landmarks to navigate.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "tfng",
+      "q": "The sun's position remains fixed throughout the day.",
+      "answer": "FALSE"
+    },
+    {
+      "type": "tfng",
+      "q": "Some bees can detect polarised light when the sun is obscured by clouds.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "tfng",
+      "q": "The passage says that scent trails are the only information bees use.",
+      "answer": "FALSE"
+    },
+    {
+      "type": "tfng",
+      "q": "Experiments may involve changing the position of a visual landmark.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "tfng",
+      "q": "Research has conclusively shown that laboratory findings apply to every natural environment.",
+      "answer": "FALSE"
+    },
+    {
+      "type": "tfng",
+      "q": "Young foragers may learn their surroundings during flights near the nest.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "mcq",
+      "q": "How do bees compensate for the sun's movement?",
+      "options": [
+        "By using an internal timekeeping mechanism",
+        "By remaining inside the nest",
+        "By following only other insects",
+        "By avoiding all visual landmarks"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "What do route-learning experiments suggest about bee memory?",
+      "options": [
+        "Bees remember relationships among spatial features",
+        "Bees cannot recognise artificial objects",
+        "Bees use no directional information",
+        "Bees memorise only flower colours"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "What may make navigation more difficult for insects?",
+      "options": [
+        "Connected flower-rich habitat",
+        "Recognisable landmarks",
+        "Uniform landscapes with few distinctive features",
+        "A range of feeding sites"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "What is one practical implication of navigation research?",
+      "options": [
+        "Habitat planning should consider movement between feeding and nesting areas",
+        "All artificial lights should be placed inside nests",
+        "Conservation should focus only on total habitat area",
+        "Landmarks should be removed from parks"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "completion",
+      "q": "Bees use patterns in the sky to maintain a ______ of travel.",
+      "answer": "direction"
+    },
+    {
+      "type": "completion",
+      "q": "Some species detect patterns of polarised ______.",
+      "answer": "light"
+    },
+    {
+      "type": "completion",
+      "q": "Experienced bees can return using familiar ______.",
+      "answer": "routes"
+    },
+    {
+      "type": "tfng",
+      "q": "Desalination can remove dissolved salts from seawater.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "tfng",
+      "q": "The passage describes desalination as a complete solution to every water shortage.",
+      "answer": "FALSE"
+    },
+    {
+      "type": "tfng",
+      "q": "Thermal desalination involves evaporation followed by condensation.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "tfng",
+      "q": "Reverse osmosis uses a semi-permeable membrane.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "tfng",
+      "q": "Pre-treatment may reduce particles that could block membranes.",
+      "answer": "TRUE"
+    },
+    {
+      "type": "mcq",
+      "q": "Why is reverse osmosis widely used?",
+      "options": [
+        "It can use less energy than many traditional thermal processes",
+        "It requires no pressure",
+        "It removes the need for pre-treatment",
+        "It produces no concentrated waste"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "What is one possible effect of uncontrolled brine discharge?",
+      "options": [
+        "Lower salinity in all surrounding water",
+        "Increased salinity near the release point",
+        "Permanent removal of marine currents",
+        "An immediate increase in rainfall"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which factor affects the environmental impact of brine release?",
+      "options": [
+        "Local currents and nearby habitat sensitivity",
+        "The colour of plant buildings",
+        "The number of visitors",
+        "The distance to an airport"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "What do energy-recovery devices do in some reverse-osmosis systems?",
+      "options": [
+        "Capture pressure from the concentrated stream",
+        "Heat seawater using sunlight only",
+        "Remove all minerals from brine",
+        "Replace the need for membranes"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "completion",
+      "q": "Screens remove larger ______ before water enters the plant.",
+      "answer": "debris"
+    },
+    {
+      "type": "completion",
+      "q": "Membranes may gradually become ______ during operation.",
+      "answer": "fouled"
+    },
+    {
+      "type": "completion",
+      "q": "Producing more water does not remove the need to use it ______.",
+      "answer": "efficiently"
+    }
+  ]
+}
 ];
