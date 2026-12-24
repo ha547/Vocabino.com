@@ -3945,5 +3945,306 @@ export const readingTests: ReadingTest[] = [
         "answer": "recalcitrant"
       }
     ]
+  },
+  {
+    "id": 15,
+    "title": "Academic Reading Practice Test 15 • Submarine Cables, Handwriting & Mountain Water",
+    "passages": [
+      "The global internet is often imagined as an invisible system of satellites and wireless signals. In reality, most international data travels through fibre-optic cables laid across the seabed. These cables connect continents, island communities and coastal cities, carrying financial transactions, research data, video calls and ordinary messages. Their physical presence is easy to overlook because landing stations are usually discreet buildings, while the cables themselves lie beneath the ocean.\n\nA submarine cable contains bundles of optical fibres that transmit information as pulses of light. Protective layers surround the fibres, including materials that provide strength and insulation. The design varies according to the route. In shallow water, where fishing gear and anchors create a greater risk of damage, cables may be buried beneath the seabed or given additional armour. In deeper ocean regions, the cable can be lighter because human activity is less concentrated, although geological hazards remain.\n\nPlanning a route requires more than drawing the shortest line between two ports. Survey teams examine seabed topography, sediment, slopes and potential hazards. They seek to avoid areas of frequent landslides, volcanic activity and unstable ground where possible. Existing pipelines, protected habitats and busy fishing grounds may also influence the route. A cable that follows a slightly longer path can be preferable if it reduces the likelihood of expensive repairs or environmental disturbance.\n\nInstallation is a specialised operation. A cable ship carries the cable in large tanks and releases it gradually while following a surveyed route. In suitable shallow areas, a remotely operated plough may create a narrow trench and place the cable below the seabed. Deep-water installation usually involves laying the cable directly onto the ocean floor. The process requires careful control of tension and vessel speed; excessive tension can damage the cable, while slack cable may form loops that complicate future maintenance.\n\nDespite extensive precautions, faults occur. Fishing activity, ship anchors and undersea geological events can damage a cable. When a fault is reported, operators estimate its location using electrical and optical measurements, then dispatch a repair vessel. The crew retrieves the damaged section, identifies the failure, joins in a replacement length and lowers the repaired cable back to the seabed. Weather, permits and the distance from port can make this process lengthy. Network operators therefore maintain spare capacity and arrange alternative routes so that traffic can be redirected during an outage.\n\nThe concentration of international traffic through a limited number of landing points creates questions about resilience. A coastal region with several independent cable routes may have more options than an island connected by only one system. However, simply counting cables can be misleading if they share the same vulnerable corridor or landing station. Effective planning considers whether routes are genuinely independent and whether power, terrestrial backhaul and repair facilities are available.\n\nSubmarine cables also raise environmental questions. Installation can disturb seabed habitats, especially where trenching is required, and repair work may revisit the same areas. At the same time, cable systems occupy a relatively narrow physical corridor compared with many other forms of infrastructure. Environmental assessments examine local habitats and may recommend route changes, seasonal restrictions or monitoring. The goal is to reduce avoidable impacts while maintaining reliable connectivity.\n\nThe internet's physical infrastructure is therefore neither weightless nor invulnerable. Its reliability depends on marine surveying, engineering, international coordination and contingency planning. Understanding the cable network helps explain why digital communication can be affected by events far from the people using it, and why resilience requires more than adding capacity to the systems visible on land.",
+      "Handwriting is sometimes treated as an outdated skill in an age when keyboards and speech recognition are widely available. Yet writing by hand remains an important activity in education, design and everyday note-taking. Researchers investigate whether the physical process of forming letters influences memory, attention and the development of literacy. The question is not simply whether handwriting is faster than typing, but whether different methods of recording information support different kinds of learning.\n\nWriting by hand requires a sequence of coordinated actions. The writer must plan a letter, guide a pen across a surface and monitor the resulting shape. These movements provide sensory feedback from the hand and the page. Typing, by contrast, often involves pressing a relatively small set of keys repeatedly, with each key producing a standard character. The two activities both require language processing, but their motor demands are not identical.\n\nSome experiments have found that learners who take handwritten notes may remember conceptual relationships better than those who attempt to record a lecture word for word on a laptop. One proposed explanation is that handwriting is often slower, encouraging students to select, summarise and reorganise information as they listen. Typing can make it easier to capture more words, but a complete transcript is not necessarily a sign of deeper understanding. The evidence does not imply that every handwritten note is effective or that digital notes are inherently poor; the strategy used by the learner matters.\n\nStudies of early literacy also examine the relationship between letter production and letter recognition. Practising the formation of letters may help children build stable representations of their shapes. When a child repeatedly produces a letter, visual information is combined with movement and tactile feedback. This may support recognition, although the benefits depend on instruction, practice and the learner's developmental stage. Digital writing tools can also provide useful feedback, particularly when they are designed to encourage deliberate practice rather than simply reward speed.\n\nHandwriting is not a single universal activity. Scripts differ in direction, letter connections and the complexity of their forms. Some writing systems require strokes that are arranged in a particular order, while others use characters with many components. Cultural conventions also influence what counts as legible or elegant writing. Research findings from one alphabet cannot automatically be applied to every script, and comparisons need to account for language and educational context.\n\nThere are practical reasons to preserve handwriting instruction even when most extended documents are produced digitally. People may need to complete forms during power failures, annotate printed material or communicate in settings where devices are unavailable. Handwritten signatures and brief notes remain common in many institutions. At the same time, excessive emphasis on penmanship can disadvantage students with motor difficulties or other learning needs. Schools can teach functional handwriting while offering assistive technologies and alternative ways to demonstrate knowledge.\n\nTechnology may also change handwriting rather than eliminate it. Styluses allow users to write on digital surfaces, where notes can be searched, rearranged and shared. Some applications convert handwriting into typed text, while others preserve the original strokes. These tools combine aspects of manual writing and digital storage, although their effectiveness depends on screen quality, latency and the user's familiarity with the device.\n\nThe most useful educational question is therefore not whether handwriting should defeat typing. It is which method best supports a particular task and learner. Handwriting can encourage active selection and provide valuable motor experience, while keyboards offer speed, editing flexibility and accessibility features. A balanced approach recognises the strengths and limitations of both, rather than assuming that a new technology makes older practices irrelevant.",
+      "Mountain regions are often described as natural water towers because snow and ice store precipitation and release it gradually. Rivers originating in high terrain supply communities far downstream, supporting drinking water, irrigation, industry and ecosystems. Yet the contribution of mountain water is not determined by snowfall alone. Temperature, vegetation, soil, geology and the timing of melt all influence how much water enters streams and when it becomes available.\n\nSeasonal snowpack acts as a temporary reservoir. During colder months, precipitation accumulates as snow; in warmer periods, melting releases water into rivers and groundwater systems. The timing of this release matters. A slow melt may sustain river flow through spring and early summer, while rapid melting can produce high flows followed by reduced supply later in the season. Rain falling on an existing snowpack can accelerate melt and increase flood risk, especially when soils are already saturated.\n\nGlaciers store water over much longer periods. In some basins, glacier melt contributes significantly to river flow during dry seasons. Initially, rising temperatures can increase meltwater production, but this does not continue indefinitely. As glacier volume declines, the amount of ice available to melt eventually falls. Researchers sometimes describe a peak-water point, after which annual glacier contributions decrease even if temperatures continue to rise. The timing of this transition differs among regions and depends on glacier size, climate and local geography.\n\nVegetation affects mountain water systems in several ways. Forest canopies intercept rainfall and snowfall, while roots influence soil structure and infiltration. Plants also return water to the atmosphere through transpiration. Removing vegetation may increase surface runoff and erosion, but planting trees does not automatically increase downstream water supply. Trees consume water, and the balance between improved soil retention and additional evapotranspiration varies with species, climate and land management.\n\nMountain soils and fractured rocks can store water that is released gradually. When snow melts, some water moves across the surface into streams, while some infiltrates and replenishes subsurface stores. The proportion depends on soil depth, slope, frozen ground and the underlying geology. A steep rocky catchment may respond quickly to rainfall, whereas a deep soil profile can delay runoff. This underground storage is difficult to measure directly, so hydrologists combine field observations with models and remote sensing.\n\nClimate change is altering both the amount and seasonal pattern of mountain water. In many locations, more precipitation is falling as rain rather than snow, and snow is melting earlier. This can shift the period of highest river flow away from the time when agricultural and household demand is greatest. Changes are not uniform: some high-altitude areas may temporarily receive more snowfall, while others experience substantial declines. Local monitoring is essential because broad regional averages can conceal important differences between valleys.\n\nWater management must therefore consider the whole river basin. Reservoirs can store some seasonal runoff, but they may also affect sediment movement, fish migration and communities whose land is flooded. Forecasting meltwater can help operators plan releases, although uncertainty remains when weather changes rapidly. Farmers may adapt planting dates or irrigation methods, while cities can reduce leakage and diversify supplies. Cooperation is especially important when rivers cross administrative or national borders.\n\nMountain water systems connect distant places through processes that unfold over seasons and decades. Protecting their reliability requires more than measuring snow depth. Decision-makers need to understand glaciers, vegetation, soils, groundwater and human demand together. Such an approach recognises that downstream water security depends on ecological conditions and choices made throughout the catchment."
+    ],
+    "questions": [
+      {
+        "type": "tfng",
+        "q": "Most international internet traffic travels through fibre-optic cables beneath the sea.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Submarine cables are always buried beneath the seabed, including in deep ocean regions.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Survey teams consider seabed conditions when selecting a cable route.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "The shortest possible cable route is always preferred by planners.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Excessive tension during installation can damage a cable.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "The passage states that every cable fault can be repaired immediately regardless of weather or distance.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "mcq",
+        "q": "Why may a cable route be longer than the direct distance between two ports?",
+        "options": [
+          "A longer route may avoid hazards and reduce future repair risks",
+          "Longer cables transmit information more quickly",
+          "Cable ships cannot travel in straight lines",
+          "International law prohibits direct routes"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What is the main role of protective layers around optical fibres?",
+        "options": [
+          "To provide strength and insulation",
+          "To convert light pulses into radio waves",
+          "To make the cable float above the seabed",
+          "To prevent all geological activity"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What happens during a typical cable repair?",
+        "options": [
+          "The damaged section is retrieved, joined to a replacement and returned to the seabed",
+          "The entire cable system is permanently removed",
+          "A satellite is positioned above the fault",
+          "The cable is cut at both landing stations"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Why can counting cable routes give a misleading impression of resilience?",
+        "options": [
+          "Several routes may share the same vulnerable corridor or landing point",
+          "Every cable has a different data capacity",
+          "Cable routes never connect to terrestrial networks",
+          "Landing stations are always located inland"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "Submarine cables transmit information as pulses of ________.",
+        "answer": "light"
+      },
+      {
+        "type": "completion",
+        "q": "The vessel that carries and releases a submarine cable is commonly called a cable ________.",
+        "answer": "ship"
+      },
+      {
+        "type": "tfng",
+        "q": "The passage argues that handwriting and typing involve identical motor demands.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Handwritten note-taking may encourage learners to summarise rather than transcribe.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "The passage claims that every handwritten note leads to better learning than digital notes.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Practising letter formation may support children's recognition of letter shapes.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Research findings from one alphabet can automatically be applied to every writing system.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "The author recognises that excessive emphasis on penmanship may disadvantage some learners.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Digital styluses can combine manual writing with electronic storage.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "What is the main question explored in the passage?",
+        "options": [
+          "How different recording methods may support learning and literacy",
+          "Why keyboards should be removed from schools",
+          "How handwriting developed in a single historical period",
+          "Why all learners should use identical writing tools"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What is one possible reason handwritten notes can support conceptual understanding?",
+        "options": [
+          "The slower process may encourage selection and reorganisation of ideas",
+          "Handwriting automatically records every spoken word",
+          "Pen movements eliminate the need to understand vocabulary",
+          "Handwritten notes cannot be reviewed later"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Why should handwriting research account for different scripts?",
+        "options": [
+          "Writing systems vary in direction, structure and letter formation",
+          "All scripts use exactly the same strokes",
+          "Only alphabetic scripts involve motor skills",
+          "Cultural conventions have no influence on writing"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Which statement best reflects the author's view of digital writing tools?",
+        "options": [
+          "They can offer useful functions but their value depends on design and use",
+          "They make all handwriting instruction unnecessary",
+          "They are less accessible in every educational setting",
+          "They cannot preserve handwritten marks"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What does the author identify as a practical reason to retain handwriting skills?",
+        "options": [
+          "People may need to write when devices are unavailable",
+          "Handwriting is always faster than typing",
+          "Digital documents cannot be edited",
+          "Most institutions reject electronic communication"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "The sensory information received from the hand and page provides ________ feedback.",
+        "answer": "sensory"
+      },
+      {
+        "type": "completion",
+        "q": "A device used to write on a digital screen is called a ________.",
+        "answer": "stylus"
+      },
+      {
+        "type": "tfng",
+        "q": "Mountain snowpack can store precipitation and release it over time.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Rapid snowmelt always produces a larger water supply later in the summer.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "The passage describes a point after which shrinking glaciers may contribute less water annually.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "Planting trees necessarily increases the quantity of water reaching downstream communities.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Deep soils can delay the movement of water into streams.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "tfng",
+        "q": "The passage says all mountain regions are experiencing identical changes in snowfall.",
+        "answer": "FALSE"
+      },
+      {
+        "type": "tfng",
+        "q": "Reservoir construction can affect ecosystems and communities as well as water storage.",
+        "answer": "TRUE"
+      },
+      {
+        "type": "mcq",
+        "q": "Why are mountain regions called natural water towers?",
+        "options": [
+          "Snow and ice store precipitation and release it gradually",
+          "They generate rainfall for all surrounding lowlands",
+          "Their rivers are unaffected by seasonal changes",
+          "They prevent water from entering groundwater"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What is meant by a glacier's peak-water point?",
+        "options": [
+          "The stage after which annual meltwater contributions begin to decline",
+          "The maximum depth of snow in a single winter",
+          "The moment a glacier first begins to move",
+          "The highest elevation at which rain can fall"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "How can vegetation influence mountain water availability?",
+        "options": [
+          "Through interception, infiltration and transpiration",
+          "Only by increasing the speed of river flow",
+          "By preventing all evaporation",
+          "By converting groundwater directly into snow"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Why is underground water storage difficult to measure?",
+        "options": [
+          "Water moves through soils and fractured rocks below the surface",
+          "All mountain rocks are impermeable",
+          "Groundwater never reaches rivers",
+          "Remote sensing cannot observe snow"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "What challenge can earlier snowmelt create for water users?",
+        "options": [
+          "Peak river flow may occur before periods of greatest demand",
+          "Rivers stop flowing during winter",
+          "Agricultural demand always falls to zero",
+          "Reservoirs become impossible to operate"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "mcq",
+        "q": "Why does the passage recommend basin-wide water management?",
+        "options": [
+          "Water processes and human decisions connect upstream and downstream areas",
+          "Every river remains within one local authority",
+          "Mountain ecosystems are independent of downstream communities",
+          "Water demand is identical in every valley"
+        ],
+        "answer": 0
+      },
+      {
+        "type": "completion",
+        "q": "The return of water to the atmosphere from plants is known as ________.",
+        "answer": "transpiration"
+      }
+    ]
   }
 ];
