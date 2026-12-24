@@ -327,7 +327,7 @@ export default function App() {
             <button onClick={() => { setCurrentTab("listening"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Listening Lab (20)</button>
             <button onClick={() => { setCurrentTab("writing"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Writing Grader (20)</button>
             <button onClick={() => { setCurrentTab("speaking"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Speaking Coach (20)</button>
-            <button onClick={() => { setCurrentTab("blog"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-indigo-900 hover:underline cursor-pointer">Stories & Guides (110+)</button>
+            <button onClick={() => { setCurrentTab("blog"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-indigo-900 hover:underline cursor-pointer">IELTS Learning Guides</button>
             <button onClick={() => { setCurrentTab("videos"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-red-600 hover:underline cursor-pointer">YouTube IELTS Trends Hub</button>
             <button onClick={() => { setCurrentTab("promotions"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-amber-700 hover:underline cursor-pointer">Promotions</button>
             <button onClick={() => { setCurrentTab("certificate"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Practice Report</button>
@@ -339,7 +339,7 @@ export default function App() {
           <div className="flex flex-col sm:flex-row items-center justify-between gap-3 pt-3 border-t border-slate-100">
             <div className="flex flex-col sm:flex-row sm:items-center gap-2">
               <span className="font-bold text-slate-800">
-                Vocabino • Official IELTS Academic Examination Institute
+                Vocabino • Independent IELTS Academic Preparation Resource
               </span>
               <span className="hidden sm:inline text-slate-300">•</span>
               <button
@@ -350,7 +350,7 @@ export default function App() {
                 Created & Owned by Hamid Ali (IIUI)
               </button>
             </div>
-            <span>80 Practice Tests • 20 Full Mock Simulations • 110+ High-Engagement Stories • YouTube Search Trends</span>
+            <span>Practice activities across four skills • Full mock practice • Original learning guides</span>
           </div>
         </div>
       </footer>
