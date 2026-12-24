@@ -78,7 +78,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
     .filter(a => a && a.band !== undefined);
   const completedKeys = Object.keys(effectiveCompleted || {});
 
-  // Official Requirement: Test scores must be recorded from the test with the HIGHEST score
+  // Practice report rule: display the highest saved practice attempt
   const getSectionHighestAttempt = (section: "reading" | "listening" | "writing" | "speaking"): UserTestAttempt | undefined => {
     const attempts = attemptList.filter(a => a.section === section && a.band !== undefined);
     if (attempts.length === 0) return undefined;
@@ -132,7 +132,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
   };
 
   // Scores are recorded STRICTLY from the attempt with the highest score.
-  // Manual score editing is disallowed to maintain official TRF integrity.
+  // Manual editing is disabled to keep the practice summary consistent with saved attempts.
   const listeningBand = getHighestBand("listening");
   const readingBand = getHighestBand("reading");
   const writingBand = getHighestBand("writing");
@@ -202,7 +202,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
   const candidateNumber = candidateId ? candidateId.trim().toUpperCase() : "P98421049B";
   const [candidatePhoto, setCandidatePhoto] = useState<string | null>(initialCandidateDetails?.photoUrl || null);
 
-  // Calculate official IELTS overall band score (IELTS rounding rule)
+  // Calculate an estimated practice band using the IELTS rounding convention
   const calculateOverall = (): number => {
     if (activeSkills.length === 0) return 0.0;
     if (activeSkills.length === 1) return activeSkills[0].band;
@@ -331,7 +331,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
       // Format filename with candidate name and TRF number for direct identification and auto-verification
       const cleanCandidateName = candidateName.trim().replace(/[^a-zA-Z0-9_-]/g, "_") || "Candidate";
       const cleanTrf = trfNumber.replace(/[^a-zA-Z0-9_-]/g, "_");
-      const filename = `Vocabino_IELTS_TRF_${cleanCandidateName}_${cleanTrf}.png`;
+      const filename = `Vocabino_Practice_Report_${cleanCandidateName}_${cleanTrf}.png`;
 
       // Download directly as an image file (PNG)
       const link = document.createElement("a");
@@ -452,7 +452,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
                 All Tests Completed
               </span>
               <p className="text-xs text-slate-600 leading-relaxed">
-                If you complete all 4 module tests or take a Full Mock Test, a complete 4-skill Academic TRF with an Overall Band Score will be generated.
+                If you complete all 4 module tests or take a Full Mock Test, a complete four-skill practice report with an estimated overall band will be generated.
               </p>
             </div>
           </div>
@@ -490,17 +490,17 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
                 onClick={() => onNavigateToTest?.("fulltests") || onClose?.()}
                 className="rounded-xl bg-slate-900 px-4 py-2.5 text-xs font-bold text-white hover:bg-slate-800 transition shadow-xs cursor-pointer"
               >
-                Take 20 Full Mock Tests
+                Try a full mock practice test
               </button>
             </div>
 
             <div className="mt-5 text-xs text-slate-500">
-              Already hold an issued certificate?{" "}
+              Have a Vocabino practice report?{" "}
               <button
                 onClick={() => onOpenVerificationPortal?.()}
                 className="font-bold text-blue-700 underline hover:text-blue-900 cursor-pointer"
               >
-                It can be verified at Vocabino
+                Its reference can be checked within Vocabino
               </button>
             </div>
           </div>
@@ -533,10 +533,10 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
             </span>
           </div>
           <p className="mt-1 text-xs font-black text-amber-950 leading-relaxed">
-            CRITICAL SECURITY NOTICE: If you lose a pattern key your certificate won't be regenerated.
+            PRACTICE RECORD NOTICE: If you lose a pattern key your certificate won't be regenerated.
           </p>
           <p className="mt-0.5 text-xs text-amber-900 leading-relaxed">
-            Your certificate is cryptographically signed with your unique pattern key (<span className="font-mono font-black text-amber-950">{trfNumber}</span>). Under Vocabino examination regulations: if you lose a pattern key your certificate won't be regenerated. Please download or print your practice report now and store your key safely. It can be verified at Vocabino.
+            Your practice report includes an internal reference code (<span className="font-mono font-black text-amber-950">{trfNumber}</span>). Keep a copy of your practice report if you want to retain this local reference. Please download or print your practice report now and store your key safely. Its reference can be checked within Vocabino.
           </p>
         </div>
       </div>
@@ -546,14 +546,14 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
         <div className="rounded-2xl border border-blue-200 bg-blue-50/70 p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shadow-2xs">
           <div className="flex items-center gap-2.5">
             <span className="inline-flex items-center gap-1 rounded-full bg-blue-600 px-3 py-0.5 text-[11px] font-black text-white uppercase tracking-wide">
-              MODULAR SKILL TRF
+              MODULE PRACTICE SUMMARY
             </span>
             <span className="text-xs font-bold text-blue-950">
-              Certified for: <span className="text-blue-700">{completedSkillNames.join(", ").toUpperCase()}</span> ({completedSkillsCount} of 4 Modules Completed)
+              Recorded for: <span className="text-blue-700">{completedSkillNames.join(", ").toUpperCase()}</span> ({completedSkillsCount} of 4 Modules Completed)
             </span>
           </div>
           <span className="text-xs text-slate-600">
-            Complete all 4 modules to earn an all-skills Academic TRF with an estimated four-skill practice band.
+            Complete all four modules to view a combined practice summary.
           </span>
         </div>
       )}
@@ -574,7 +574,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
             Vocabino Practice Report
           </h2>
           <p className="text-xs text-slate-500">
-            Certified Academic Certificate with dynamic cryptographic security ID, candidate photo verification, and central bit-matching.
+            Downloadable Vocabino practice summary based on activity saved in this browser.
           </p>
         </div>
 
@@ -623,7 +623,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
             ) : (
               <>
                 <FileImage className="h-4 w-4" />
-                Download TRF Image (PNG)
+                Download Practice Report (PNG)
               </>
             )}
           </button>
@@ -770,7 +770,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
                     <div key={s.id} className="rounded-lg border border-emerald-200 bg-emerald-50/50 p-2.5">
                       <div className="flex items-center justify-between">
                         <span className="text-[10px] font-extrabold uppercase tracking-wide text-slate-700 block">{s.label}</span>
-                        <span className="text-[9px] font-bold text-emerald-700 bg-emerald-100 px-1.5 py-0.2 rounded-sm">Certified</span>
+                        <span className="text-[9px] font-bold text-emerald-700 bg-emerald-100 px-1.5 py-0.2 rounded-sm">Recorded</span>
                       </div>
                       <div className="mt-1 flex items-baseline gap-1.5">
                         <span className="text-lg font-black text-slate-900">{s.band.toFixed(1)}</span>
@@ -792,7 +792,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
 
             <div className="mt-4 pt-3 border-t border-slate-200 flex items-center justify-between">
               <span className="text-xs font-mono text-slate-600">
-                Calculated Dynamic Cryptographic ID: <strong className="text-blue-900">{trfNumber}</strong>
+                Practice Record Reference: <strong className="text-blue-900">{trfNumber}</strong>
               </span>
               <button
                 onClick={() => setIsEditOpen(false)}
@@ -880,11 +880,11 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
                   </h2>
                   {!isAllCompleted && (
                     <span className="text-[9px] font-bold text-amber-800 block">
-                      Certified: {completedSkillNames.join(", ").toUpperCase()}
+                      Recorded: {completedSkillNames.join(", ").toUpperCase()}
                     </span>
                   )}
                   <span className="font-mono text-[10px] text-slate-600 font-semibold">
-                    Cryptographic ID: <strong className="text-[#002d62]">{trfNumber}</strong>
+                    Practice Record Reference: <strong className="text-[#002d62]">{trfNumber}</strong>
                   </span>
                 </div>
               </div>
@@ -907,7 +907,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
                   <div className="p-2 border-r border-slate-300">{centreNumber}</div>
                   <div className="p-2 border-r border-slate-300">{testDate}</div>
                   <div className="p-2 border-r border-slate-300">{candidateNumber}</div>
-                  <div className="p-2 font-sans text-[10px] text-slate-700">ISO/IEC 27001 Certified</div>
+                  <div className="p-2 font-sans text-[10px] text-slate-700">ISO/IEC 27001 Recorded</div>
                 </div>
               </div>
 
@@ -987,7 +987,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
                               Vocabino BIOMETRICS
                             </span>
                             <span className="text-[7px] font-black font-sans text-red-700 uppercase">
-                              * VERIFIED *
+                              * PRACTICE RECORD *
                             </span>
                             <span className="text-[5px] font-mono font-bold text-red-700">
                               {testDate}
@@ -1010,7 +1010,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
                     {isAllCompleted ? "Test Results" : "Modular Examination Results"}
                   </span>
                   <span className="text-[10px] font-semibold text-blue-200">
-                    {isAllCompleted ? "IELTS 9-Band Scale Standard Alignment" : `Certified Modules: ${completedSkillNames.join(", ").toUpperCase()}`}
+                    {isAllCompleted ? "IELTS 9-Band Scale Standard Alignment" : `Recorded Modules: ${completedSkillNames.join(", ").toUpperCase()}`}
                   </span>
                 </div>
 
@@ -1040,7 +1040,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
                   {activeSkills.map(s => (
                     <div key={s.id} className="p-3 flex flex-col items-center justify-center">
                       <span>{s.band.toFixed(1)}</span>
-                      <span className="text-[7.5px] font-sans font-bold text-emerald-700 uppercase">Certified</span>
+                      <span className="text-[7.5px] font-sans font-bold text-emerald-700 uppercase">Recorded</span>
                     </div>
                   ))}
 
@@ -1078,7 +1078,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
               </div>
             </div>
 
-            {/* 5. Authentic Direct Verification Section (NO SCANNING CRITERIA) */}
+            {/* 5. Vocabino Practice Record Details */}
             <div className="mt-6 border-t-2 border-[#002d62] pt-4 font-sans">
               <div className="grid grid-cols-12 gap-4 items-center">
                 
@@ -1108,7 +1108,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
                     Recognizing universities and employers verify directly:
                   </p>
                   <div className="font-mono text-[10px] font-black text-blue-950 mt-1 bg-white py-1 px-3 rounded border border-blue-200 inline-block uppercase tracking-wider">
-                    Verified at Vocabino Institute (vocabino.com)
+                    Generated by Vocabino (vocabino.com)
                   </div>
                   <p className="text-[7.5px] text-slate-500 mt-1">
                     Enter the dynamic pattern key below to check this Vocabino practice record:
@@ -1145,7 +1145,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
                 </div>
 
                 <div className="text-right max-w-md text-[7.5px] leading-tight text-slate-400">
-                  The validity of this IELTS Test Report Form can be verified directly. It can be verified at Vocabino without bar/QR code scanning. Any modification of document bits, candidate biometrics, or cryptographic codes constitutes document forgery.
+                  The validity of this IELTS Test Report Form can be verified directly. Its reference can be checked within Vocabino without bar/QR code scanning. Any modification of document bits, candidate biometrics, or cryptographic codes constitutes document forgery.
                 </div>
               </div>
             </div>
@@ -1185,7 +1185,7 @@ export const CertificateTRF: React.FC<CertificateTRFProps> = ({
             className="flex items-center gap-1.5 rounded-xl bg-[#002d62] px-4 py-2.5 text-xs font-bold text-white shadow-xs hover:bg-blue-950 transition cursor-pointer"
           >
             <FileImage className="h-4 w-4" />
-            Download TRF Image (PNG)
+            Download Practice Report (PNG)
           </button>
         </div>
       </div>
