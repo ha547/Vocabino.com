@@ -152,6 +152,9 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
   const score = isSubmitted ? calculateScore() : 0;
   const band = isSubmitted ? getListeningBand(score) : "0.0";
   const answeredCount = Object.keys(userAnswers).filter(k => (userAnswers[k] ?? "").trim() !== "").length;
+  const totalQuestionCount = test.parts.reduce((total, part) => total + part.questions.length, 0);
+  const unansweredCount = Math.max(0, totalQuestionCount - answeredCount);
+  const incorrectCount = Math.max(0, totalQuestionCount - score - unansweredCount);
 
   const submittedPartStarts = test.parts.map((part, index) =>
     test.parts.slice(0, index).reduce((total, item) => total + item.questions.length, 0)
@@ -257,15 +260,13 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
                 Practice Result: <span className="text-emerald-700">{score} / 40</span> • Estimated Band <span className="text-cyan-800">{band}</span>
               </h3>
               <p className="mt-1 text-xs text-slate-600">
-                This is an estimated practice score, not an official IELTS result. Review your answers below; correct answers are indicated in green, and transcripts are available for review.
+                This is an estimated practice score, not an official IELTS result. Correct: {score} · Incorrect: {incorrectCount} · Unanswered: {unansweredCount}. Transcripts are available for review.
               </p>
             </div>
-            <button
-              onClick={onBack}
-              className="rounded-lg bg-slate-900 px-4 py-2 text-xs font-bold text-white hover:bg-slate-800 transition-colors shrink-0"
-            >
-              Back to Test List
-            </button>
+            <div className="flex flex-wrap gap-2 shrink-0">
+              <button onClick={() => document.getElementById("listening-answer-sheet")?.scrollIntoView({ behavior: "smooth", block: "start" })} className="rounded-lg bg-blue-900 px-4 py-2 text-xs font-bold text-white hover:bg-blue-800">See your answers</button>
+              <button onClick={onComplete} className="rounded-lg bg-slate-900 px-4 py-2 text-xs font-bold text-white hover:bg-slate-800">Continue with certificate</button>
+            </div>
           </div>
         </div>
       )}
@@ -387,7 +388,7 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
           </p>
         </div>
 
-        <div className="space-y-6">
+        <div id="listening-answer-sheet" className="scroll-mt-6 space-y-6">
           {currentPart.questions.map((q, qIdx) => {
             const sourcePartIndex = isSubmitted
               ? Math.max(0, submittedPartStarts.findIndex((start, index) =>
