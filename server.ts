@@ -12,9 +12,6 @@ const GROQ_API_URL = "https://api.groq.com/openai/v1";
 const GROQ_MODEL = "llama-3.3-70b-versatile";
 const GROQ_WHISPER_MODEL = "whisper-large-v3";
 
-app.use(express.json({ limit: "12mb", strict: true }));
-app.use(express.urlencoded({ extended: true, limit: "12mb", parameterLimit: 100 }));
-
 // Per-isolate emergency guard. Cloudflare WAF rate-limit rules should remain the
 // primary edge control because Worker isolates do not share this in-memory map.
 const apiRateBuckets = new Map<string, { windowStart: number; count: number }>();
@@ -39,6 +36,9 @@ app.use("/api", (req, res, next) => {
   }
   next();
 });
+
+app.use(express.json({ limit: "12mb", strict: true }));
+app.use(express.urlencoded({ extended: true, limit: "12mb", parameterLimit: 100 }));
 
 function isBoundedString(value: unknown, maxLength: number): value is string {
   return typeof value === "string" && value.length <= maxLength;
