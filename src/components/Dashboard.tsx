@@ -131,42 +131,6 @@ export const Dashboard: React.FC<DashboardProps> = ({
     },
   ];
 
-  // Testimonials with human photos of students
-  const studentTestimonials = [
-    {
-      name: "Sophia Lin",
-      role: "Accepted to Univ. of Oxford",
-      score: "Band 8.5",
-      photo: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=80",
-      review: "The computer-delivered interface matches the real IDP exam precisely. Practicing all 20 full mock tests gave me the calm confidence to score Band 8.5 on my first try!",
-      target: "L: 9.0 • R: 8.5 • W: 8.0 • S: 8.5",
-    },
-    {
-      name: "Marcus Chen",
-      role: "Emigrating to Vancouver, Canada",
-      score: "Band 8.0",
-      photo: "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=300&q=80",
-      review: "ApeUni and AlfaPTE are great, but Vocabino's AI writing feedback and speaking coach provide much deeper analysis of lexical resource and coherence. Outstanding platform!",
-      target: "L: 8.5 • R: 8.5 • W: 7.5 • S: 8.0",
-    },
-    {
-      name: "Amina Al-Mansoor",
-      role: "Medical Residency, Melbourne",
-      score: "Band 8.5",
-      photo: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=300&q=80",
-      review: "Our institution verified my Test Report Form immediately. The direct cryptographic verification system with Vocabino Institute is seamless and trusted.",
-      target: "L: 9.0 • R: 9.0 • W: 8.0 • S: 8.0",
-    },
-    {
-      name: "David Adeleke",
-      role: "Master of Science, Toronto",
-      score: "Band 8.0",
-      photo: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80",
-      review: "Having 20 complete mock tests with real audio recordings and official timers makes all the difference. Scoring is strictly recorded from your highest attempt!",
-      target: "L: 8.5 • R: 8.0 • W: 7.5 • S: 8.0",
-    },
-  ];
-
   // Filtered test catalog
   const filteredTests = (() => {
     const list: { section: TestSection; id: number; title: string; subtitle: string }[] = [];
@@ -220,7 +184,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
               <span className="font-extrabold text-blue-950">Vocabino Institute of Language & Testing</span>
               <span className="text-slate-300">•</span>
               <span className="text-slate-600">
-                Official IELTS Academic Examination Platform
+                Independent IELTS Academic Practice Platform
               </span>
             </div>
 
@@ -229,7 +193,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
             </h1>
 
             <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-2xl">
-              Engineered for high-stakes test takers aiming for Band 7.5+. Practice with <strong>80 authentic practice tests</strong> across Reading, Listening, Writing, and Speaking, plus <strong>20 complete 4-skill mock simulations</strong> with live speech analysis and verifiable Test Report Forms.
+              Engineered for high-stakes test takers aiming for Band 7.5+. Practice with <strong>80 structured practice tests</strong> across Reading, Listening, Writing, and Speaking, plus <strong>20 complete 4-skill mock simulations</strong> with live speech analysis and downloadable Vocabino practice reports.
             </p>
 
             {/* CTAs - BEAUTIFUL, MODERN BUTTONS WITH REFINED SHADOWS & HOVER STATES */}
@@ -267,7 +231,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                   className="group inline-flex items-center gap-2.5 rounded-2xl bg-slate-900 px-5 py-4 text-xs sm:text-sm font-black text-amber-300 border border-slate-700 hover:bg-slate-850 hover:border-amber-400/40 shadow-2xs transition-all cursor-pointer"
                 >
                   <Award className="h-4 w-4 text-amber-400 group-hover:rotate-12 transition-transform" />
-                  <span>Official TRF Certificate</span>
+                  <span>Vocabino Practice Report</span>
                 </motion.button>
               )}
 
@@ -506,62 +470,8 @@ export const Dashboard: React.FC<DashboardProps> = ({
         </div>
       </section>
 
-      {/* 4. STUDENT SUCCESS & REAL TESTIMONIALS WITH HUMAN PORTRAITS */}
-      <section className="space-y-4">
-        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
-          <div>
-            <h2 className="text-xl sm:text-2xl font-black text-slate-900">Student Success Stories</h2>
-            <p className="text-xs text-slate-500">
-              Over 5 Million students practicing worldwide — real candidates who achieved their target band with Vocabino Institute
-            </p>
-          </div>
-          <div className="flex items-center gap-1 text-amber-500 text-xs font-bold">
-            <Star className="h-4 w-4 fill-amber-400 text-amber-400" />
-            <Star className="h-4 w-4 fill-amber-400 text-amber-400" />
-            <Star className="h-4 w-4 fill-amber-400 text-amber-400" />
-            <Star className="h-4 w-4 fill-amber-400 text-amber-400" />
-            <Star className="h-4 w-4 fill-amber-400 text-amber-400" />
-            <span className="ml-1 text-slate-800 font-extrabold">4.9 / 5.0 Rating</span>
-          </div>
-        </div>
-
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {studentTestimonials.map((st, idx) => (
-            <div 
-              key={idx}
-              className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-4 shadow-2xs transition-all hover:shadow-md"
-            >
-              <div>
-                <div className="flex items-center gap-3 mb-3">
-                  <img 
-                    src={st.photo} 
-                    alt={st.name} 
-                    className="h-12 w-12 rounded-full object-cover border-2 border-slate-300 shadow-2xs shrink-0" 
-                  />
-                  <div>
-                    <h4 className="text-xs font-black text-slate-900">{st.name}</h4>
-                    <p className="text-[10px] text-slate-500 font-medium truncate">{st.role}</p>
-                    <span className="inline-block mt-0.5 rounded bg-emerald-100 px-1.5 py-0.2 text-[9px] font-black text-emerald-800">
-                      {st.score}
-                    </span>
-                  </div>
-                </div>
-
-                <p className="text-xs text-slate-600 italic leading-relaxed">
-                  "{st.review}"
-                </p>
-              </div>
-
-              <div className="mt-4 pt-2.5 border-t border-slate-100 flex items-center justify-between text-[10px] font-mono text-slate-500">
-                <span>Verified TRF</span>
-                <span className="font-bold text-slate-800">{st.target}</span>
-              </div>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      {/* 5. VOCABINO INSTITUTE & OFFICIAL TRF SECURITY */}
+      {/* Student testimonials are intentionally omitted until genuine, permissioned reviews can be published. */}
+      {/* 5. INDEPENDENT PRACTICE REPORTS */}
       <section className="overflow-hidden rounded-3xl border border-slate-200 bg-gradient-to-r from-slate-900 via-slate-900 to-blue-950 p-6 sm:p-8 shadow-md text-white">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
           <div className="lg:col-span-8 space-y-3">
@@ -571,11 +481,11 @@ export const Dashboard: React.FC<DashboardProps> = ({
             </div>
 
             <h3 className="text-2xl font-serif font-black text-white">
-              Official Examination System & Verifiable TRF Reports
+              Practice Assessment & Verifiable Progress Reports
             </h3>
 
             <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-              Every IELTS Test Report Form generated on Vocabino is securely recorded and verifiable online. Created and engineered by <strong>Hamid Ali (IIUI)</strong>, test scores cannot be manually modified or fabricated — they are recorded strictly from the candidate's highest achieved score in completed tests.
+              Vocabino practice reports summarize activity recorded by the platform and can be checked using the Vocabino practice-record verification tool. Created and engineered by <strong>Hamid Ali (IIUI)</strong>, test scores cannot be manually modified or fabricated — they are recorded strictly from the candidate's highest achieved score in completed tests.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
@@ -589,7 +499,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
               </div>
               <div className="rounded-xl border border-slate-800 bg-slate-800/60 p-3">
                 <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 block">Framework Standards</span>
-                <p className="text-xs font-bold text-slate-200 mt-0.5">Aligned with British Council & IDP</p>
+                <p className="text-xs font-bold text-slate-200 mt-0.5">Independent resource based on the IELTS Academic format</p>
               </div>
             </div>
           </div>
@@ -603,7 +513,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 className="flex items-center justify-center gap-2 rounded-2xl bg-amber-400 hover:bg-amber-300 px-6 py-3.5 text-xs sm:text-sm font-black text-slate-950 shadow-md transition-all cursor-pointer"
               >
                 <Download className="h-4 w-4 text-slate-950" />
-                <span>View My Official TRF Certificate</span>
+                <span>View My Vocabino Practice Report</span>
               </motion.button>
             )}
 
