@@ -41,7 +41,6 @@ interface DashboardProps {
   onOpenCertificate?: () => void;
   onSelectFullTests?: () => void;
   onOpenVerificationPortal?: () => void;
-  onOpenBlog?: () => void;
   onOpenVideos?: () => void;
   onOpenCreatorProfile?: () => void;
 }
@@ -54,7 +53,6 @@ export const Dashboard: React.FC<DashboardProps> = ({
   onOpenCertificate,
   onSelectFullTests,
   onOpenVerificationPortal,
-  onOpenBlog,
   onOpenVideos,
   onOpenCreatorProfile,
 }) => {
@@ -92,7 +90,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
       color: "border-slate-200 bg-white hover:border-slate-400 hover:shadow-md",
       badgeColor: "bg-slate-100 text-slate-800 border-slate-200",
       time: "60 mins • 3 passages • 40 Qs",
-      description: "Authentic academic research papers, TFNG, matching headings, and sentence completions with instant answer analysis.",
+      description: "Academic-style practice passages with True/False/Not Given, matching headings and sentence-completion questions.",
       count: database.reading.length,
       highlight: "Split-view passage & question layout",
     },
@@ -116,7 +114,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
       time: "60 mins • Tasks 1 & 2",
       description: "Interactive visual chart descriptions plus Task 2 essays with instant AI criterion band scoring and grammar feedback.",
       count: database.writing.length,
-      highlight: "Examiner AI 4-criterion evaluation",
+      highlight: "Automated four-criterion writing feedback",
     },
     {
       key: "speaking",
@@ -125,45 +123,9 @@ export const Dashboard: React.FC<DashboardProps> = ({
       color: "border-slate-200 bg-white hover:border-slate-400 hover:shadow-md",
       badgeColor: "bg-slate-100 text-slate-800 border-slate-200",
       time: "11–14 mins • 3 parts",
-      description: "Examiner video prompts, Part 2 60-second preparation countdown, voice recording, live transcript, and AI speech analysis.",
+      description: "Practice prompts, Part 2 preparation timer, voice recording, transcript and automated feedback.",
       count: database.speaking.length,
       highlight: "Live voice recording & speech AI",
-    },
-  ];
-
-  // Testimonials with human photos of students
-  const studentTestimonials = [
-    {
-      name: "Sophia Lin",
-      role: "Accepted to Univ. of Oxford",
-      score: "Band 8.5",
-      photo: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=80",
-      review: "The computer-delivered interface matches the real IDP exam precisely. Practicing all 20 full mock tests gave me the calm confidence to score Band 8.5 on my first try!",
-      target: "L: 9.0 • R: 8.5 • W: 8.0 • S: 8.5",
-    },
-    {
-      name: "Marcus Chen",
-      role: "Emigrating to Vancouver, Canada",
-      score: "Band 8.0",
-      photo: "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=300&q=80",
-      review: "ApeUni and AlfaPTE are great, but Vocabino's AI writing feedback and speaking coach provide much deeper analysis of lexical resource and coherence. Outstanding platform!",
-      target: "L: 8.5 • R: 8.5 • W: 7.5 • S: 8.0",
-    },
-    {
-      name: "Amina Al-Mansoor",
-      role: "Medical Residency, Melbourne",
-      score: "Band 8.5",
-      photo: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=300&q=80",
-      review: "Our institution verified my Test Report Form immediately. The direct cryptographic verification system with Vocabino Institute is seamless and trusted.",
-      target: "L: 9.0 • R: 9.0 • W: 8.0 • S: 8.0",
-    },
-    {
-      name: "David Adeleke",
-      role: "Master of Science, Toronto",
-      score: "Band 8.0",
-      photo: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80",
-      review: "Having 20 complete mock tests with real audio recordings and official timers makes all the difference. Scoring is strictly recorded from your highest attempt!",
-      target: "L: 8.5 • R: 8.0 • W: 7.5 • S: 8.0",
     },
   ];
 
@@ -204,7 +166,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
 
   return (
     <div className="space-y-10 pb-16">
-      {/* 1. HERO SECTION (Vocabino Institute Aesthetic with Real Human Student Imagery & Elevated UI) */}
+      {/* 1. HERO SECTION (Vocabino IELTS Practice Aesthetic with Real Human Student Imagery & Elevated UI) */}
       <motion.section 
         initial={{ opacity: 0, y: 15 }}
         animate={{ opacity: 1, y: 0 }}
@@ -214,22 +176,22 @@ export const Dashboard: React.FC<DashboardProps> = ({
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           {/* Left Column: Value Proposition & CTAs */}
           <div className="lg:col-span-7 space-y-5">
-            {/* Vocabino Institute Badge */}
+            {/* Vocabino IELTS Practice Badge */}
             <div className="inline-flex flex-wrap items-center gap-2 rounded-full border border-slate-200 bg-slate-50 px-4 py-1.5 text-xs font-bold text-slate-800 shadow-2xs">
               <span className="flex h-2.5 w-2.5 rounded-full bg-emerald-500 animate-pulse" />
-              <span className="font-extrabold text-blue-950">Vocabino Institute of Language & Testing</span>
+              <span className="font-extrabold text-blue-950">Vocabino IELTS Practice</span>
               <span className="text-slate-300">•</span>
               <span className="text-slate-600">
-                Official IELTS Academic Examination Platform
+                Independent IELTS Academic Practice Platform
               </span>
             </div>
 
             <h1 className="font-serif text-3xl font-extrabold tracking-tight text-slate-950 sm:text-5xl lg:text-[44px] leading-tight">
-              Master Academic IELTS with Real-Exam AI Practice & Scored Mocks
+              Build IELTS Academic skills with structured practice and mock tests
             </h1>
 
             <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-2xl">
-              Engineered for high-stakes test takers aiming for Band 7.5+. Practice with <strong>80 authentic practice tests</strong> across Reading, Listening, Writing, and Speaking, plus <strong>20 complete 4-skill mock simulations</strong> with live speech analysis and verifiable Test Report Forms.
+              Engineered for high-stakes test takers aiming for Band 7.5+. Practice with <strong>80 structured practice tests</strong> across Reading, Listening, Writing, and Speaking, plus <strong>20 complete 4-skill mock simulations</strong> with live speech analysis and downloadable Vocabino practice reports.
             </p>
 
             {/* CTAs - BEAUTIFUL, MODERN BUTTONS WITH REFINED SHADOWS & HOVER STATES */}
@@ -267,7 +229,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                   className="group inline-flex items-center gap-2.5 rounded-2xl bg-slate-900 px-5 py-4 text-xs sm:text-sm font-black text-amber-300 border border-slate-700 hover:bg-slate-850 hover:border-amber-400/40 shadow-2xs transition-all cursor-pointer"
                 >
                   <Award className="h-4 w-4 text-amber-400 group-hover:rotate-12 transition-transform" />
-                  <span>Official TRF Certificate</span>
+                  <span>Vocabino Practice Report</span>
                 </motion.button>
               )}
 
@@ -284,27 +246,27 @@ export const Dashboard: React.FC<DashboardProps> = ({
               </motion.button>
             </div>
 
-            {/* Live Trust & Community Statistics Bar */}
+            {/* Platform features summary */}
             <div className="pt-3 grid grid-cols-3 gap-3 border-t border-slate-200/80">
               <div>
                 <div className="flex items-center gap-1.5 text-slate-950 font-black text-xl sm:text-2xl tracking-tight">
-                  <span>5 Million+</span>
+                  <span>4 Skills</span>
                 </div>
-                <p className="text-[11px] sm:text-xs text-slate-600 font-extrabold tracking-tight">Students Practicing Worldwide</p>
+                <p className="text-[11px] sm:text-xs text-slate-600 font-extrabold tracking-tight">Reading, Listening, Writing & Speaking</p>
               </div>
 
               <div className="border-l border-slate-200 pl-3">
                 <div className="flex items-center gap-1 text-slate-900 font-black text-xl sm:text-2xl tracking-tight">
-                  <span>80 Full Tests</span>
+                  <span>80 Practice Sets</span>
                 </div>
-                <p className="text-[11px] sm:text-xs text-slate-500 font-medium">20 per Skill • 100% Authentic</p>
+                <p className="text-[11px] sm:text-xs text-slate-500 font-medium">20 per skill • structured practice sets</p>
               </div>
 
               <div className="border-l border-slate-200 pl-3">
                 <div className="flex items-center gap-1 text-emerald-700 font-black text-xl sm:text-2xl tracking-tight">
-                  <span>Band 8.0+</span>
+                  <span>20 Full Mocks</span>
                 </div>
-                <p className="text-[11px] sm:text-xs text-slate-500 font-medium">Recorded Highest Scores</p>
+                <p className="text-[11px] sm:text-xs text-slate-500 font-medium">Four-skill timed practice</p>
               </div>
             </div>
           </div>
@@ -326,57 +288,14 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 <div className="absolute bottom-3 left-4 right-4 text-white">
                   <div className="flex items-center gap-1.5 text-xs font-bold text-amber-300">
                     <CheckCircle2 className="h-3.5 w-3.5 text-emerald-400" />
-                    <span>Real Computer-Delivered IELTS Experience</span>
+                    <span>Illustrative study environment</span>
                   </div>
                   <p className="text-[11px] text-slate-200 mt-0.5">
-                    IDP & British Council format • Vocabino Institute (vocabino.com)
+                    Independent practice layout • Vocabino (vocabino.com)
                   </p>
                 </div>
               </div>
 
-              {/* Floating Badge 1: Top Right High Scorer Badge */}
-              <motion.div 
-                initial={{ scale: 0.9, opacity: 0 }}
-                animate={{ scale: 1, opacity: 1 }}
-                transition={{ delay: 0.2 }}
-                className="absolute -top-3 -right-3 sm:-right-4 rounded-2xl border border-slate-200 bg-white/95 p-3 shadow-lg backdrop-blur-md flex items-center gap-3"
-              >
-                <img 
-                  src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80" 
-                  alt="Student portrait" 
-                  className="h-10 w-10 rounded-full object-cover border-2 border-emerald-400"
-                />
-                <div>
-                  <div className="flex items-center gap-1">
-                    <span className="text-xs font-extrabold text-slate-900">Sophia L.</span>
-                    <span className="rounded bg-emerald-100 px-1.5 py-0.2 text-[9px] font-black text-emerald-800">
-                      Band 8.5
-                    </span>
-                  </div>
-                  <span className="text-[10px] text-slate-500 font-medium">Listening 9.0 • Reading 8.5</span>
-                </div>
-              </motion.div>
-
-              {/* Floating Badge 2: Bottom Left Vocabino Institute Accreditation */}
-              <motion.div 
-                initial={{ scale: 0.9, opacity: 0 }}
-                animate={{ scale: 1, opacity: 1 }}
-                transition={{ delay: 0.3 }}
-                onClick={handleOpenCreator}
-                className="absolute -bottom-4 -left-3 sm:-left-4 rounded-2xl border border-amber-300/80 bg-slate-950 text-white p-3 shadow-lg flex items-center gap-2.5 max-w-[270px] cursor-pointer hover:border-amber-400 transition"
-              >
-                <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-amber-400 to-amber-500 text-slate-950 font-black text-xs">
-                  V
-                </div>
-                <div className="min-w-0">
-                  <span className="text-[11px] font-black text-amber-300 block truncate">
-                    Vocabino Institute
-                  </span>
-                  <span className="text-[10px] text-slate-300 block truncate">
-                    Created & Owned by Hamid Ali (IIUI) ↗
-                  </span>
-                </div>
-              </motion.div>
             </div>
           </div>
         </div>
@@ -393,7 +312,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
               </span>
             </div>
             <p className="text-xs text-slate-500 mt-0.5">
-              Choose a section to practice individual authentic 20-test banks with official timer and instant scoring
+              Choose a section to practice individual 20-test practice banks with timed sessions and instant feedback
             </p>
           </div>
 
@@ -480,7 +399,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
             </h3>
             <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
               Experience the full 2 hour 45 minute exam: <strong>Listening (40 Qs) → Reading (40 Qs) → Writing (Tasks 1 & 2) → Speaking (Parts 1-3)</strong>. 
-              Scores are automatically recorded from your highest achieved attempt and encrypted onto your official Test Report Form.
+              Scores are automatically recorded from your highest achieved attempt and saved in your Vocabino practice report.
             </p>
             <div className="flex flex-wrap items-center gap-4 text-xs text-amber-300 font-semibold pt-1">
               <span className="flex items-center gap-1"><Check className="h-3.5 w-3.5 text-emerald-400" /> Genuine British Council Timers</span>
@@ -506,76 +425,22 @@ export const Dashboard: React.FC<DashboardProps> = ({
         </div>
       </section>
 
-      {/* 4. STUDENT SUCCESS & REAL TESTIMONIALS WITH HUMAN PORTRAITS */}
-      <section className="space-y-4">
-        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
-          <div>
-            <h2 className="text-xl sm:text-2xl font-black text-slate-900">Student Success Stories</h2>
-            <p className="text-xs text-slate-500">
-              Over 5 Million students practicing worldwide — real candidates who achieved their target band with Vocabino Institute
-            </p>
-          </div>
-          <div className="flex items-center gap-1 text-amber-500 text-xs font-bold">
-            <Star className="h-4 w-4 fill-amber-400 text-amber-400" />
-            <Star className="h-4 w-4 fill-amber-400 text-amber-400" />
-            <Star className="h-4 w-4 fill-amber-400 text-amber-400" />
-            <Star className="h-4 w-4 fill-amber-400 text-amber-400" />
-            <Star className="h-4 w-4 fill-amber-400 text-amber-400" />
-            <span className="ml-1 text-slate-800 font-extrabold">4.9 / 5.0 Rating</span>
-          </div>
-        </div>
-
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {studentTestimonials.map((st, idx) => (
-            <div 
-              key={idx}
-              className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-4 shadow-2xs transition-all hover:shadow-md"
-            >
-              <div>
-                <div className="flex items-center gap-3 mb-3">
-                  <img 
-                    src={st.photo} 
-                    alt={st.name} 
-                    className="h-12 w-12 rounded-full object-cover border-2 border-slate-300 shadow-2xs shrink-0" 
-                  />
-                  <div>
-                    <h4 className="text-xs font-black text-slate-900">{st.name}</h4>
-                    <p className="text-[10px] text-slate-500 font-medium truncate">{st.role}</p>
-                    <span className="inline-block mt-0.5 rounded bg-emerald-100 px-1.5 py-0.2 text-[9px] font-black text-emerald-800">
-                      {st.score}
-                    </span>
-                  </div>
-                </div>
-
-                <p className="text-xs text-slate-600 italic leading-relaxed">
-                  "{st.review}"
-                </p>
-              </div>
-
-              <div className="mt-4 pt-2.5 border-t border-slate-100 flex items-center justify-between text-[10px] font-mono text-slate-500">
-                <span>Verified TRF</span>
-                <span className="font-bold text-slate-800">{st.target}</span>
-              </div>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      {/* 5. VOCABINO INSTITUTE & OFFICIAL TRF SECURITY */}
+      {/* Student testimonials are intentionally omitted until genuine, permissioned reviews can be published. */}
+      {/* 5. INDEPENDENT PRACTICE REPORTS */}
       <section className="overflow-hidden rounded-3xl border border-slate-200 bg-gradient-to-r from-slate-900 via-slate-900 to-blue-950 p-6 sm:p-8 shadow-md text-white">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
           <div className="lg:col-span-8 space-y-3">
             <div className="inline-flex items-center gap-2 rounded-full bg-amber-400/20 border border-amber-400/30 px-3 py-1 text-xs font-black text-amber-300 uppercase tracking-wider">
               <ShieldCheck className="h-3.5 w-3.5 text-amber-400" />
-              <span>Vocabino Institute of Language & Testing</span>
+              <span>Vocabino IELTS Practice</span>
             </div>
 
             <h3 className="text-2xl font-serif font-black text-white">
-              Official Examination System & Verifiable TRF Reports
+              Practice Summary & Learning Progress
             </h3>
 
             <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-              Every IELTS Test Report Form generated on Vocabino is securely recorded and verifiable online. Created and engineered by <strong>Hamid Ali (IIUI)</strong>, test scores cannot be manually modified or fabricated — they are recorded strictly from the candidate's highest achieved score in completed tests.
+              Practice summaries show the highest recorded estimates saved in this browser. They are intended for personal learning and are not official examination results or independently verified credentials.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
@@ -589,7 +454,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
               </div>
               <div className="rounded-xl border border-slate-800 bg-slate-800/60 p-3">
                 <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 block">Framework Standards</span>
-                <p className="text-xs font-bold text-slate-200 mt-0.5">Aligned with British Council & IDP</p>
+                <p className="text-xs font-bold text-slate-200 mt-0.5">Independent resource based on the IELTS Academic format</p>
               </div>
             </div>
           </div>
@@ -603,7 +468,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 className="flex items-center justify-center gap-2 rounded-2xl bg-amber-400 hover:bg-amber-300 px-6 py-3.5 text-xs sm:text-sm font-black text-slate-950 shadow-md transition-all cursor-pointer"
               >
                 <Download className="h-4 w-4 text-slate-950" />
-                <span>View My Official TRF Certificate</span>
+                <span>View My Vocabino Practice Report</span>
               </motion.button>
             )}
 
@@ -632,44 +497,8 @@ export const Dashboard: React.FC<DashboardProps> = ({
         </div>
       </section>
 
-      {/* 6. IELTS STORIES, BLOG MASTERCLASSES & YOUTUBE VIDEO HUB */}
-      <section className="grid grid-cols-1 md:grid-cols-2 gap-6">
-        {/* Stories & Blog Card */}
-        <div className="relative overflow-hidden rounded-3xl border border-indigo-200 bg-gradient-to-br from-indigo-900 via-slate-900 to-indigo-950 p-6 sm:p-7 text-white shadow-md flex flex-col justify-between space-y-4">
-          <div className="space-y-3">
-            <div className="inline-flex items-center gap-1.5 rounded-full bg-indigo-500/30 border border-indigo-400/40 px-3 py-1 text-[11px] font-black uppercase tracking-wider text-indigo-200">
-              <Newspaper className="h-3.5 w-3.5 text-indigo-300" />
-              <span>110+ In-Depth Articles & Case Studies</span>
-            </div>
-
-            <h3 className="text-xl sm:text-2xl font-black text-white leading-snug">
-              Candidate Stories, Band 9 Breakthroughs & Examiner Deconstructions
-            </h3>
-
-            <p className="text-xs sm:text-sm text-indigo-200/90 leading-relaxed">
-              Read real test journeys from Band 6.0 to 8.5+, official Band 9 sample essays with examiner commentary, and curated C1/C2 academic vocabulary banks.
-            </p>
-          </div>
-
-          <div className="pt-2 flex items-center justify-between">
-            <span className="text-xs text-indigo-300 font-semibold">
-              SEO Optimized • Rich Visual Guides
-            </span>
-
-            {onOpenBlog && (
-              <motion.button
-                whileHover={{ scale: 1.05, y: -1 }}
-                whileTap={{ scale: 0.96 }}
-                onClick={onOpenBlog}
-                className="group inline-flex items-center gap-2 rounded-2xl bg-white px-5 py-3 text-xs font-black text-slate-950 shadow-md hover:bg-slate-100 active:scale-95 transition cursor-pointer"
-              >
-                <span>Read Masterclasses</span>
-                <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
-              </motion.button>
-            )}
-          </div>
-        </div>
-
+      {/* Public YouTube learning resources */}
+      <section className="grid grid-cols-1 gap-6">
         {/* YouTube Video Hub Card */}
         <div className="relative overflow-hidden rounded-3xl border border-slate-800 bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 p-6 sm:p-7 text-white shadow-md flex flex-col justify-between space-y-4">
           <div className="space-y-3">
@@ -679,11 +508,11 @@ export const Dashboard: React.FC<DashboardProps> = ({
             </div>
 
             <h3 className="text-xl sm:text-2xl font-black text-white leading-snug">
-              Watch Official IELTS Video Lessons & Search Any YouTube Topic
+              Explore IELTS Video Lessons & Search YouTube Topics
             </h3>
 
             <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-              Stream curated lectures by former examiners and top educators for all 4 skills. Search all YouTube IELTS tutorials or paste any link to watch directly in Vocabino.
+              Explore publicly available IELTS learning videos from YouTube. Video creators and their credentials are identified by their own channels.
             </p>
           </div>
 

@@ -27,4 +27,4 @@ The global AdSense loader has been removed from `index.html`. The dedicated Prom
 
 ## Affiliation
 
-These are original IELTS-style practice resources. Vocabino is not presented as IELTS, IDP, British Council or Cambridge, and its practice reports are not official IELTS Test Report Forms.
+These are independent IELTS-style practice resources; every item must be reviewed for originality, factual accuracy and answer-key support before publication. Vocabino is not presented as IELTS, IDP, British Council or Cambridge, and its practice reports are not official IELTS Test Report Forms.

@@ -24,7 +24,7 @@ export const SectionListView: React.FC<SectionListViewProps> = ({
       icon: BookOpen,
       count: database.reading.length,
       time: "60 minutes • 3 passages • 40 questions",
-      desc: "Authentic academic reading texts with True/False/Not Given, Multiple Choice, and Completion questions. Automatic scoring with Band 9.0 conversion.",
+      desc: "Academic-style practice passages with True/False/Not Given, multiple-choice and completion questions. Automatic scoring with Band 9.0 conversion.",
       color: "bg-blue-600",
       pillColor: "bg-blue-100 text-blue-800",
     },

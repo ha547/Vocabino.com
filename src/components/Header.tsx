@@ -32,7 +32,7 @@ import {
   Megaphone
 } from "lucide-react";
 
-export type NavTab = "dashboard" | TestSection | "guide" | "certificate" | "fulltests" | "verify" | "blog" | "videos" | "creator" | "promotions";
+export type NavTab = "dashboard" | TestSection | "guide" | "certificate" | "fulltests" | "verify" | "videos" | "creator" | "promotions";
 
 interface HeaderProps {
   currentTab: NavTab;
@@ -70,15 +70,15 @@ export const Header: React.FC<HeaderProps> = ({
 
   return (
     <header className="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur-md">
-      {/* Top Partnership Ribbon (Desktop & Mobile) */}
+      {/* Publisher identity ribbon (Desktop & Mobile) */}
       <div className="bg-slate-900 px-4 py-1.5 text-center text-[11px] font-medium text-slate-300">
         <div className="mx-auto flex max-w-7xl items-center justify-between">
           <div className="flex items-center gap-1.5">
             <span className="flex h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
-            <span className="font-extrabold text-white">Vocabino Institute of Language & Testing</span>
+            <span className="font-extrabold text-white">Vocabino IELTS Practice</span>
             <span className="hidden sm:inline text-slate-500">•</span>
             <span className="hidden sm:inline text-slate-300">
-              IELTS Academic Practice Platform
+              Independent IELTS Academic Practice
             </span>
           </div>
 
@@ -232,22 +232,6 @@ export const Header: React.FC<HeaderProps> = ({
             >
               <Mic className="h-4 w-4" />
               Speaking
-            </motion.button>
-
-            {/* Stories & Blogs Tab (110+ In-Depth Guides) */}
-            <motion.button
-              whileHover={{ scale: 1.04 }}
-              whileTap={{ scale: 0.96 }}
-              onClick={() => handleNavClick("blog")}
-              className={`flex items-center gap-1.5 rounded-lg px-2.5 py-2 text-xs font-bold transition-all cursor-pointer ${
-                currentTab === "blog"
-                  ? "bg-indigo-900 text-white shadow-xs"
-                  : "text-indigo-900 bg-indigo-50/80 hover:bg-indigo-100 border border-indigo-200/60"
-              }`}
-              title="110+ Real candidate stories, examiner guides & band 9 breakdowns"
-            >
-              <Newspaper className="h-4 w-4 text-indigo-600" />
-              <span>Stories (110+)</span>
             </motion.button>
 
             {/* YouTube Trends Tab */}
@@ -626,17 +610,6 @@ export const Header: React.FC<HeaderProps> = ({
         <motion.button
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
-          onClick={() => handleNavClick("blog")}
-          className={`flex shrink-0 items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-black transition-all cursor-pointer ${
-            currentTab === "blog" ? "bg-indigo-900 text-white shadow-2xs" : "bg-indigo-50 text-indigo-900 border border-indigo-200"
-          }`}
-        >
-          <Newspaper className="h-3.5 w-3.5" />
-          Stories (110+)
-        </motion.button>
-        <motion.button
-          whileHover={{ scale: 1.05 }}
-          whileTap={{ scale: 0.95 }}
           onClick={() => handleNavClick("videos")}
           className={`flex shrink-0 items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-black transition-all cursor-pointer ${
             currentTab === "videos" ? "bg-red-600 text-white shadow-2xs" : "bg-red-50 text-red-700 border border-red-200"
@@ -887,7 +860,7 @@ export const Header: React.FC<HeaderProps> = ({
                     <Sparkles className="h-3.5 w-3.5 text-amber-400" />
                     <span>Learning & Search Trends</span>
                   </p>
-                  <span className="text-[10px] text-slate-500 font-bold">110+ Posts & Real-time Trends</span>
+                  <span className="text-[10px] text-slate-500 font-bold">YouTube IELTS Learning Videos</span>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
@@ -912,32 +885,7 @@ export const Header: React.FC<HeaderProps> = ({
                       </div>
                     </div>
                     <span className="rounded bg-blue-500/30 text-blue-200 border border-blue-400/30 px-2 py-0.5 text-[9px] font-black uppercase">
-                      Official
-                    </span>
-                  </motion.button>
-
-                  {/* Candidate Stories (110+) */}
-                  <motion.button
-                    whileHover={{ scale: 1.02, y: -2 }}
-                    whileTap={{ scale: 0.98 }}
-                    onClick={() => handleNavClick("blog")}
-                    className={`flex items-center justify-between p-3.5 rounded-2xl border text-xs font-bold transition-all cursor-pointer ${
-                      currentTab === "blog"
-                        ? "bg-indigo-600 text-white border-indigo-400 shadow-md"
-                        : "bg-slate-900/80 text-slate-200 border-slate-800 hover:bg-slate-800 hover:border-indigo-800"
-                    }`}
-                  >
-                    <div className="flex items-center gap-3">
-                      <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-indigo-500/20 text-indigo-400">
-                        <Newspaper className="h-4 w-4" />
-                      </div>
-                      <div className="text-left">
-                        <div className="font-extrabold">Candidate Stories</div>
-                        <div className="text-[10px] text-slate-400">Band 9 Guides & Tips</div>
-                      </div>
-                    </div>
-                    <span className="rounded bg-indigo-500/30 text-indigo-200 px-1.5 py-0.5 text-[10px] font-black">
-                      110+ Posts
+                      Independent
                     </span>
                   </motion.button>
 
@@ -968,14 +916,14 @@ export const Header: React.FC<HeaderProps> = ({
                 </div>
               </div>
 
-              {/* SECTION 3: Official TRF Certification & Direct Verification */}
+              {/* SECTION 3: Vocabino Practice Reports & Record Checks */}
               <div className="space-y-2">
                 <div className="flex items-center justify-between px-1">
                   <p className="text-[11px] font-black uppercase tracking-wider text-slate-400 flex items-center gap-1.5">
                     <Award className="h-3.5 w-3.5 text-red-400" />
-                    <span>Official Certification & Verification</span>
+                    <span>Vocabino Practice Reports</span>
                   </p>
-                  <span className="text-[10px] text-slate-500 font-bold">Cryptographic TRF</span>
+                  <span className="text-[10px] text-slate-500 font-bold">Practice-record verification</span>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
@@ -994,8 +942,8 @@ export const Header: React.FC<HeaderProps> = ({
                         <Award className="h-5 w-5" />
                       </div>
                       <div className="text-left">
-                        <div className="font-extrabold text-white">Official TRF Certificate</div>
-                        <div className="text-[10px] text-red-300">Candidate Test Report Form</div>
+                        <div className="font-extrabold text-white">Vocabino Practice Report</div>
+                        <div className="text-[10px] text-red-300">Practice Test Report</div>
                       </div>
                     </div>
                     <span className="rounded bg-red-600/30 text-red-200 border border-red-500/40 px-2 py-0.5 text-[10px] font-bold">

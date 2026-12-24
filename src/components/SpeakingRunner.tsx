@@ -535,7 +535,7 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
               className="flex items-center gap-1 rounded-lg border border-red-200 bg-red-50 px-3 py-1.5 text-xs font-extrabold text-red-700 hover:bg-red-100 transition cursor-pointer"
             >
               <ShieldCheck className="h-3.5 w-3.5 text-red-600" />
-              View Official TRF Certificate
+              View Practice Summary
             </button>
           )}
         </div>
@@ -660,7 +660,7 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
                 Part 1: Interview on Familiar Topics
               </span>
               <p className="mt-1 text-xs text-slate-500">
-                The examiner introduces themselves and asks questions on familiar topics (home, work, studies, free time).
+                The practice session begins with questions on familiar topics (home, work, studies, free time).
               </p>
             </div>
 
@@ -720,7 +720,7 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
           )}
 
           <div className="rounded-lg bg-emerald-50/60 border border-emerald-200 p-4 text-xs text-slate-700 space-y-1">
-            <span className="font-bold text-emerald-900 block">Band 7.0+ Examiner Advice:</span>
+            <span className="font-bold text-emerald-900 block">Practice tip for stronger responses:</span>
             <p>• Avoid one-word answers ("Yes" or "No"). Always extend your answers with 2–3 sentences giving a reason or example.</p>
             <p>• Speak naturally at a steady pace without memorizing responses.</p>
           </div>
@@ -801,7 +801,7 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
                 <div className="flex items-center justify-between border-b border-slate-100 pb-3">
                   <div>
                     <h3 className="text-sm font-bold text-slate-900">Voice Recording & Multimodal Transcription</h3>
-                    <span className="text-xs text-slate-500">Official IELTS Part 2 Speech Lab • 1:30–2:00 min target</span>
+                    <span className="text-xs text-slate-500">IELTS-style Part 2 Speaking Practice • 1:30–2:00 min target</span>
                   </div>
 
                   {/* 2-Min Timer */}
@@ -951,8 +951,8 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
                         LF
                       </div>
                       <div>
-                        <h4 className="text-sm font-extrabold text-slate-900">Lingofi Speaking Examiner Assessment</h4>
-                        <span className="text-[11px] text-slate-500">Official British Council & IDP Assessment Rubric</span>
+                        <h4 className="text-sm font-extrabold text-slate-900">Vocabino Automated Speaking Feedback</h4>
+                        <span className="text-[11px] text-slate-500">Automated feedback informed by public IELTS descriptors; not an official rubric</span>
                       </div>
                     </div>
 
@@ -963,7 +963,7 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
                           className="flex items-center gap-1.5 rounded-lg border border-red-200 bg-red-50 px-3 py-1.5 text-xs font-extrabold text-red-800 hover:bg-red-100 transition shadow-2xs"
                         >
                           <Award className="h-3.5 w-3.5 text-red-700" />
-                          View Official TRF Certificate
+                          View Practice Summary
                         </button>
                       )}
 
@@ -1084,7 +1084,7 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
                 Part 3: Two-Way In-Depth Discussion
               </span>
               <p className="mt-1 text-xs text-slate-500">
-                The examiner asks broader, abstract questions linked to the Part 2 theme.
+                The practice session moves to broader questions linked to the Part 2 theme.
               </p>
             </div>
 

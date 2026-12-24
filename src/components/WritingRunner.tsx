@@ -158,7 +158,7 @@ export const WritingRunner: React.FC<WritingRunnerProps> = ({ test, onBack, onCo
 
   const handleSaveAttempt = () => {
     if (wordCount1 === 0 && wordCount2 === 0) {
-      // Unattempted: Official IELTS Band 0.0
+      // Unattempted: Practice estimate 0.0
       saveAttempt({
         section: "writing",
         testId: test.id,
@@ -177,7 +177,7 @@ export const WritingRunner: React.FC<WritingRunnerProps> = ({ test, onBack, onCo
     const b2 = aiAnalysis2?.estimatedBand ? parseFloat(aiAnalysis2.estimatedBand) : null;
 
     if (b1 !== null && b2 !== null) {
-      // Official IELTS Writing formula: Task 2 has double the weight of Task 1
+      // IELTS-style practice calculation: Task 2 is weighted more heavily than Task 1
       const weightedAvg = (b1 + 2 * b2) / 3;
       const dec = weightedAvg - Math.floor(weightedAvg);
       let rounded = Math.floor(weightedAvg);
@@ -431,7 +431,7 @@ export const WritingRunner: React.FC<WritingRunnerProps> = ({ test, onBack, onCo
                     AI
                   </div>
                   <div>
-                    <h3 className="text-sm font-bold text-slate-900">Examiner Evaluation Report</h3>
+                    <h3 className="text-sm font-bold text-slate-900">Automated Writing Feedback</h3>
                     <span className="text-[11px] text-slate-500">IELTS Academic Assessment</span>
                   </div>
                 </div>

@@ -14,7 +14,6 @@ import { CertificateTRF } from "./components/CertificateTRF";
 import { FullTestListView } from "./components/FullTestListView";
 import { FullTestRunner } from "./components/FullTestRunner";
 import { CertificateVerificationPortal } from "./components/CertificateVerificationPortal";
-import { BlogStoriesView } from "./components/BlogStoriesView";
 import { IeltsVideoHub } from "./components/IeltsVideoHub";
 import { CreatorProfileView } from "./components/CreatorProfileView";
 import { PromotionsView } from "./components/PromotionsView";
@@ -225,11 +224,7 @@ export default function App() {
                   window.scrollTo({ top: 0, behavior: "smooth" });
                 }}
                 onOpenVerificationPortal={handleOpenVerificationPortal}
-                onOpenBlog={() => {
-                  setCurrentTab("blog");
-                  window.scrollTo({ top: 0, behavior: "smooth" });
-                }}
-                onOpenVideos={() => {
+                    onOpenVideos={() => {
                   setCurrentTab("videos");
                   window.scrollTo({ top: 0, behavior: "smooth" });
                 }}
@@ -251,10 +246,6 @@ export default function App() {
                   window.scrollTo({ top: 0, behavior: "smooth" });
                 }}
               />
-            )}
-
-            {currentTab === "blog" && (
-              <BlogStoriesView onNavigateToTest={handleNavigateFromContent} />
             )}
 
             {currentTab === "videos" && (
@@ -327,19 +318,25 @@ export default function App() {
             <button onClick={() => { setCurrentTab("listening"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Listening Lab (20)</button>
             <button onClick={() => { setCurrentTab("writing"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Writing Grader (20)</button>
             <button onClick={() => { setCurrentTab("speaking"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Speaking Coach (20)</button>
-            <button onClick={() => { setCurrentTab("blog"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-indigo-900 hover:underline cursor-pointer">Stories & Guides (110+)</button>
             <button onClick={() => { setCurrentTab("videos"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-red-600 hover:underline cursor-pointer">YouTube IELTS Trends Hub</button>
             <button onClick={() => { setCurrentTab("promotions"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-amber-700 hover:underline cursor-pointer">Promotions</button>
             <button onClick={() => { setCurrentTab("certificate"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Practice Report</button>
             <button onClick={() => { setCurrentTab("verify"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-emerald-700 hover:underline cursor-pointer">Practice Record Check</button>
             <button onClick={() => { setCurrentTab("creator"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-amber-900 font-extrabold hover:underline cursor-pointer">About Creator: Hamid Ali</button>
             <button onClick={() => { setCurrentTab("guide"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-slate-900 cursor-pointer">Exam Format Guide</button>
+            <a href="/about.html" className="hover:text-slate-900">About</a>
+            <a href="/privacy-policy.html" className="hover:text-slate-900">Privacy</a>
+            <a href="/terms.html" className="hover:text-slate-900">Terms</a>
+            <a href="/ielts-academic-reading-guide.html" className="hover:text-slate-900">Reading Guide</a>
+            <a href="/ielts-academic-listening-guide.html" className="hover:text-slate-900">Listening Guide</a>
+            <a href="/ielts-academic-writing-guide.html" className="hover:text-slate-900">Writing Guide</a>
+            <a href="/ielts-speaking-guide.html" className="hover:text-slate-900">Speaking Guide</a>
           </div>
 
           <div className="flex flex-col sm:flex-row items-center justify-between gap-3 pt-3 border-t border-slate-100">
             <div className="flex flex-col sm:flex-row sm:items-center gap-2">
               <span className="font-bold text-slate-800">
-                Vocabino • Official IELTS Academic Examination Institute
+                Vocabino • Independent IELTS Academic Practice Platform
               </span>
               <span className="hidden sm:inline text-slate-300">•</span>
               <button
@@ -350,7 +347,7 @@ export default function App() {
                 Created & Owned by Hamid Ali (IIUI)
               </button>
             </div>
-            <span>80 Practice Tests • 20 Full Mock Simulations • 110+ High-Engagement Stories • YouTube Search Trends</span>
+            <span>80 Practice Tests • 20 Full Mock Simulations • Learning Resources • YouTube Video Search</span>
           </div>
         </div>
       </footer>

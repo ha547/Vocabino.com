@@ -10,15 +10,31 @@ export const PromotionsView: React.FC = () => {
   useEffect(() => {
     if (!AD_SLOT_ID) return;
 
-    const script = document.createElement("script");
-    script.async = true;
-    script.crossOrigin = "anonymous";
-    script.dataset.vocabinoPromotions = "true";
-    script.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${AD_CLIENT}`;
-    document.head.appendChild(script);
-
+    const existing = document.querySelector<HTMLScriptElement>('script[data-vocabino-promotions="true"]');
+    const script = existing || document.createElement("script");
+    const renderAd = () => {
+      const adsWindow = window as Window & { adsbygoogle?: unknown[] };
+      try {
+        adsWindow.adsbygoogle = adsWindow.adsbygoogle || [];
+        adsWindow.adsbygoogle.push({});
+      } catch (error) {
+        console.warn("AdSense placement could not be initialised:", error);
+      }
+    };
+    if (!existing) {
+      script.async = true;
+      script.crossOrigin = "anonymous";
+      script.dataset.vocabinoPromotions = "true";
+      script.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${AD_CLIENT}`;
+      script.onload = renderAd;
+      document.head.appendChild(script);
+    } else {
+      renderAd();
+    }
     return () => {
-      script.remove();
+      if (script.dataset.vocabinoPromotions === "true") {
+        script.remove();
+      }
     };
   }, []);
 
@@ -38,9 +54,22 @@ export const PromotionsView: React.FC = () => {
       </div>
       <div className="rounded-xl border border-slate-200 bg-white p-6">
         <h2 className="text-sm font-extrabold text-slate-900">Advertising placement</h2>
-        <p className="mt-2 text-sm leading-6 text-slate-600">
-          No ad-unit slot is currently configured. Once an approved ad-slot ID is added here, the advertising library will load only while this Promotions page is open.
-        </p>
+        {AD_SLOT_ID ? (
+          <div className="mt-4 overflow-hidden rounded-lg border border-slate-200 bg-slate-50 p-3">
+            <ins
+              className="adsbygoogle"
+              style={{ display: "block", minHeight: "100px" }}
+              data-ad-client={AD_CLIENT}
+              data-ad-slot={AD_SLOT_ID}
+              data-ad-format="auto"
+              data-full-width-responsive="true"
+            />
+          </div>
+        ) : (
+          <p className="mt-2 text-sm leading-6 text-slate-600">
+            Advertising is currently disabled because no approved ad-unit slot is configured. When enabled, the ad code will load only on this Promotions page, not inside IELTS practice sessions.
+          </p>
+        )}
       </div>
     </section>
   );
