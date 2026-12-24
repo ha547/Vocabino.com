@@ -46,3 +46,15 @@ test("overall band rounding follows half-band thresholds", () => {
   assert.equal(calculateOverallBand([6.0, 6.0]), "6.0");
   assert.equal(calculateOverallBand([null, Number.NaN]), "—");
 });
+
+test("spoken number answers accept numeric equivalents", () => {
+  assert.equal(isAnswerCorrect("ninety", "90"), true);
+  assert.equal(isAnswerCorrect("twenty-four", "24"), true);
+  assert.equal(isAnswerCorrect("two hundred and five", "205"), true);
+});
+
+test("spoken clock answers accept numeric time equivalents", () => {
+  assert.equal(isAnswerCorrect("ten thirty", "10:30"), true);
+  assert.equal(isAnswerCorrect("six-forty-five", "6.45"), true);
+  assert.equal(isAnswerCorrect("6:15", "six fifteen"), true);
+});
