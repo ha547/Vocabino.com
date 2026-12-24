@@ -18,11 +18,11 @@ const readingTests = JSON.parse(readingSource.slice(readingStart, readingEnd + 1
 const database = await readJson("src/data/ieltsData.json");
 const fullTestsSource = await readFile("src/data/fullTestsData.ts", "utf8");
 
-const expectedIds = Array.from({ length: 20 }, (_, index) => index + 1);
-const checkIds = (items, label) => {
+const checkIds = (items, label, expectedCount) => {
   const ids = (items ?? []).map((item) => item.id).sort((a, b) => a - b);
-  assert(ids.length === 20, `${label}: expected 20 tests, found ${ids.length}.`);
-  assert(ids.every((id, index) => id === expectedIds[index]), `${label}: IDs must be exactly 1–20.`);
+  const expected = Array.from({ length: expectedCount }, (_, index) => index + 1);
+  assert(ids.length === expectedCount, `${label}: expected ${expectedCount} tests, found ${ids.length}.`);
+  assert(ids.every((id, index) => id === expected[index]), `${label}: IDs must be exactly 1–${expectedCount}.`);
 };
 
 checkIds(readingTests, "Reading");
@@ -52,7 +52,7 @@ for (const test of readingTests) {
     promptCounts.set(prompt, (promptCounts.get(prompt) ?? 0) + 1);
   }
 }
-assert(readingQuestionCount === 800, `Reading: expected 800 questions, found ${readingQuestionCount}.`);
+assert(readingQuestionCount === 80, `Reading: expected 80 questions, found ${readingQuestionCount}.`);
 
 let listeningQuestionCount = 0;
 for (const test of database.listening) {
@@ -72,20 +72,27 @@ for (const test of database.listening) {
 }
 assert(listeningQuestionCount === 800, `Listening: expected 800 questions, found ${listeningQuestionCount}.`);
 
+const writingPrompts = new Set();
 for (const test of database.writing) {
   assert(test.task1?.trim() && test.task2?.trim() && test.visual, `Writing ${test.id}: incomplete Task 1, Task 2 or visual prompt.`);
+  writingPrompts.add(normalize(test.task2));
 }
+assert(writingPrompts.size === 20, "Writing Task 2 prompts must be distinct across all 20 published sets.");
+const speakingPart2 = new Set();
+const speakingPart3 = new Set();
 for (const test of database.speaking) {
-  assert(test.part1?.length && test.part2?.trim() && test.part3?.length, `Speaking ${test.id}: incomplete speaking parts.`);
+  assert(test.part1?.length === 4 && test.part2?.trim() && test.part3?.length === 4, `Speaking ${test.id}: expected four questions in Parts 1 and 3 and one Part 2 cue card.`);
+  speakingPart2.add(normalize(test.part2));
+  for (const prompt of test.part3) speakingPart3.add(normalize(prompt));
 }
+assert(speakingPart2.size === 20, "Speaking Part 2 cue cards must be distinct.");
+assert(speakingPart3.size === 80, "Speaking Part 3 discussion prompts must be distinct.");
 
 const repeatedReadingPrompts = [...promptCounts.values()].filter((count) => count > 1).length;
-console.log(`Reading: ${readingTests.length} tests, ${readingTests.reduce((n, item) => n + item.passages.length, 0)} passages, ${readingQuestionCount} questions.`);
+console.log(`Reading: ${readingTests.length} curated tests, ${readingTests.reduce((n, item) => n + item.passages.length, 0)} passages, ${readingQuestionCount} questions.`);
 console.log(`Listening: ${database.listening.length} tests, ${listeningQuestionCount} questions across four parts each.`);
-console.log(`Writing: ${database.writing.length} complete tasks. Speaking: ${database.speaking.length} complete sets.`);
-if (repeatedReadingPrompts > 0) {
-  console.warn(`WARN: ${repeatedReadingPrompts} reading question prompts are repeated across the bank and should receive editorial review.`);
-}
+console.log(`Writing: ${database.writing.length} distinct Task 2 prompts. Speaking: ${database.speaking.length} distinct cue cards and 80 distinct Part 3 prompts. Full mocks: 2.`);
+assert(repeatedReadingPrompts === 0, `Reading: ${repeatedReadingPrompts} duplicate question prompts remain in the published bank.`);
 if (process.exitCode) {
   console.error("IELTS data validation failed.");
 } else {
