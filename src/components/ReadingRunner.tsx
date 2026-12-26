@@ -459,6 +459,11 @@ export const ReadingRunner: React.FC<ReadingRunnerProps> = ({ test, onBack, onCo
                       </span>
                     </div>
                   )}
+                  {isSubmitted && q.explanation && (
+                    <p className="mt-2 rounded-lg bg-blue-50 p-2.5 text-xs leading-relaxed text-slate-700">
+                      <strong>Explanation: </strong>{q.explanation}
+                    </p>
+                  )}
                 </div>
                 </React.Fragment>
               );
@@ -561,3 +566,4 @@ export const ReadingRunner: React.FC<ReadingRunnerProps> = ({ test, onBack, onCo
     </div>
   );
 };
+

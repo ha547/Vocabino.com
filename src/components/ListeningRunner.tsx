@@ -530,6 +530,11 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
                     </span>
                   </div>
                 )}
+                {isSubmitted && q.explanation && (
+                  <p className="mt-2 rounded-lg bg-cyan-50 p-2.5 text-xs leading-relaxed text-slate-700">
+                    <strong>Explanation: </strong>{q.explanation}
+                  </p>
+                )}
               </div>
               </React.Fragment>
             );
@@ -654,3 +659,4 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
     </div>
   );
 };
+

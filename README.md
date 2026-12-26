@@ -4,13 +4,15 @@ Vocabino is an IELTS Academic preparation platform with focused practice for Rea
 
 ## Published learning catalogue
 
-The current public catalogue contains:
-- 2 curated Academic Reading practice sets. Additional draft sets are not published until editorial review is complete.
-- 2 curated listening practice sets.
-- 20 Writing practice sets with distinct Task 1 visuals and Task 2 prompts.
-- 20 Speaking practice sets with 80 distinct Part 1 interview questions, 20 distinct Part 2 cue cards and 80 distinct Part 3 discussion prompts.
-- 2 four-skill practice simulations backed by the published reading sets.
+The base catalogue contains 20 aligned sets per skill, and the first expansion adds one original four-skill mock (21 total):
+- 21 Reading practice sets, each with three passages and 40 questions.
+- 21 Listening practice sets, each with four parts and 40 questions.
+- 21 Writing practice sets with distinct Task 1 visuals and Task 2 prompts.
+- 21 Speaking practice sets, each with three interview parts.
+- 21 four-skill practice simulations.
 - 8 original learning guides with worked examples, vocabulary in context and knowledge checks.
+
+Additional reviewed-format mocks are maintained as separate files in `src/data/expansion/`. Add only aligned, original sets with unique consecutive IDs and pass the full quality checks before release. See `docs/IELTS_PRACTICE_QUALITY.md`.
 
 Practice estimates and automated feedback are educational aids only. They are not official IELTS scores or examiner reports.
 
@@ -75,3 +77,4 @@ Public pages are available at `/about.html`, `/contact.html`, `/editorial-policy
 ## Important note
 
 Vocabino is an independent IELTS preparation resource. It is not affiliated with, endorsed by, or an official test centre of IELTS, the British Council, IDP or Cambridge University Press & Assessment. Practice scores and automated feedback are estimates and do not replace an official IELTS result.
+

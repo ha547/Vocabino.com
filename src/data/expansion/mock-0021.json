@@ -1,0 +1,806 @@
+{
+  "reading": {
+    "id": 21,
+    "title": "Academic Reading Practice Test 21 • Reuse Systems, Sensory Heritage and Research Evidence",
+    "passages": [
+      "Counting the journeys of a takeaway box\n\nA reusable container seems an obvious alternative to disposable food packaging. Its environmental merit, however, depends not simply on the material of which it is made, but on how often it completes a journey from a customer to a cleaning facility and back to a food outlet. A heavy box that is discarded after its first use may consume more resources than a lightweight single-use alternative. Conversely, a durable box that circulates many times can distribute the environmental cost of manufacture over a large number of meals. The distinction between potential and actual reuse is crucial.\n\nConsider an illustrative pilot scheme in the fictional district of Alder Quay. Eleven independent food shops agreed to issue identical containers, so that a customer who bought lunch from a café could return an empty container to a bakery participating in the scheme. A deposit was added to the price of the meal and refunded at the point of return. The shops owned none of the boxes individually; a cooperative maintained the stock. This arrangement reduced the need for shoppers to retrace their steps, although it required shops to coordinate the handling of containers that had been issued elsewhere.\n\nThe first month appeared encouraging. The cooperative reported that ninety per cent of boxes issued had come back. But the method used to calculate the figure confused two different categories: those that had been returned, and those that had been returned and were ready to be issued again. A proportion of the containers had cracked lids or had been contaminated by materials that could not safely be removed. The research team therefore introduced a second measurement, known as the circulation rate, which counted only boxes that had passed inspection and were available for another meal.\n\nThe team also separated the question of whether a container came back from the question of how quickly it did so. A customer could retain a box for a fortnight and eventually return it, contributing to an excellent return rate while nevertheless depriving the system of packaging during its busiest period. To make such delays visible, each batch was printed with a small identification code. Staff recorded the date on which a box left an outlet and the date on which it re-entered the stock of clean containers. The interval between these events was termed the turnaround time. Long intervals forced the cooperative to purchase additional boxes even when very few were permanently lost.\n\nThere was another problem. Food outlets close to a bus interchange received substantially more returns than they issued. Meanwhile, several shops in a residential street regularly ran short of clean boxes. Simply increasing the total stock would not address this imbalance efficiently. The cooperative chose instead to combine the redistribution of empty containers with existing deliveries of ingredients. This made better use of vehicle space, although it did not eliminate all additional transport.\n\nA further change concerned customers who had limited access to the participating shops. The research team rejected a proposal to impose a strict return deadline, fearing that a rule intended to accelerate circulation might penalise people whose working patterns were unpredictable. A short reminder on the receipt was introduced instead. The pilot designers deliberately did not assume that any improvement following this reminder would be caused by the reminder itself: customer familiarity with the scheme and changes in shopping habits might also alter the results.\n\nThe scheme illustrates why a comparison between reusable and disposable packaging must include the entire service, not just the object placed in a customer's hand. Manufacture, inspection, washing, losses, and the movement of stock all matter. There is no universal number of journeys at which every reusable design becomes preferable, since materials, cleaning methods and local transport differ. A defensible evaluation must specify the conditions under which the comparison was made. The most useful outcome of a pilot, therefore, may be an account of the circumstances in which a particular system works, rather than a claim that the system is superior everywhere.",
+      "Preserving what cannot be seen\n\nMuseums have long been concerned with the survival of material objects, but the atmosphere in which those objects were used rarely enters a collection. A wooden chest may retain a trace of wax; a textile may carry the scent of a cupboard in which it was stored. Such odours can suggest aspects of everyday experience that are not evident in photographs or written descriptions. They present a peculiar difficulty for conservators, however. An odour cannot simply be detached from an object, mounted on a board and made available to future generations in its original form.\n\nOne reason for the difficulty is that smell has both a chemical and a perceptual dimension. The compounds released into the air depend on the material, temperature and surrounding conditions. A visitor's response also depends on sensitivity, past experience and expectations. Two people may be exposed to the same mixture and describe it differently without either description being fraudulent. A record that contains only a chemical analysis may thus omit culturally significant information, while a record made solely of adjectives may not identify what was actually present.\n\nTo explore the problem, imagine a conservation project in a decommissioned glove-making workshop. Its buildings have already been cleared of hazardous substances. The project team aims to document the remaining sensory environment rather than to restore production. They first divide the site into areas according to their former functions: leather storage, cutting, finishing and office work. They collect air samples from each area and write down the temperature and ventilation conditions during collection. Sampling only once would make a transient odour seem permanent, so a second series of visits is scheduled at different times of day. The researchers make no attempt to reinstate chemicals formerly used in production.\n\nAn oral historian then interviews former employees. Instead of beginning with a list of possible odours, the historian asks employees to reconstruct an ordinary working day. Particular references to smell, such as an odour associated with opening a storage door, are followed up in later questions. This method is intended to limit the influence of suggestion. If an interviewer were to ask directly whether a room smelled of leather, an employee might agree because the description sounded plausible rather than because it fitted a specific memory. Conflicting memories are retained rather than combined into one supposedly representative description.\n\nThe project develops a catalogue in which each entry has three linked records. One describes the circumstances of sampling; a second contains the analytical results; the third stores relevant descriptions from interviews. The records are kept separate because a chemical detected in the present cannot automatically be assumed to explain a memory of conditions fifty years earlier. For example, a recently introduced floor treatment may produce an odour never experienced by the original workforce. Where oral and chemical evidence appear to coincide, the catalogue describes the association as provisional.\n\nExhibition planners face a different challenge. It is tempting to reproduce a characteristic smell in a gallery, but visitors with sensitivities may not wish to encounter it. Moreover, a modern scent developed to evoke a historical experience is an interpretation, not an original specimen. The project proposes a small optional scent station beside, rather than inside, the principal exhibition route. Its labels would identify reconstructed impressions as such. Visitors who choose not to use the station would still be able to access the complete written and visual account.\n\nThe broader value of sensory documentation does not lie in a promise to preserve the past with perfect fidelity. Even a meticulously constructed record is partial: it reflects the moments sampled, the witnesses interviewed and the methods selected. Yet making such limitations explicit can enable researchers to ask better questions. In a future comparison between workshops, for instance, information about the ventilation of buildings might help explain differences in reported working conditions. A collection of smells is best understood as a documented set of observations and interpretations, not a sealed portion of history waiting to be reopened.",
+      "Making unsuccessful research informative\n\nImagine two laboratories investigating whether a new method improves the consistency of a manufacturing process. Both use a broadly similar design. The first detects an improvement and publishes a detailed report; the second detects no clear change and stores its findings on an internal drive. A reader who encounters only the published article may conclude that the intervention is more promising than it really is. This is not necessarily because the published researchers have misrepresented their results. Rather, the accessible body of evidence has been shaped by which results were made visible.\n\nThis problem is often described as a form of publication bias. It is easy to confuse the absence of a reported effect with evidence that an effect is absent. Neither inference is warranted without considering how the study was designed and what its measurements can establish. A poorly designed experiment with highly variable measurements might produce an inconclusive result even when an intervention has a meaningful influence. Conversely, a carefully designed investigation may narrow the range of plausible effects sufficiently to show that any benefit, if present, is too small to be useful in the circumstances examined. Both could be labelled 'negative' in ordinary conversation, yet their evidential value is very different.\n\nSome researchers therefore argue that the label 'unsuccessful experiment' should be reserved for a failure of the procedure itself, rather than a failure to support a favoured explanation. Suppose a temperature sensor repeatedly stops functioning during measurements. Unless its readings can be recovered reliably, the experiment cannot resolve its original question. Recording the malfunction is nevertheless useful because other laboratories might otherwise adopt the same equipment and encounter the same difficulty. In contrast, if the sensor operates correctly and the measurements fail to distinguish between outcomes, the result remains an empirical observation that can be considered alongside other evidence.\n\nOne possible institutional response is to ask investigators to describe their methods and intended analyses before they collect the decisive data. Under one approach, a journal evaluates such a proposal for the importance of its question and suitability of its methods. If the proposal is accepted in principle, publication of the completed study does not depend on whether the result is dramatic, provided the agreed procedure is followed and any departures are transparently explained. The arrangement shifts editorial attention from the attractiveness of a finding towards the quality of the investigation. It does not require scientists to adopt rigid plans for every form of inquiry: exploratory work can still be valuable if it is identified as exploratory.\n\nThere are costs to making less celebrated results visible. An unfiltered repository of reports may be burdensome to search, and uneven metadata can conceal the very work that repositories were created to reveal. A short descriptive title is insufficient when readers need to distinguish a precise estimate from an underpowered investigation. Searchable records should therefore describe the population or materials examined, the intervention, and the uncertainties of the measurement. Submitting such records takes time, so institutions must recognise documentation as part of good scientific practice rather than as a distraction from it.\n\nAdvocates sometimes claim that transparent records will eliminate the needless repetition of experiments. The stronger claim deserves qualification. Repetition may be justified when results were obtained in a different context, when measurement tools have improved, or when an unusually influential finding requires independent confirmation. What improved visibility can do is help researchers distinguish purposeful replication from duplication that would have been avoided had earlier results been accessible.\n\nThe significance of an unsuccessful study is not that every abandoned procedure or inconclusive outcome deserves equal prominence. It is that a community cannot reliably assess knowledge by examining a selectively visible record of apparent successes. Improving that record requires both better reporting and better interpretation. It also requires people to recognise that a methodologically sound result that challenges their expectations may be more valuable than a striking result produced by a fragile procedure."
+    ],
+    "questions": [
+      {
+        "type": "tfng",
+        "q": "The passage states that a reusable container is necessarily less resource-intensive on its first use than a disposable one.",
+        "answer": "FALSE",
+        "evidence": "A heavy box that is discarded after its first use may consume more resources than a lightweight single-use alternative.",
+        "explanation": "Reuse does not automatically produce an environmental saving."
+      },
+      {
+        "type": "tfng",
+        "q": "In Alder Quay, participants could return containers to a different participating food shop from the one that supplied them.",
+        "answer": "TRUE",
+        "evidence": "a customer who bought lunch from a café could return an empty container to a bakery participating in the scheme",
+        "explanation": "The common container design allowed cross-shop returns."
+      },
+      {
+        "type": "tfng",
+        "q": "The cooperative received a financial grant from the local council before the Alder Quay pilot began.",
+        "answer": "NOT GIVEN",
+        "evidence": "a cooperative maintained the stock",
+        "explanation": "The cooperative is identified, but the passage does not describe its funding or a council grant."
+      },
+      {
+        "type": "completion",
+        "q": "A refundable ______ was charged in addition to the meal price. Use ONE WORD.",
+        "answer": "deposit",
+        "evidence": "A deposit was added to the price of the meal",
+        "explanation": "Customers paid a deposit."
+      },
+      {
+        "type": "mcq",
+        "q": "What was misleading about the original ninety per cent figure?",
+        "options": [
+          "It excluded returned containers originating at other shops.",
+          "It treated returned boxes as though all were suitable for further use.",
+          "It was calculated only from the busiest shops.",
+          "It represented the proportion of meals sold without packaging."
+        ],
+        "answer": 1,
+        "evidence": "confused two different categories: those that had been returned, and those that had been returned and were ready to be issued again",
+        "explanation": "Returned and reusable were not equivalent categories."
+      },
+      {
+        "type": "completion",
+        "q": "The new circulation rate counted containers that had passed ______. Use ONE WORD.",
+        "answer": "inspection",
+        "evidence": "boxes that had passed inspection",
+        "explanation": "The new rate included only inspected, ready containers."
+      },
+      {
+        "type": "tfng",
+        "q": "The timing of a return could influence the quantity of packaging the cooperative needed to own.",
+        "answer": "TRUE",
+        "evidence": "Long intervals forced the cooperative to purchase additional boxes",
+        "explanation": "Delays increased necessary stock even if containers eventually returned."
+      },
+      {
+        "type": "completion",
+        "q": "A small identification ______ enabled staff to track batches. Use ONE WORD.",
+        "answer": "code",
+        "evidence": "each batch was printed with a small identification code",
+        "explanation": "The batches were coded to track circulation."
+      },
+      {
+        "type": "completion",
+        "q": "The interval before a container again became available as clean stock was called the ______. Use NO MORE THAN TWO WORDS.",
+        "answer": "turnaround time",
+        "evidence": "The interval between these events was termed the turnaround time.",
+        "explanation": "The passage defines the exact term."
+      },
+      {
+        "type": "mcq",
+        "q": "Why did the cooperative avoid solving the distribution problem solely by buying more containers?",
+        "options": [
+          "Returns were geographically uneven.",
+          "The existing containers could no longer pass inspection.",
+          "The shops had insufficient cleaning facilities.",
+          "Customers had stopped paying deposits."
+        ],
+        "answer": 0,
+        "evidence": "Food outlets close to a bus interchange received substantially more returns than they issued.",
+        "explanation": "Returns accumulated in some locations while others experienced shortages."
+      },
+      {
+        "type": "completion",
+        "q": "Redistribution was combined with existing deliveries of ______. Use ONE WORD.",
+        "answer": "ingredients",
+        "evidence": "combine the redistribution of empty containers with existing deliveries of ingredients",
+        "explanation": "Ingredient deliveries carried redistributed containers."
+      },
+      {
+        "type": "mcq",
+        "q": "Why was a mandatory return deadline rejected?",
+        "options": [
+          "The cooperative could not identify individual outlets.",
+          "It would make deposits impossible to refund.",
+          "It might unfairly affect people with irregular schedules.",
+          "It would prevent staff from inspecting damaged lids."
+        ],
+        "answer": 2,
+        "evidence": "might penalise people whose working patterns were unpredictable",
+        "explanation": "Fairness for customers with unpredictable schedules was a concern."
+      },
+      {
+        "type": "tfng",
+        "q": "The researchers planned to treat any subsequent improvement as proof that the reminder had worked.",
+        "answer": "FALSE",
+        "evidence": "did not assume that any improvement following this reminder would be caused by the reminder itself",
+        "explanation": "Other changes could contribute to an improvement."
+      },
+      {
+        "type": "mcq",
+        "q": "Which statement best summarises the author's principal argument?",
+        "options": [
+          "Single-use packaging should be universally prohibited.",
+          "The initial purchase price is the most reliable measure of reuse.",
+          "Every reusable packaging system reaches the same break-even point.",
+          "The environmental merits of reuse depend on the conditions of the whole circulation system."
+        ],
+        "answer": 3,
+        "evidence": "a comparison between reusable and disposable packaging must include the entire service",
+        "explanation": "A system-wide, context-specific evaluation is necessary."
+      },
+      {
+        "type": "mcq",
+        "q": "Why does the author introduce examples of a wooden chest and a textile?",
+        "options": [
+          "To demonstrate that museums should prioritise furniture over documents.",
+          "To establish that the traces of everyday experience may outlast their original setting.",
+          "To show that odours can be physically removed without alteration.",
+          "To explain why visitors demand more household objects."
+        ],
+        "answer": 1,
+        "evidence": "Such odours can suggest aspects of everyday experience that are not evident in photographs or written descriptions.",
+        "explanation": "The examples illustrate sensory traces that can convey otherwise undocumented information."
+      },
+      {
+        "type": "tfng",
+        "q": "The passage claims that people exposed to identical odour mixtures must describe them in the same way.",
+        "answer": "FALSE",
+        "evidence": "Two people may be exposed to the same mixture and describe it differently",
+        "explanation": "Perception and prior experience can yield different descriptions."
+      },
+      {
+        "type": "mcq",
+        "q": "What would be lost in a record containing chemical analysis alone?",
+        "options": [
+          "The physical composition of all sampled objects",
+          "The temperature at which each sample was collected",
+          "The meanings and experiences people associate with a smell",
+          "The capacity to distinguish separate compounds"
+        ],
+        "answer": 2,
+        "evidence": "A record that contains only a chemical analysis may thus omit culturally significant information",
+        "explanation": "Chemical composition alone does not capture subjective or cultural meanings."
+      },
+      {
+        "type": "completion",
+        "q": "The illustrative workshop project first divides the buildings according to their former ______. Use ONE WORD.",
+        "answer": "functions",
+        "evidence": "divide the site into areas according to their former functions",
+        "explanation": "The former purposes of spaces determine the sampling areas."
+      },
+      {
+        "type": "completion",
+        "q": "In addition to temperature, the team records the ______ conditions when taking air samples. Use ONE WORD.",
+        "answer": "ventilation",
+        "evidence": "write down the temperature and ventilation conditions",
+        "explanation": "Ventilation can influence which compounds are present."
+      },
+      {
+        "type": "tfng",
+        "q": "Repeated visits are planned to avoid mistaking a temporary smell for a persistent feature.",
+        "answer": "TRUE",
+        "evidence": "Sampling only once would make a transient odour seem permanent",
+        "explanation": "Multiple collection times reduce the risk of assuming persistence."
+      },
+      {
+        "type": "tfng",
+        "q": "The project's team uses a laboratory in another town to analyse its samples.",
+        "answer": "NOT GIVEN",
+        "evidence": "They collect air samples from each area",
+        "explanation": "The sample collection is described, but the analytical laboratory's location is not specified."
+      },
+      {
+        "type": "mcq",
+        "q": "Why does the historian begin by asking about an ordinary working day?",
+        "options": [
+          "To encourage agreement on an official list of smells.",
+          "To restrict the discussion to changes in the building's layout.",
+          "To discover whether workers can identify chemical compounds.",
+          "To reduce the likelihood of suggested rather than remembered details."
+        ],
+        "answer": 3,
+        "evidence": "This method is intended to limit the influence of suggestion.",
+        "explanation": "Open recollection reduces leading questions."
+      },
+      {
+        "type": "tfng",
+        "q": "The historian produces a single common account whenever former employees give different recollections.",
+        "answer": "FALSE",
+        "evidence": "Conflicting memories are retained rather than combined",
+        "explanation": "The method deliberately preserves disagreement."
+      },
+      {
+        "type": "completion",
+        "q": "The catalogue labels an apparent match between interview accounts and analytical data as ______. Use ONE WORD.",
+        "answer": "provisional",
+        "evidence": "the catalogue describes the association as provisional",
+        "explanation": "The connection remains tentative rather than proven."
+      },
+      {
+        "type": "mcq",
+        "q": "What is the purpose of the example involving a recent floor treatment?",
+        "options": [
+          "It illustrates a reason present-day data may not explain historical memories.",
+          "It proves that the workshop has no surviving odours.",
+          "It identifies the main substance used to manufacture gloves.",
+          "It suggests that historical evidence is more reliable than all scientific measurements."
+        ],
+        "answer": 0,
+        "evidence": "a recently introduced floor treatment may produce an odour never experienced by the original workforce",
+        "explanation": "Modern changes may create smells that were absent historically."
+      },
+      {
+        "type": "completion",
+        "q": "The planners suggest placing an optional ______ beside the main exhibition route. Use NO MORE THAN TWO WORDS.",
+        "answer": "scent station",
+        "evidence": "a small optional scent station beside, rather than inside, the principal exhibition route",
+        "explanation": "Visitors have a choice about encountering reconstructed smells."
+      },
+      {
+        "type": "tfng",
+        "q": "The written and visual exhibition would remain available to visitors who avoid the reconstructed smells.",
+        "answer": "TRUE",
+        "evidence": "Visitors who choose not to use the station would still be able to access the complete written and visual account.",
+        "explanation": "The project maintains access without requiring scent exposure."
+      },
+      {
+        "type": "mcq",
+        "q": "What is the author's conclusion about sensory archives?",
+        "options": [
+          "They can restore historical experience without interpretation.",
+          "Their function is limited to attracting museum visitors.",
+          "Their documented limitations can help guide subsequent inquiry.",
+          "They should replace oral histories with chemical evidence."
+        ],
+        "answer": 2,
+        "evidence": "making such limitations explicit can enable researchers to ask better questions",
+        "explanation": "Transparent partial evidence can support future research."
+      },
+      {
+        "type": "mcq",
+        "q": "What is the principal purpose of the opening example about two laboratories?",
+        "options": [
+          "To show why researchers should use different manufacturing processes.",
+          "To distinguish dishonest reporting from selective visibility of legitimate findings.",
+          "To prove that internal drives cannot preserve research records.",
+          "To argue that every similar experiment will produce identical results."
+        ],
+        "answer": 1,
+        "evidence": "the accessible body of evidence has been shaped by which results were made visible",
+        "explanation": "Selective access may distort the overall picture without individual dishonesty."
+      },
+      {
+        "type": "tfng",
+        "q": "The writer regards all studies classified informally as negative as equally informative.",
+        "answer": "FALSE",
+        "evidence": "their evidential value is very different",
+        "explanation": "An inconclusive, noisy study differs from a precise estimate of a negligible benefit."
+      },
+      {
+        "type": "mcq",
+        "q": "According to the second paragraph, when might a study provide useful evidence against adopting an intervention?",
+        "options": [
+          "When uncertainty is reduced enough to establish that any benefit is practically negligible.",
+          "When the measurements vary so greatly that meaningful effects cannot be detected.",
+          "When an investigator stops recording data after an unexpected result.",
+          "When another laboratory publishes a positive finding first."
+        ],
+        "answer": 0,
+        "evidence": "any benefit, if present, is too small to be useful in the circumstances examined",
+        "explanation": "Narrow uncertainty can rule out practically useful effects."
+      },
+      {
+        "type": "completion",
+        "q": "The faulty ______ in the illustrative experiment prevents the original question from being answered. Use NO MORE THAN TWO WORDS.",
+        "answer": "temperature sensor",
+        "evidence": "a temperature sensor repeatedly stops functioning during measurements",
+        "explanation": "The failure is procedural because the required readings are unreliable."
+      },
+      {
+        "type": "mcq",
+        "q": "Why should the malfunction still be documented?",
+        "options": [
+          "It establishes that the favoured explanation is wrong.",
+          "It makes all later empirical measurements unnecessary.",
+          "It can alert other researchers considering the same equipment.",
+          "It automatically converts incomplete readings into valid evidence."
+        ],
+        "answer": 2,
+        "evidence": "other laboratories might otherwise adopt the same equipment and encounter the same difficulty",
+        "explanation": "Reporting the problem can prevent avoidable procedural failures."
+      },
+      {
+        "type": "tfng",
+        "q": "Under the proposal-review arrangement, journals promise publication regardless of unexplained changes to the approved methods.",
+        "answer": "FALSE",
+        "evidence": "provided the agreed procedure is followed and any departures are transparently explained",
+        "explanation": "Publication remains conditional on methodological integrity."
+      },
+      {
+        "type": "completion",
+        "q": "The writer says that research conducted to explore possibilities is still valuable if described as ______. Use ONE WORD.",
+        "answer": "exploratory",
+        "evidence": "exploratory work can still be valuable if it is identified as exploratory",
+        "explanation": "Exploratory research is appropriate when transparently identified."
+      },
+      {
+        "type": "mcq",
+        "q": "What practical obstacle could prevent a repository from improving the discoverability of research?",
+        "options": [
+          "The inability of researchers to formulate any hypotheses.",
+          "Inconsistent descriptive information about the deposited studies.",
+          "The excessive consistency of uncertainty measurements.",
+          "The existence of multiple legitimate forms of research."
+        ],
+        "answer": 1,
+        "evidence": "uneven metadata can conceal the very work that repositories were created to reveal",
+        "explanation": "Irregular metadata makes studies hard to identify and compare."
+      },
+      {
+        "type": "tfng",
+        "q": "The passage identifies a specific annual monetary cost for maintaining research repositories.",
+        "answer": "NOT GIVEN",
+        "evidence": "Submitting such records takes time",
+        "explanation": "The author identifies time costs but gives no annual monetary figure."
+      },
+      {
+        "type": "tfng",
+        "q": "The writer considers repetition of research justified in some circumstances.",
+        "answer": "TRUE",
+        "evidence": "Repetition may be justified when results were obtained in a different context",
+        "explanation": "Independent confirmation, differing contexts and improved tools may warrant replication."
+      },
+      {
+        "type": "completion",
+        "q": "Better visibility can distinguish purposeful ______ from unnecessary duplication. Use ONE WORD.",
+        "answer": "replication",
+        "evidence": "distinguish purposeful replication from duplication",
+        "explanation": "Replication can have a legitimate scientific purpose."
+      },
+      {
+        "type": "mcq",
+        "q": "Which conclusion is most consistent with the writer's argument?",
+        "options": [
+          "Only successful findings should enter the scientific record.",
+          "Every inconclusive result should receive identical attention.",
+          "Reporting and careful interpretation matter more than the mere appeal of a result.",
+          "Research plans should prevent investigators from exploring unexpected findings."
+        ],
+        "answer": 2,
+        "evidence": "Improving that record requires both better reporting and better interpretation.",
+        "explanation": "Quality of methods and interpretation are more important than whether a finding attracts attention."
+      }
+    ]
+  },
+  "listening": {
+    "id": 21,
+    "title": "IELTS Listening Practice Test 21 • Community Services and Research Methods",
+    "parts": [
+      {
+        "part": 1,
+        "script": "Officer: Good morning, Cedar Wharf Community Boatyard, Sarah speaking.\n\nCustomer: Hello. My name is Daniel Foster. I'm enquiring about the introductory boat maintenance course. I don't own a boat, but I've recently started volunteering on a canal project. Is the course suitable for people like me?\n\nOfficer: Absolutely. There are two courses this term. The Wednesday evening group is for people who've already repaired something on their own, but the Saturday course is specifically for beginners. You don't have to bring any equipment.\n\nCustomer: Saturday sounds better. I saw a date on an old leaflet saying the course begins on the sixth. Is that still correct?\n\nOfficer: That was our previous programme. The next intake starts on the thirteenth of February. That's the Saturday after the date you mentioned.\n\nCustomer: Right. Now, does the price include materials? I'm trying to work out the total.\n\nOfficer: The fee is eighty-four pounds. Some participants paid seventy-five pounds last year, but we've introduced a different set of materials. There are no further compulsory charges. You can buy an optional illustrated handbook if you like, but you'll be able to borrow copies in class.\n\nCustomer: Good. Am I right in thinking the meeting point is the gate by the water?\n\nOfficer: Not on the first day. You'll need to sign a form, so please enter the courtyard and go to the workshop behind the office. You'll see a green door with a sign on it.\n\nCustomer: Workshop, fine. I'll be coming by bicycle. Can I leave it somewhere?\n\nOfficer: Yes, there are covered racks next to the café. Don't use the ones outside the entrance because they're reserved for staff.\n\n[pause]\n\nCustomer: Do I need special clothing? My friend mentioned gloves.\n\nOfficer: We provide gloves and eye protection. What you must bring is a pair of boots. Trainers aren't suitable for work on the floor, even if they're quite sturdy.\n\nCustomer: I have some of those. What should I do if I can't make one of the sessions?\n\nOfficer: We ask you to notify us by email before the lesson begins. We don't run an identical class on a second day, but your instructor can arrange for you to catch up with the practical activities.\n\nCustomer: That's reassuring. Is it possible to choose an activity to focus on?\n\nOfficer: For the final session, yes. People choose either inspecting fittings or working on painted surfaces. There isn't any extra charge. Which would you prefer?\n\nCustomer: I'd like the second option, painted surfaces. I've already done a little work with fittings on the canal project.\n\nOfficer: I'll put that down. One other thing, do you require any adjustments, such as a seat during demonstrations?\n\nCustomer: No, thank you. Just one final question. Will I receive something to show I've finished?\n\nOfficer: Yes, a certificate of attendance, provided you've attended at least three of the four sessions. Please make sure we have the correct spelling of your surname.\n\nCustomer: That's Foster, F-O-S-T-E-R.\n\nOfficer: Thank you, Daniel. You'll receive the booking confirmation this afternoon.",
+        "questions": [
+          {
+            "type": "completion",
+            "q": "Recommended class day for an inexperienced participant: ______.",
+            "answer": "Saturday",
+            "evidence": "the Saturday course is specifically for beginners",
+            "explanation": "Saturday is the dedicated beginners' class."
+          },
+          {
+            "type": "completion",
+            "q": "The new intake begins on the ______ of February.",
+            "answer": "thirteenth | 13 | 13th",
+            "evidence": "starts on the thirteenth of February",
+            "explanation": "The sixth was outdated."
+          },
+          {
+            "type": "completion",
+            "q": "Current course fee (pounds): ______.",
+            "answer": "84 | eighty-four",
+            "evidence": "The fee is eighty-four pounds.",
+            "explanation": "The current price is £84."
+          },
+          {
+            "type": "completion",
+            "q": "First-day meeting place: the ______ behind the office.",
+            "answer": "workshop",
+            "evidence": "the workshop behind the office",
+            "explanation": "The first meeting is in the workshop."
+          },
+          {
+            "type": "completion",
+            "q": "Covered bicycle racks are located beside the ______.",
+            "answer": "café | cafe",
+            "evidence": "covered racks next to the café",
+            "explanation": "The covered racks are beside the café."
+          },
+          {
+            "type": "completion",
+            "q": "Participants rather than the organisers must supply their own ______.",
+            "answer": "boots",
+            "evidence": "What you must bring is a pair of boots.",
+            "explanation": "Gloves and eye protection are supplied."
+          },
+          {
+            "type": "completion",
+            "q": "If unable to attend, notify the boatyard by ______.",
+            "answer": "email",
+            "evidence": "notify us by email",
+            "explanation": "Email is the required channel."
+          },
+          {
+            "type": "completion",
+            "q": "Daniel's chosen final-session activity: ______.",
+            "answer": "painted surfaces",
+            "evidence": "I'd like the second option, painted surfaces.",
+            "explanation": "He selects painted surfaces, not fittings."
+          },
+          {
+            "type": "completion",
+            "q": "Minimum number of sessions required for a certificate: ______.",
+            "answer": "three | 3",
+            "evidence": "attended at least three of the four sessions",
+            "explanation": "The threshold is three sessions."
+          },
+          {
+            "type": "completion",
+            "q": "Applicant's surname: ______.",
+            "answer": "Foster",
+            "evidence": "That's Foster, F-O-S-T-E-R.",
+            "explanation": "Daniel spells his surname."
+          }
+        ]
+      },
+      {
+        "part": 2,
+        "script": "Speaker: Thank you all for coming to this briefing for volunteers at the Millcross Community Exchange. Most of you have visited the building as customers. As volunteers, though, you'll be working with donated items before they're offered to the public, and there are a few procedures I'd like you to understand.\n\nWe're not a general collection centre for everything that households no longer need. Our aim is to provide useful items for people setting up a home. We accept crockery, working lamps and small pieces of furniture in good condition. People sometimes arrive with bags of food, thinking that we're connected to the food bank next door. Please direct them to that organisation instead; it's unable to accept our items and we're unable to store theirs.\n\nWhen you're working at the reception table, the first thing to check is whether the donor has made an appointment. Only donations of furniture require appointments, because they have to be carried to the upstairs storage room by trained staff. Other items may be brought in during normal opening hours.\n\nNow, about the layout of the ground floor. The rear room, which used to contain our repair benches, is currently being painted. For the next two weeks, volunteers should take accepted small items to the sorting room on the left of reception. Please don't leave them on the display shelves yourself. There is also an area marked clearly with yellow tape. This is where items needing further assessment must be placed. A yellow mark on an item doesn't mean that we've decided to reject it.\n\n[pause]\n\nSpeaker: You'll be working in pairs during the first shift, even if you've volunteered somewhere similar. One volunteer records what has arrived while the other checks items for obvious damage. A member of staff will then explain how the roles are exchanged. The purpose is to give everyone experience with both activities, not to see who is the faster worker.\n\nThere are three additional matters. First, we keep a record of items that are requested but aren't in stock. Customers usually explain these requests when they come in, and you may be tempted to write their contact details on a scrap of paper. Please use the numbered request cards provided. Do not put phone numbers on the public noticeboard.\n\nSecond, you'll sometimes have to explain why an item cannot be accepted. There is no need to negotiate with someone who disagrees with the decision. A supervisor will be available to take over if necessary. Our staff are trained to discuss alternative organisations with donors; volunteers aren't expected to memorise the other organisations' policies.\n\nThird, shifts usually end at five. At four forty-five, the person working at reception should stop admitting new donors, although customers may continue to collect items until closing. The remaining fifteen minutes are needed to check records and clear the workspaces.\n\nFor your first visit, please bring your induction form. Name badges and aprons will be handed out when you arrive, so don't worry about those. And if you want to volunteer on additional days, speak to me at the end of your second shift. Let's move through to the sorting room and I'll demonstrate the process.",
+        "questions": [
+          {
+            "type": "mcq",
+            "q": "What is the main purpose of the Community Exchange?",
+            "options": [
+              "To store food for families in temporary accommodation",
+              "To repair every object donated by local households",
+              "To supply practical household items to people establishing a home",
+              "To sell unwanted articles on behalf of other charities"
+            ],
+            "answer": 2,
+            "evidence": "Our aim is to provide useful items for people setting up a home.",
+            "explanation": "The exchange focuses on useful household goods."
+          },
+          {
+            "type": "mcq",
+            "q": "Which donations need to be booked in advance?",
+            "options": [
+              "Furniture",
+              "Crockery",
+              "Working lamps",
+              "Food"
+            ],
+            "answer": 0,
+            "evidence": "Only donations of furniture require appointments",
+            "explanation": "Furniture requires trained staff to move it."
+          },
+          {
+            "type": "completion",
+            "q": "The former repair room is being ______. Write ONE WORD.",
+            "answer": "painted",
+            "evidence": "is currently being painted",
+            "explanation": "That room is temporarily unavailable for painting."
+          },
+          {
+            "type": "completion",
+            "q": "Accepted small donations should temporarily go to the ______. Write NO MORE THAN TWO WORDS.",
+            "answer": "sorting room",
+            "evidence": "take accepted small items to the sorting room",
+            "explanation": "Volunteers should not display them directly."
+          },
+          {
+            "type": "mcq",
+            "q": "What does the yellow-taped area indicate?",
+            "options": [
+              "Items already sold to customers",
+              "Items needing a further assessment",
+              "Items rejected because they are unsafe",
+              "Items reserved for trained repair staff"
+            ],
+            "answer": 1,
+            "evidence": "where items needing further assessment must be placed",
+            "explanation": "A yellow marking does not itself indicate rejection."
+          },
+          {
+            "type": "mcq",
+            "q": "Why do new volunteers exchange roles during their first shift?",
+            "options": [
+              "To identify which volunteers work fastest",
+              "To train volunteers to supervise other members of staff",
+              "To avoid the need for any written records",
+              "To give them experience of both receiving tasks"
+            ],
+            "answer": 3,
+            "evidence": "give everyone experience with both activities",
+            "explanation": "The pairing provides practice in both responsibilities."
+          },
+          {
+            "type": "completion",
+            "q": "Missing-stock requests must be recorded on numbered ______.",
+            "answer": "request cards",
+            "evidence": "use the numbered request cards provided",
+            "explanation": "Request cards replace informal scraps of paper."
+          },
+          {
+            "type": "mcq",
+            "q": "Who should handle disagreements about unacceptable donations if necessary?",
+            "options": [
+              "The customer collecting the next item",
+              "A newly trained volunteer",
+              "A supervisor",
+              "The food bank manager"
+            ],
+            "answer": 2,
+            "evidence": "A supervisor will be available to take over",
+            "explanation": "Supervisors can manage a disputed decision."
+          },
+          {
+            "type": "completion",
+            "q": "No new donors should be admitted after ______ p.m. (Write a time.)",
+            "answer": "4:45 | four forty-five",
+            "evidence": "At four forty-five, the person working at reception should stop admitting new donors",
+            "explanation": "Donor admission ends fifteen minutes before closing."
+          },
+          {
+            "type": "completion",
+            "q": "New volunteers must bring their ______ to their first visit.",
+            "answer": "induction form",
+            "evidence": "For your first visit, please bring your induction form.",
+            "explanation": "Badges and aprons are supplied."
+          }
+        ]
+      },
+      {
+        "part": 3,
+        "script": "Emma: Hi, James. I've brought the slides for our report on how people decide whether to use the campus drinking fountains. Before we go in to see our tutor, can we check the research question?\n\nJames: Sure. We initially wanted to compare plastic waste across three campuses, but the facilities department only has consistent records for this campus. I think our narrower question is better: what factors influence whether students refill bottles on campus?\n\nEmma: Agreed. I also think we need to distinguish finding a fountain from actually using one. Finding it on the map isn't the same as deciding to stop there.\n\nTutor: Good afternoon. Come in. How are you getting on?\n\nEmma: We've finished a small trial of the questionnaire. We sent it to six students who live in the same residence.\n\nTutor: A useful early step. Did anything unexpected arise?\n\nJames: A few students interpreted the word 'access' as referring to wheelchair accessibility, while others thought it meant how easy a fountain was to locate. We need to ask separately about physical access and ease of locating it.\n\nTutor: Certainly. Don't discard either idea. But be very clear what each question measures. How will you recruit participants for the main survey?\n\nEmma: We had planned to ask students as they approached drinking fountains, but we'd be missing people who never use them. So we thought of inviting people at the main library entrance instead.\n\nTutor: Good. Remember that students who don't use the library may still be excluded. You might add another recruitment location later.\n\nJames: We'd like to avoid collecting names. For our purposes, which academic year people are in is enough, since we're interested in how familiarity with campus develops.\n\nTutor: That's a sensible restriction.\n\nTutor: Now, what will you do with the data you've collected?\n\nEmma: We were planning a chart of the average frequency of refilling, and another showing the barriers people reported. We could make a map of the fountain locations, but there is one problem: the map provided by the estates department seems out of date.\n\nJames: I noticed two locations that are missing. I'll visit every mapped location and update the map myself. That will be more reliable than asking students where they've seen fountains.\n\n[pause]\n\nTutor: Good, distinguish verified locations from responses to the questionnaire. What about the report structure?\n\nEmma: We have a lot to say about the redesign of the survey, so I intended to put all six original questions in the main results section.\n\nTutor: That will interrupt your account of what was discovered. Place the original questionnaire in an appendix and explain in the methodology why it was changed.\n\nJames: We haven't agreed about the title. My version was 'Why Students Avoid Fountains', but Emma thought that implied everybody avoided them.\n\nEmma: Exactly. Something like 'Patterns of Campus Fountain Use' is more neutral.\n\nTutor: I prefer the second. Leave the possible explanations to the discussion section. Also, I'd like you to be particularly careful about using the word 'cause'. A survey like yours can reveal associations, but it can't necessarily establish which factor produced the behaviour.\n\nJames: So we'd say that difficulty locating a fountain was associated with infrequent use, if we find evidence for that, rather than caused it.\n\nTutor: Precisely. Your next deadline is for a draft of the methodology, not a draft of your entire report. Please email that to me by next Thursday. Then we can discuss whether to broaden your recruitment before you launch the questionnaire.",
+        "questions": [
+          {
+            "type": "mcq",
+            "q": "Why was the original multi-campus investigation abandoned?",
+            "options": [
+              "The students were refused permission to examine any fountains.",
+              "Comparable records were available for only one campus.",
+              "The university had already completed the same investigation.",
+              "Students no longer used plastic bottles on the other campuses."
+            ],
+            "answer": 1,
+            "evidence": "the facilities department only has consistent records for this campus",
+            "explanation": "The reduced scope matches the available records."
+          },
+          {
+            "type": "mcq",
+            "q": "What did the preliminary questionnaire reveal about the term 'access'?",
+            "options": [
+              "It had been deliberately omitted from every question.",
+              "It could not be understood by residents.",
+              "It was irrelevant to fountain use.",
+              "It suggested two distinct concepts to respondents."
+            ],
+            "answer": 3,
+            "evidence": "interpreted the word 'access' as referring to wheelchair accessibility, while others thought it meant how easy a fountain was to locate",
+            "explanation": "The ambiguous wording combined different constructs."
+          },
+          {
+            "type": "completion",
+            "q": "The alternative recruitment location proposed by Emma is the main ______ entrance.",
+            "answer": "library",
+            "evidence": "inviting people at the main library entrance instead",
+            "explanation": "They move recruitment away from the fountains themselves."
+          },
+          {
+            "type": "mcq",
+            "q": "Why do the students wish to record respondents' academic year?",
+            "options": [
+              "To examine how familiarity with the campus might develop",
+              "To identify each respondent individually",
+              "To compare marks awarded across degree programmes",
+              "To exclude newly enrolled students from the sample"
+            ],
+            "answer": 0,
+            "evidence": "we're interested in how familiarity with campus develops",
+            "explanation": "Academic year provides relevant background without names."
+          },
+          {
+            "type": "mcq",
+            "q": "What will James do to improve the map's reliability?",
+            "options": [
+              "Ask library users to redraw the map",
+              "Remove all locations that respondents fail to mention",
+              "Inspect the mapped sites in person",
+              "Copy a map from a different university"
+            ],
+            "answer": 2,
+            "evidence": "I'll visit every mapped location and update the map myself.",
+            "explanation": "He proposes direct verification."
+          },
+          {
+            "type": "completion",
+            "q": "The tutor advises placing the first questionnaire in an ______.",
+            "answer": "appendix",
+            "evidence": "Place the original questionnaire in an appendix",
+            "explanation": "The full original instrument should not interrupt the results."
+          },
+          {
+            "type": "completion",
+            "q": "The reasons for changing the questions belong in the ______.",
+            "answer": "methodology",
+            "evidence": "explain in the methodology why it was changed",
+            "explanation": "Methodological decisions should be reported in that section."
+          },
+          {
+            "type": "mcq",
+            "q": "Why does the tutor favour Emma's suggested report title?",
+            "options": [
+              "It makes the likely causes clear before the investigation.",
+              "It avoids assuming that students generally avoid fountains.",
+              "It claims to include evidence from every university.",
+              "It lists every measured outcome."
+            ],
+            "answer": 1,
+            "evidence": "Something like 'Patterns of Campus Fountain Use' is more neutral.",
+            "explanation": "The title is neutral rather than presupposing avoidance."
+          },
+          {
+            "type": "completion",
+            "q": "The tutor says the survey can reveal ______ but may not establish causality.",
+            "answer": "associations",
+            "evidence": "A survey like yours can reveal associations",
+            "explanation": "Association should not be presented as proof of a causal relationship."
+          },
+          {
+            "type": "completion",
+            "q": "The methodology draft must be submitted by next ______.",
+            "answer": "Thursday",
+            "evidence": "Please email that to me by next Thursday.",
+            "explanation": "The requested deadline is Thursday."
+          }
+        ]
+      },
+      {
+        "part": 4,
+        "script": "Lecturer: In today's lecture we're considering why museum specimens are sometimes accompanied by incomplete information. Imagine that a museum receives a polished stone collected many decades ago. It may be attractive or scientifically interesting, but questions about where it was found and who collected it cannot necessarily be answered simply by examining the stone itself. The records connected with the object are part of its evidential value.\n\nOne way to think about this is to distinguish the object from its provenance. Provenance describes the history of an object, including relevant information about where it came from and how it passed into a collection. In the case of scientific material, the coordinates of a collection site can be extremely useful. But a place name written on a label may refer to the nearest settlement rather than the precise collection site. It is therefore important not to confuse the apparent precision of a modern map with the precision of the original observation.\n\nLet me give you an illustrative case. A museum catalogue lists several shells as having been collected at 'North Bay'. The name is shared by two bays some distance apart. When the handwritten records are examined, the handwriting on one label resembles that in the notebook of a collector who worked at the eastern bay. This may justify considering that location, but similarity in handwriting does not by itself prove the identification. A second source of evidence might come from correspondence in which the collector described a visit.\n\nOccasionally, a date on a label records the date an object entered a museum rather than the date it was found. If the distinction is overlooked, researchers could connect the material to environmental conditions in the wrong period. Digitisation can make records far easier to search, but it cannot resolve that ambiguity automatically. A date field needs to specify the event to which the date refers.\n\n[pause]\n\nA further issue concerns geographical terms that have changed since a collection was made. Some names have been replaced or are no longer used locally. Museum staff may wish to add a contemporary place name to a record, but they should also preserve a transcription of the original wording. Otherwise, a subsequent researcher attempting to cross-reference a historical notebook might fail to discover the corresponding catalogue entry.\n\nIn recent years, many collections have adopted a field indicating uncertainty. A location might be recorded as precise to a particular area, or as a broad regional estimate. A common mistake is to represent uncertain records with a single map marker without a qualifier. This can make an approximate location look exact. A better approach may involve displaying the estimated radius of a location rather than only its centre.\n\nWhat should researchers do when no location can confidently be assigned? It may be appropriate to retain a specimen in a public display, but to exclude it from an analysis requiring precise geographical information. Such an exclusion is not a judgement that the object is worthless. It simply reflects the requirements of a particular study.\n\nLastly, consider the value of a revision history. If a database entry is changed after a researcher proposes a new identification, it is useful to know which evidence motivated that change. Future colleagues may encounter previously unknown documentation that challenges the proposal. Keeping the earlier interpretation alongside the date and justification of the revision lets them assess it rather than starting again.\n\nThe general principle is that digital catalogues should not conceal the complications of material evidence. They should make both the available information and its limitations accessible. A visibly incomplete record is often more informative than an apparently complete one whose assumptions cannot be checked.",
+        "questions": [
+          {
+            "type": "completion",
+            "q": "The term ______ refers to the history of an object and how it entered a collection.",
+            "answer": "provenance",
+            "evidence": "Provenance describes the history of an object",
+            "explanation": "Provenance records origin and collection history."
+          },
+          {
+            "type": "completion",
+            "q": "A place name on a label might identify the closest ______ rather than the exact site.",
+            "answer": "settlement",
+            "evidence": "may refer to the nearest settlement",
+            "explanation": "Collection labels can be geographically approximate."
+          },
+          {
+            "type": "completion",
+            "q": "In the North Bay example, a possible clue is the resemblance of the label's ______ to that in a notebook.",
+            "answer": "handwriting",
+            "evidence": "the handwriting on one label resembles that in the notebook",
+            "explanation": "A handwriting match is suggestive but inconclusive."
+          },
+          {
+            "type": "completion",
+            "q": "The lecturer mentions the collector's ______ as a possible additional source of evidence.",
+            "answer": "correspondence",
+            "evidence": "evidence might come from correspondence",
+            "explanation": "Correspondence may independently document a visit."
+          },
+          {
+            "type": "completion",
+            "q": "A museum entry date could result in researchers linking the specimen to the wrong ______ conditions.",
+            "answer": "environmental",
+            "evidence": "connect the material to environmental conditions in the wrong period",
+            "explanation": "Collection and accession dates can differ."
+          },
+          {
+            "type": "completion",
+            "q": "When updating a geographical name, preserve a ______ of the original text.",
+            "answer": "transcription",
+            "evidence": "preserve a transcription of the original wording",
+            "explanation": "Historical wording remains useful for comparison."
+          },
+          {
+            "type": "completion",
+            "q": "A digital record may include a special field showing the degree of ______.",
+            "answer": "uncertainty",
+            "evidence": "a field indicating uncertainty",
+            "explanation": "The field qualifies the precision of a location."
+          },
+          {
+            "type": "completion",
+            "q": "Rather than simply showing a map marker, the lecturer suggests displaying an estimated ______.",
+            "answer": "radius",
+            "evidence": "displaying the estimated radius of a location",
+            "explanation": "The radius can indicate geographical uncertainty."
+          },
+          {
+            "type": "completion",
+            "q": "A specimen of unknown origin might still be suitable for a public ______.",
+            "answer": "display",
+            "evidence": "retain a specimen in a public display",
+            "explanation": "An object can be useful for display even if unsuitable for a location-sensitive study."
+          },
+          {
+            "type": "completion",
+            "q": "The earlier interpretation, date and ______ of a change should be retained.",
+            "answer": "justification",
+            "evidence": "alongside the date and justification of the revision",
+            "explanation": "The reason for the change allows future scrutiny."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "id": 21,
+    "title": "IELTS Academic Writing Practice Test 21 • Training Pathways and Public Art",
+    "task1": "The table shows the percentage of graduates from four departments of a fictional technical college who entered full-time employment, further study or other destinations within six months of completing their courses in 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "task1_type": "table",
+    "visual": {
+      "kind": "table",
+      "headers": [
+        "Department",
+        "Full-time employment (%)",
+        "Further study (%)",
+        "Other destinations (%)"
+      ],
+      "rows": [
+        [
+          "Industrial design",
+          "58",
+          "27",
+          "15"
+        ],
+        [
+          "Applied computing",
+          "71",
+          "18",
+          "11"
+        ],
+        [
+          "Construction management",
+          "66",
+          "14",
+          "20"
+        ],
+        [
+          "Media production",
+          "42",
+          "35",
+          "23"
+        ]
+      ]
+    },
+    "task2": "Some city governments commission artists to create works in streets and other public spaces. Others believe that such projects should be funded by private organisations rather than taxpayers. Discuss both views and give your own opinion."
+  },
+  "speaking": {
+    "id": 21,
+    "title": "IELTS Speaking Test 21 • Tools, Everyday Skills and Repair",
+    "part1": [
+      "Which household tool do you find particularly useful?",
+      "Do you prefer to borrow equipment or to own it yourself?",
+      "Who taught you to use tools when you were younger?",
+      "Have the things you need to carry every day changed over time?"
+    ],
+    "part2": "Describe a time when someone showed you how to repair or improve an object.\nYou should say:\n- what the object was\n- who showed you what to do\n- what steps you took\nand explain how you felt about being able to do the task yourself.",
+    "part3": [
+      "Why might some people prefer to replace an object rather than repair it?",
+      "What role could schools play in teaching practical skills that are useful outside work?",
+      "How might the availability of repair services influence what manufacturers choose to produce?",
+      "Should public authorities support shared workshops where people can learn practical skills? Why or why not?"
+    ]
+  }
+}
