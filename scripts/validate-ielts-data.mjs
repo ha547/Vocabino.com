@@ -1,4 +1,4 @@
-import { readFile } from "node:fs/promises";
+import { readFile, readdir } from "node:fs/promises";
 
 const readJson = async (path) => JSON.parse(await readFile(path, "utf8"));
 const fail = (message) => {
@@ -15,8 +15,30 @@ const readingStart = readingSource.indexOf("= [", readingSource.indexOf("export 
 const readingEnd = readingSource.lastIndexOf("];");
 assert(readingStart > 1 && readingEnd > readingStart, "Could not locate the reading test data array.");
 const readingTests = JSON.parse(readingSource.slice(readingStart, readingEnd + 1));
+const baseCount = readingTests.length;
 const database = await readJson("src/data/ieltsData.json");
 const fullTestsSource = await readFile("src/data/fullTestsData.ts", "utf8");
+const expansionDirectory = "src/data/expansion";
+const expansionFiles = (await readdir(expansionDirectory))
+  .filter(name => /^mock-\d{4,}\.json$/.test(name)).sort();
+const expansionMockIds = new Set();
+const newlyAuthored = [];
+const skills = ["reading", "listening", "writing", "speaking"];
+for (const name of expansionFiles) {
+  const mock = await readJson(`${expansionDirectory}/${name}`);
+  const id = Number(name.match(/\d+/)[0]);
+  assert(id > baseCount && !expansionMockIds.has(id), `${name}: duplicate or reserved mock ID.`);
+  expansionMockIds.add(id);
+  assert(Object.keys(mock).sort().join(",") === [...skills].sort().join(","), `${name}: expected exactly four skill sets.`);
+  for (const skill of skills) {
+    assert(mock[skill]?.id === id, `${name}: mismatched ${skill} ID.`);
+    assert(typeof mock[skill]?.title === "string" && mock[skill].title.trim(), `${name}: missing ${skill} title.`);
+  }
+  readingTests.push(mock.reading);
+  for (const skill of ["listening", "writing", "speaking"]) database[skill].push(mock[skill]);
+  newlyAuthored.push(mock);
+}
+const expectedCount = baseCount + expansionFiles.length;
 
 const checkIds = (items, label, expectedCount) => {
   const ids = (items ?? []).map((item) => item.id).sort((a, b) => a - b);
@@ -25,16 +47,16 @@ const checkIds = (items, label, expectedCount) => {
   assert(ids.every((id, index) => id === expected[index]), `${label}: IDs must be exactly 1–${expectedCount}.`);
 };
 
-assert(readingTests.length >= 3 && readingTests.length <= 20, `Reading: expected between 3 and 20 curated tests, found ${readingTests.length}.`);
-checkIds(readingTests, "Reading", readingTests.length);
-checkIds(database.listening, "Listening", database.listening.length);
-checkIds(database.writing, "Writing", 20);
-checkIds(database.speaking, "Speaking", 20);
+assert(baseCount >= 3, "Existing Reading bank must be preserved.");
+checkIds(readingTests, "Reading", expectedCount);
+checkIds(database.listening, "Listening", expectedCount);
+checkIds(database.writing, "Writing", expectedCount);
+checkIds(database.speaking, "Speaking", expectedCount);
 assert(fullTestsSource.includes("allIds.map(id => {"), "Full mock catalogue must be generated from matching skill test IDs.");
 assert(fullTestsSource.includes("readingId: reading.id") && fullTestsSource.includes("listeningId: listening.id") && fullTestsSource.includes("writingId: writing.id") && fullTestsSource.includes("speakingId: speaking.id"), "Each full mock must pair the same numbered test from all four skills.");
-assert(database.listening.length === 20 && database.writing.length === 20 && database.speaking.length === 20 && readingTests.length === 20, "All four skill libraries must contain 20 tests before assembling 20 full mocks.");
+assert([readingTests, database.listening, database.writing, database.speaking].every(items => items.length === expectedCount), "All four skill libraries must have equal counts.");
 const expectedFullMockCount = new Set(readingTests.map(test => test.id)).size;
-assert(expectedFullMockCount === 20, `Full mock catalogue: expected 20 aligned test IDs, found ${expectedFullMockCount}.`);
+assert(expectedFullMockCount === expectedCount, `Full mock catalogue: expected ${expectedCount} aligned test IDs, found ${expectedFullMockCount}.`);
 assert(!/Official Cambridge Simulation|Cambridge Academic Mock Examination/i.test(fullTestsSource), "Practice catalogue must not claim Cambridge affiliation.");
 
 
@@ -107,9 +129,9 @@ for (const test of database.writing) {
   writingTask1Prompts.add(normalize(test.task1));
   writingVisuals.add(JSON.stringify(test.visual));
 }
-assert(writingPrompts.size === 20, "Writing Task 2 prompts must be distinct across all 20 published sets.");
-assert(writingTask1Prompts.size === 20, "Writing Task 1 prompts must be distinct across all 20 published sets.");
-assert(writingVisuals.size === 20, "Writing Task 1 visuals must be distinct across all 20 published sets.");
+assert(writingPrompts.size === expectedCount, "Writing Task 2 prompts must be distinct across all published sets.");
+assert(writingTask1Prompts.size === expectedCount, "Writing Task 1 prompts must be distinct across all published sets.");
+assert(writingVisuals.size === expectedCount, "Writing Task 1 visuals must be distinct across all published sets.");
 const speakingPart1 = new Set();
 const speakingPart2 = new Set();
 const speakingPart3 = new Set();
@@ -119,17 +141,125 @@ for (const test of database.speaking) {
   speakingPart2.add(normalize(test.part2));
   for (const prompt of test.part3) speakingPart3.add(normalize(prompt));
 }
-assert(speakingPart1.size === 80, "All 80 Speaking Part 1 questions must be distinct.");
-assert(speakingPart2.size === 20, "Speaking Part 2 cue cards must be distinct.");
-assert(speakingPart3.size === 80, "Speaking Part 3 discussion prompts must be distinct.");
+assert(speakingPart1.size === expectedCount * 4, "All Speaking Part 1 questions must be distinct.");
+assert(speakingPart2.size === expectedCount, "Speaking Part 2 cue cards must be distinct.");
+assert(speakingPart3.size === expectedCount * 4, "Speaking Part 3 discussion prompts must be distinct.");
+
+// Punctuation-insensitive exact deduplication across the full catalogue.
+// Do not reject repeated answer words (or TRUE/FALSE/NOT GIVEN): those are
+// conventional keys, not duplicated question content.
+const words = text => (String(text ?? "").normalize("NFKC").toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? []);
+const fingerprint = text => words(text).join(" ");
+const allPrompts = new Map();
+const allTexts = new Map();
+const duplicate = (bank, text, label) => {
+  const key = fingerprint(text);
+  assert(key && !bank.has(key), `${label}: duplicate or empty content (matches ${bank.get(key) ?? "blank"}).`);
+  bank.set(key, label);
+};
+const documents = [];
+for (const test of readingTests) {
+  test.passages.forEach((passage, index) => {
+    const label = `Reading ${test.id} passage ${index + 1}`;
+    duplicate(allTexts, passage, label);
+    documents.push({label, text: passage, id: test.id});
+  });
+  test.questions.forEach((q, i) => duplicate(allPrompts, q.q, `Reading ${test.id} Q${i + 1}`));
+}
+for (const test of database.listening) {
+  test.parts.forEach(part => {
+    const label = `Listening ${test.id} part ${part.part}`;
+    duplicate(allTexts, part.script, label);
+    documents.push({label, text: part.script, id: test.id});
+    part.questions.forEach((q, i) => duplicate(allPrompts, q.q, `${label} Q${i + 1}`));
+  });
+}
+for (const test of database.writing) {
+  duplicate(allPrompts, test.task1, `Writing ${test.id} task 1`);
+  duplicate(allPrompts, test.task2, `Writing ${test.id} task 2`);
+}
+for (const test of database.speaking) {
+  [...test.part1, test.part2, ...test.part3].forEach((q, i) => duplicate(allPrompts, q, `Speaking ${test.id} prompt ${i + 1}`));
+}
+// Five-token shingles detect heavily reused scripts/passages even if
+// punctuation or a few words have been edited. Compare each new document
+// with earlier content through an inverted index rather than all pairs.
+// This is a lexical screening check, not proof of semantic originality.
+const shingles = text => {
+  const tokens = words(text);
+  return new Set(tokens.slice(0, -4).map((_, i) => tokens.slice(i, i + 5).join(" ")));
+};
+const shingleIndex = new Map();
+const indexed = [];
+documents.sort((a, b) => a.id - b.id);
+for (const doc of documents) {
+  const set = shingles(doc.text);
+  const matches = new Map();
+  if (doc.id > baseCount) {
+    for (const shingle of set) for (const match of shingleIndex.get(shingle) ?? []) {
+      matches.set(match, (matches.get(match) ?? 0) + 1);
+    }
+    for (const [match, shared] of matches) {
+      const previous = indexed[match];
+      const ratio = shared / Math.min(set.size, previous.size);
+      assert(ratio < 0.45, `${doc.label}: possible reused passage/script (${Math.round(ratio * 100)}% five-word phrase overlap with ${previous.label}).`);
+    }
+  }
+  const index = indexed.length;
+  indexed.push({label: doc.label, size: set.size});
+  for (const shingle of set) {
+    if (!shingleIndex.has(shingle)) shingleIndex.set(shingle, []);
+    shingleIndex.get(shingle).push(index);
+  }
+}
+
+const checkReviewedQuestion = (q, source, label) => {
+  assert(typeof q.explanation === "string" && q.explanation.trim().length >= 20, `${label}: missing meaningful explanation.`);
+  assert(typeof q.evidence === "string" && q.evidence.trim().length >= 12 && source.includes(q.evidence), `${label}: evidence must be an exact excerpt of the relevant text.`);
+  if (q.type === "mcq") {
+    assert(q.options?.length === 4 && new Set(q.options.map(fingerprint)).size === 4, `${label}: expected four distinct choices.`);
+  } else if (q.type === "completion" || q.type === "short") {
+    const variants = String(q.answer).split("|").map(fingerprint);
+    const haystack = " " + fingerprint(source) + " ";
+    assert(variants.some(v => v && haystack.includes(" " + v + " ")), `${label}: no answer variant occurs in the relevant text.`);
+  }
+};
+for (const mock of newlyAuthored) {
+  const id = mock.reading.id;
+  const ranges = [[0, 14], [14, 28], [28, 40]];
+  mock.reading.passages.forEach((passage, p) => {
+    assert(words(passage).length >= 550, `Reading ${id} passage ${p + 1}: must contain at least 550 words.`);
+    for (let i = ranges[p][0]; i < ranges[p][1]; i++) {
+      checkReviewedQuestion(mock.reading.questions[i], passage, `Reading ${id} Q${i + 1}`);
+    }
+  });
+  mock.listening.parts.forEach((part, index) => {
+    assert(part.part === index + 1, `Listening ${id}: incorrect part numbering.`);
+    assert(words(part.script).length >= 400, `Listening ${id} part ${index + 1}: script must contain at least 400 words.`);
+    if (index < 3) assert(part.script.includes("[pause]"), `Listening ${id} part ${index + 1}: missing question preview pause.`);
+    part.questions.forEach((q, i) => checkReviewedQuestion(q, part.script, `Listening ${id} part ${index + 1} Q${i + 1}`));
+  });
+  const v = mock.writing.visual;
+  const label = `Writing ${id} task 1`;
+  assert(mock.writing.task1.length >= 60 && mock.writing.task2.length >= 70, `Writing ${id}: incomplete task instructions.`);
+  assert(["table", "pie", "bar", "line", "process", "map"].includes(v.kind), `${label}: unsupported visual type.`);
+  if (v.kind === "table") assert(v.headers.length >= 2 && v.rows.length >= 3 && v.rows.every(row => row.length === v.headers.length), `${label}: inconsistent table dimensions.`);
+  if (v.kind === "pie") assert(v.labels.length === v.values.length && v.values.every(n => Number.isFinite(n) && n >= 0) && Math.abs(v.values.reduce((a,b) => a+b, 0) - 100) < 0.001, `${label}: pie values must total 100.`);
+  if (v.kind === "line" || v.kind === "bar") assert(v.labels.length >= 2 && v.series.length >= 1 && v.series.every(series => series.name?.trim() && series.values.length === v.labels.length && series.values.every(Number.isFinite)), `${label}: inconsistent chart data.`);
+  if (v.kind === "process") assert(v.steps?.length >= 4 && v.steps.every(step => step.trim()), `${label}: incomplete process.`);
+  if (v.kind === "map") assert(v.before?.length >= 2 && v.after?.length >= 2, `${label}: incomplete map.`);
+  assert(mock.speaking.part2.length >= 100, `Speaking ${id}: incomplete cue card.`);
+}
+console.log(`Expansion: ${newlyAuthored.length} reviewed-format mock(s), ${allPrompts.size} distinct normalised prompts, ${allTexts.size} distinct passages/scripts; new texts screened for extensive lexical reuse.`);
 
 const repeatedReadingPrompts = [...promptCounts.values()].filter((count) => count > 1).length;
 console.log(`Reading: ${readingTests.length} curated tests, ${readingTests.reduce((n, item) => n + item.passages.length, 0)} passages, ${readingQuestionCount} questions.`);
-console.log(`Listening: ${database.listening.length}/20 tests, ${listeningQuestionCount} questions across four parts each.`);
-console.log(`Writing: ${database.writing.length} distinct Task 1 visuals and Task 2 prompts. Speaking: ${database.speaking.length} sets, 80 distinct Part 1 questions, 20 distinct cue cards and 80 distinct Part 3 prompts. Full mocks: ${expectedFullMockCount}.`);
+console.log(`Listening: ${database.listening.length} tests, ${listeningQuestionCount} questions across four parts each.`);
+console.log(`Writing: ${database.writing.length} distinct Task 1 visuals and Task 2 prompts. Speaking: ${database.speaking.length} sets, ${expectedCount * 4} distinct Part 1 questions, ${expectedCount} distinct cue cards and ${expectedCount * 4} distinct Part 3 prompts. Full mocks: ${expectedFullMockCount}.`);
 assert(repeatedReadingPrompts === 0, `Reading: ${repeatedReadingPrompts} duplicate question prompts remain in the published bank.`);
 if (process.exitCode) {
   console.error("IELTS data validation failed.");
 } else {
   console.log("IELTS data structure and answer-key validation passed.");
 }
+

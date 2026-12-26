@@ -5,6 +5,10 @@ export interface Question {
   q: string;
   options?: string[];
   answer: string | number;
+  /** Optional editorial justification, shown only after submission. */
+  explanation?: string;
+  /** Exact excerpt used when reviewing the answer key. */
+  evidence?: string;
 }
 
 export interface ReadingTest {
@@ -108,3 +112,4 @@ export interface SpeakingAiAnalysis {
   keyImprovements: string[];
   rawText?: string;
 }
+
