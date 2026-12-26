@@ -1,5 +1,6 @@
-import React, { useState } from "react";
-import { TestSection, IeltsDatabase } from "../types/ielts";
+import React, { useEffect, useState } from "react";
+import { TestSection, IeltsCatalogue } from "../types/ielts";
+import { CataloguePagination, useCataloguePage } from "./CataloguePagination";
 import { ProgressState } from "../utils/storage";
 import { CreatorProfileModal } from "./CreatorProfileModal";
 import { 
@@ -35,7 +36,7 @@ import { motion } from "motion/react";
 import { fullIeltsTests } from "../data/fullTestsData";
 
 interface DashboardProps {
-  database: IeltsDatabase;
+  database: IeltsCatalogue;
   progress: ProgressState;
   onSelectTest: (section: TestSection, id: number) => void;
   onSelectSection: (section: TestSection) => void;
@@ -140,34 +141,36 @@ export const Dashboard: React.FC<DashboardProps> = ({
     
     if (filterSection === "all" || filterSection === "reading") {
       database.reading.forEach(t => {
-        if (!searchTerm || t.title.toLowerCase().includes(searchTerm.toLowerCase())) {
+        if (!searchTerm || `${t.title} ${t.id}`.toLowerCase().includes(searchTerm.toLowerCase())) {
           list.push({ section: "reading", id: t.id, title: t.title, subtitle: "3 passages • 40 questions • 60 mins" });
         }
       });
     }
     if (filterSection === "all" || filterSection === "listening") {
       database.listening.forEach(t => {
-        if (!searchTerm || t.title.toLowerCase().includes(searchTerm.toLowerCase())) {
+        if (!searchTerm || `${t.title} ${t.id}`.toLowerCase().includes(searchTerm.toLowerCase())) {
           list.push({ section: "listening", id: t.id, title: t.title, subtitle: "4 parts • 40 questions • ~30 mins" });
         }
       });
     }
     if (filterSection === "all" || filterSection === "writing") {
       database.writing.forEach(t => {
-        if (!searchTerm || t.title.toLowerCase().includes(searchTerm.toLowerCase())) {
+        if (!searchTerm || `${t.title} ${t.id}`.toLowerCase().includes(searchTerm.toLowerCase())) {
           list.push({ section: "writing", id: t.id, title: t.title, subtitle: `Task 1 (${t.task1_type}) + Task 2 Essay • 60 mins` });
         }
       });
     }
     if (filterSection === "all" || filterSection === "speaking") {
       database.speaking.forEach(t => {
-        if (!searchTerm || t.title.toLowerCase().includes(searchTerm.toLowerCase())) {
+        if (!searchTerm || `${t.title} ${t.id}`.toLowerCase().includes(searchTerm.toLowerCase())) {
           list.push({ section: "speaking", id: t.id, title: t.title, subtitle: "Interview • Cue card • Discussion • 14 mins" });
         }
       });
     }
     return list;
   })();
+  const pagination = useCataloguePage(filteredTests);
+  useEffect(() => pagination.setPage(1), [searchTerm, filterSection]);
 
   return (
     <div className="space-y-10 pb-16">
@@ -589,7 +592,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
 
         {/* Test List Grid */}
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {filteredTests.map(t => {
+          {pagination.visible.map(t => {
             const isDone = !!progress.completed[`${t.section}-${t.id}`];
             const attempt = progress.attempts[`${t.section}-${t.id}`];
 
@@ -638,6 +641,8 @@ export const Dashboard: React.FC<DashboardProps> = ({
             );
           })}
         </div>
+        {filteredTests.length === 0 && <p className="text-sm text-slate-500">No matching practice activities.</p>}
+        <CataloguePagination {...pagination} />
       </section>
 
       {/* Creator & Owner Profile Modal (Hamid Ali) */}

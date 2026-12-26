@@ -1,4 +1,5 @@
 import { readFile, readdir } from "node:fs/promises";
+import { createHash } from "node:crypto";
 
 const readJson = async (path) => JSON.parse(await readFile(path, "utf8"));
 const fail = (message) => {
@@ -39,6 +40,16 @@ for (const name of expansionFiles) {
   newlyAuthored.push(mock);
 }
 const expectedCount = baseCount + expansionFiles.length;
+const meta = ({ id, title }) => ({ id, title });
+const expectedCatalogue = newlyAuthored.map(mock => ({
+  reading: meta(mock.reading), listening: meta(mock.listening),
+  writing: { ...meta(mock.writing), task1_type: mock.writing.task1_type },
+  speaking: meta(mock.speaking)
+})).sort((a, b) => a.reading.id - b.reading.id);
+const storedCatalogue = await readJson(`${expansionDirectory}/catalogue.json`);
+assert(JSON.stringify(storedCatalogue) === JSON.stringify(expectedCatalogue),
+  "Expansion metadata does not match its content. Run node scripts/generate-expansion-catalogue.mjs.");
+
 
 const checkIds = (items, label, expectedCount) => {
   const ids = (items ?? []).map((item) => item.id).sort((a, b) => a - b);
@@ -153,7 +164,8 @@ const fingerprint = text => words(text).join(" ");
 const allPrompts = new Map();
 const allTexts = new Map();
 const duplicate = (bank, text, label) => {
-  const key = fingerprint(text);
+  const normalized = fingerprint(text);
+  const key = normalized ? createHash("sha256").update(normalized).digest("hex") : "";
   assert(key && !bank.has(key), `${label}: duplicate or empty content (matches ${bank.get(key) ?? "blank"}).`);
   bank.set(key, label);
 };
@@ -181,35 +193,47 @@ for (const test of database.writing) {
 for (const test of database.speaking) {
   [...test.part1, test.part2, ...test.part3].forEach((q, i) => duplicate(allPrompts, q, `Speaking ${test.id} prompt ${i + 1}`));
 }
-// Five-token shingles detect heavily reused scripts/passages even if
-// punctuation or a few words have been edited. Compare each new document
-// with earlier content through an inverted index rather than all pairs.
-// This is a lexical screening check, not proof of semantic originality.
+// Five-token lexical screening. Use deterministic subsampling to shortlist
+// heavily overlapping documents without retaining millions of full shingles.
+// The final decision always uses exact full-shingle overlap for candidates;
+// this is a probabilistic screening step, not semantic originality certification.
 const shingles = text => {
   const tokens = words(text);
   return new Set(tokens.slice(0, -4).map((_, i) => tokens.slice(i, i + 5).join(" ")));
 };
+const hash = value => {
+  let h = 2166136261;
+  for (let i = 0; i < value.length; i++) h = Math.imul(h ^ value.charCodeAt(i), 16777619);
+  return h >>> 0;
+};
+const sampled = set => [...set].map(hash).filter(h => (h & 7) === 0);
 const shingleIndex = new Map();
 const indexed = [];
 documents.sort((a, b) => a.id - b.id);
 for (const doc of documents) {
   const set = shingles(doc.text);
+  const sample = [...new Set(sampled(set))];
   const matches = new Map();
   if (doc.id > baseCount) {
-    for (const shingle of set) for (const match of shingleIndex.get(shingle) ?? []) {
+    for (const key of sample) for (const match of shingleIndex.get(key) ?? []) {
       matches.set(match, (matches.get(match) ?? 0) + 1);
     }
     for (const [match, shared] of matches) {
       const previous = indexed[match];
-      const ratio = shared / Math.min(set.size, previous.size);
+      const sampleRatio = shared / Math.max(1, Math.min(sample.length, previous.sampleSize));
+      if (sampleRatio < 0.25) continue;
+      const other = shingles(previous.text);
+      let exactShared = 0;
+      for (const shingle of set) if (other.has(shingle)) exactShared++;
+      const ratio = exactShared / Math.max(1, Math.min(set.size, other.size));
       assert(ratio < 0.45, `${doc.label}: possible reused passage/script (${Math.round(ratio * 100)}% five-word phrase overlap with ${previous.label}).`);
     }
   }
   const index = indexed.length;
-  indexed.push({label: doc.label, size: set.size});
-  for (const shingle of set) {
-    if (!shingleIndex.has(shingle)) shingleIndex.set(shingle, []);
-    shingleIndex.get(shingle).push(index);
+  indexed.push({ label: doc.label, text: doc.text, sampleSize: sample.length });
+  for (const key of sample) {
+    if (!shingleIndex.has(key)) shingleIndex.set(key, []);
+    shingleIndex.get(key).push(index);
   }
 }
 

@@ -29,11 +29,18 @@ if (missingPairs.length > 0) {
   throw new Error(`Cannot assemble full mock tests. ${missingPairs.join("; ")}`);
 }
 
+const lookup = {
+  reading: new Map(ieltsDatabase.reading.map(test => [test.id, test])),
+  listening: new Map(ieltsDatabase.listening.map(test => [test.id, test])),
+  writing: new Map(ieltsDatabase.writing.map(test => [test.id, test])),
+  speaking: new Map(ieltsDatabase.speaking.map(test => [test.id, test])),
+};
+
 export const fullIeltsTests: FullIeltsTest[] = allIds.map(id => {
-  const reading = ieltsDatabase.reading.find(test => test.id === id)!;
-  const listening = ieltsDatabase.listening.find(test => test.id === id)!;
-  const writing = ieltsDatabase.writing.find(test => test.id === id)!;
-  const speaking = ieltsDatabase.speaking.find(test => test.id === id)!;
+  const reading = lookup.reading.get(id)!;
+  const listening = lookup.listening.get(id)!;
+  const writing = lookup.writing.get(id)!;
+  const speaking = lookup.speaking.get(id)!;
 
   return {
     id,
@@ -47,3 +54,4 @@ export const fullIeltsTests: FullIeltsTest[] = allIds.map(id => {
     estimatedTime: "2 hrs 45 mins",
   };
 });
+

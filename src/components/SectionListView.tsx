@@ -1,11 +1,12 @@
-import React, { useState } from "react";
-import { TestSection, IeltsDatabase } from "../types/ielts";
+import React, { useEffect, useState } from "react";
+import { TestSection, IeltsCatalogue } from "../types/ielts";
+import { CataloguePagination, useCataloguePage } from "./CataloguePagination";
 import { ProgressState } from "../utils/storage";
 import { BookOpen, Headphones, PenTool, Mic, CheckCircle2, Clock, ArrowRight, Search } from "lucide-react";
 
 interface SectionListViewProps {
   section: TestSection;
-  database: IeltsDatabase;
+  database: IeltsCatalogue;
   progress: ProgressState;
   onSelectTest: (section: TestSection, testId: number) => void;
 }
@@ -76,6 +77,9 @@ export const SectionListView: React.FC<SectionListViewProps> = ({
     if (filter === "uncompleted") return !isDone;
     return true;
   });
+
+  const pagination = useCataloguePage(filtered);
+  useEffect(() => pagination.setPage(1), [section, searchTerm, filter]);
 
   return (
     <div className="space-y-8 pb-16">
@@ -164,7 +168,7 @@ export const SectionListView: React.FC<SectionListViewProps> = ({
 
       {/* Published practice sets */}
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">
-        {filtered.map(t => {
+        {pagination.visible.map(t => {
           const isDone = !!progress.completed[`${section}-${t.id}`];
           const attempt = progress.attempts[`${section}-${t.id}`];
 
@@ -249,6 +253,7 @@ export const SectionListView: React.FC<SectionListViewProps> = ({
           </div>
         )}
       </div>
+      <CataloguePagination {...pagination} />
     </div>
   );
 };

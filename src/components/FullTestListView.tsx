@@ -1,4 +1,5 @@
-import React from "react";
+import React, { useState } from "react";
+import { CataloguePagination, useCataloguePage } from "./CataloguePagination";
 import { fullIeltsTests } from "../data/fullTestsData";
 import { FullIeltsTest } from "../types/ielts";
 import { ProgressState } from "../utils/storage";
@@ -27,6 +28,9 @@ export const FullTestListView: React.FC<FullTestListViewProps> = ({
   onSelectFullTest,
   onOpenCertificate,
 }) => {
+  const [search, setSearch] = useState("");
+  const filtered = fullIeltsTests.filter(test => `${test.id} ${test.title}`.toLowerCase().includes(search.trim().toLowerCase()));
+  const pagination = useCataloguePage(filtered);
   return (
     <div className="flex flex-col gap-6 pb-16">
       {/* Hero Header */}
@@ -64,9 +68,14 @@ export const FullTestListView: React.FC<FullTestListViewProps> = ({
         <div className="absolute -right-10 -bottom-10 h-56 w-56 rounded-full bg-blue-500/10 blur-3xl pointer-events-none" />
       </div>
 
-      {/* Test Grid (20 Tests) */}
+      <label className="flex max-w-md flex-col gap-1 text-sm font-semibold text-slate-700">
+        Search full mocks
+        <input type="search" value={search} onChange={event => { setSearch(event.target.value); pagination.setPage(1); }}
+          placeholder="Search by test number" className="rounded-lg border border-slate-300 bg-white px-3 py-2" />
+      </label>
+      {/* Published mock grid */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-        {fullIeltsTests.map((test) => {
+        {pagination.visible.map((test) => {
           // Check completed sections for this test ID
           const isReadingDone = !!(progress.attempts[`reading-${test.readingId}`] || progress.attempts[`reading_${test.readingId}`]);
           const isListeningDone = !!(progress.attempts[`listening-${test.listeningId}`] || progress.attempts[`listening_${test.listeningId}`]);
@@ -168,6 +177,8 @@ export const FullTestListView: React.FC<FullTestListViewProps> = ({
           );
         })}
       </div>
+      {filtered.length === 0 && <p className="text-sm text-slate-500">No matching full mock tests.</p>}
+      <CataloguePagination {...pagination} />
     </div>
   );
 };

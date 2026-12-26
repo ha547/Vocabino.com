@@ -1,0 +1,797 @@
+{
+  "reading": {
+    "id": 23,
+    "title": "Academic Reading Practice Test 23 • Tactile Design, Wildlife Observation and Reputation",
+    "passages": [
+      "Designing a ticket that can be recognised by touch\n\nThe design of public transport tickets appears to be dominated by the visual representation of information. A passenger needs to find a destination, identify a fare and establish whether a ticket is valid for a particular service. These requirements can be met through a combination of printed words, numbers and graphic symbols. But a small object carried in a pocket may also be identified by touch. For passengers who cannot easily read the printing, tactile distinctions may supplement other sources of information.\n\nImagine a fictional regional transport system called the Bracken Network. The network offers three types of reusable travel card: a general card, a card for concessionary fares and a card used to activate group travel. All three have identical dimensions because they must fit the same scanning equipment. The cards differ in colour, and details of their permitted uses are printed on the reverse. During a consultation, however, a passenger explains that the cards are difficult to distinguish when carried together. Another passenger reports a similar problem when retrieving a card in poor light, even though the colours are easy for that person to distinguish in daylight.\n\nThe network's designers consider several options. One is to introduce a small notch along the edge of a particular card. The advantage of a notch is that it can be detected even when the card is partly enclosed in a holder. A related proposal involves adding raised markings to the surface of each card. Surface markings can identify a greater variety of categories, but their usefulness may diminish when several cards are tightly stacked. Designers therefore need to observe the circumstances in which passengers search for a card rather than selecting a proposal solely on the basis of the object held in the hand.\n\nThe first prototypes are tested using identical card holders. Each participant is given a brief explanation of the markings and asked to select a named card without looking. The order of the tasks is varied so that improvements resulting from growing familiarity with the procedure are not always associated with the same card. Researchers record whether a participant selects the correct object, the time needed for selection and any occasions on which the participant asks for assistance. People are also invited to describe discomfort or inconvenience not captured by the numerical measurements.\n\nThere are reasons to be cautious about treating speed as the sole measure of success. A person who recognises a marking quickly in the testing room might have difficulty detecting it while wearing gloves. Someone with reduced sensitivity in their fingertips might depend more on the shape of the whole card than on a tiny raised mark. Consequently, the team schedules a second trial in which participants may use their own familiar card holders and carry out a selection task while standing rather than sitting. The new conditions are not intended to reproduce every possible journey; they simply broaden the situations examined.\n\nAnother issue is the stability of the design over time. Once a passenger has learned that a particular notch identifies group travel, changing the meaning of the notch could create confusion even if the replacement design is easier to identify. Designers therefore recommend that the network adopt consistent meanings before distributing the modified cards. They also consider whether a marking might be added to identify the orientation of the card when inserted into a reader. This would be a separate feature from the marking used to distinguish card categories.\n\nThe proposal does not remove the need to communicate fare rules through other channels. Recognising a concessionary card by touch does not tell its owner whether that card will be accepted on a particular route at a particular time. Tactile markings form one element in a larger information system, and their effectiveness should be evaluated in relation to that system. The most inclusive design may involve different elements that reinforce rather than replace one another.",
+      "Observing a colony without changing it\n\nIn a study of wild animals, a researcher's first difficulty may be deciding what to count. An apparent increase or decrease in the number of animals observed does not necessarily represent a corresponding change in their population. The animals might be more visible on one occasion than another, or they might use a site at different times of the day. The method of observation can itself affect their behaviour. A convincing monitoring programme needs to separate the quantity of interest from the processes by which information about it is collected.\n\nConsider an illustrative investigation of fictional cliff-nesting birds. Researchers want to estimate the number of breeding pairs occupying a series of ledges. Individual birds move repeatedly between a ledge and the sea, and a single bird may pass the same observer many times. Simply counting every bird seen during an hour may therefore tell us more about its activity than about how many breeding pairs are present. Instead, the researchers decide to record occupied nest sites, defining occupancy according to a consistent set of behaviours observed at each site.\n\nThe study area is divided into sectors using features of the cliffs that can be recognised in photographs. The purpose of the sectors is not to suggest that birds respect those boundaries, but to prevent observers from including the same ledge twice. A map showing which features mark the limits of each sector is distributed before observations begin. Researchers stationed in adjacent sectors synchronise the start and end of their recording sessions so that each set of measurements refers to the same period.\n\nVisibility poses a different problem. A nest site can be hidden behind a projection in the rock, and some ledges become difficult to see under particular lighting conditions. If an observer cannot determine whether a site is occupied, the appropriate record is 'unknown', not 'unoccupied'. Treating all uncertain sites as vacant would tend to underestimate occupancy in locations where the view is obstructed. The research team records a visibility category for each sector during each observation, allowing later analyses to exclude or qualify records gathered under unsuitable conditions.\n\nThe choice of a camera is also influenced by the need to minimise disturbance. A photograph captured from a distant point may be less detailed than one taken from close to the cliff, but an observer approaching the ledges might cause birds to move. The researchers therefore begin by assessing which behaviours are visible from designated observation points. There is little value in obtaining extremely sharp pictures of a site if the process of obtaining them changes the behaviour being studied. In the illustrative project, images are used to resolve uncertainty about the location of sites rather than to replace all observations of behaviour.\n\nRecords collected by different people require comparison. Two observers can agree on the visible evidence yet interpret the occupancy criteria differently. A training session is arranged in which they examine the same sequence of field notes and photographs independently and then discuss any disagreements. The aim is not to engineer agreement by persuading one person to follow the other, but to identify ambiguities in the recording instructions. After the instructions are clarified, a second independent exercise is undertaken. Ideally, the revised instructions will be applied more consistently.\n\nFinally, estimates made during one breeding season must be compared with estimates obtained in subsequent years. If the team changes its equipment, observation points or definitions, a newly observed difference may reflect the altered method instead of an actual change in occupancy. For this reason, researchers keep the original records together with documentation of methodological changes. The objective of the monitoring programme is not to produce a deceptively precise single number. Its value lies in making comparisons interpretable, acknowledging uncertainty and reducing the possibility that the act of collecting evidence determines the apparent result.",
+      "Why reputation scores need careful interpretation\n\nA business that connects customers with independent service providers can display a summary of previous customers' ratings. The attraction of this arrangement is obvious. Someone who has never hired a provider can obtain some information about other people's experiences without conducting an extensive investigation. The underlying records, however, are not measurements of service quality obtained under controlled conditions. They are judgements offered by particular individuals on particular occasions, and the process through which they were collected matters.\n\nConsider a hypothetical platform for hiring people to assemble furniture. Customers normally select a provider by considering both a price estimate and an average rating. Some providers have completed hundreds of jobs, while others are new to the platform. An average calculated from three enthusiastic customers can be identical to one calculated from a hundred customers, but the two averages do not have the same evidential strength. The platform therefore chooses to display the number of ratings beside the average. This gives customers an additional indication of the amount of experience represented by the figure, although it cannot reveal every kind of uncertainty.\n\nA more complicated question is who leaves a rating. On the platform, customers are invited to provide feedback after every completed job, but participation is optional. Some customers may respond primarily when an experience is unusually poor; others may take the trouble to respond only when they are particularly impressed. The direction of any resulting bias cannot be established merely by knowing that many people did not respond. Researchers might conduct a small survey of a randomly selected group of customers, including those who did not provide a public rating, in order to investigate differences between respondents and non-respondents.\n\nThe meaning of a rating can also vary according to the nature of the job. Two providers may receive different averages because one normally undertakes uncomplicated jobs in convenient locations while the other specialises in difficult assignments under uncertain conditions. This does not establish which provider would perform better if both faced the same task. Restricting a comparison to a particular category of job may reduce one problem, but every category contains variation. The platform must decide how much detail it can provide without making the interface difficult to use.\n\nAnother difficulty arises from the feedback categories themselves. A single score may combine the customer's impressions of punctuality, communication, price and the quality of the completed work. These are different dimensions of service. A provider may arrive late but produce an excellent result; another may arrive on time but communicate poorly about the materials required. A detailed rating that distinguishes these dimensions can help customers consider the aspects of service that matter most to them. Yet requesting too many answers may reduce the likelihood that a busy customer completes the feedback form at all.\n\nThere are also questions about how the timing of ratings should affect the summary. A provider who has improved their methods may continue to be influenced by negative ratings received when they first began work. A score based only on recent jobs could capture improvement more rapidly but could also fluctuate in response to a very small sample. One option is to distinguish the long-term average from a recent summary, showing the sample size for both. Customers can then interpret changes without being presented with a number whose origin is unclear.\n\nNone of these issues demonstrates that numerical reputation systems should be abandoned. Ratings can be a useful starting point, especially when the alternative is no previous information at all. But transforming a complex experience into a single precise-looking figure can obscure important distinctions. A responsible platform should avoid suggesting that a rating constitutes a complete evaluation of a service provider. Instead, it should communicate how the score was formed, what experience it represents and why comparisons can be affected by circumstances beyond the provider's control."
+    ],
+    "questions": [
+      {
+        "type": "tfng",
+        "q": "The author suggests that tactile features may supplement the printed information on public transport cards.",
+        "answer": "TRUE",
+        "evidence": "tactile distinctions may supplement other sources of information",
+        "explanation": "The markings offer additional rather than exclusive information."
+      },
+      {
+        "type": "completion",
+        "q": "The three Bracken cards have the same dimensions to suit existing scanning ______. Use ONE WORD.",
+        "answer": "equipment",
+        "evidence": "because they must fit the same scanning equipment",
+        "explanation": "The compatible scanner requires common dimensions."
+      },
+      {
+        "type": "tfng",
+        "q": "The cards' permitted uses are printed on the front of each card.",
+        "answer": "FALSE",
+        "evidence": "details of their permitted uses are printed on the reverse",
+        "explanation": "The instructions are on the back."
+      },
+      {
+        "type": "mcq",
+        "q": "Why does the consultation include an example involving poor light?",
+        "options": [
+          "To show that colour distinctions may fail in certain practical circumstances",
+          "To show that visual differences can never be detected",
+          "To establish that passengers always use tickets at night",
+          "To prove that all the cards should be printed in black and white"
+        ],
+        "answer": 0,
+        "evidence": "a similar problem when retrieving a card in poor light",
+        "explanation": "Context can reduce the usefulness of visual differences."
+      },
+      {
+        "type": "completion",
+        "q": "A proposed feature on a card edge is a small ______. Use ONE WORD.",
+        "answer": "notch",
+        "evidence": "introduce a small notch along the edge",
+        "explanation": "An edge notch can be recognised by touch."
+      },
+      {
+        "type": "mcq",
+        "q": "What limitation of raised surface markings is mentioned?",
+        "options": [
+          "They cannot represent more than one category.",
+          "They may be less accessible when cards are held closely together.",
+          "They cause scanning equipment to read the wrong destination.",
+          "They require passengers to remove all printed information."
+        ],
+        "answer": 1,
+        "evidence": "their usefulness may diminish when several cards are tightly stacked",
+        "explanation": "A stack can restrict access to surface markings."
+      },
+      {
+        "type": "tfng",
+        "q": "The first trials required participants to identify a specified card without using their sight.",
+        "answer": "TRUE",
+        "evidence": "asked to select a named card without looking",
+        "explanation": "The test isolated tactile identification."
+      },
+      {
+        "type": "mcq",
+        "q": "Why do researchers vary the order of tasks in the first trial?",
+        "options": [
+          "To make the consultation anonymous",
+          "To ensure each participant receives a different card design",
+          "To separate growing familiarity with testing from the effect of a specific design",
+          "To avoid recording requests for assistance"
+        ],
+        "answer": 2,
+        "evidence": "improvements resulting from growing familiarity with the procedure are not always associated with the same card",
+        "explanation": "Task order variation reduces a practice-order confound."
+      },
+      {
+        "type": "completion",
+        "q": "Researchers also ask participants to report any discomfort or ______. Use ONE WORD.",
+        "answer": "inconvenience",
+        "evidence": "describe discomfort or inconvenience not captured by the numerical measurements",
+        "explanation": "Qualitative responses complement timed measures."
+      },
+      {
+        "type": "tfng",
+        "q": "The study specifies the exact purchase cost of manufacturing each modified card.",
+        "answer": "NOT GIVEN",
+        "evidence": "The first prototypes are tested using identical card holders.",
+        "explanation": "Testing is described, but manufacturing costs are not quantified."
+      },
+      {
+        "type": "completion",
+        "q": "In the second trial participants may use their own familiar card ______. Use ONE WORD.",
+        "answer": "holders",
+        "evidence": "use their own familiar card holders",
+        "explanation": "This represents additional everyday contexts."
+      },
+      {
+        "type": "mcq",
+        "q": "Why do the designers worry about altering the established meaning of a notch?",
+        "options": [
+          "The notch would physically damage every scanner.",
+          "It might mislead people who had learned the previous convention.",
+          "The printed fare rules would become impossible to update.",
+          "The card dimensions would have to be enlarged."
+        ],
+        "answer": 1,
+        "evidence": "changing the meaning of the notch could create confusion",
+        "explanation": "Learned meanings must remain stable."
+      },
+      {
+        "type": "completion",
+        "q": "An additional marking might help identify the card's ______ when inserted into a reader. Use ONE WORD.",
+        "answer": "orientation",
+        "evidence": "identify the orientation of the card when inserted into a reader",
+        "explanation": "Orientation would be indicated independently of card category."
+      },
+      {
+        "type": "mcq",
+        "q": "What is the author's principal conclusion?",
+        "options": [
+          "A tactile system makes all written information about fares unnecessary.",
+          "Raised surface markings are invariably superior to an edge notch.",
+          "One test in a laboratory can represent every passenger's journey.",
+          "Tactile cues should work alongside other ways of communicating transport information."
+        ],
+        "answer": 3,
+        "evidence": "different elements that reinforce rather than replace one another",
+        "explanation": "Effective inclusion combines complementary modes of information."
+      },
+      {
+        "type": "mcq",
+        "q": "What problem is introduced by the opening paragraph?",
+        "options": [
+          "Wild populations cannot be studied repeatedly.",
+          "Visibility and observation methods may influence the measured number.",
+          "Observations reveal exact population changes regardless of method.",
+          "Animals can only be counted during a single season."
+        ],
+        "answer": 1,
+        "evidence": "The animals might be more visible on one occasion than another",
+        "explanation": "Changes in observations may reflect the collection method."
+      },
+      {
+        "type": "completion",
+        "q": "The researchers in the cliff study want to estimate the number of breeding ______. Use ONE WORD.",
+        "answer": "pairs",
+        "evidence": "estimate the number of breeding pairs",
+        "explanation": "The target is pairs rather than movements."
+      },
+      {
+        "type": "tfng",
+        "q": "Counting each flying bird seen during an hour would ensure that no individual was counted twice.",
+        "answer": "FALSE",
+        "evidence": "a single bird may pass the same observer many times",
+        "explanation": "Repeated passes risk double-counting."
+      },
+      {
+        "type": "completion",
+        "q": "The team instead records occupied nest ______. Use ONE WORD.",
+        "answer": "sites",
+        "evidence": "the researchers decide to record occupied nest sites",
+        "explanation": "The nest, rather than an individual sighting, is the unit."
+      },
+      {
+        "type": "mcq",
+        "q": "What is the principal purpose of dividing the study area into sectors?",
+        "options": [
+          "To force birds to stay within a particular section",
+          "To ensure that all ledges receive identical sunlight",
+          "To allocate one breeding pair to every observer",
+          "To avoid counting the same ledge more than once"
+        ],
+        "answer": 3,
+        "evidence": "prevent observers from including the same ledge twice",
+        "explanation": "Geographic boundaries reduce double-counting."
+      },
+      {
+        "type": "completion",
+        "q": "Observers in adjoining sectors ______ the beginning and end of their recording sessions. Use ONE WORD.",
+        "answer": "synchronise",
+        "evidence": "synchronise the start and end of their recording sessions",
+        "explanation": "The sessions cover the same period."
+      },
+      {
+        "type": "completion",
+        "q": "A site whose occupancy cannot be determined should be marked ______. Use ONE WORD.",
+        "answer": "unknown",
+        "evidence": "the appropriate record is 'unknown', not 'unoccupied'",
+        "explanation": "The method separates uncertainty from absence."
+      },
+      {
+        "type": "tfng",
+        "q": "Describing all obscured nest sites as vacant would tend to inflate the estimate of occupancy.",
+        "answer": "FALSE",
+        "evidence": "would tend to underestimate occupancy",
+        "explanation": "Classifying unknowns as empty biases the estimate downward."
+      },
+      {
+        "type": "mcq",
+        "q": "Why may the team prefer less detailed photographs taken from a distance?",
+        "options": [
+          "A distant camera automatically locates every pair.",
+          "A close approach may alter the birds' natural behaviour.",
+          "Photographs taken from nearby are never sharp.",
+          "The observers cannot use designated observation points."
+        ],
+        "answer": 1,
+        "evidence": "an observer approaching the ledges might cause birds to move",
+        "explanation": "Distant observation may reduce disturbance."
+      },
+      {
+        "type": "tfng",
+        "q": "The study provides an exact numerical measurement of the maximum distance from which images can be captured.",
+        "answer": "NOT GIVEN",
+        "evidence": "A photograph captured from a distant point may be less detailed than one taken from close to the cliff",
+        "explanation": "No numerical viewing distance is specified."
+      },
+      {
+        "type": "completion",
+        "q": "The training exercise seeks to identify ______ in the recording instructions. Use ONE WORD.",
+        "answer": "ambiguities",
+        "evidence": "identify ambiguities in the recording instructions",
+        "explanation": "Disagreement can reveal unclear rules."
+      },
+      {
+        "type": "tfng",
+        "q": "Following discussion and clarification, observers independently repeat the exercise.",
+        "answer": "TRUE",
+        "evidence": "a second independent exercise is undertaken",
+        "explanation": "The repeat checks whether instructions are now clearer."
+      },
+      {
+        "type": "mcq",
+        "q": "What may make measurements from different breeding seasons difficult to compare?",
+        "options": [
+          "Changing an observation method or definition of occupancy",
+          "Keeping records of changes to observation procedures",
+          "Allowing records to include an unknown category",
+          "Using independent observers in the initial training"
+        ],
+        "answer": 0,
+        "evidence": "If the team changes its equipment, observation points or definitions",
+        "explanation": "Methodological changes may be mistaken for a biological change."
+      },
+      {
+        "type": "mcq",
+        "q": "Which approach reflects the main argument of the passage?",
+        "options": [
+          "Prioritise the most detailed photographs whatever the consequences.",
+          "Exclude sites whose occupancy is unknown from all future monitoring.",
+          "Keep observations comparable and disclose uncertainty while minimising disturbance.",
+          "Count each mobile individual without considering its behaviour."
+        ],
+        "answer": 2,
+        "evidence": "making comparisons interpretable, acknowledging uncertainty and reducing the possibility that the act of collecting evidence determines the apparent result",
+        "explanation": "Reliable monitoring combines comparability, uncertainty and low disturbance."
+      },
+      {
+        "type": "mcq",
+        "q": "What important qualification does the author make about customer scores?",
+        "options": [
+          "They are personal judgements rather than controlled measurements of quality.",
+          "They are mathematical estimates of the providers' training hours.",
+          "They are expressed as prices rather than numerical values.",
+          "They are collected before any service has been delivered."
+        ],
+        "answer": 0,
+        "evidence": "They are judgements offered by particular individuals on particular occasions",
+        "explanation": "Scores reflect individual experiences and collection methods."
+      },
+      {
+        "type": "tfng",
+        "q": "A rating average based on a very small sample necessarily has the same evidential strength as the same average based on a large sample.",
+        "answer": "FALSE",
+        "evidence": "the two averages do not have the same evidential strength",
+        "explanation": "Equal average values need not have equal reliability."
+      },
+      {
+        "type": "completion",
+        "q": "The platform places the number of ______ beside the average score. Use ONE WORD.",
+        "answer": "ratings",
+        "evidence": "display the number of ratings beside the average",
+        "explanation": "The count helps users assess the quantity of feedback."
+      },
+      {
+        "type": "mcq",
+        "q": "How might researchers investigate differences between customers who provide public feedback and others?",
+        "options": [
+          "Assume that customers who do not respond were unhappy.",
+          "Change every non-response into an average score.",
+          "Survey a randomly selected group including people who did not leave ratings.",
+          "Remove providers who have few public ratings."
+        ],
+        "answer": 2,
+        "evidence": "conduct a small survey of a randomly selected group of customers, including those who did not provide a public rating",
+        "explanation": "Sampling both groups provides evidence about selection bias."
+      },
+      {
+        "type": "tfng",
+        "q": "Knowing the proportion of non-responding customers alone establishes whether their omission raises or lowers the overall rating.",
+        "answer": "FALSE",
+        "evidence": "The direction of any resulting bias cannot be established merely by knowing that many people did not respond.",
+        "explanation": "Non-response rates do not reveal the direction of bias."
+      },
+      {
+        "type": "mcq",
+        "q": "Why should the degree of complexity of assignments be considered when comparing providers?",
+        "options": [
+          "Customers always prefer complicated work.",
+          "Differences in ratings can reflect different working conditions.",
+          "More difficult assignments have no effect on customer experience.",
+          "Every category of furniture has an identical level of difficulty."
+        ],
+        "answer": 1,
+        "evidence": "one normally undertakes uncomplicated jobs in convenient locations while the other specialises in difficult assignments under uncertain conditions",
+        "explanation": "Assignment characteristics can influence comparisons."
+      },
+      {
+        "type": "completion",
+        "q": "As well as punctuality, price and work quality, the passage mentions ______ as a dimension of service. Use ONE WORD.",
+        "answer": "communication",
+        "evidence": "punctuality, communication, price and the quality of the completed work",
+        "explanation": "Communication is an independent service dimension."
+      },
+      {
+        "type": "tfng",
+        "q": "The author claims that a service provider who arrives late cannot produce satisfactory work.",
+        "answer": "FALSE",
+        "evidence": "A provider may arrive late but produce an excellent result",
+        "explanation": "Punctuality and work quality can differ."
+      },
+      {
+        "type": "completion",
+        "q": "Too many feedback questions may reduce the chance of customers completing the feedback ______. Use ONE WORD.",
+        "answer": "form",
+        "evidence": "completes the feedback form at all",
+        "explanation": "A lengthy feedback form can reduce participation."
+      },
+      {
+        "type": "tfng",
+        "q": "The hypothetical company awards a specified cash prize to providers with the highest rating.",
+        "answer": "NOT GIVEN",
+        "evidence": "Customers normally select a provider by considering both a price estimate and an average rating.",
+        "explanation": "No cash incentive is described."
+      },
+      {
+        "type": "mcq",
+        "q": "What drawback of displaying only very recent feedback is identified?",
+        "options": [
+          "It can never reveal a provider's improvement.",
+          "It makes all older customer experiences automatically more reliable.",
+          "It prevents providers from changing their working methods.",
+          "It may create considerable fluctuations if there are few recent jobs."
+        ],
+        "answer": 3,
+        "evidence": "could also fluctuate in response to a very small sample",
+        "explanation": "A small recent sample can produce an unstable summary."
+      },
+      {
+        "type": "mcq",
+        "q": "Which statement best expresses the conclusion?",
+        "options": [
+          "The platform should stop giving customers information about previous ratings.",
+          "Numerical ratings can assist decisions, but their construction and limitations should be transparent.",
+          "The customer should select a provider solely on price.",
+          "Only a provider's oldest ratings should determine the score."
+        ],
+        "answer": 1,
+        "evidence": "communicate how the score was formed, what experience it represents",
+        "explanation": "A rating can help if customers understand its context."
+      }
+    ]
+  },
+  "listening": {
+    "id": 23,
+    "title": "IELTS Listening Practice Test 23 • Glass Workshop, Chess Events and Audio Description",
+    "parts": [
+      {
+        "part": 1,
+        "script": "Officer: Good afternoon, Rowan Glass Studio. How may I help you?\n\nCustomer: Hello. My name's Emma Clarke. I'm looking at the introductory workshop in glass bead making, and I'd like to book it as a gift for my sister. She has worked with clay but has never tried glass.\n\nOfficer: The introductory workshop is suitable for somebody with no previous glass-working experience. We have another workshop for experienced participants, but I'd definitely recommend the introduction.\n\nCustomer: Great. The website shows sessions on Sunday mornings and Friday afternoons. She works until three on Fridays, so Sunday would be better.\n\nOfficer: The next Sunday session is on the twenty-first of March. We previously advertised a session on the fourteenth, but the instructor changed the date. The workshop starts at ten and lasts three hours including a short break.\n\nCustomer: The twenty-first is fine. Will she be able to take something home?\n\nOfficer: She'll make several small beads, but they need to cool under controlled conditions overnight. You can collect them in person the following Wednesday. Alternatively, we can send them by post if you provide an address. There is a separate charge for postage.\n\nCustomer: I'll collect them. What does the full workshop cost?\n\nOfficer: Sixty-eight pounds includes the materials and use of the equipment. It was sixty last term, but the price includes slightly different materials now.\n\nCustomer: Is it possible to give her something that doesn't show the cost?\n\nOfficer: Certainly. We can supply a printed gift voucher. Would you like that sent to you or directly to your sister?\n\nCustomer: To me, please. I want to give it to her on her birthday before the course.\n\n[pause]\n\nOfficer: There are a few things she should be aware of before attending. We provide safety glasses, but we'd like her to bring a cotton shirt with long sleeves. If she has long hair, she should secure it beforehand. The instructor will demonstrate how the equipment is used before anyone begins a practical activity.\n\nCustomer: Right. Is the building easy to get to by public transport?\n\nOfficer: The nearest bus stop is in Elm Street, beside the post office. It's only a short walk from the entrance, which is in the lane behind the post office. There is a sign saying Rowan Glass.\n\nCustomer: Is there a charge for parking if she decides to drive?\n\nOfficer: Yes, there is a small public car park on the main road. However, the spaces outside the studio are reserved for deliveries, so she shouldn't park there.\n\nCustomer: One more thing: can she bring something to eat? I see it's quite a long session.\n\nOfficer: Yes, snacks may be eaten in the break room, not inside the workshop. We provide water and tea. If she needs anything else, she should bring it with her.\n\nCustomer: And if she has to change the date, who should she contact?\n\nOfficer: Email Jane in the office. Give her the voucher number and the date of the session. If you contact her at least seven days before, we'll transfer the booking to a later session without a charge.\n\nCustomer: Perfect. Finally, could you put the recipient's name on the voucher? It's Sophie, S-O-P-H-I-E.\n\nOfficer: I'll make sure that's correct. Your voucher will be posted tomorrow.",
+        "questions": [
+          {
+            "type": "completion",
+            "q": "Selected day for the gift workshop: ______.",
+            "answer": "Sunday",
+            "evidence": "so Sunday would be better",
+            "explanation": "Emma chooses Sunday."
+          },
+          {
+            "type": "completion",
+            "q": "The next Sunday workshop is on the twenty-first of ______.",
+            "answer": "March",
+            "evidence": "on the twenty-first of March",
+            "explanation": "The previous date was changed."
+          },
+          {
+            "type": "completion",
+            "q": "The finished beads can be collected the following ______.",
+            "answer": "Wednesday",
+            "evidence": "collect them in person the following Wednesday",
+            "explanation": "The beads require overnight cooling."
+          },
+          {
+            "type": "completion",
+            "q": "Current price of the introductory class (pounds): ______.",
+            "answer": "68 | sixty-eight",
+            "evidence": "Sixty-eight pounds includes the materials",
+            "explanation": "The previous term's price was sixty."
+          },
+          {
+            "type": "completion",
+            "q": "Type of present supplied without displaying the fee: a printed ______.",
+            "answer": "gift voucher",
+            "evidence": "We can supply a printed gift voucher.",
+            "explanation": "The voucher is sent to Emma."
+          },
+          {
+            "type": "completion",
+            "q": "Participants are asked to bring a long-sleeved ______.",
+            "answer": "cotton shirt",
+            "evidence": "bring a cotton shirt with long sleeves",
+            "explanation": "Safety glasses are supplied."
+          },
+          {
+            "type": "completion",
+            "q": "The closest bus stop is in ______.",
+            "answer": "Elm Street",
+            "evidence": "The nearest bus stop is in Elm Street",
+            "explanation": "The post office is a landmark."
+          },
+          {
+            "type": "completion",
+            "q": "Outside studio parking spaces are reserved for ______.",
+            "answer": "deliveries",
+            "evidence": "the spaces outside the studio are reserved for deliveries",
+            "explanation": "Participants use public parking."
+          },
+          {
+            "type": "completion",
+            "q": "Minimum notice for a free date transfer (days): ______.",
+            "answer": "seven | 7",
+            "evidence": "at least seven days before",
+            "explanation": "The office can transfer the booking."
+          },
+          {
+            "type": "completion",
+            "q": "First name to print on the gift voucher: ______.",
+            "answer": "Sophie",
+            "evidence": "It's Sophie, S-O-P-H-I-E.",
+            "explanation": "The recipient's first name is spelled out."
+          }
+        ]
+      },
+      {
+        "part": 2,
+        "script": "Speaker: Thanks for volunteering to help with this year's Brookfield Chess Weekend. Some of you play competitive chess yourselves, while others are simply keen to help. You don't need to know every rule of the game, because we have experienced officials who will make decisions about play. Our volunteers are here to help visitors find their way around and to keep the event running smoothly.\n\nThere are two buildings in use. The matches for adults and experienced junior players take place in the town hall. The smaller building beside it is used for introductory sessions and informal games. Members of the public can walk into the second building at any time between ten and four, but the competitive matches have to be protected from interruptions. Visitors wishing to watch those matches will be admitted only during designated intervals.\n\nRegistration takes place in the foyer of the town hall. Last year, volunteers checked the competitors' names manually from a printed list. This year staff will scan a code from each competitor's entry confirmation. Competitors who cannot display the code on a phone should go to the information desk, where a member of staff can look up their registration.\n\nWhen an event begins, it is essential that everyone knows which table they should go to. Instead of calling out names, a screen will display numbered table allocations. You may be asked by a participant to explain why they have been assigned a particular opponent. Please direct such questions to one of the officials. Volunteers must not attempt to change the list.\n\n[pause]\n\nSpeaker: There is one important arrangement for junior competitors. They must have a nominated adult present in the building. A volunteer is not permitted to take the place of that adult. If someone arrives without the adult named on their registration, ask the event manager for advice before directing the competitor into the playing area.\n\nThe main event includes two scheduled breaks. During these intervals, there is a demonstration in the side room by a local chess teacher. The demonstration is designed for spectators who are new to the game and want to understand what is happening in the matches. It is not intended as a coaching session for people about to compete. The teacher will use a magnetic board, large enough for everyone to see.\n\nWe also have a small exhibition featuring chess sets from different households in the area. The owners have lent them to us for the weekend. Please don't allow visitors to handle the sets. For people who would like to learn the game, we have sturdy demonstration sets in the introductory building which can be used freely.\n\nSome of you have asked about lunch. There is a refreshment area in the courtyard, but if it rains, visitors will use the covered passage between the buildings. We're asking volunteers to take their lunch break at different times so that the reception area remains staffed. A printed rota will be available beside the information desk.\n\nAt the end of each day there will be fifteen minutes set aside for tidying the playing area. Please leave boards and pieces where they are; the officials need to check that nothing has been damaged or lost. Volunteers should concentrate on collecting empty cups and checking that the walkways are clear.\n\nFinally, if you're working on the second day, you can keep your volunteer badge overnight. Otherwise, return it to the information desk when you finish. Thank you for helping to make the weekend welcoming to both new players and experienced competitors.",
+        "questions": [
+          {
+            "type": "mcq",
+            "q": "Which duty is assigned to volunteers rather than chess officials?",
+            "options": [
+              "Deciding whether a move is legal",
+              "Making rulings about match results",
+              "Helping visitors navigate the event venues",
+              "Selecting players' opponents"
+            ],
+            "answer": 2,
+            "evidence": "help visitors find their way around",
+            "explanation": "Officials decide issues relating to play."
+          },
+          {
+            "type": "completion",
+            "q": "Introductory chess sessions are held in the ______ building beside the town hall.",
+            "answer": "smaller",
+            "evidence": "The smaller building beside it is used for introductory sessions",
+            "explanation": "Competitive play uses the town hall."
+          },
+          {
+            "type": "mcq",
+            "q": "When can visitors enter the competitive playing area to spectate?",
+            "options": [
+              "At designated intervals only",
+              "Whenever they have bought a ticket",
+              "Only before ten in the morning",
+              "Immediately after registration"
+            ],
+            "answer": 0,
+            "evidence": "admitted only during designated intervals",
+            "explanation": "The matches are protected from interruption."
+          },
+          {
+            "type": "completion",
+            "q": "Current registration is checked by scanning an entry confirmation ______.",
+            "answer": "code",
+            "evidence": "staff will scan a code from each competitor's entry confirmation",
+            "explanation": "The paper list is no longer the normal check-in method."
+          },
+          {
+            "type": "mcq",
+            "q": "What should volunteers do when asked why two competitors have been paired?",
+            "options": [
+              "Allocate a new opponent immediately",
+              "Call out a list of other available opponents",
+              "Ask the competitor to withdraw",
+              "Refer the question to an official"
+            ],
+            "answer": 3,
+            "evidence": "Please direct such questions to one of the officials.",
+            "explanation": "Volunteers must not alter table allocations."
+          },
+          {
+            "type": "completion",
+            "q": "A junior competitor must have a nominated ______ in the building.",
+            "answer": "adult",
+            "evidence": "They must have a nominated adult present in the building",
+            "explanation": "A volunteer cannot act as the nominated adult."
+          },
+          {
+            "type": "completion",
+            "q": "The teacher demonstrates play using a ______ board.",
+            "answer": "magnetic",
+            "evidence": "The teacher will use a magnetic board",
+            "explanation": "The large board makes the demonstration visible."
+          },
+          {
+            "type": "mcq",
+            "q": "What instruction is given concerning the household chess sets on exhibition?",
+            "options": [
+              "Use them during the official competitions.",
+              "Permit visitors to see them but not handle them.",
+              "Move them to the introductory rooms during breaks.",
+              "Replace damaged items with the demonstration pieces."
+            ],
+            "answer": 1,
+            "evidence": "Please don't allow visitors to handle the sets.",
+            "explanation": "Handling is restricted for borrowed exhibits."
+          },
+          {
+            "type": "completion",
+            "q": "In wet weather, the refreshments area moves to the covered ______.",
+            "answer": "passage",
+            "evidence": "visitors will use the covered passage between the buildings",
+            "explanation": "The courtyard is the normal arrangement."
+          },
+          {
+            "type": "completion",
+            "q": "Volunteers without a second-day shift should return their ______ after their shift.",
+            "answer": "badge",
+            "evidence": "return it to the information desk when you finish",
+            "explanation": "Only second-day volunteers retain the badge overnight."
+          }
+        ]
+      },
+      {
+        "part": 3,
+        "script": "Maya: Leo, have you looked at the articles our supervisor suggested for the study on phone notifications?\n\nLeo: Yes. I thought we'd measure whether notifications affected students' performance on a reading comprehension task. But some of the articles are concerned mainly with how people feel about notifications, rather than how they perform.\n\nMaya: Maybe we should include both things. If students say they find notifications distracting, we can compare that with how well they answer the questions.\n\nSupervisor: Hello, both of you. Let's hear about the design. Have you chosen what people will read?\n\nLeo: We've written two very short articles on different topics, each with six questions. The first is about a fictional community project and the second is about a fictional travel service. We wanted to use fictional examples so that students wouldn't already know the exact details.\n\nSupervisor: That's sensible. Make sure the articles are comparable in difficulty, though. Have you planned how to allocate the articles?\n\nMaya: We thought that everyone could read the community article with notifications and the travel article without notifications.\n\nSupervisor: Then if performance differs, it could be because one of the articles is harder. You should vary which article is used in each condition. That way both articles are used with and without interruptions.\n\nLeo: So some participants will read the travel article with notifications and the community article without them.\n\nSupervisor: Correct. You'll also need to consider the order. If every participant experiences notifications first, the second task might benefit from practice. Some participants should start with the uninterrupted condition instead.\n\nMaya: We were going to use notifications from the participant's own phone. But we'd have no control over how frequently messages arrive, or how important they are to the person.\n\n[pause]\n\nSupervisor: A sound generated by a separate device at fixed intervals would make the experience more consistent. You wouldn't be testing everything about real phone use, but at least the two conditions would be reasonably comparable.\n\nLeo: How should we design the comprehension questions? Maya suggested that questions could be either right or wrong, rather than asking for long written responses.\n\nSupervisor: That's a good choice for a short study. Agree upon the answer key before you collect data and apply it consistently. You might find there is an unexpected correct answer, but don't change the rules just because doing so would create a more dramatic difference between the two conditions.\n\nMaya: We also want to time the tasks. We have a maximum of five minutes for each reading exercise. We'll note the time taken by anyone who finishes early.\n\nSupervisor: Fine. Report accuracy as well as time. You cannot conclude that someone performed better solely because they finished sooner.\n\nLeo: The practical part worries me. If people are distracted by other people entering the room, that's yet another interruption.\n\nSupervisor: Book the small seminar room rather than the shared study area. Make sure the same instructions are read aloud to each participant, and ask them to put their own devices on silent before starting.\n\nMaya: We have most of the consent information done. We aren't going to store anyone's name alongside the scores. We'll use participant numbers.\n\nSupervisor: Good. Please ensure they know they can stop at any time. And remember, this is a small controlled simulation, not a complete account of everyday mobile phone behaviour.\n\nLeo: Thanks. We'll revise our protocol and send it to you by Friday. Once you've checked it, we'll run a short preliminary trial.",
+        "questions": [
+          {
+            "type": "mcq",
+            "q": "Why do the students intend to test comprehension as well as ask about feelings?",
+            "options": [
+              "They want to compare perceived distraction with actual task performance.",
+              "They plan to replace every question with an opinion survey.",
+              "They need to measure the participants' phone ownership patterns.",
+              "They believe the feelings questions will identify the exact article topic."
+            ],
+            "answer": 0,
+            "evidence": "compare that with how well they answer the questions",
+            "explanation": "Subjective distraction and task accuracy can be compared."
+          },
+          {
+            "type": "completion",
+            "q": "The articles describe ______ examples to reduce participants' prior knowledge of their precise details.",
+            "answer": "fictional",
+            "evidence": "We wanted to use fictional examples",
+            "explanation": "Invented specific details reduce prior familiarity."
+          },
+          {
+            "type": "mcq",
+            "q": "Why should the two texts be used in both experimental conditions?",
+            "options": [
+              "To allow every participant to select whichever text is shorter",
+              "To avoid confusing text difficulty with the effect of notifications",
+              "To keep every participant's first reading task identical",
+              "To prevent any article from containing comprehension questions"
+            ],
+            "answer": 1,
+            "evidence": "it could be because one of the articles is harder",
+            "explanation": "The text should not be confounded with the notification condition."
+          },
+          {
+            "type": "mcq",
+            "q": "Why should some participants begin with the uninterrupted task?",
+            "options": [
+              "To control possible improvement from practising the procedure.",
+              "To make the interrupted task deliberately longer.",
+              "To ensure participants never read the travel article.",
+              "To avoid collecting any timing data."
+            ],
+            "answer": 0,
+            "evidence": "the second task might benefit from practice",
+            "explanation": "Order variation controls practice effects."
+          },
+          {
+            "type": "mcq",
+            "q": "Why is the use of participants' personal notifications discouraged?",
+            "options": [
+              "Most students do not own phones.",
+              "The students want each participant to receive the same real messages.",
+              "Personal messages vary in frequency and significance.",
+              "The phone would automatically provide the correct reading answers."
+            ],
+            "answer": 2,
+            "evidence": "we'd have no control over how frequently messages arrive, or how important they are",
+            "explanation": "Uncontrolled notifications would differ between participants."
+          },
+          {
+            "type": "completion",
+            "q": "The tutor proposes emitting a sound from a separate device at fixed ______.",
+            "answer": "intervals",
+            "evidence": "A sound generated by a separate device at fixed intervals",
+            "explanation": "Scheduled sounds keep exposure more consistent."
+          },
+          {
+            "type": "completion",
+            "q": "The ______ must be agreed before participants begin the study.",
+            "answer": "answer key",
+            "evidence": "Agree upon the answer key before you collect data",
+            "explanation": "Scoring rules are pre-specified."
+          },
+          {
+            "type": "completion",
+            "q": "Maximum number of minutes available for each reading task: ______.",
+            "answer": "five | 5",
+            "evidence": "a maximum of five minutes for each reading exercise",
+            "explanation": "Five minutes is the time limit."
+          },
+          {
+            "type": "mcq",
+            "q": "Which outcome must be assessed alongside the time taken?",
+            "options": [
+              "The participant's university course",
+              "The number of people in the building",
+              "The price of the phone",
+              "The accuracy of the responses"
+            ],
+            "answer": 3,
+            "evidence": "Report accuracy as well as time.",
+            "explanation": "Speed alone cannot establish improved performance."
+          },
+          {
+            "type": "completion",
+            "q": "Data will be identified using participant ______ rather than names.",
+            "answer": "numbers",
+            "evidence": "We'll use participant numbers.",
+            "explanation": "The scores will not be paired with names."
+          }
+        ]
+      },
+      {
+        "part": 4,
+        "script": "Lecturer: In today's session, we are looking at the problem of describing visual events to an audience who cannot rely on seeing them. Audio description is used in many settings, including films, performances and recorded educational material. Its task is not merely to list everything visible. The describer needs to select information that helps a listener follow what is happening without interfering unnecessarily with other sounds.\n\nThink about a short film in which a character places an envelope on a table, walks out of a room and leaves the door open. There may be dozens of visible details: the colour of the table, the pattern on the carpet, the type of handle on the door. Some will be significant to the story; others will make little difference to the listener's understanding. If the envelope subsequently becomes important, the description needs to establish that it was left behind. The describer often has to make this decision before a first-time viewer could know how important the detail will become.\n\nTiming creates a further constraint. Dialogue, music and other sounds may already communicate essential information. An audio description that continues over a sentence spoken by a character can prevent the listener from understanding what the character says. Describers therefore identify gaps in the existing soundtrack and plan their wording to fit those gaps. In some cases, a brief period of silence can itself be significant to the experience. Filling every available pause is not necessarily beneficial.\n\nDescriptions also need to be distinguished from interpretations. For example, saying that someone raises an eyebrow and looks away records visible behaviour. Saying that this person distrusts another character offers an explanation that may or may not be supported by the unfolding story. There may be occasions when an interpretative phrase is useful, particularly if a gesture has a conventional meaning, but describers should consider whether they are resolving uncertainty intentionally created by the filmmaker. Leaving the audience room to draw inferences is part of respecting the original work.\n\nNow consider an educational video showing the assembly of a simple model. The priorities of description may differ from those for a dramatic film because the listener might need to carry out the process independently afterwards. The relative position of several components may be essential. If the demonstrator simply says 'put this here', the description can replace the missing visual reference with a specific identification of the components and their intended arrangement. Where a diagram is too complex to describe in a short gap, a supplementary spoken explanation outside the main video might be more useful.\n\nOne way to review a draft description is to ask listeners to describe what they understand from the combined soundtrack without showing them the picture. Rather than asking only whether they liked the voice, the researcher can ask questions about events, the sequence of actions and the relationships between people or objects. Different listeners might interpret a phrase differently, which is useful information for the describer. The review process can also identify passages where the listener is required to process too much information in a short time.\n\nTechnology can assist in recording and synchronising the descriptions. Nevertheless, the choice of what to describe and how much detail is appropriate remains closely related to the purpose and structure of the work. A mechanically complete account of every frame would be difficult to listen to and would undermine many other elements of the soundtrack. Good description makes the necessary visual information accessible without assuming that listeners need every possible interpretation supplied for them.",
+        "questions": [
+          {
+            "type": "completion",
+            "q": "Audio description is intended to help the audience follow events without unnecessarily obscuring other ______.",
+            "answer": "sounds",
+            "evidence": "without interfering unnecessarily with other sounds",
+            "explanation": "Description complements the existing soundtrack."
+          },
+          {
+            "type": "completion",
+            "q": "The important object in the lecturer's fictional film example is an ______ left on a table.",
+            "answer": "envelope",
+            "evidence": "a character places an envelope on a table",
+            "explanation": "The envelope may subsequently matter to the plot."
+          },
+          {
+            "type": "completion",
+            "q": "Description should not mask ______ spoken by characters in a scene.",
+            "answer": "dialogue",
+            "evidence": "Dialogue, music and other sounds may already communicate essential information",
+            "explanation": "Spoken dialogue can already convey key information."
+          },
+          {
+            "type": "completion",
+            "q": "The describer locates ______ in the existing soundtrack for additional narration.",
+            "answer": "gaps",
+            "evidence": "identify gaps in the existing soundtrack",
+            "explanation": "Description is fitted into available gaps."
+          },
+          {
+            "type": "completion",
+            "q": "Some moments of ______ may be significant and should not automatically be filled.",
+            "answer": "silence",
+            "evidence": "a brief period of silence can itself be significant",
+            "explanation": "A pause may have an artistic function."
+          },
+          {
+            "type": "completion",
+            "q": "The lecturer distinguishes descriptions of visible behaviour from ______.",
+            "answer": "interpretations",
+            "evidence": "Descriptions also need to be distinguished from interpretations.",
+            "explanation": "Observable behaviour differs from inferred motives."
+          },
+          {
+            "type": "completion",
+            "q": "For an educational demonstration, the audience may later need to perform the ______ independently.",
+            "answer": "process",
+            "evidence": "carry out the process independently afterwards",
+            "explanation": "Descriptions of procedures support later independent action."
+          },
+          {
+            "type": "completion",
+            "q": "An intricate diagram might require a supplementary spoken ______ outside the video.",
+            "answer": "explanation",
+            "evidence": "a supplementary spoken explanation outside the main video",
+            "explanation": "Additional explanation may be preferable to crowded narration."
+          },
+          {
+            "type": "completion",
+            "q": "In draft testing, the researcher can ask about the ______ of actions.",
+            "answer": "sequence",
+            "evidence": "the sequence of actions",
+            "explanation": "Recall of order can indicate comprehension."
+          },
+          {
+            "type": "completion",
+            "q": "A review may show where listeners must process excessive ______ in a brief period.",
+            "answer": "information",
+            "evidence": "process too much information in a short time",
+            "explanation": "Review reveals information overload."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "id": 23,
+    "title": "IELTS Academic Writing Practice Test 23 • Adult Learning and Public Spaces",
+    "task1": "The bar chart compares the number of course completions, in hundreds, among students aged 18–29, 30–49 and 50 and over at a fictional adult learning centre in 2019 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "task1_type": "bar chart",
+    "visual": {
+      "kind": "bar",
+      "labels": [
+        "18–29",
+        "30–49",
+        "50 and over"
+      ],
+      "series": [
+        {
+          "name": "2019 (hundreds)",
+          "values": [
+            12,
+            18,
+            9
+          ]
+        },
+        {
+          "name": "2025 (hundreds)",
+          "values": [
+            17,
+            24,
+            16
+          ]
+        }
+      ]
+    },
+    "task2": "In some places, large privately owned buildings provide areas where members of the public can sit or spend time without making a purchase. To what extent do you agree or disagree that governments should require new commercial developments to provide such spaces?"
+  },
+  "speaking": {
+    "id": 23,
+    "title": "IELTS Speaking Test 23 • Making Choices and Recommendations",
+    "part1": [
+      "Do you find it easy to choose between several similar products?",
+      "What kind of advice do you ask for when buying something unfamiliar?",
+      "Do you tend to compare different shops before deciding where to buy?",
+      "Has your approach to making everyday purchases changed since you were younger?"
+    ],
+    "part2": "Describe a service that you recommended to someone else.\nYou should say:\n- what the service was\n- how you found out about it\n- who you recommended it to\nand explain why you thought it would be suitable for that person.",
+    "part3": [
+      "Why might people be more influenced by a personal recommendation than by general advertising?",
+      "What problems can occur when customers depend heavily on online opinions?",
+      "How could businesses respond to criticism in a helpful way?",
+      "Do you think people will become more or less independent in their consumer decisions in the future? Why?"
+    ]
+  }
+}
