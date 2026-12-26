@@ -1,6 +1,8 @@
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { TestSection } from "../types/ielts";
+import { fullIeltsTests } from "../data/fullTestsData";
+import { ieltsDatabase } from "../data/ieltsData";
 import { stopAllActiveMedia } from "../utils/audioControl";
 import { VocabinoLogo } from "./LingofiLogo";
 import { CreatorProfileModal } from "./CreatorProfileModal";
@@ -163,7 +165,7 @@ export const Header: React.FC<HeaderProps> = ({
               Promotions
             </motion.button>
 
-            {/* 20 Full IELTS Mock Tests */}
+            {/* Full IELTS Mock Tests */}
             <motion.button
               whileHover={{ scale: 1.04 }}
               whileTap={{ scale: 0.96 }}
@@ -175,7 +177,7 @@ export const Header: React.FC<HeaderProps> = ({
               }`}
             >
               <Layers className="h-4 w-4 text-amber-400" />
-              Full Tests (20)
+              Full Tests ({fullIeltsTests.length})
             </motion.button>
 
             <motion.button
@@ -356,7 +358,7 @@ export const Header: React.FC<HeaderProps> = ({
                     {isMobileMenuOpen ? "Close Hub" : "Menu Hub"}
                   </span>
                   <span className="rounded-full bg-blue-500/30 px-1.5 py-0.2 text-[9px] font-extrabold text-blue-200 border border-blue-400/30">
-                    20 Mocks & Hub
+                    {fullIeltsTests.length} Mocks & Hub
                   </span>
                 </div>
               </motion.button>
@@ -713,7 +715,7 @@ export const Header: React.FC<HeaderProps> = ({
                     <Layers className="h-3.5 w-3.5 text-blue-400" />
                     <span>Mock Exams & Skills Practice</span>
                   </p>
-                  <span className="text-[10px] text-slate-500 font-bold">20 Full Sets</span>
+                  <span className="text-[10px] text-slate-500 font-bold">{fullIeltsTests.length} Full Sets</span>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
@@ -754,7 +756,7 @@ export const Header: React.FC<HeaderProps> = ({
                         <Layers className="h-4 w-4" />
                       </div>
                       <div className="text-left">
-                        <div className="font-extrabold text-white">20 Full Academic Tests</div>
+                        <div className="font-extrabold text-white">{fullIeltsTests.length} Full Academic Tests</div>
                         <div className="text-[10px] text-amber-300 font-semibold">Timed Mock Battery</div>
                       </div>
                     </div>
@@ -779,7 +781,7 @@ export const Header: React.FC<HeaderProps> = ({
                       </div>
                       <div className="text-left">
                         <div>Academic Reading</div>
-                        <div className="text-[10px] text-slate-400">20 Tests • 60 mins each</div>
+                        <div className="text-[10px] text-slate-400">{ieltsDatabase.reading.length} Tests • 60 mins each</div>
                       </div>
                     </div>
                     <span className="text-[11px] text-slate-400 font-mono">40 Qs</span>
@@ -801,7 +803,7 @@ export const Header: React.FC<HeaderProps> = ({
                       </div>
                       <div className="text-left">
                         <div>Listening Lab</div>
-                        <div className="text-[10px] text-slate-400">20 Audio Tests • 40 mins</div>
+                        <div className="text-[10px] text-slate-400">{ieltsDatabase.listening.length} Audio Tests • 40 mins</div>
                       </div>
                     </div>
                     <span className="text-[11px] text-slate-400 font-mono">Sections 1–4</span>
@@ -823,7 +825,7 @@ export const Header: React.FC<HeaderProps> = ({
                       </div>
                       <div className="text-left">
                         <div>Writing AI Grader</div>
-                        <div className="text-[10px] text-slate-400">20 Tests • Task 1 & 2</div>
+                        <div className="text-[10px] text-slate-400">{ieltsDatabase.writing.length} Tests • Task 1 & 2</div>
                       </div>
                     </div>
                     <span className="text-[11px] text-slate-400 font-mono">Instant AI</span>
@@ -845,7 +847,7 @@ export const Header: React.FC<HeaderProps> = ({
                       </div>
                       <div className="text-left">
                         <div>Speaking AI Coach</div>
-                        <div className="text-[10px] text-slate-400">20 Tests • Interactive Mic</div>
+                        <div className="text-[10px] text-slate-400">{ieltsDatabase.speaking.length} Tests • Interactive Mic</div>
                       </div>
                     </div>
                     <span className="text-[11px] text-slate-400 font-mono">Parts 1–3</span>
