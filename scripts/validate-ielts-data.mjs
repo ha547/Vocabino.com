@@ -237,6 +237,26 @@ for (const doc of documents) {
   }
 }
 
+// A topic swap in a shared speaking template can pass exact matching.
+// Compare substantive four-word phrases, ignoring the cue-card directions.
+const cueIndex = new Map();
+const cueSizes = new Map();
+for (const { id, part2 } of database.speaking) {
+  const tokens = words(part2).join(" ").replace(/\byou should say\b|\band explain\b/g, " ").trim().split(/\s+/);
+  const phrases = new Set(tokens.slice(0, -3).map((_, i) => tokens.slice(i, i + 4).join(" ")));
+  const hits = new Map();
+  for (const phrase of phrases) {
+    for (const other of cueIndex.get(phrase) ?? []) hits.set(other, (hits.get(other) ?? 0) + 1);
+    if (!cueIndex.has(phrase)) cueIndex.set(phrase, []);
+    cueIndex.get(phrase).push(id);
+  }
+  for (const [other, count] of hits) {
+    const overlap = count / Math.max(1, Math.min(phrases.size, cueSizes.get(other)));
+    assert(count < 8 || overlap < 0.5, `Speaking ${id}: possible reused cue-card template from Speaking ${other} (${Math.round(overlap * 100)}% overlap).`);
+  }
+  cueSizes.set(id, phrases.size);
+}
+
 const checkReviewedQuestion = (q, source, label) => {
   assert(typeof q.explanation === "string" && q.explanation.trim().length >= 20, `${label}: missing meaningful explanation.`);
   assert(typeof q.evidence === "string" && q.evidence.trim().length >= 12 && source.includes(q.evidence), `${label}: evidence must be an exact excerpt of the relevant text.`);
@@ -244,8 +264,8 @@ const checkReviewedQuestion = (q, source, label) => {
     assert(q.options?.length === 4 && new Set(q.options.map(fingerprint)).size === 4, `${label}: expected four distinct choices.`);
   } else if (q.type === "completion" || q.type === "short") {
     const variants = String(q.answer).split("|").map(fingerprint);
-    const haystack = " " + fingerprint(source) + " ";
-    assert(variants.some(v => v && haystack.includes(" " + v + " ")), `${label}: no answer variant occurs in the relevant text.`);
+    const haystack = " " + fingerprint(q.evidence) + " ";
+    assert(variants.some(v => v && haystack.includes(" " + v + " ")), `${label}: no answer variant occurs in the cited evidence.`);
   }
 };
 for (const mock of newlyAuthored) {
@@ -261,7 +281,14 @@ for (const mock of newlyAuthored) {
     assert(part.part === index + 1, `Listening ${id}: incorrect part numbering.`);
     assert(words(part.script).length >= 400, `Listening ${id} part ${index + 1}: script must contain at least 400 words.`);
     if (index < 3) assert(part.script.includes("[pause]"), `Listening ${id} part ${index + 1}: missing question preview pause.`);
-    part.questions.forEach((q, i) => checkReviewedQuestion(q, part.script, `Listening ${id} part ${index + 1} Q${i + 1}`));
+    let previousStart = -1;
+    part.questions.forEach((q, i) => {
+      const label = `Listening ${id} part ${index + 1} Q${i + 1}`;
+      checkReviewedQuestion(q, part.script, label);
+      const start = part.script.indexOf(q.evidence, previousStart + 1);
+      assert(start > previousStart, `${label}: evidence must follow the preceding question in the script.`);
+      if (start >= 0) previousStart = start;
+    });
   });
   const v = mock.writing.visual;
   const label = `Writing ${id} task 1`;
