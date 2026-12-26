@@ -55,5 +55,24 @@
       "id": 23,
       "title": "IELTS Speaking Test 23 • Making Choices and Recommendations"
     }
+  },
+  {
+    "reading": {
+      "id": 24,
+      "title": "Academic Reading Practice Test 24 • Orchard Heritage, Archival Tracking and Preventive Policy"
+    },
+    "listening": {
+      "id": 24,
+      "title": "IELTS Listening Practice Test 24 • Repair Cafe, River Festival, Captions and Stage Scenery"
+    },
+    "writing": {
+      "id": 24,
+      "title": "IELTS Academic Writing Practice Test 24 • Delivery Patterns and Workplace Training",
+      "task1_type": "table"
+    },
+    "speaking": {
+      "id": 24,
+      "title": "IELTS Speaking Test 24 • Repairing and Caring for Belongings"
+    }
   }
 ]
