@@ -555,7 +555,7 @@
             "type": "completion",
             "q": "Volunteers without a second-day shift should return their ______ after their shift.",
             "answer": "badge",
-            "evidence": "return it to the information desk when you finish",
+            "evidence": "you can keep your volunteer badge overnight. Otherwise, return it to the information desk when you finish.",
             "explanation": "Only second-day volunteers retain the badge overnight."
           }
         ]

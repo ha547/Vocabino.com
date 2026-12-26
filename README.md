@@ -4,13 +4,12 @@ Vocabino is an IELTS Academic preparation platform with focused practice for Rea
 
 ## Published learning catalogue
 
-The base catalogue contains 20 aligned sets per skill, with original expansion mocks maintained as independent files (currently 23 total):
-- 23 Reading practice sets, each with three passages and 40 questions.
-- 23 Listening practice sets, each with four parts and 40 questions.
-- 23 Writing practice sets with distinct Task 1 visuals and Task 2 prompts.
-- 23 Speaking practice sets, each with three interview parts.
-- 23 four-skill practice simulations.
-- 8 original learning guides with worked examples, vocabulary in context and knowledge checks.
+The catalogue combines 20 base mocks with every four-skill mock indexed in `src/data/expansion/catalogue.json`. Run `npm run test:data` to get the verified total. Each mock offers:
+
+- Reading with three passages and 40 questions.
+- Listening with four parts and 40 questions.
+- Academic Writing with a Task 1 visual and a Task 2 prompt.
+- Speaking with three interview parts.
 
 Additional reviewed-format mocks are maintained as separate files in `src/data/expansion/`. Add only aligned, original sets with unique consecutive IDs, regenerate the lightweight catalogue with `node scripts/generate-expansion-catalogue.mjs`, and pass the full quality checks before release. Expansion tests are loaded individually on demand; browse screens are paginated. See `docs/IELTS_PRACTICE_QUALITY.md`.
 
