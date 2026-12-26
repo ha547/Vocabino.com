@@ -112,5 +112,24 @@
       "id": 26,
       "title": "IELTS Speaking Test 26 • Everyday Sounds and Quiet Places"
     }
+  },
+  {
+    "reading": {
+      "id": 27,
+      "title": "Academic Reading Practice Test 27 • Window Displays, Answer Timing and Workplace Efficiency"
+    },
+    "listening": {
+      "id": 27,
+      "title": "IELTS Listening Practice Test 27 • Moving House, Shared Cooking, Paper Models and Cloakrooms"
+    },
+    "writing": {
+      "id": 27,
+      "title": "IELTS Academic Writing Practice Test 27 • Arts Spending and the Working Week",
+      "task1_type": "pie chart"
+    },
+    "speaking": {
+      "id": 27,
+      "title": "IELTS Speaking Test 27 • Objects Made by Hand"
+    }
   }
 ]

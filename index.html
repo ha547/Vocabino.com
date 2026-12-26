@@ -1,6 +1,38 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <script>
+      // Recover once from an inconsistent module response during a release.
+      // Never reload a mounted app or interrupt a learner's work.
+      window.addEventListener("error", function onEntryError(event) {
+        const script = event.target;
+        if (!(script instanceof HTMLScriptElement) || script.type !== "module" ||
+            !script.src || new URL(script.src).origin !== location.origin) return;
+        const showRecovery = () => {
+          const root = document.getElementById("root");
+          if (!root || root.childElementCount) return;
+          const notice = document.createElement("p");
+          notice.textContent = "Vocabino couldn't load the test library. ";
+          const retry = document.createElement("button");
+          retry.type = "button";
+          retry.textContent = "Try again";
+          retry.addEventListener("click", () => location.reload());
+          notice.append(retry);
+          root.append(notice);
+          try {
+            const key = "vocabino-last-load-retry";
+            if (Date.now() - Number(sessionStorage.getItem(key) || 0) < 60000) return;
+            sessionStorage.setItem(key, String(Date.now()));
+            setTimeout(() => {
+              if (root.contains(notice)) location.reload();
+            }, 2500);
+          } catch { /* The manual retry remains available without browser storage. */ }
+        };
+        if (document.readyState === "loading") {
+          document.addEventListener("DOMContentLoaded", showRecovery, { once: true });
+        } else showRecovery();
+      }, true);
+    </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#0f172a" />

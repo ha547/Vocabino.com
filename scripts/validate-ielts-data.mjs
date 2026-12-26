@@ -109,6 +109,7 @@ for (const test of database.listening) {
   assert(Array.isArray(test.parts) && test.parts.length === 4, `Listening ${test.id}: expected four parts.`);
   for (const [partIndex, part] of test.parts.entries()) {
     assert(typeof part.script === "string" && part.script.trim().length > 0, `Listening ${test.id} Part ${partIndex + 1}: missing script.`);
+    assert(part.part === partIndex + 1, `Listening ${test.id}: incorrect part numbering at position ${partIndex + 1}.`);
     const scriptKey = normalize(part.script);
     assert(!listeningScripts.has(scriptKey), `Listening ${test.id} Part ${partIndex + 1}: duplicate script.`);
     listeningScripts.add(scriptKey);
@@ -214,7 +215,7 @@ for (const doc of documents) {
   const set = shingles(doc.text);
   const sample = [...new Set(sampled(set))];
   const matches = new Map();
-  if (doc.id > baseCount) {
+  if (sample.length > 0) {
     for (const key of sample) for (const match of shingleIndex.get(key) ?? []) {
       matches.set(match, (matches.get(match) ?? 0) + 1);
     }
@@ -278,7 +279,6 @@ for (const mock of newlyAuthored) {
     }
   });
   mock.listening.parts.forEach((part, index) => {
-    assert(part.part === index + 1, `Listening ${id}: incorrect part numbering.`);
     assert(words(part.script).length >= 400, `Listening ${id} part ${index + 1}: script must contain at least 400 words.`);
     if (index < 3) assert(part.script.includes("[pause]"), `Listening ${id} part ${index + 1}: missing question preview pause.`);
     let previousStart = -1;
@@ -301,7 +301,7 @@ for (const mock of newlyAuthored) {
   if (v.kind === "map") assert(v.before?.length >= 2 && v.after?.length >= 2, `${label}: incomplete map.`);
   assert(mock.speaking.part2.length >= 100, `Speaking ${id}: incomplete cue card.`);
 }
-console.log(`Expansion: ${newlyAuthored.length} reviewed-format mock(s), ${allPrompts.size} distinct normalised prompts, ${allTexts.size} distinct passages/scripts; new texts screened for extensive lexical reuse.`);
+console.log(`Expansion: ${newlyAuthored.length} reviewed-format mock(s), ${allPrompts.size} distinct normalised prompts, ${allTexts.size} distinct passages/scripts; all texts screened for extensive lexical reuse.`);
 
 const repeatedReadingPrompts = [...promptCounts.values()].filter((count) => count > 1).length;
 console.log(`Reading: ${readingTests.length} curated tests, ${readingTests.reduce((n, item) => n + item.passages.length, 0)} passages, ${readingQuestionCount} questions.`);
