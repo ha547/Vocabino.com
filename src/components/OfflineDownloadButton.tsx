@@ -21,10 +21,11 @@ export const OfflineDownloadButton: React.FC = () => {
 
     return new Promise<any>((resolve, reject) => {
       const channel = new MessageChannel();
-      const timeout = window.setTimeout(() => {
+      const startTimeout = () => window.setTimeout(() => {
         channel.port1.close();
         reject(new Error("Vocabino did not respond. Please refresh the page and try again."));
       }, 120000);
+      let timeout = startTimeout();
 
       channel.port1.onmessage = event => {
         const data = event.data as {
@@ -37,6 +38,9 @@ export const OfflineDownloadButton: React.FC = () => {
         };
 
         if (data.type === "progress") {
+          // Downloads may legitimately last several minutes. Fail only after inactivity.
+          window.clearTimeout(timeout);
+          timeout = startTimeout();
           setProgress({ done: data.done || 0, total: data.total || 0, failed: data.failed || 0 });
           setMessage(`Saving your offline library… ${data.done || 0} of ${data.total || 0}`);
           return;

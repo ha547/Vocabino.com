@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
-import { TestSection, IeltsDatabase, FullIeltsTest } from "./types/ielts";
-import { ieltsDatabase } from "./data/ieltsData";
+import { TestSection, IeltsMock, FullIeltsTest } from "./types/ielts";
+import { ieltsDatabase, loadIeltsMock, singleMockDatabase } from "./data/ieltsData";
 import { loadProgress, resetSectionProgress, ProgressState } from "./utils/storage";
 import { Header, NavTab } from "./components/Header";
 import { Dashboard } from "./components/Dashboard";
@@ -26,6 +26,23 @@ export default function App() {
   const [currentTab, setCurrentTab] = useState<NavTab>("dashboard");
   const [activeTest, setActiveTest] = useState<{ section: TestSection; id: number } | null>(null);
   const [activeFullTest, setActiveFullTest] = useState<FullIeltsTest | null>(null);
+  const [loaded, setLoaded] = useState<{ id: number; mock?: IeltsMock; error?: string } | null>(null);
+  const [retry, setRetry] = useState(0);
+  const selectedMockId = activeFullTest?.id ?? activeTest?.id ?? null;
+  const selectedMock = loaded?.id === selectedMockId ? loaded.mock : undefined;
+  const loadError = loaded?.id === selectedMockId ? loaded.error : undefined;
+
+  useEffect(() => {
+    if (selectedMockId === null) { setLoaded(null); return; }
+    let cancelled = false;
+    setLoaded(null);
+    loadIeltsMock(selectedMockId).then(
+      mock => { if (!cancelled) setLoaded({ id: selectedMockId, mock }); },
+      () => { if (!cancelled) setLoaded({ id: selectedMockId, error: "This test could not be loaded. Check your connection or saved offline library and retry." }); }
+    );
+    return () => { cancelled = true; };
+  }, [selectedMockId, retry]);
+
   const [verificationTrfCode, setVerificationTrfCode] = useState<string>("");
   const [progress, setProgress] = useState<ProgressState>({ completed: {}, attempts: {} });
 
@@ -166,8 +183,8 @@ export default function App() {
 
   const handleNavigateFromContent = (section: TestSection | "fulltests", testId: number) => {
     if (section === "fulltests") {
-      const ft = fullIeltsTests.find(t => t.id === testId) || fullIeltsTests[0];
-      handleSelectFullTest(ft);
+      const ft = fullIeltsTests.find(t => t.id === testId);
+      if (ft) handleSelectFullTest(ft);
     } else {
       handleSelectTest(section, testId);
     }
@@ -242,23 +259,31 @@ export default function App() {
             </span>
           </div>
         )}
-        {activeFullTest ? (
+        {selectedMockId !== null && !selectedMock ? (
+          <div role={loadError ? "alert" : "status"} className="mx-auto max-w-2xl rounded-2xl border border-slate-200 bg-white p-6 text-center text-slate-700">
+            <p className="font-bold">{loadError || `Loading practice test ${selectedMockId}…`}</p>
+            {loadError && <div className="mt-4 flex flex-wrap justify-center gap-3">
+              <button type="button" onClick={() => { setLoaded(null); setRetry(n => n + 1); }} className="rounded-lg bg-blue-900 px-4 py-2 text-sm font-bold text-white">Retry</button>
+              <button type="button" onClick={handleBackToCatalog} className="rounded-lg border px-4 py-2 text-sm font-bold">Back to catalogue</button>
+            </div>}
+          </div>
+        ) : activeFullTest && selectedMock ? (
           // Full IELTS Simulation Runner (All 4 skills + certification)
           <FullTestRunner
             test={activeFullTest}
-            database={ieltsDatabase}
+            database={singleMockDatabase(selectedMock)}
             progress={progress}
             onBack={handleBackToCatalog}
             onComplete={handleRefreshProgress}
             onOpenCertificate={handleTestCompleteAndRedirectToTRF}
             onOpenVerificationPortal={handleOpenVerificationPortal}
           />
-        ) : activeTest ? (
+        ) : activeTest && selectedMock ? (
           // Single Section Runner View
           <div>
             {activeTest.section === "reading" && (
               <ReadingRunner
-                test={ieltsDatabase.reading.find(t => t.id === activeTest.id) || ieltsDatabase.reading[0]}
+                test={selectedMock.reading}
                 onBack={handleBackToCatalog}
                 onComplete={handleTestCompleteAndRedirectToTRF}
               />
@@ -266,7 +291,7 @@ export default function App() {
 
             {activeTest.section === "listening" && (
               <ListeningRunner
-                test={ieltsDatabase.listening.find(t => t.id === activeTest.id) || ieltsDatabase.listening[0]}
+                test={selectedMock.listening}
                 onBack={handleBackToCatalog}
                 onComplete={handleTestCompleteAndRedirectToTRF}
               />
@@ -274,7 +299,7 @@ export default function App() {
 
             {activeTest.section === "writing" && (
               <WritingRunner
-                test={ieltsDatabase.writing.find(t => t.id === activeTest.id) || ieltsDatabase.writing[0]}
+                test={selectedMock.writing}
                 onBack={handleBackToCatalog}
                 onComplete={handleTestCompleteAndRedirectToTRF}
               />
@@ -282,7 +307,7 @@ export default function App() {
 
             {activeTest.section === "speaking" && (
               <SpeakingRunner
-                test={ieltsDatabase.speaking.find(t => t.id === activeTest.id) || ieltsDatabase.speaking[0]}
+                test={selectedMock.speaking}
                 onBack={handleBackToCatalog}
                 onComplete={handleTestCompleteAndRedirectToTRF}
                 onOpenCertificate={handleTestCompleteAndRedirectToTRF}

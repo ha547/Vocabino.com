@@ -12,6 +12,25 @@ export default defineConfig(() => ({
     {
       name: 'vocabino-offline-asset-index',
       generateBundle(_options, bundle) {
+        // Expansion files must be individually lazy, not hidden inside the
+        // initial application bundle. Their chunks must also be in offline-assets.json.
+        const expansionDir = path.resolve(__dirname, 'src/data/expansion');
+        const expectedMocks = readdirSync(expansionDir).filter(name => /^mock-\d{4,}\.json$/.test(name));
+        const mockChunks = new Map<string, string>();
+        for (const [filename, item] of Object.entries(bundle)) {
+          if (item.type !== 'chunk') continue;
+          for (const moduleId of Object.keys(item.modules)) {
+            const match = moduleId.match(/\/src\/data\/expansion\/(mock-\d{4,}\.json)(?:\?.*)?$/);
+            if (!match) continue;
+            if (item.isEntry || !item.isDynamicEntry || mockChunks.has(match[1])) {
+              this.error(`Expansion mock ${match[1]} was not emitted as a standalone dynamic chunk.`);
+            }
+            mockChunks.set(match[1], filename);
+          }
+        }
+        if (expectedMocks.some(name => !mockChunks.has(name)) || new Set(mockChunks.values()).size !== expectedMocks.length) {
+          this.error('Expansion mock files must each have one independent dynamic chunk.');
+        }
         const assets = Object.keys(bundle)
           .filter(fileName => fileName !== 'offline-assets.json')
           .filter(fileName => /\.(js|css|woff2?|ttf|otf|svg|png|jpe?g|webp|ico|mp3|m4a|aac|wav|ogg|oga|flac|mp4|webm)$/i.test(fileName))

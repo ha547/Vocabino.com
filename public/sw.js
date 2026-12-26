@@ -50,8 +50,9 @@ async function inspectOfflineLibrary() {
   if (version !== manifest.version) return { status: "update-available", version: manifest.version, total: manifest.assets.length };
 
   let missing = 0;
-  for (const url of manifest.assets) {
-    if (!(await cache.match(url))) missing += 1;
+  for (let start = 0; start < manifest.assets.length; start += 16) {
+    const matches = await Promise.all(manifest.assets.slice(start, start + 16).map(url => cache.match(url)));
+    missing += matches.filter(value => !value).length;
   }
   return missing
     ? { status: "incomplete", version: manifest.version, total: manifest.assets.length, missing }
@@ -88,17 +89,24 @@ self.addEventListener("message", event => {
 
       let done = 0;
       const failed = [];
-      for (const url of manifest.assets) {
-        try {
-          const assetResponse = await fetch(url, { cache: "reload" });
-          if (!assetResponse.ok || assetResponse.type === "opaque") throw new Error("HTTP " + assetResponse.status);
-          await cache.put(url, assetResponse);
-        } catch (error) {
-          failed.push(url);
-          console.warn("Vocabino could not save offline resource:", url, error);
-        }
-        done += 1;
-        port?.postMessage({ type: "progress", done, total: manifest.assets.length, failed: failed.length });
+      // Bounded concurrent batches preserve responsiveness for large libraries.
+      // Hashed JS/CSS/media assets already cached by a previous pack can be retained.
+      for (let start = 0; start < manifest.assets.length; start += 6) {
+        await Promise.all(manifest.assets.slice(start, start + 6).map(async url => {
+          try {
+            const immutable = url.startsWith("/assets/") && /-[A-Za-z0-9_-]{8,}\.[A-Za-z0-9]+$/.test(url);
+            if (!immutable || !(await cache.match(url))) {
+              const assetResponse = await fetch(url, { cache: "reload" });
+              if (!assetResponse.ok || assetResponse.type === "opaque") throw new Error("HTTP " + assetResponse.status);
+              await cache.put(url, assetResponse);
+            }
+          } catch (error) {
+            failed.push(url);
+            console.warn("Vocabino could not save offline resource:", url, error);
+          }
+          done += 1;
+          port?.postMessage({ type: "progress", done, total: manifest.assets.length, failed: failed.length });
+        }));
       }
 
       if (failed.length) {

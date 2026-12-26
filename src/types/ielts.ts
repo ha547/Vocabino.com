@@ -113,3 +113,15 @@ export interface SpeakingAiAnalysis {
   rawText?: string;
 }
 
+
+/** Metadata used by browse screens; never includes passages, scripts or answers. */
+export type IeltsCatalogue = {
+  reading: Pick<ReadingTest, "id" | "title">[];
+  listening: Pick<ListeningTest, "id" | "title">[];
+  writing: Pick<WritingTest, "id" | "title" | "task1_type">[];
+  speaking: Pick<SpeakingTest, "id" | "title">[];
+};
+
+export type IeltsMock = {
+  [K in keyof IeltsDatabase]: IeltsDatabase[K][number];
+};

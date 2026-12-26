@@ -1,0 +1,795 @@
+{
+  "reading": {
+    "id": 22,
+    "title": "Academic Reading Practice Test 22 • Court Allocation, Historical Recipes and Group Forecasts",
+    "passages": [
+      "When the booking system hides demand\n\nIt is tempting to interpret a fully booked public sports centre as evidence of a shortage of facilities. Every court appears to be occupied; people who attempt to make a reservation are turned away; and a new building may seem the only solution. Yet a reservation represents an intention to attend rather than attendance itself. If the difference between those two quantities is substantial, the allocation of existing space may need attention before additional space is constructed.\n\nImagine the administrators of an indoor recreation centre in the fictional town of Ashwick. Its booking website reported that nearly all courts were reserved between five and eight on weekday evenings. An attendant, however, noticed that on some evenings a number of courts were standing empty. The managers asked the attendants to record actual occupation at fifteen-minute intervals for a month. They distinguished vacant courts from occupied courts that happened to be used by fewer people than the maximum permissible number. Only the former category represented completely unused capacity.\n\nThe initial records revealed a pattern: an hour that was difficult to reserve in advance could be an hour in which several courts remained unused. Most bookings were free to cancel, but the cancellation procedure required a user to log in to an account and find the relevant booking. It was simpler for someone whose plans had changed to ignore the reservation. The managers wondered whether reducing the effort involved in cancellation might free courts for other visitors without penalising people who had legitimate difficulties in attending.\n\nBefore changing the system, they examined the distribution of unused reservations among users. A very small number of people made recurring reservations every week and frequently failed to appear. It would have been easy to identify these individuals as the source of the problem. But the records also contained numerous isolated absences by otherwise reliable visitors. The policy therefore needed to address both habitual non-attendance and accidental failures to cancel. A ban on recurring reservations alone would have left much of the problem untouched.\n\nThe first intervention was an automatic message, sent several hours before a reservation, which included a direct cancellation link. The centre deliberately avoided introducing a financial charge at this stage. Managers feared that a deposit would deter some people from making a booking at all, especially those whose work schedules were unpredictable. The centre also introduced a short waiting list. A person who joined the list could specify the latest time at which they were prepared to receive an offer of a court. This mattered because an offer arriving minutes before a session could be of little use to someone who lived far away.\n\nThe managers were initially pleased to observe more cancellations. But a high cancellation rate was not their goal: it might simply mean that people were making reservations casually and then abandoning them. Their principal indicator was the proportion of available court-hours actually used. They also examined how frequently offers made to the waiting list were accepted. A comparison with the corresponding month in the previous year was considered, but the records from that period did not distinguish attendance from reservations. Instead, the centre retained the new method of observation in order to accumulate data on future seasonal changes.\n\nThere are limits to what even a well-designed booking system can achieve. A person who lives near a centre has an advantage when vacancies become available at short notice, and some teams require considerable time to coordinate their members. A reserve of pre-bookable courts may thus remain desirable alongside a flexible allocation system. The wider lesson is not that unused capacity can always eliminate the need for investment. Rather, organisations need measures that distinguish access, intentions and actual use. Building a second centre to solve a problem of allocation may be expensive; improving allocation when genuine capacity is insufficient may be equally frustrating. Evidence about which problem exists should precede the decision.",
+      "Reading a recipe that was never meant for strangers\n\nA handwritten recipe may look like a convenient record of the food prepared in an earlier period. Compared with an account of a dinner written by a guest, it appears to offer direct instructions: a list of ingredients, a description of a process and perhaps an indication of the finished dish. Yet historical recipes were seldom written for the particular audience that studies them today. They may have been notes addressed to family members, reminders for an experienced professional, or records copied from another manuscript. Their omissions can be as significant as the information they contain.\n\nConsider a hypothetical collection of household manuscripts assembled from a single district. Several recipes direct the cook to mix an ingredient until it has reached the 'usual thickness'. The phrase was evidently meaningful to the intended reader, but provides no quantitative guidance to a modern experimenter. A researcher might try several mixtures and determine which produces a workable result. Selecting the most agreeable version to a modern palate, however, would not establish that this was precisely what the writer intended. Instead, the researcher can record the range of plausible outcomes and specify which assumptions were made.\n\nWords for ingredients pose additional problems. A term that now refers to a narrowly defined commercial product may once have covered several preparations with different properties. Even when the intended ingredient can be identified, a modern substitute might differ in its moisture content or in the way it has been processed. The aim of a reconstruction is not necessarily to reproduce an identical object, which may be impossible. It is to investigate how different materials affect the interpretation of the instructions. The reconstructed dish can therefore function as part of an experiment rather than as the final proof of a historical claim.\n\nEquipment is equally important. Instructions referring to a particular vessel can be interpreted more confidently if similar vessels survive. Their shape may influence how rapidly a liquid evaporates or how evenly a mixture is heated. Yet an object in a museum may rarely have been used for the purposes suggested by a superficial resemblance. An inventory describing the utensils in a particular kitchen can provide another line of evidence. Researchers ideally consult language, physical objects and descriptions of ownership together rather than asking a single source to answer all their questions.\n\nAn important distinction concerns the act of copying. A recipe included in a household manuscript does not automatically demonstrate that the household prepared the dish. Some collections may represent an owner's aspirations, interests or network of acquaintances as much as their ordinary habits. To investigate frequency of preparation, a historian might examine records of ingredient purchases or accounts of meals. Such evidence is rarely complete, and even a recorded purchase cannot establish which particular dish was made. Different sources constrain possible interpretations without necessarily producing a single certain answer.\n\nIn the illustrative project, researchers decide to preserve evidence of every unsuccessful reconstruction. If a mixture separates when prepared with one form of an ingredient but remains stable with another, the unsuccessful version helps reveal which characteristics of the ingredient matter to the process. The result does not prove that the historical household selected the stable version; perhaps a slightly separated mixture was customary. Nevertheless, a written record of the failed trial prevents future researchers from overlooking an important possibility.\n\nPublic demonstrations of reconstructed recipes offer a useful way to communicate these findings. A demonstration may engage an audience more effectively than a reproduction of manuscript pages alone. But presenters must explain which features of a recipe are documented and which are interpretative decisions. An attractive finished dish can make uncertainty seem to disappear, particularly if it is advertised as authentic. The strongest form of interpretation therefore connects the demonstration to the surviving evidence and openly explains its limitations. The objective is not to transport an audience into an unchanged historical kitchen; it is to develop a more careful understanding of what the written instructions can, and cannot, tell us.",
+      "The benefit of keeping estimates apart\n\nAn organisation needing a forecast may ask a group of specialists to agree on a single estimate. Discussion allows individuals to explain their assumptions, exchange information and identify mistakes. Yet there are circumstances in which discussion can undermine the very advantage of collecting several judgements. If participants alter their estimates to resemble the views of others before those initial estimates have been recorded, the resulting agreement may be mistaken for independent support.\n\nThe importance of independence can be understood through a simple illustrative example. Suppose a committee is estimating the number of visitors expected at an event with unfamiliar subject matter. Four members independently inspect different sources of information. One examines ticket sales for earlier events; another considers the capacity of nearby transport; a third hears from prospective participants; and a fourth examines the consequences of a competing event on the same date. Their estimates may vary considerably. If each person makes occasional errors in different directions, combining their estimates can reduce the influence of any particular error.\n\nNow consider what happens when the first committee member announces a figure before the others have calculated theirs. The remaining members may interpret that number as valuable information, even if it was based on evidence they would otherwise consider unhelpful. They might adjust their own figures towards it. The eventual range of estimates becomes narrower, but the original source of the narrowing is unclear. The committee may have learned something genuinely important or it may merely have become more similar in its mistakes. Agreement is informative only when its origins can be understood.\n\nThis does not mean that groups should work in complete isolation. People often possess complementary knowledge, and discussion of assumptions can identify errors that would be difficult for an individual to detect. In the example, the specialist examining transport might not know that a nearby station will be closed during the event. A colleague could provide that missing fact and materially improve the estimate. The useful distinction is between sharing relevant evidence and allowing the early expression of a numerical conclusion to replace independent investigation.\n\nOne procedure designed to retain both benefits begins with a confidential initial estimate accompanied by a short statement of its basis. A facilitator identifies the principal sources of disagreement without disclosing which people made the highest and lowest estimates. The group then discusses the relevant assumptions and each participant provides a revised estimate independently. The final estimate is not obtained simply by choosing the person with the greatest seniority. Instead, the organisation can combine the estimates using a pre-specified rule or explain why a different method is necessary.\n\nThe initial estimates provide a record against which subsequent revisions can be interpreted. In a series of forecast exercises, an analyst might compare whether revisions tended to improve accuracy. This analysis would require observations of the actual outcomes, and the same measure of forecast error would have to be applied consistently. A reduction in disagreement alone would not be evidence that forecasts had improved. A collection of tightly clustered estimates might be considerably less accurate than a wider group whose centre lay near the actual outcome.\n\nThere is also a risk that apparently independent estimates share the same weakness. For example, all committee members may rely ultimately on figures supplied by a single outdated database, even though each has consulted a different report. Combining these estimates cannot eliminate a common source of error. The independence of the people making judgements should not be confused with the independence of the underlying evidence. Investigators therefore need to examine both the process through which an estimate was formed and the information on which it rests.\n\nUltimately, the goal is neither consensus at any price nor a rule that collaboration must be avoided. It is to make judgements more accountable. Recording an initial estimate, disclosing relevant assumptions and evaluating forecasts against results help organisations learn when discussion is beneficial and when it merely spreads a mistake. A forecast is not made more trustworthy by the number of people who endorse it if their endorsements all derive from the same unsupported judgement."
+    ],
+    "questions": [
+      {
+        "type": "tfng",
+        "q": "A full reservation schedule necessarily means that every court is in actual use.",
+        "answer": "FALSE",
+        "evidence": "a reservation represents an intention to attend rather than attendance itself",
+        "explanation": "Reservations do not guarantee attendance."
+      },
+      {
+        "type": "completion",
+        "q": "For one month the Ashwick attendants recorded actual ______ at regular intervals. Use ONE WORD.",
+        "answer": "occupation",
+        "evidence": "record actual occupation at fifteen-minute intervals",
+        "explanation": "The attendants observed actual use."
+      },
+      {
+        "type": "mcq",
+        "q": "Which category did the attendants classify as completely unused capacity?",
+        "options": [
+          "Courts with fewer than the maximum number of players",
+          "Courts booked for team sports rather than individual games",
+          "Courts that had no users at all",
+          "Courts in use outside the busiest period"
+        ],
+        "answer": 2,
+        "evidence": "Only the former category represented completely unused capacity.",
+        "explanation": "Only vacant courts, not partly occupied ones, counted as entirely unused."
+      },
+      {
+        "type": "tfng",
+        "q": "The earlier website required users to carry out several steps to cancel a reservation.",
+        "answer": "TRUE",
+        "evidence": "required a user to log in to an account and find the relevant booking",
+        "explanation": "Cancellation required login and locating the reservation."
+      },
+      {
+        "type": "completion",
+        "q": "The managers investigated whether reducing the effort needed for ______ would make courts available. Use ONE WORD.",
+        "answer": "cancellation",
+        "evidence": "reducing the effort involved in cancellation might free courts",
+        "explanation": "A simpler cancellation process could release reservations."
+      },
+      {
+        "type": "mcq",
+        "q": "What did the managers learn from examining the distribution of absences?",
+        "options": [
+          "All failures to attend arose from recurring reservations.",
+          "The problem included both repeated and occasional non-attendance.",
+          "People who booked once were less reliable than regular visitors.",
+          "The centre had already banned unreliable users."
+        ],
+        "answer": 1,
+        "evidence": "numerous isolated absences by otherwise reliable visitors",
+        "explanation": "Regular non-attendance was only one component."
+      },
+      {
+        "type": "tfng",
+        "q": "The centre's managers concluded that banning recurring reservations would solve the whole problem.",
+        "answer": "FALSE",
+        "evidence": "A ban on recurring reservations alone would have left much of the problem untouched.",
+        "explanation": "Other occasional absences would remain."
+      },
+      {
+        "type": "completion",
+        "q": "The automatic reminder contained a direct cancellation ______. Use ONE WORD.",
+        "answer": "link",
+        "evidence": "included a direct cancellation link",
+        "explanation": "The link reduced the work necessary to cancel."
+      },
+      {
+        "type": "mcq",
+        "q": "Why did the centre not introduce a deposit initially?",
+        "options": [
+          "It feared reducing access for people unable to predict their schedules.",
+          "The legal ownership of the courts was uncertain.",
+          "The attendants could not observe court use.",
+          "Most existing customers had paid for a yearly pass."
+        ],
+        "answer": 0,
+        "evidence": "Managers feared that a deposit would deter some people from making a booking at all",
+        "explanation": "An additional cost could discourage booking, particularly for people with irregular hours."
+      },
+      {
+        "type": "completion",
+        "q": "People wanting to receive an offer for a newly vacant court could join the ______. Use NO MORE THAN TWO WORDS.",
+        "answer": "waiting list",
+        "evidence": "The centre also introduced a short waiting list.",
+        "explanation": "The list enabled users to request a vacancy."
+      },
+      {
+        "type": "tfng",
+        "q": "Participants on the list had to accept a court offer regardless of how late it arrived.",
+        "answer": "FALSE",
+        "evidence": "could specify the latest time at which they were prepared to receive an offer of a court",
+        "explanation": "They could choose a time limit."
+      },
+      {
+        "type": "completion",
+        "q": "The main measure of improvement was the proportion of available court-hours actually ______. Use ONE WORD.",
+        "answer": "used",
+        "evidence": "Their principal indicator was the proportion of available court-hours actually used.",
+        "explanation": "Actual usage, not cancellation totals, was the central measure."
+      },
+      {
+        "type": "tfng",
+        "q": "The centre asked participants to complete a questionnaire about their household incomes.",
+        "answer": "NOT GIVEN",
+        "evidence": "the centre retained the new method of observation",
+        "explanation": "The described measures do not include income questionnaires."
+      },
+      {
+        "type": "mcq",
+        "q": "Which statement best expresses the main conclusion of the passage?",
+        "options": [
+          "All public courts should be allocated at short notice.",
+          "Improved allocation should replace building investment in every circumstance.",
+          "It is impossible to estimate true demand using observed use.",
+          "Actual attendance should inform decisions about whether existing facilities are insufficient."
+        ],
+        "answer": 3,
+        "evidence": "Evidence about which problem exists should precede the decision.",
+        "explanation": "Investment decisions require evidence distinguishing allocation problems from genuinely insufficient capacity."
+      },
+      {
+        "type": "mcq",
+        "q": "What distinguishes the intended readers of old recipes from many modern researchers?",
+        "options": [
+          "They could rely on knowledge the writer did not need to state explicitly.",
+          "They expected every recipe to give metric measurements.",
+          "They read only descriptions written by dinner guests.",
+          "They had access to complete records of food purchases."
+        ],
+        "answer": 0,
+        "evidence": "They may have been notes addressed to family members, reminders for an experienced professional",
+        "explanation": "Original readers could share implicit practical knowledge."
+      },
+      {
+        "type": "tfng",
+        "q": "The expression 'usual thickness' in the illustrative manuscripts specifies a precise numerical measurement.",
+        "answer": "FALSE",
+        "evidence": "provides no quantitative guidance to a modern experimenter",
+        "explanation": "The term is qualitative and context-dependent."
+      },
+      {
+        "type": "completion",
+        "q": "Choosing the version most agreeable to the modern ______ does not establish the original intention. Use ONE WORD.",
+        "answer": "palate",
+        "evidence": "Selecting the most agreeable version to a modern palate",
+        "explanation": "Contemporary preferences cannot prove historical intentions."
+      },
+      {
+        "type": "mcq",
+        "q": "Why might identifying an ingredient by name still be insufficient?",
+        "options": [
+          "Historical writers invariably used invented names.",
+          "The name itself fixes the exact original preparation method.",
+          "Modern products with the same name may differ in relevant properties.",
+          "Most historical ingredients were never used for cooking."
+        ],
+        "answer": 2,
+        "evidence": "a modern substitute might differ in its moisture content or in the way it has been processed",
+        "explanation": "Material differences affect the experimental result."
+      },
+      {
+        "type": "tfng",
+        "q": "The author regards a reconstructed dish as potentially useful experimental evidence rather than definitive proof.",
+        "answer": "TRUE",
+        "evidence": "function as part of an experiment rather than as the final proof",
+        "explanation": "Reconstruction supports inquiry but does not settle uncertainty."
+      },
+      {
+        "type": "completion",
+        "q": "The ______ of a vessel may affect the speed at which liquid evaporates. Use ONE WORD.",
+        "answer": "shape",
+        "evidence": "Their shape may influence how rapidly a liquid evaporates",
+        "explanation": "Vessel geometry influences the process."
+      },
+      {
+        "type": "completion",
+        "q": "An ______ describing kitchen utensils may support the identification of equipment. Use ONE WORD.",
+        "answer": "inventory",
+        "evidence": "An inventory describing the utensils in a particular kitchen",
+        "explanation": "A list of possessions provides supporting evidence."
+      },
+      {
+        "type": "mcq",
+        "q": "What is the author warning against when discussing recipes copied into manuscripts?",
+        "options": [
+          "Assuming copies were always made by professional cooks",
+          "Assuming households necessarily prepared every recorded dish",
+          "Using any records of ingredient purchases",
+          "Examining recipes that do not specify quantities"
+        ],
+        "answer": 1,
+        "evidence": "does not automatically demonstrate that the household prepared the dish",
+        "explanation": "Recorded recipes may reflect interest rather than use."
+      },
+      {
+        "type": "tfng",
+        "q": "The project establishes the exact price of the vessels mentioned in every manuscript.",
+        "answer": "NOT GIVEN",
+        "evidence": "An inventory describing the utensils in a particular kitchen can provide another line of evidence.",
+        "explanation": "No exact purchase prices are specified."
+      },
+      {
+        "type": "tfng",
+        "q": "The recording of a purchased ingredient proves which meal was prepared from it.",
+        "answer": "FALSE",
+        "evidence": "even a recorded purchase cannot establish which particular dish was made",
+        "explanation": "Purchase records cannot identify the particular dish with certainty."
+      },
+      {
+        "type": "completion",
+        "q": "The experimental records deliberately include every ______ reconstruction. Use ONE WORD.",
+        "answer": "unsuccessful",
+        "evidence": "preserve evidence of every unsuccessful reconstruction",
+        "explanation": "Negative trials preserve evidence."
+      },
+      {
+        "type": "mcq",
+        "q": "What does a mixture separating during a trial reveal most directly?",
+        "options": [
+          "The historical owner must have preferred an unstable mixture.",
+          "The original manuscript was copied incorrectly.",
+          "All versions of the recipe should be removed from the collection.",
+          "A property of the selected ingredient may matter to the outcome."
+        ],
+        "answer": 3,
+        "evidence": "helps reveal which characteristics of the ingredient matter to the process",
+        "explanation": "The experimental result helps identify relevant material characteristics."
+      },
+      {
+        "type": "tfng",
+        "q": "Public presentations should distinguish documented details from decisions made by the demonstrator.",
+        "answer": "TRUE",
+        "evidence": "presenters must explain which features of a recipe are documented and which are interpretative decisions",
+        "explanation": "Transparency helps communicate uncertainty."
+      },
+      {
+        "type": "mcq",
+        "q": "Which principle best summarises the passage?",
+        "options": [
+          "Historical food can be reliably reproduced by following the original words exactly.",
+          "Recipe reconstruction is useful when competing interpretations and uncertainties are made explicit.",
+          "Modern tastes should determine the most probable original recipe.",
+          "Only complete purchase records can provide reliable historical information."
+        ],
+        "answer": 1,
+        "evidence": "connects the demonstration to the surviving evidence and openly explains its limitations",
+        "explanation": "Reconstruction contributes evidence if its assumptions and limits are explicit."
+      },
+      {
+        "type": "mcq",
+        "q": "What potential disadvantage of group discussion is identified at the beginning of the passage?",
+        "options": [
+          "It prevents participants from stating any assumptions.",
+          "It can make similar estimates appear independently supported.",
+          "It inevitably produces a wider range of numerical answers.",
+          "It makes specialised knowledge impossible to share."
+        ],
+        "answer": 1,
+        "evidence": "the resulting agreement may be mistaken for independent support",
+        "explanation": "Early convergence can be confused with independent corroboration."
+      },
+      {
+        "type": "tfng",
+        "q": "Combining estimates may reduce error when individuals make mistakes in different directions.",
+        "answer": "TRUE",
+        "evidence": "If each person makes occasional errors in different directions, combining their estimates can reduce the influence of any particular error.",
+        "explanation": "Differently directed errors can partially offset."
+      },
+      {
+        "type": "completion",
+        "q": "One committee member examines the consequences of a ______ event scheduled for the same date. Use ONE WORD.",
+        "answer": "competing",
+        "evidence": "examines the consequences of a competing event on the same date",
+        "explanation": "The member considers competition for visitors."
+      },
+      {
+        "type": "mcq",
+        "q": "Why does a narrower range of estimates after the first figure has been announced require careful interpretation?",
+        "options": [
+          "It proves that the first estimate was always inaccurate.",
+          "It demonstrates that the committee members used exactly the same report.",
+          "It could arise from either useful new information or shared mistakes.",
+          "It means there is no longer enough evidence to calculate an estimate."
+        ],
+        "answer": 2,
+        "evidence": "The committee may have learned something genuinely important or it may merely have become more similar in its mistakes.",
+        "explanation": "Convergence may reflect learning or social influence."
+      },
+      {
+        "type": "tfng",
+        "q": "The author recommends that specialists never exchange relevant facts with one another.",
+        "answer": "FALSE",
+        "evidence": "discussion of assumptions can identify errors that would be difficult for an individual to detect.",
+        "explanation": "Sharing relevant evidence can be valuable."
+      },
+      {
+        "type": "completion",
+        "q": "An unexpected closure of a nearby ______ illustrates the sort of missing fact that could be exchanged. Use ONE WORD.",
+        "answer": "station",
+        "evidence": "a nearby station will be closed during the event",
+        "explanation": "A closure could change the transport-based estimate."
+      },
+      {
+        "type": "completion",
+        "q": "In the procedure described, a ______ summarises the main areas of disagreement. Use ONE WORD.",
+        "answer": "facilitator",
+        "evidence": "A facilitator identifies the principal sources of disagreement",
+        "explanation": "The facilitator identifies disagreements."
+      },
+      {
+        "type": "tfng",
+        "q": "The proposed first-stage estimates are disclosed together with the names of the participants who made the extreme predictions.",
+        "answer": "FALSE",
+        "evidence": "without disclosing which people made the highest and lowest estimates",
+        "explanation": "The procedure hides identities associated with extreme estimates."
+      },
+      {
+        "type": "mcq",
+        "q": "What data are required to determine whether revisions improve forecast accuracy?",
+        "options": [
+          "The participants' professional grades alone",
+          "The extent to which they agree after discussion",
+          "The number of documents examined",
+          "Observed actual outcomes and a consistent error measure"
+        ],
+        "answer": 3,
+        "evidence": "observations of the actual outcomes, and the same measure of forecast error would have to be applied consistently",
+        "explanation": "Forecasts must be compared with actual results using a consistent measure."
+      },
+      {
+        "type": "tfng",
+        "q": "The passage gives the percentage improvement achieved in an implemented trial of the confidential estimation method.",
+        "answer": "NOT GIVEN",
+        "evidence": "In a series of forecast exercises, an analyst might compare whether revisions tended to improve accuracy.",
+        "explanation": "The method is described hypothetically and no measured improvement is reported."
+      },
+      {
+        "type": "completion",
+        "q": "Apparently diverse reports may ultimately depend on the same outdated ______. Use ONE WORD.",
+        "answer": "database",
+        "evidence": "figures supplied by a single outdated database",
+        "explanation": "Shared underlying data can generate correlated errors."
+      },
+      {
+        "type": "mcq",
+        "q": "Which approach does the author ultimately support?",
+        "options": [
+          "Preserving independent initial judgements while sharing evidence and evaluating results.",
+          "Requiring senior specialists to set the initial figure for every committee.",
+          "Preventing communication until the final forecast has been published.",
+          "Measuring the quality of a forecast solely by the degree of agreement."
+        ],
+        "answer": 0,
+        "evidence": "Recording an initial estimate, disclosing relevant assumptions and evaluating forecasts against results",
+        "explanation": "The method combines independent records, collaboration and outcome evaluation."
+      }
+    ]
+  },
+  "listening": {
+    "id": 22,
+    "title": "IELTS Listening Practice Test 22 • Rehearsal, Exhibitions and Product Research",
+    "parts": [
+      {
+        "part": 1,
+        "script": "Officer: Hello, Eastbank Music Rooms. What can I do for you?\n\nCustomer: Hi, my name is Alex Turner. I'm hoping to book somewhere to rehearse with a small group next month. We used to practise in my friend's garage, but the neighbours have understandably asked us to find another place.\n\nOfficer: We're a rehearsal centre rather than a music school, so that should be fine. How many people will need to use the room?\n\nCustomer: Usually six, although one of our original members has moved away. There's a seventh person who occasionally comes to listen, but for this booking it will just be the six of us.\n\nOfficer: In that case, the Linden room would be suitable. The smaller rooms accommodate four performers, and the biggest one is mainly used by choirs. Do you want to book a whole evening or just a session?\n\nCustomer: We're looking at two hours, beginning at half past six if possible.\n\nOfficer: Let me check. That time is available on Tuesday the ninth, but I can see that you mentioned the eleventh in your online enquiry.\n\nCustomer: Thursday the eleventh is definitely the day. What time can we have instead?\n\nOfficer: The Linden room is free from seven fifteen until nine fifteen. It's the same hourly rate as the earlier session.\n\nCustomer: Fine. I'm happy with seven fifteen. What's the total charge for the room?\n\nOfficer: For two hours on a weekday evening, thirty-six pounds. The earlier rate of thirty pounds is only for afternoon bookings. There is no booking fee, though we ask that you return the key before leaving.\n\nCustomer: That's quite reasonable.\n\n[pause]\n\nOfficer: You'll need to enter by the side door on Willow Lane, as the street entrance is locked in the evenings. The reception desk is just inside.\n\nCustomer: The email on our leaflet mentioned that you supply a few items. Do we need to bring everything ourselves?\n\nOfficer: Chairs are provided, as are the music stands. There is a piano in the room but there isn't a drum kit. If you need one, there is another building where you can rent it separately, although we can't guarantee availability.\n\nCustomer: We're bringing our own drums. Is there a parking area where we can unload?\n\nOfficer: The space at the rear of the building is for unloading only. Once you've carried your instruments inside, move your vehicle to the public car park beside the pharmacy. It's free after six.\n\nCustomer: Great. Our singer has asthma, and I was wondering if there are any windows.\n\nOfficer: There are windows, but they have to remain closed while music is being played. The room has a mechanical ventilation system. If anyone is uncomfortable, tell the attendant.\n\nCustomer: What if we have to cancel?\n\nOfficer: Please do so at least forty-eight hours before the beginning of your booking to receive a full refund. For cancellations after that, contact us, but we cannot guarantee a refund.\n\nCustomer: How do we identify the reservation when we arrive?\n\nOfficer: The reference will be M R seven two six. I'll email it to you shortly. And finally, please note that no food is permitted in the room, but bottles of drinking water are fine.\n\nCustomer: Thank you for explaining. We'll see you on the eleventh.",
+        "questions": [
+          {
+            "type": "completion",
+            "q": "Number of performers booked to use the rehearsal room: ______.",
+            "answer": "six | 6",
+            "evidence": "for this booking it will just be the six of us",
+            "explanation": "The occasional visitor is not attending."
+          },
+          {
+            "type": "completion",
+            "q": "Name of the room reserved for the group: ______.",
+            "answer": "Linden",
+            "evidence": "the Linden room would be suitable",
+            "explanation": "Linden fits the number of performers."
+          },
+          {
+            "type": "completion",
+            "q": "Agreed rehearsal date: Thursday the ______.",
+            "answer": "eleventh | 11 | 11th",
+            "evidence": "Thursday the eleventh is definitely the day.",
+            "explanation": "Tuesday was not acceptable."
+          },
+          {
+            "type": "completion",
+            "q": "Session start time (p.m.): ______.",
+            "answer": "7:15 | seven fifteen",
+            "evidence": "Fine. I'm happy with seven fifteen.",
+            "explanation": "Alex accepts the later slot."
+          },
+          {
+            "type": "completion",
+            "q": "Total room charge in pounds: ______.",
+            "answer": "36 | thirty-six",
+            "evidence": "For two hours on a weekday evening, thirty-six pounds.",
+            "explanation": "The cheaper rate applies to afternoons."
+          },
+          {
+            "type": "completion",
+            "q": "Street used for the evening entrance: ______.",
+            "answer": "Willow Lane",
+            "evidence": "enter by the side door on Willow Lane",
+            "explanation": "The main street entrance is locked."
+          },
+          {
+            "type": "completion",
+            "q": "An item provided alongside chairs: ______.",
+            "answer": "music stands",
+            "evidence": "Chairs are provided, as are the music stands.",
+            "explanation": "The group doesn't need to bring stands."
+          },
+          {
+            "type": "completion",
+            "q": "The public car park is beside the ______.",
+            "answer": "pharmacy",
+            "evidence": "the public car park beside the pharmacy",
+            "explanation": "The space at the rear is for unloading only."
+          },
+          {
+            "type": "completion",
+            "q": "Minimum notice for a guaranteed full refund: ______ hours.",
+            "answer": "forty-eight | 48",
+            "evidence": "Please do so at least forty-eight hours before the beginning of your booking",
+            "explanation": "Forty-eight hours' notice qualifies."
+          },
+          {
+            "type": "completion",
+            "q": "Booking reference: ______.",
+            "answer": "M R seven two six | MR726 | M R 7 2 6 | mr seven two six",
+            "evidence": "The reference will be M R seven two six.",
+            "explanation": "The reference is spelled out."
+          }
+        ]
+      },
+      {
+        "part": 2,
+        "script": "Speaker: Welcome to the opening week of the Hazelford Travelling Exhibition. I'm here to explain how the exhibition operates, particularly for people visiting it with organised groups. We display objects and contemporary designs connected with the history of everyday clothing. The exhibition will be installed at three different venues over the summer, so you may find that some information in an earlier leaflet refers to a completely different building. Make sure that you use the information sheet marked Hazelford.\n\nIf you're arriving with a group, there's no need to queue at the desk used by individual visitors. A member of staff will meet the leader in the entrance hall once everyone has arrived. The leader should bring a list showing only the total number of adults and children. We don't require the names of individual group members.\n\nThe exhibition is arranged by theme rather than date. On the ground floor, the first room explores the development of pockets and the ways people have carried small possessions. In the second room, we look at how work affects the design of clothing. The exhibition originally included a separate display on decorations used for ceremonies, but that material has been moved upstairs because the ground-floor cabinets were unsuitable.\n\nPeople often ask whether visitors can handle any of the exhibits. The older garments behind glass must not be touched. In the third room, however, there are several examples of fabric produced specifically for this exhibition. These are attached to an accessible table so that visitors can compare their textures.\n\n[pause]\n\nSpeaker: Another important feature is the demonstration area. There will normally be a short demonstration at half past ten and another at half past two. If your group is coming on Friday, the morning session will be at eleven instead because a technician is arriving to inspect the equipment. The afternoon session will take place as usual. No reservation is necessary.\n\nNow I'd like to mention two activities which are optional. Children are given a small card with a question on it as they enter. At the end of the visit they can exchange their completed card for a printed bookmark. This activity doesn't depend on purchasing anything from the shop, and it is available to children visiting with families as well as school groups.\n\nFor older visitors, there's also a short interview project. We're inviting people to describe a practical feature of an item of clothing they remember wearing. The project isn't concerned with whether the item was fashionable. We're interested in how it was used. If you wish to participate, ask the staff member at the information table about making a recording. The process usually takes five to ten minutes. Nobody is required to share a personal name.\n\nA few building arrangements are worth noting. The lift serves all exhibition rooms, including the upstairs display. There is a quiet room beside the lift on the first floor for anyone who needs a break. We currently have no café in the building, but visitors may bring a packed lunch and use the enclosed garden. Please take your own rubbish away.\n\nFinally, the exhibition closes at five o'clock and the last admission is at four fifteen. The shop will remain open until quarter past five for those who are already inside. Entrance to the exhibition is free, and we hope that the different activities will allow every visitor to find something relevant to their own experience.",
+        "questions": [
+          {
+            "type": "mcq",
+            "q": "What does the speaker advise because the exhibition moves between venues?",
+            "options": [
+              "Use only the information sheet for the current venue.",
+              "Bring the previous venue's entry pass.",
+              "Book admission for all three locations together.",
+              "Visit the displays in their original setting."
+            ],
+            "answer": 0,
+            "evidence": "Make sure that you use the information sheet marked Hazelford.",
+            "explanation": "Older information sheets may refer to other venues."
+          },
+          {
+            "type": "completion",
+            "q": "Group leaders should report the total number of adults and ______.",
+            "answer": "children",
+            "evidence": "total number of adults and children",
+            "explanation": "Individual names are unnecessary."
+          },
+          {
+            "type": "mcq",
+            "q": "How is the Hazelford exhibition organised?",
+            "options": [
+              "By the age of the garments",
+              "By the owners' occupations only",
+              "By thematic subject rather than chronology",
+              "By the countries in which items were manufactured"
+            ],
+            "answer": 2,
+            "evidence": "The exhibition is arranged by theme rather than date.",
+            "explanation": "Themes determine the order."
+          },
+          {
+            "type": "completion",
+            "q": "Objects relating to decoration for ______ have been transferred upstairs.",
+            "answer": "ceremonies",
+            "evidence": "decorations used for ceremonies, but that material has been moved upstairs",
+            "explanation": "Cabinet suitability led to the move."
+          },
+          {
+            "type": "mcq",
+            "q": "Which objects may visitors touch?",
+            "options": [
+              "Older garments removed from the glass cabinets",
+              "New fabrics produced for the exhibition",
+              "Any object in the ground-floor rooms",
+              "Clothing from the upstairs ceremony display"
+            ],
+            "answer": 1,
+            "evidence": "examples of fabric produced specifically for this exhibition",
+            "explanation": "Only specially produced samples are provided for handling."
+          },
+          {
+            "type": "completion",
+            "q": "On Friday the morning demonstration begins at ______.",
+            "answer": "eleven | 11 | 11:00",
+            "evidence": "the morning session will be at eleven instead",
+            "explanation": "The normal half-past-ten slot is moved."
+          },
+          {
+            "type": "completion",
+            "q": "Children receive a printed ______ for completing the activity card.",
+            "answer": "bookmark",
+            "evidence": "exchange their completed card for a printed bookmark",
+            "explanation": "The activity reward is free."
+          },
+          {
+            "type": "mcq",
+            "q": "What aspect of clothing is the interview project interested in?",
+            "options": [
+              "Whether its owner bought it at a discount",
+              "Which fashionable designers made it",
+              "The person's most expensive clothing",
+              "How it was used in practice"
+            ],
+            "answer": 3,
+            "evidence": "We're interested in how it was used.",
+            "explanation": "The project focuses on practical design rather than fashion."
+          },
+          {
+            "type": "completion",
+            "q": "People wishing for a rest can find a quiet room beside the ______.",
+            "answer": "lift",
+            "evidence": "There is a quiet room beside the lift",
+            "explanation": "The room is on the first floor."
+          },
+          {
+            "type": "completion",
+            "q": "Visitors may eat their own lunch in the enclosed ______.",
+            "answer": "garden",
+            "evidence": "bring a packed lunch and use the enclosed garden",
+            "explanation": "There is no indoor café."
+          }
+        ]
+      },
+      {
+        "part": 3,
+        "script": "Lucy: We should go over our fieldwork before the meeting. I thought our project on the campus information boards would be straightforward, but we're having trouble comparing the printed notices with the electronic screens.\n\nBen: The problem is that we started by counting the notices displayed, rather than recording whether students actually read them. That doesn't answer our research question about how useful the notices are.\n\nLucy: True. Our initial question was which format communicates information more successfully, but we haven't decided what successful communication means.\n\nTutor: Come in, both of you. I saw that you have already made a few visits to the reception building. What do you have so far?\n\nLucy: We counted the people who passed a screen and the ones who stopped in front of it. But it's possible to look at a printed notice while you walk past without stopping. The measures aren't equivalent.\n\nTutor: Exactly. It might be better to ask participants whether they can recall a piece of information they have just seen. You could choose one message and present versions of the same message in both formats. Then you would be comparing format rather than content.\n\nBen: I see. That means we shouldn't use different announcements just because they're already available. We could produce a notice giving details of a fictional meeting to avoid interfering with real events.\n\nTutor: Good idea. Don't tell participants that the meeting is real, though. Explain that they will be shown a sample announcement as part of a small study.\n\nLucy: Should we let them choose the format they prefer?\n\nTutor: If participants choose the format, differences in their responses might be caused by their existing preferences. Try assigning the format by chance instead.\n\n[pause]\n\nBen: We could prepare cards saying either printed or electronic and ask each person to pick one. Do you think it's important to control the distance between the participant and the notice?\n\nTutor: Yes, that's a sensible condition to keep constant.\n\nTutor: Now let's discuss the questions you intend to ask after they have seen the announcement.\n\nLucy: We were thinking of asking them whether they remembered the date, place and time. Each of those can be scored as correct or not.\n\nBen: We could also ask them whether the information was clear, using a scale from one to five.\n\nTutor: That's fine, but keep the clarity rating separate from the recall score. A participant might think the announcement was very clear while remembering only some of the information.\n\nLucy: We've only got time to recruit about thirty participants altogether. Would that be enough to establish that one format is better?\n\nTutor: It would be enough for a small exploratory project, but you should be cautious about broad conclusions. In your report, explain the limited sample size and the particular notice you used.\n\nBen: We have been told the report needs a visual representation of the findings. I thought a line graph could show the average recall for the two formats.\n\nTutor: A line graph is more suitable for a series of ordered measurements, perhaps over time. You have two separate categories. A bar chart will make the comparison clearer. You can include a separate chart for the clarity ratings.\n\nLucy: Great. We've already got the instructions prepared, but we need to make the cards. We'll try the procedure with two volunteers before recruiting everybody else.\n\nTutor: Excellent. That trial may reveal practical issues you haven't anticipated. Please send me the revised instructions on Monday, and bring the revised questionnaire when we meet on Wednesday.\n\nBen: We'll do that. Thanks for your help.",
+        "questions": [
+          {
+            "type": "mcq",
+            "q": "What did the students realise was wrong with their first method?",
+            "options": [
+              "It counted all electronic screens as printed notices.",
+              "It measured displays rather than whether messages were understood.",
+              "It excluded the reception building completely.",
+              "It involved too many different student volunteers."
+            ],
+            "answer": 1,
+            "evidence": "we started by counting the notices displayed, rather than recording whether students actually read them",
+            "explanation": "The initial count didn't assess successful communication."
+          },
+          {
+            "type": "mcq",
+            "q": "Why does Lucy say stopping in front of a display is not comparable?",
+            "options": [
+              "Some notices can be read without a person stopping.",
+              "The electronic screens only switch on at certain times.",
+              "Printed notices cannot display dates or meeting places.",
+              "The number of screens at reception is unknown."
+            ],
+            "answer": 0,
+            "evidence": "it's possible to look at a printed notice while you walk past without stopping",
+            "explanation": "Stopping is not equivalent to reading across media."
+          },
+          {
+            "type": "completion",
+            "q": "The tutor suggests using the same ______ in both presentation formats.",
+            "answer": "message",
+            "evidence": "present versions of the same message in both formats",
+            "explanation": "That controls the informational content."
+          },
+          {
+            "type": "completion",
+            "q": "The students propose designing a notice about a fictional ______.",
+            "answer": "meeting",
+            "evidence": "giving details of a fictional meeting",
+            "explanation": "A simulated event avoids interference with real activities."
+          },
+          {
+            "type": "mcq",
+            "q": "Why are participants assigned to a format randomly?",
+            "options": [
+              "To ensure all participants read both versions",
+              "To reduce the influence of previous format preferences",
+              "To avoid asking participants for a clarity rating",
+              "To increase the available screen sizes"
+            ],
+            "answer": 1,
+            "evidence": "differences in their responses might be caused by their existing preferences",
+            "explanation": "Random assignment helps reduce self-selection effects."
+          },
+          {
+            "type": "completion",
+            "q": "They agree to keep the viewing ______ consistent.",
+            "answer": "distance",
+            "evidence": "control the distance between the participant and the notice",
+            "explanation": "Equal viewing distance controls a potential confound."
+          },
+          {
+            "type": "mcq",
+            "q": "Why should the clarity rating be reported separately from recall?",
+            "options": [
+              "Participants cannot rate any form of written communication.",
+              "Recall measures the participant's personal preferences only.",
+              "The rating scale describes the length of the notice.",
+              "A message perceived as clear may nevertheless be remembered incompletely."
+            ],
+            "answer": 3,
+            "evidence": "A participant might think the announcement was very clear while remembering only some of the information.",
+            "explanation": "Clarity and recall are distinct outcomes."
+          },
+          {
+            "type": "completion",
+            "q": "In the report, the students must acknowledge the limited ______ size.",
+            "answer": "sample",
+            "evidence": "explain the limited sample size",
+            "explanation": "Thirty participants provide only exploratory evidence."
+          },
+          {
+            "type": "completion",
+            "q": "The tutor recommends a ______ chart rather than a line graph.",
+            "answer": "bar",
+            "evidence": "A bar chart will make the comparison clearer.",
+            "explanation": "The data compare two categories."
+          },
+          {
+            "type": "completion",
+            "q": "Deadline for emailing the revised instructions: ______.",
+            "answer": "Monday",
+            "evidence": "Please send me the revised instructions on Monday",
+            "explanation": "The revised questionnaire is due at the Wednesday meeting."
+          }
+        ]
+      },
+      {
+        "part": 4,
+        "script": "Lecturer: Today I want to discuss an issue in the design of household products: how designers can learn from the difficulties that occur after a product has reached its users. During the initial stages of development, the product exists as a description and perhaps as a model. The people producing it usually know exactly what it is intended to do. A person encountering it for the first time may not have that prior knowledge. A product that appears simple to its designer can therefore be surprisingly difficult to operate.\n\nFor our purposes, imagine a company planning to improve a countertop appliance. Staff have identified one button that users occasionally press when intending to perform a different operation. One response might be to add a longer label explaining what the button does. But before deciding on a solution, the company needs to discover how the error arises. The problem may not be that users have failed to read the label. The button might resemble a more familiar control on another device. Or the position of the button might lead someone to expect it to have a particular function.\n\nAn initial investigation could begin with observation. Test participants could be asked to carry out a common operation using a non-functional model. The researcher might record where the participants first look and which control they choose, rather than immediately explaining the correct procedure. A non-functional model is especially useful when testing an action that would otherwise have an undesirable consequence. Later, participants can describe what they expected to happen.\n\nAnother source of information is customer service records. These may identify recurring difficulties that were not apparent during development. However, customer service records contain a particular kind of selection bias. People who solve a difficulty on their own may never contact the manufacturer, while a frustrated person may make several calls. The number of recorded complaints is not necessarily the number of individuals who experienced a problem.\n\nDesigners may also learn from returns. A reason given on a return form is valuable, but the available options might restrict what the customer can tell the manufacturer. For example, a category labelled 'defective' could include a physical failure as well as a perfectly functioning product whose controls were misunderstood. A form that allows a brief description can help the company distinguish these possibilities. The company may decide to revise its categories after examining a sample of the descriptions.\n\nOnce several potential solutions have been identified, the next step is to compare them. If the position, colour and wording of a control all change at once, it may be difficult to tell which change produced the improvement. Depending on the resources available, the company could test each change separately or use a planned combination that allows their effects to be estimated. It should also specify which measure represents improvement. The time needed to complete an operation might be useful, but a quicker choice is not beneficial if the wrong operation is chosen more frequently.\n\nFinally, it is worth distinguishing between a design that works well immediately and one that becomes easy to use after experience. An arrangement of controls might initially puzzle users but be efficient for someone who performs the operation every day. Another arrangement might support occasional users very well but offer little benefit to experts. The appropriate design depends in part on the anticipated frequency of use.\n\nThe central point is that errors should not automatically be interpreted as evidence of careless users. They can be a valuable source of information about a product's design. Careful observation and meaningful evaluation help a company discover whether a change addresses the cause of a problem or only makes the explanation of that problem more elaborate.",
+        "questions": [
+          {
+            "type": "completion",
+            "q": "A first-time user may not have the same prior ______ as the product designer.",
+            "answer": "knowledge",
+            "evidence": "may not have that prior knowledge",
+            "explanation": "Users lack the designer's background."
+          },
+          {
+            "type": "completion",
+            "q": "An initial proposed solution is to add a longer ______ to a button.",
+            "answer": "label",
+            "evidence": "add a longer label explaining what the button does",
+            "explanation": "A label is one proposed response."
+          },
+          {
+            "type": "completion",
+            "q": "A control may be misleading because of its resemblance to a more familiar control on another ______.",
+            "answer": "device",
+            "evidence": "a more familiar control on another device",
+            "explanation": "Previous device experience may create expectations."
+          },
+          {
+            "type": "completion",
+            "q": "A relatively safe way to observe a potentially problematic operation uses a non-functional ______.",
+            "answer": "model",
+            "evidence": "asked to carry out a common operation using a non-functional model",
+            "explanation": "The model avoids undesirable consequences."
+          },
+          {
+            "type": "completion",
+            "q": "Frequently reported difficulties may be identified through customer service ______.",
+            "answer": "records",
+            "evidence": "Another source of information is customer service records.",
+            "explanation": "Service records capture issues that arise during use."
+          },
+          {
+            "type": "completion",
+            "q": "Recorded complaint totals need not represent the number of ______ who experienced a problem.",
+            "answer": "individuals",
+            "evidence": "The number of recorded complaints is not necessarily the number of individuals who experienced a problem.",
+            "explanation": "A single individual may make several complaints."
+          },
+          {
+            "type": "completion",
+            "q": "The return form category ______ might refer to both mechanical failure and misunderstanding.",
+            "answer": "defective",
+            "evidence": "a category labelled 'defective' could include a physical failure",
+            "explanation": "The category conflates different causes."
+          },
+          {
+            "type": "completion",
+            "q": "A manufacturer's return form may be improved by allowing a brief ______.",
+            "answer": "description",
+            "evidence": "A form that allows a brief description",
+            "explanation": "Free text helps distinguish return reasons."
+          },
+          {
+            "type": "completion",
+            "q": "Changing a control's position, ______ and wording together makes it harder to isolate the effect.",
+            "answer": "colour",
+            "evidence": "If the position, colour and wording of a control all change at once",
+            "explanation": "Separate changes help identify causal contributions."
+          },
+          {
+            "type": "completion",
+            "q": "The appropriate design depends partly on anticipated frequency of ______.",
+            "answer": "use",
+            "evidence": "the anticipated frequency of use",
+            "explanation": "Frequency of operation affects design priorities."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "id": 22,
+    "title": "IELTS Academic Writing Practice Test 22 • Festival Attendance and Professional Development",
+    "task1": "The line graph shows the percentage of tickets for three types of event at a fictional arts festival that were sold by each of five points before opening day. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "task1_type": "line graph",
+    "visual": {
+      "kind": "line",
+      "labels": [
+        "8 weeks",
+        "6 weeks",
+        "4 weeks",
+        "2 weeks",
+        "Opening day"
+      ],
+      "series": [
+        {
+          "name": "Theatre (%)",
+          "values": [
+            22,
+            41,
+            59,
+            81,
+            94
+          ]
+        },
+        {
+          "name": "Dance (%)",
+          "values": [
+            8,
+            16,
+            32,
+            62,
+            88
+          ]
+        },
+        {
+          "name": "Talks (%)",
+          "values": [
+            15,
+            32,
+            46,
+            53,
+            65
+          ]
+        }
+      ]
+    },
+    "task2": "Some employers give staff paid time to develop skills unrelated to their present job, while others believe training should concentrate only on the skills needed for current duties. Discuss both views and give your own opinion."
+  },
+  "speaking": {
+    "id": 22,
+    "title": "IELTS Speaking Test 22 • Invitations, Plans and Special Gatherings",
+    "part1": [
+      "How do you usually invite friends or relatives to meet you?",
+      "Do you like making plans well in advance?",
+      "What types of gatherings did you enjoy as a child?",
+      "What do you do when an invitation arrives at short notice?"
+    ],
+    "part2": "Describe a gathering that you helped to organise.\nYou should say:\n- what the gathering was for\n- who attended it\n- what you helped to arrange\nand explain what you learned from the experience.",
+    "part3": [
+      "What difficulties arise when many people need to agree on the arrangements for an event?",
+      "Why do some communities preserve regular celebrations even as members' lifestyles change?",
+      "How have digital planning tools affected the way people make arrangements together?",
+      "Should a community prioritise organising events for its residents or attracting visitors from elsewhere? Why?"
+    ]
+  }
+}
