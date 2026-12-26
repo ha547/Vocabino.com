@@ -74,5 +74,43 @@
       "id": 24,
       "title": "IELTS Speaking Test 24 • Repairing and Caring for Belongings"
     }
+  },
+  {
+    "reading": {
+      "id": 25,
+      "title": "Academic Reading Practice Test 25 • Shared Linen, Woven Evidence and Waiting Lists"
+    },
+    "listening": {
+      "id": 25,
+      "title": "IELTS Listening Practice Test 25 • Lost Property, Furniture, Translation and Shop Records"
+    },
+    "writing": {
+      "id": 25,
+      "title": "IELTS Academic Writing Practice Test 25 • Parcel Lockers and Neighbourhood Decisions",
+      "task1_type": "line graph"
+    },
+    "speaking": {
+      "id": 25,
+      "title": "IELTS Speaking Test 25 • Unexpected Changes of Plan"
+    }
+  },
+  {
+    "reading": {
+      "id": 26,
+      "title": "Academic Reading Practice Test 26 • A Milestone, Courtyard Design and Workshop Evidence"
+    },
+    "listening": {
+      "id": 26,
+      "title": "IELTS Listening Practice Test 26 • Framing, Recorded Sounds, Product Testing and Spoon Wear"
+    },
+    "writing": {
+      "id": 26,
+      "title": "IELTS Academic Writing Practice Test 26 • Travel Modes and Skilled Work",
+      "task1_type": "table"
+    },
+    "speaking": {
+      "id": 26,
+      "title": "IELTS Speaking Test 26 • Everyday Sounds and Quiet Places"
+    }
   }
 ]
