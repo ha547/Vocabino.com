@@ -2,9 +2,8 @@ import React, { useState } from "react";
 import { Pause, Play } from "lucide-react";
 import "./VocabinoMascots.css";
 
-/** Voko and Bini: original illustrated Vocabino word-sprites.
- * A twelve-frame atlas keeps both runners model-consistent and enables
- * pausing every moving part, including their natural running cycle.
+/** Voko and Bini: original illustrated word-sprites. Each has a separate
+ * 16-frame transparent atlas, independent gait and expressive poses.
  */
 export function VocabinoMascots() {
   const [paused, setPaused] = useState(false);
@@ -14,7 +13,12 @@ export function VocabinoMascots() {
       <div className="vb-mascots-track" aria-hidden="true">
         <div className="vb-mascots-route">
           <div className="vb-mascots-duo">
-            <span className="vb-mascots-frame" />
+            <span className="vb-mascots-runner vb-mascots-runner--voko">
+              <span className="vb-mascots-frame vb-mascots-frame--voko" />
+            </span>
+            <span className="vb-mascots-runner vb-mascots-runner--bini">
+              <span className="vb-mascots-frame vb-mascots-frame--bini" />
+            </span>
           </div>
         </div>
       </div>

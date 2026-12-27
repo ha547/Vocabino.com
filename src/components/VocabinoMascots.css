@@ -1,62 +1,88 @@
-/* Original Vocabino illustrated run cycle. The twelve equal-size frames in
-   the WebP atlas are displayed at a steady cadence; no animated-image decoder,
-   scheduler or third-party requests are required. */
-.vb-brand-cluster {
-  display: flex;
-  flex: 0 0 auto;
-  flex-direction: column;
-  align-items: stretch;
-  min-width: 0;
-  padding-block: 3px;
-}
-.vb-brand-cluster > .vb-brand { align-self: flex-start; }
+/* Full-width original Vocabino mascot chase.
+ * Both WebP atlases contain real alpha transparency (including between limbs).
+ * The stage itself has no background and cannot intercept navigation taps.
+ */
+.vb-header:not(.vb-header-exam) > .vb-header-top { min-height: 62px; }
 .vb-mascots {
-  --mascot-height: 60px;
-  --duo-width: calc(var(--mascot-height) * 176 / 148);
-  --race-duration: 5.6s;
+  --mascot-height: clamp(46px, 5.2vw, 66px);
+  --voko-width: calc(var(--mascot-height) * 124 / 175);
+  --bini-width: calc(var(--mascot-height) * 84 / 175);
+  --chase-gap: clamp(14px, 3vw, 46px);
+  --lunge: clamp(6px, 1.15vw, 17px);
+  --duo-width: calc(var(--voko-width) + var(--bini-width) + var(--chase-gap) + var(--lunge) * 2);
+  --race-duration: 5s;
   position: relative;
-  height: var(--mascot-height);
-  margin-top: -3px;
+  display: block;
+  width: 100%;
+  min-width: 0;
+  height: calc(var(--mascot-height) + 6px);
   isolation: isolate;
 }
 .vb-mascots-track {
   position: absolute;
-  inset: 0 25px 0 0;
+  inset: 0 28px 0 4px;
   overflow: hidden;
   pointer-events: none;
 }
 .vb-mascots-route {
   width: 100%;
   height: 100%;
-  animation: vb-mascots-race var(--race-duration) ease-in-out infinite;
+  animation: vb-mascots-race var(--race-duration) cubic-bezier(.32,.07,.68,.93) infinite;
   will-change: transform;
 }
 .vb-mascots-duo {
-  position: relative;
   width: var(--duo-width);
-  height: var(--mascot-height);
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  gap: var(--chase-gap);
+  padding-inline: var(--lunge);
+  padding-bottom: 2px;
+  box-sizing: border-box;
   transform-origin: center;
   animation: vb-mascots-turn var(--race-duration) step-end infinite;
+}
+.vb-mascots-runner {
+  flex-shrink: 0;
+  display: block;
+  height: var(--mascot-height);
+  transform-origin: 50% 90%;
+}
+.vb-mascots-runner--voko {
+  width: var(--voko-width);
+  animation: vb-voko-catch-up 2.8s ease-in-out infinite;
+}
+.vb-mascots-runner--bini {
+  width: var(--bini-width);
+  animation: vb-bini-hop 2.35s ease-in-out infinite;
 }
 .vb-mascots-frame {
   display: block;
   width: 100%;
   height: 100%;
-  background-image: url("../assets/images/vocabino-run-cycle.webp");
   background-repeat: no-repeat;
-  background-size: 1200% 100%;
+  background-size: 1600% 100%;
   background-position: 0 0;
-  /* The very light illustrated backdrop blends into the white brand header. */
-  filter: contrast(1.15);
-  mix-blend-mode: multiply;
-  animation: vb-mascots-stride 960ms steps(12, end) infinite;
+  /* Each frame is a real alpha cutout. No color-keying or white rectangle. */
+  animation: vb-mascots-stride 1.2s steps(16, end) infinite;
+}
+.vb-mascots-frame--voko {
+  --frame-width: var(--voko-width);
+  background-image: url("../assets/images/vocabino-voko-alpha.webp");
+}
+.vb-mascots-frame--bini {
+  --frame-width: var(--bini-width);
+  background-image: url("../assets/images/vocabino-bini-alpha.webp");
+  animation-duration: .96s;
+  animation-delay: -.32s;
 }
 .vb-mascots-control {
   display: grid;
   place-items: center;
   position: absolute;
-  right: 0;
-  bottom: 6px;
+  right: 3px;
+  bottom: 4px;
   width: 24px;
   height: 24px;
   border: 1px solid transparent;
@@ -69,28 +95,42 @@
 .vb-mascots-control:focus-visible { outline: 2px solid #157b78; outline-offset: 1px; }
 @keyframes vb-mascots-stride {
   from { background-position: 0 0; }
-  to { background-position: calc(var(--duo-width) * -12) 0; }
+  to { background-position: calc(var(--frame-width) * -16) 0; }
 }
 @keyframes vb-mascots-race {
-  0%, 100% { transform: translate3d(0, 0, 0); }
-  50% { transform: translate3d(calc(100% - var(--duo-width)), 0, 0); }
+  0%, 100% { transform: translate3d(0,0,0); }
+  50% { transform: translate3d(max(0px, calc(100% - var(--duo-width))),0,0); }
 }
 @keyframes vb-mascots-turn {
   0% { transform: scaleX(1); }
   50% { transform: scaleX(-1); }
   100% { transform: scaleX(1); }
 }
-.vb-mascots[data-paused="true"] * { animation-play-state: paused !important; }
-@media (min-width: 768px) {
-  .vb-brand-cluster { min-width: 244px; }
+@keyframes vb-voko-catch-up {
+  0%, 100% { transform: translate3d(0,0,0) rotate(0); }
+  22% { transform: translate3d(calc(var(--lunge) * -.45),0,0) rotate(-2deg); }
+  64% { transform: translate3d(calc(var(--lunge) * .82),-1px,0) rotate(3deg); }
 }
+@keyframes vb-bini-hop {
+  0%, 100% { transform: translate3d(0,0,0) rotate(0); }
+  32% { transform: translate3d(calc(var(--lunge) * .55),-2px,0) rotate(3deg); }
+  48% { transform: translate3d(calc(var(--lunge) * .75),-5px,0) rotate(-3deg); }
+  70% { transform: translate3d(calc(var(--lunge) * -.12),0,0) rotate(0); }
+}
+.vb-mascots[data-paused="true"] * { animation-play-state: paused !important; }
+/* Longer lanes get longer travel times, preserving a comfortable pace. */
+@media (min-width: 480px) { .vb-mascots { --race-duration: 6.5s; } }
+@media (min-width: 768px) { .vb-mascots { --race-duration: 9s; } }
+@media (min-width: 1024px) { .vb-mascots { --race-duration: 12s; } }
+@media (min-width: 1440px) { .vb-mascots { --race-duration: 15s; } }
+@media (min-width: 1920px) { .vb-mascots { --race-duration: 19s; } }
+@media (min-width: 2560px) { .vb-mascots { --race-duration: 25s; } }
 @media (max-width: 640px) {
-  .vb-mascots { --mascot-height: 46px; --race-duration: 4.4s; margin-top: -2px; }
-  .vb-mascots-control { bottom: 3px; }
+  .vb-header:not(.vb-header-exam) > .vb-header-top { min-height: 53px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .vb-mascots * { animation: none !important; will-change: auto; }
   .vb-mascots-control { display: none; }
-  .vb-mascots-track { right: 0; }
+  .vb-mascots-track { right: 4px; }
   .vb-mascots-duo { margin-inline: auto; }
 }

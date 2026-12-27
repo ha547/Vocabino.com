@@ -77,7 +77,7 @@ export const Header: React.FC<HeaderProps> = ({ currentTab, onSelectTab, complet
       <a href="#practice-main" className="vb-skip">Skip to practice content</a>
       <div className="vb-header-top">
         {examMode ? <div className="vb-brand"><VocabinoLogo size="sm" variant="icon" /><span>Vocabino<small>IELTS Academic practice</small></span></div> :
-          <div className="vb-brand-cluster"><button type="button" className="vb-brand" onClick={() => navigate("dashboard")} aria-label="Vocabino home"><VocabinoLogo size="sm" variant="icon" /><span>Vocabino<small>IELTS Academic practice</small></span></button><VocabinoMascots /></div>}
+          <button type="button" className="vb-brand" onClick={() => navigate("dashboard")} aria-label="Vocabino home"><VocabinoLogo size="sm" variant="icon" /><span>Vocabino<small>IELTS Academic practice</small></span></button>}
         {examMode ? <button type="button" onClick={back} className="vb-secondary vb-leave"><ArrowLeft size={17} aria-hidden="true" /> Exit practice</button> :
           <div className="vb-header-actions">
             <span className="vb-header-independent">Independent practice platform</span>
@@ -91,6 +91,7 @@ export const Header: React.FC<HeaderProps> = ({ currentTab, onSelectTab, complet
             </div>
           </div>}
       </div>
+      {!examMode && <VocabinoMascots />}
       {!examMode && <div className="vb-nav-wrap"><nav className="vb-nav" aria-label="Practice navigation">
         {primary.map(({ tab, label, icon: Icon }) => <button key={tab} type="button" onClick={() => navigate(tab)} aria-current={currentTab === tab ? "page" : undefined}><Icon size={17} aria-hidden="true" /><span>{label}</span>{tab === "fulltests" && <span className="vb-nav-count">{fullIeltsTests.length}</span>}</button>)}
       </nav><span className="vb-header-progress">{completedCount} / {totalTests} completed</span></div>}

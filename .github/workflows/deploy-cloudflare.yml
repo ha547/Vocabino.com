@@ -145,3 +145,6 @@ jobs:
             await browser.close();
           }
           NODE
+
+      - name: Verify full-width transparent mascot chase on mobile, tablet and desktop
+        run: node scripts/test-mascot-header.mjs
