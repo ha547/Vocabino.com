@@ -1,26 +1,30 @@
-/* Full-width original Vocabino mascot chase.
- * Both WebP atlases contain real alpha transparency (including between limbs).
- * The stage itself has no background and cannot intercept navigation taps.
+/* Full-width original Vocabino mascot chase, overlaid on the existing brand
+ * row rather than adding layout height. Both WebP atlases have real alpha.
+ * Decorative sprites are pointer-transparent even when over logo or buttons.
  */
-.vb-header:not(.vb-header-exam) > .vb-header-top { min-height: 62px; }
+.vb-header:not(.vb-header-exam) { --vb-mascot-overlay-height: 62px; }
+.vb-header:not(.vb-header-exam) > .vb-header-top { min-height: var(--vb-mascot-overlay-height); }
 .vb-mascots {
-  --mascot-height: clamp(46px, 5.2vw, 66px);
+  --mascot-height: clamp(42px, 5.2vw, 54px);
   --voko-width: calc(var(--mascot-height) * 124 / 175);
   --bini-width: calc(var(--mascot-height) * 84 / 175);
   --chase-gap: clamp(14px, 3vw, 46px);
   --lunge: clamp(6px, 1.15vw, 17px);
   --duo-width: calc(var(--voko-width) + var(--bini-width) + var(--chase-gap) + var(--lunge) * 2);
   --race-duration: 5s;
-  position: relative;
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 3;
   display: block;
   width: 100%;
   min-width: 0;
-  height: calc(var(--mascot-height) + 6px);
+  height: var(--vb-mascot-overlay-height);
   isolation: isolate;
+  pointer-events: none;
 }
 .vb-mascots-track {
   position: absolute;
-  inset: 0 28px 0 4px;
+  inset: 0 4px;
   overflow: hidden;
   pointer-events: none;
 }
@@ -80,9 +84,8 @@
 .vb-mascots-control {
   display: grid;
   place-items: center;
-  position: absolute;
-  right: 3px;
-  bottom: 4px;
+  flex: 0 0 24px;
+  position: relative;
   width: 24px;
   height: 24px;
   border: 1px solid transparent;
@@ -126,11 +129,10 @@
 @media (min-width: 1920px) { .vb-mascots { --race-duration: 19s; } }
 @media (min-width: 2560px) { .vb-mascots { --race-duration: 25s; } }
 @media (max-width: 640px) {
-  .vb-header:not(.vb-header-exam) > .vb-header-top { min-height: 53px; }
+  .vb-header:not(.vb-header-exam) { --vb-mascot-overlay-height: 53px; }
+  .vb-mascots { --mascot-height: 45px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .vb-mascots * { animation: none !important; will-change: auto; }
-  .vb-mascots-control { display: none; }
-  .vb-mascots-track { right: 4px; }
-  .vb-mascots-duo { margin-inline: auto; }
+  .vb-mascots, .vb-mascots-control { display: none; }
 }

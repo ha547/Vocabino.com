@@ -1,12 +1,11 @@
-import React, { useState } from "react";
+import React from "react";
 import { Pause, Play } from "lucide-react";
 import "./VocabinoMascots.css";
 
 /** Voko and Bini: original illustrated word-sprites. Each has a separate
  * 16-frame transparent atlas, independent gait and expressive poses.
  */
-export function VocabinoMascots() {
-  const [paused, setPaused] = useState(false);
+export function VocabinoMascots({ paused }: { paused: boolean }) {
 
   return (
     <div className="vb-mascots" data-paused={paused ? "true" : "false"}>
@@ -22,15 +21,21 @@ export function VocabinoMascots() {
           </div>
         </div>
       </div>
-      <button
-        type="button"
-        className="vb-mascots-control"
-        aria-label={paused ? "Play mascot animation" : "Pause mascot animation"}
-        title={paused ? "Play mascots" : "Pause mascots"}
-        onClick={() => setPaused(value => !value)}
-      >
-        {paused ? <Play size={12} aria-hidden="true" /> : <Pause size={12} aria-hidden="true" />}
-      </button>
     </div>
+  );
+}
+
+/** Lives in the existing navigation row; never overlaps another action. */
+export function VocabinoMascotsControl({ paused, onToggle }: { paused: boolean; onToggle: () => void }) {
+  return (
+    <button
+      type="button"
+      className="vb-mascots-control"
+      aria-label={paused ? "Play mascot animation" : "Pause mascot animation"}
+      title={paused ? "Play mascots" : "Pause mascots"}
+      onClick={onToggle}
+    >
+      {paused ? <Play size={12} aria-hidden="true" /> : <Pause size={12} aria-hidden="true" />}
+    </button>
   );
 }

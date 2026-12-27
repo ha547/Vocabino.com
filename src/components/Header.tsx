@@ -4,7 +4,7 @@ import { TestSection } from "../types/ielts";
 import { fullIeltsTests } from "../data/fullTestsData";
 import { stopAllActiveMedia } from "../utils/audioControl";
 import { VocabinoLogo } from "./LingofiLogo";
-import { VocabinoMascots } from "./VocabinoMascots";
+import { VocabinoMascots, VocabinoMascotsControl } from "./VocabinoMascots";
 
 export type NavTab = "dashboard" | TestSection | "guide" | "certificate" | "fulltests" | "verify" | "videos" | "creator" | "promotions";
 
@@ -38,6 +38,7 @@ const resources = [
 
 export const Header: React.FC<HeaderProps> = ({ currentTab, onSelectTab, completedCount, totalTests, onResetProgress, onBack, canGoBack, examMode }) => {
   const [open, setOpen] = useState(false);
+  const [mascotsPaused, setMascotsPaused] = useState(false);
   const dropdown = useRef<HTMLDivElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);
   const navigate = (tab: NavTab) => {
@@ -91,10 +92,10 @@ export const Header: React.FC<HeaderProps> = ({ currentTab, onSelectTab, complet
             </div>
           </div>}
       </div>
-      {!examMode && <VocabinoMascots />}
+      {!examMode && <VocabinoMascots paused={mascotsPaused} />}
       {!examMode && <div className="vb-nav-wrap"><nav className="vb-nav" aria-label="Practice navigation">
         {primary.map(({ tab, label, icon: Icon }) => <button key={tab} type="button" onClick={() => navigate(tab)} aria-current={currentTab === tab ? "page" : undefined}><Icon size={17} aria-hidden="true" /><span>{label}</span>{tab === "fulltests" && <span className="vb-nav-count">{fullIeltsTests.length}</span>}</button>)}
-      </nav><span className="vb-header-progress">{completedCount} / {totalTests} completed</span></div>}
+      </nav><span className="vb-header-progress">{completedCount} / {totalTests} completed</span><VocabinoMascotsControl paused={mascotsPaused} onToggle={() => setMascotsPaused(value => !value)} /></div>}
       {!examMode && canGoBack && <div className="vb-back-wrap"><button type="button" onClick={back}><ArrowLeft size={16} aria-hidden="true" /> Back to overview</button></div>}
     </header>
   );

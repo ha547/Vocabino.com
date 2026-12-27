@@ -61,15 +61,28 @@ try {
       const lane = track.getBoundingClientRect();
       const stageRect = stage.getBoundingClientRect();
       const headerRect = header.getBoundingClientRect();
+      const topRect = top.getBoundingClientRect();
+      const navRect = document.querySelector(".vb-nav-wrap").getBoundingClientRect();
+      const brand = document.querySelector(".vb-brand");
+      const brandRect = brand.getBoundingClientRect();
+      const brandHit = document.elementFromPoint(brandRect.left + brandRect.width / 2, brandRect.top + brandRect.height / 2);
       animation.currentTime = time; direction.currentTime = turnTime;
       animation.play(); direction.play();
-      return { viewport: innerWidth, stageWidth: stageRect.width, headerWidth: headerRect.width, topScroll: top.scrollWidth,
+      return { viewport: document.documentElement.clientWidth, stageWidth: stageRect.width, headerWidth: headerRect.width, topScroll: top.scrollWidth,
+        overlayPosition: getComputedStyle(stage).position, overlayPointerEvents: getComputedStyle(stage).pointerEvents,
+        topGap: navRect.top - topRect.bottom, overlayTopOffset: stageRect.top - topRect.top, overlayBottomOverflow: stageRect.bottom - topRect.bottom,
+        brandClickable: brand.contains(brandHit),
         laneLeft: lane.left, laneRight: lane.right, laneWidth: lane.width, duoWidth: left.width, left: left.left, right: right.right,
         pointerEvents: getComputedStyle(track).pointerEvents };
     });
     console.log("Mascot viewport", width, JSON.stringify(layout));
     assert(Math.abs(layout.stageWidth - layout.viewport) <= 1, "Stage must span viewport");
     assert(layout.topScroll <= width + 1, "Header controls must not overflow");
+    assert.equal(layout.overlayPosition, "absolute", "Mascots must be removed from normal layout flow");
+    assert(Math.abs(layout.topGap) <= 1, "Navigation must immediately follow the logo row, without extra animation space");
+    assert(Math.abs(layout.overlayTopOffset) <= 1 && layout.overlayBottomOverflow <= 1, "Mascots must overlay the existing top row");
+    assert.equal(layout.overlayPointerEvents, "none");
+    assert(layout.brandClickable, "Mascots must never intercept clicks on the brand");
     assert(layout.laneWidth > layout.duoWidth + 50, "Enough room to run on each device");
     assert(Math.abs(layout.left - layout.laneLeft) <= 2, "Chase starts at left edge");
     assert(Math.abs(layout.right - layout.laneRight) <= 2, "Chase reaches right edge");
@@ -86,7 +99,7 @@ try {
   assert.equal(await page.locator(".vb-mascots-route").evaluate(route => getComputedStyle(route).animationName), "none");
   assert.equal(await page.locator(".vb-mascots-control").isVisible(), false);
   await page.emulateMedia({ reducedMotion: "no-preference" });
-  console.log("PASS: Full-width chase, transparent assets, pause/resume and nine responsive viewport sizes.");
+  console.log("PASS: Compact overlaid chase, zero extra header space, transparent assets, clickable navigation, pause/resume and nine responsive viewport sizes.");
 } finally {
   await browser.close();
 }
