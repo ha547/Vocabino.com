@@ -31,6 +31,26 @@ export default defineConfig(() => ({
         if (expectedMocks.some(name => !mockChunks.has(name)) || new Set(mockChunks.values()).size !== expectedMocks.length) {
           this.error('Expansion mock files must each have one independent dynamic chunk.');
         }
+        // Catch accidental eager imports that would make the initial page
+        // download or parse hundreds of kilobytes of unused exam content.
+        const initialChunks = new Set<string>();
+        const visitStatic = (file: string) => {
+          if (initialChunks.has(file)) return;
+          initialChunks.add(file);
+          const item = bundle[file];
+          if (item?.type === 'chunk') item.imports.forEach(visitStatic);
+        };
+        for (const [file, item] of Object.entries(bundle)) {
+          if (item.type === 'chunk' && item.isEntry) visitStatic(file);
+        }
+        for (const [file, item] of Object.entries(bundle)) {
+          if (item.type !== 'chunk') continue;
+          const includesLegacyBank = Object.keys(item.modules).some(id =>
+            id.endsWith('/src/data/readingTestsData.ts') || id.endsWith('/src/data/ieltsData.json'));
+          if (includesLegacyBank && initialChunks.has(file)) {
+            this.error('A legacy question bank was included in the initial application bundle.');
+          }
+        }
         const assets = Object.keys(bundle)
           .filter(fileName => fileName !== 'offline-assets.json')
           .filter(fileName => /\.(js|css|woff2?|ttf|otf|svg|png|jpe?g|webp|ico|mp3|m4a|aac|wav|ogg|oga|flac|mp4|webm)$/i.test(fileName))

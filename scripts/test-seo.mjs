@@ -36,7 +36,13 @@ await Promise.all(urls.map(async url => {
   assert.doesNotMatch(html, /name="robots"[^>]*content="[^"]*noindex/i);
   for (const schema of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) JSON.parse(schema[1]);
   if (path === "/") for (const target of [...targets, ...resourceTargets]) assert.ok(html.includes('href="' + target + '"'), "Missing crawler-visible link: " + target);
-  if (targets.includes(path)) assert.ok(html.includes('href="/?practice='), "Missing practice entry link: " + path);
+  if (targets.includes(path)) {
+    assert.ok(html.includes('href="/?practice='), "Missing practice entry link: " + path);
+    assert.ok(html.includes("BreadcrumbList") && html.includes('aria-label="Breadcrumb"'), "Missing matching visible breadcrumbs: " + path);
+  }
+  if (path === "/ielts-listening-practice-test") {
+    assert.ok(html.includes('src="/ielts-listening-sample.mjs"') && html.includes("data-sample-text"), "Listening sample is unavailable");
+  }
   console.log("SEO page verified:", url);
 }));
 for (const [path, width, height] of [["/favicon-192.png",192,192],["/og-vocabino.png",1200,630]]) {

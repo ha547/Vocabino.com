@@ -79,6 +79,13 @@ export const Dashboard: React.FC<DashboardProps> = ({ database, progress, onSele
       </div>
     </section>
 
+    <section className="vb-section vb-study-resources">
+      <div className="vb-section-heading"><div><h2>IELTS practice guides and sample questions</h2><p>Work through an example before starting a timed test.</p></div></div>
+      <div className="vb-study-resource-grid">
+        {[{"path":"/ielts-mock-test","title":"IELTS mock tests","desc":"Plan a four-skill mock and review your results."},{"path":"/ielts-reading-practice-test","title":"Reading practice questions","desc":"Original passages, answers and explanations."},{"path":"/ielts-listening-practice-test","title":"Listening practice questions","desc":"Note completion and spoken sample exercises."},{"path":"/ielts-writing-practice","title":"Writing Task 1 and Task 2","desc":"Model reports, essay examples and planning."},{"path":"/ielts-speaking-practice","title":"Speaking questions and cue cards","desc":"Practice all three speaking parts."},{"path":"/ielts-academic-practice","title":"IELTS preparation guide","desc":"Understand the test and choose your study path."}].map(resource => <a key={resource.path} href={resource.path} className="vb-study-resource"><span><strong>{resource.title}</strong><small>{resource.desc}</small></span><ArrowRight size={17} aria-hidden="true" /></a>)}
+      </div>
+    </section>
+
     <section className="vb-section">
       <div className="vb-section-heading"><div><h2>Find a practice test</h2><p>Search all {total} published activities by topic or test number.</p></div></div>
       <div className="vb-test-filters"><div className="vb-filter-buttons" aria-label="Filter by skill">{[["all", "All skills"], ...skills.map(s => [s.key, s.title])].map(([key,label]) => <button type="button" key={key} aria-pressed={filter === key} onClick={() => setFilter(key as TestSection | "all")}>{label}</button>)}</div>

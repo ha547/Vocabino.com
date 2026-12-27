@@ -153,6 +153,7 @@ jobs:
         run: |
           node scripts/test-seo.mjs
           node scripts/test-study-resources-live.mjs
+          node scripts/test-lean-startup-live.mjs
 
       - name: Verify full-width transparent mascot chase on mobile, tablet and desktop
         run: node scripts/test-mascot-header.mjs

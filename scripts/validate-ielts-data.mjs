@@ -18,6 +18,15 @@ assert(readingStart > 1 && readingEnd > readingStart, "Could not locate the read
 const readingTests = JSON.parse(readingSource.slice(readingStart, readingEnd + 1));
 const baseCount = readingTests.length;
 const database = await readJson("src/data/ieltsData.json");
+const legacyMeta = ({ id, title }) => ({ id, title });
+const expectedLegacy = {
+  reading: readingTests.map(legacyMeta),
+  listening: database.listening.map(legacyMeta),
+  writing: database.writing.map(item => ({ ...legacyMeta(item), task1_type: item.task1_type })),
+  speaking: database.speaking.map(legacyMeta),
+};
+assert(JSON.stringify(await readJson("src/data/legacy-catalogue.json")) === JSON.stringify(expectedLegacy),
+  "Legacy catalogue metadata does not match its question banks. Run node scripts/generate-legacy-catalogue.mjs.");
 const fullTestsSource = await readFile("src/data/fullTestsData.ts", "utf8");
 const expansionDirectory = "src/data/expansion";
 const expansionFiles = (await readdir(expansionDirectory))

@@ -289,3 +289,15 @@
  .vb-report-overall {background:white!important;color:#173c3b!important;border:1px solid #173c3b;}
  .vb-report-overall small,.vb-report-overall>span {color:#173c3b!important;}
 }
+
+/* Crawlable study resources in the content area, never in the animated header. */
+.vb-study-resource-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px;}
+.vb-study-resource {display:flex;align-items:center;justify-content:space-between;gap:10px;min-width:0;background:#fff;border:1px solid var(--vb-line);border-radius:12px;padding:16px;color:var(--vb-ink);text-decoration:none;transition:border-color .2s,background .2s;}
+.vb-study-resource:hover {border-color:var(--vb-accent);background:#f1f8f6;text-decoration:none;}
+.vb-study-resource strong,.vb-study-resource small {display:block;}
+.vb-study-resource strong {font-size:14px;font-weight:800;line-height:1.35;}
+.vb-study-resource small {font-size:12px;line-height:1.45;color:var(--vb-muted);margin-top:5px;}
+.vb-study-resource svg {color:var(--vb-accent);}
+@media(max-width:768px){.vb-study-resource-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.vb-study-resource{padding:12px;}}
+@media(max-width:400px){.vb-study-resource-grid{grid-template-columns:1fr;}}
+@media(prefers-reduced-motion:reduce){.vb-study-resource{transition:none;}}
