@@ -481,14 +481,14 @@
             "type": "completion",
             "q": "Complete the notes: What does the tide gauge measure?. Use NO MORE THAN THREE WORDS.",
             "answer": "level",
-            "evidence": "the shop has a smaller card version for six pounds fifty.",
+            "evidence": "It records the level of the water relative to a fixed reference point.",
             "explanation": "The answer is stated explicitly in the corresponding part of the recording and is supported by the quoted evidence."
           },
           {
             "type": "completion",
             "q": "Complete the notes: How much is the card model?. Use NO MORE THAN THREE WORDS.",
             "answer": "six pounds fifty",
-            "evidence": "The shop has a smaller card version for six pounds fifty.",
+            "evidence": "the shop has a smaller card version for six pounds fifty.",
             "explanation": "The answer is stated explicitly in the corresponding part of the recording and is supported by the quoted evidence."
           },
           {
