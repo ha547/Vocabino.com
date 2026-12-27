@@ -29,6 +29,7 @@ interface CreatorProfileViewProps {
   onBack: () => void;
   onNavigateToTest?: (tab: string) => void;
   practiceCounts: { reading: number; listening: number; writing: number; speaking: number };
+  totalPracticeActivities: number;
   fullSimulationCount: number;
 }
 
@@ -36,9 +37,9 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
   onBack,
   onNavigateToTest,
   practiceCounts,
+  totalPracticeActivities,
   fullSimulationCount,
 }) => {
-  const totalPracticeActivities = practiceCounts.reading + practiceCounts.listening + practiceCounts.writing + practiceCounts.speaking;
   // Lightbox modal for full-size viewing of creator's authentic photos without any modifications
   const [activePhotoModal, setActivePhotoModal] = useState<{
     src: string;
