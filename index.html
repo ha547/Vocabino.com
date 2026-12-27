@@ -10,7 +10,7 @@
             !script.src || new URL(script.src).origin !== location.origin) return;
         const showRecovery = () => {
           const root = document.getElementById("root");
-          if (!root || root.childElementCount) return;
+          if (!root || (root.childElementCount && !root.querySelector("[data-vb-initial]"))) return;
           const notice = document.createElement("p");
           notice.textContent = "Vocabino couldn't load the test library. ";
           const retry = document.createElement("button");
@@ -36,11 +36,12 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#174e4b" />
-    <title>Vocabino | IELTS Academic Practice Tests, Mock Exams & Study Guides</title>
-    <meta name="description" content="Vocabino helps you prepare for IELTS Academic with Reading, Listening, Writing and Speaking practice, four-skill mock tests, study guides and English learning resources." />
-    <meta name="keywords" content="Vocabino, Vocabino IELTS, IELTS Academic practice, IELTS mock tests, IELTS Reading practice, IELTS Listening practice, IELTS Writing Task 1 and Task 2, IELTS Speaking practice, IELTS preparation, English learning" />
+    <title>IELTS Academic Practice Tests &amp; Mock Exams | Vocabino</title>
+    <meta name="description" content="Prepare for IELTS Academic with online mock tests and Reading, Listening, Writing and Speaking practice. Explore original questions, study guides and progress reports." />
+
     <link rel="canonical" href="https://vocabino.com/" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+    <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="alternate icon" href="/favicon.ico" sizes="16x16 32x32 48x48 96x96">
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <meta property="og:site_name" content="Vocabino" />
@@ -48,7 +49,7 @@
     <meta property="og:description" content="Build your IELTS skills with section-based practice, full mock tests and practical study resources for all four Academic modules." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://vocabino.com/" />
-    <meta name="twitter:card" content="summary" />
+
     <meta name="twitter:title" content="Vocabino | IELTS Academic Practice" />
     <meta name="twitter:description" content="Practise all four IELTS Academic skills with structured tests and study resources." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -57,17 +58,30 @@
     <meta name="google-adsense-account" content="ca-pub-4944353064793220" />
   <meta name="author" content="Vocabino">
     <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
-    <meta property="og:image" content="https://vocabino.com/og-vocabino.svg">
+    <meta property="og:image" content="https://vocabino.com/og-vocabino.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:alt" content="Vocabino logo and IELTS Academic practice">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:locale" content="en_US">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content="https://vocabino.com/og-vocabino.svg">
+    <meta name="twitter:image" content="https://vocabino.com/og-vocabino.png">
     <meta name="application-name" content="Vocabino">
-    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://vocabino.com/#organization","name":"Vocabino","url":"https://vocabino.com/","logo":{"@type":"ImageObject","url":"https://vocabino.com/favicon.svg"},"founder":{"@type":"Person","name":"Hamid Ali"},"sameAs":["https://www.linkedin.com/in/hamid-ali-583742273/"]},{"@type":"WebSite","@id":"https://vocabino.com/#website","url":"https://vocabino.com/","name":"Vocabino","publisher":{"@id":"https://vocabino.com/#organization"},"inLanguage":"en"},{"@type":"WebPage","@id":"https://vocabino.com/#webpage","url":"https://vocabino.com/","name":"Vocabino | IELTS Academic Practice Tests, Mock Exams & Study Guides","description":"Vocabino helps you prepare for IELTS Academic with Reading, Listening, Writing and Speaking practice, four-skill mock tests, study guides and English learning resources.","isPartOf":{"@id":"https://vocabino.com/#website"},"about":{"@id":"https://vocabino.com/#organization"}}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://vocabino.com/#organization","name":"Vocabino","url":"https://vocabino.com/","logo":{"@type":"ImageObject","url":"https://vocabino.com/favicon-192.png"},"founder":{"@type":"Person","name":"Hamid Ali"},"sameAs":["https://www.linkedin.com/in/hamid-ali-583742273/"]},{"@type":"WebSite","@id":"https://vocabino.com/#website","url":"https://vocabino.com/","name":"Vocabino","publisher":{"@id":"https://vocabino.com/#organization"},"inLanguage":"en"},{"@type":"WebPage","@id":"https://vocabino.com/#webpage","url":"https://vocabino.com/","name":"IELTS Academic Practice Tests & Mock Exams | Vocabino","description":"Prepare for IELTS Academic with online mock tests and Reading, Listening, Writing and Speaking practice. Explore original questions, study guides and progress reports.","isPartOf":{"@id":"https://vocabino.com/#website"},"about":{"@id":"https://vocabino.com/#organization"}}]}</script>
   </head>
   <body class="bg-slate-50 text-slate-900 antialiased selection:bg-blue-100 selection:text-blue-900 min-h-screen">
-    <div id="root"></div>
+    <div id="root"><main data-vb-initial style="max-width:760px;margin:2rem auto;padding:1.25rem;font:16px/1.65 system-ui,sans-serif;color:#173c3a">
+      <img src="/favicon-192.png" alt="Vocabino" width="64" height="64">
+      <h1>IELTS Academic practice tests and mock exams</h1>
+      <p>Prepare at your own pace with timed four-skill mock exams, original practice questions and study guides for IELTS Academic Reading, Listening, Writing and Speaking.</p>
+      <p>Explore the practice resources while the interactive test library loads, or use these pages without JavaScript.</p>
+      <ul><li><a href="/ielts-mock-test">IELTS mock tests</a></li>
+<li><a href="/ielts-reading-practice-test">IELTS Reading practice tests</a></li>
+<li><a href="/ielts-listening-practice-test">IELTS Listening practice tests</a></li>
+<li><a href="/ielts-writing-practice">IELTS Writing Task 1 and Task 2 practice</a></li>
+<li><a href="/ielts-speaking-practice">IELTS Speaking practice questions</a></li><li><a href="/ielts-academic-practice">IELTS Academic preparation guide</a></li></ul>
+      <p>Independent IELTS-style practice. Scores are learning estimates, not official IELTS results.</p>
+    </main></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

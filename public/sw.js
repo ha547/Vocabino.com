@@ -1,7 +1,7 @@
 const RUNTIME_CACHE = "vocabino-runtime-v3";
 const OFFLINE_CACHE = "vocabino-offline-library";
 const OFFLINE_VERSION_KEY = "/__vocabino_offline_version__";
-const CORE_URLS = ["/", "/index.html", "/favicon.svg", "/manifest.webmanifest"];
+const CORE_URLS = ["/", "/index.html", "/favicon.svg", "/favicon-192.png", "/favicon.ico", "/manifest.webmanifest"];
 
 // During a release an asset URL can briefly return the SPA's HTML fallback
 // with status 200. Never treat that response as an installed test module.

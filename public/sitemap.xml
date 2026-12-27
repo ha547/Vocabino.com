@@ -1,14 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://vocabino.com/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://vocabino.com/ielts-academic-practice.html</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.95</priority></url>
-  <url><loc>https://vocabino.com/about.html</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.75</priority></url>
-  <url><loc>https://vocabino.com/ielts-academic-reading-guide.html</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://vocabino.com/ielts-academic-listening-guide.html</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://vocabino.com/ielts-academic-writing-guide.html</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://vocabino.com/ielts-speaking-guide.html</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://vocabino.com/contact.html</loc><lastmod>2026-12-25</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://vocabino.com/editorial-policy.html</loc><lastmod>2026-12-25</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://vocabino.com/privacy-policy.html</loc><lastmod>2026-12-25</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://vocabino.com/terms.html</loc><lastmod>2026-12-25</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://vocabino.com/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://vocabino.com/ielts-academic-practice</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://vocabino.com/about</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://vocabino.com/ielts-academic-reading-guide</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://vocabino.com/ielts-academic-listening-guide</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://vocabino.com/ielts-academic-writing-guide</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://vocabino.com/ielts-speaking-guide</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://vocabino.com/contact</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://vocabino.com/editorial-policy</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://vocabino.com/privacy-policy</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://vocabino.com/terms</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://vocabino.com/ielts-mock-test</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://vocabino.com/ielts-reading-practice-test</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://vocabino.com/ielts-listening-practice-test</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://vocabino.com/ielts-writing-practice</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://vocabino.com/ielts-speaking-practice</loc><lastmod>2026-12-27</lastmod></url>
 </urlset>

@@ -41,7 +41,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ database, progress, onSele
     <section className="vb-hero">
       <div className="vb-hero-content">
         <p className="vb-eyebrow">IELTS Academic preparation</p>
-        <h1>Practice today.<br /><span>Arrive confident.</span></h1>
+        <h1>IELTS Academic practice.<br /><span>Arrive confident.</span></h1>
         <p className="vb-hero-copy">Prepare at your own pace with timed four-skill mock exams, detailed practice activities and your personal learning record.</p>
         <div className="vb-hero-actions">
           {onSelectFullTests && <button type="button" className="vb-primary" onClick={onSelectFullTests}>Explore {fullIeltsTests.length} full mock tests <ArrowRight size={20} aria-hidden="true" /></button>}
@@ -96,7 +96,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ database, progress, onSele
     </section>
 
     <section className="vb-help-grid">
-      <article><GraduationCap size={25} aria-hidden="true" /><h2>Understand the exam</h2><p>Explore preparation guidance and the four IELTS Academic skills.</p><a className="vb-text-button" href="/ielts-academic-practice.html">Read the guide <ArrowRight size={16} aria-hidden="true" /></a>{onOpenBlog && <button className="vb-text-button" onClick={onOpenBlog}>Learning guides</button>}</article>
+      <article><GraduationCap size={25} aria-hidden="true" /><h2>Understand the exam</h2><p>Explore preparation guidance and the four IELTS Academic skills.</p><a className="vb-text-button" href="/ielts-academic-practice">Read the guide <ArrowRight size={16} aria-hidden="true" /></a>{onOpenBlog && <button className="vb-text-button" onClick={onOpenBlog}>Learning guides</button>}</article>
       {onOpenVideos && <article><Youtube size={25} aria-hidden="true" /><h2>Video lessons</h2><p>Browse public IELTS learning videos.</p><button type="button" className="vb-text-button" onClick={onOpenVideos}>Find videos <ArrowRight size={16} aria-hidden="true" /></button></article>}
       {onOpenCertificate && <article><Award size={25} aria-hidden="true" /><h2>My practice report</h2><p>Review your progress and estimated scores saved on this device.</p><button type="button" className="vb-text-button" onClick={onOpenCertificate}>View report <ArrowRight size={16} aria-hidden="true" /></button>{onOpenVerificationPortal && <button type="button" className="vb-text-button" onClick={onOpenVerificationPortal}>Check a practice record</button>}</article>}
     </section>

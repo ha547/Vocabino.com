@@ -27,7 +27,10 @@ import { fullIeltsTests } from "./data/fullTestsData";
 export default function App() {
   const [reportVersion, setReportVersion] = useState(0);
   const [reportScope, setReportScope] = useState<ReportScope | null>(null);
-  const [currentTab, setCurrentTab] = useState<NavTab>("dashboard");
+  const [currentTab, setCurrentTab] = useState<NavTab>(() => {
+    const target = new URLSearchParams(window.location.search).get("practice");
+    return target === "fulltests" || target === "reading" || target === "listening" || target === "writing" || target === "speaking" ? target : "dashboard";
+  });
   const [activeTest, setActiveTest] = useState<{ section: TestSection; id: number } | null>(null);
   const [activeFullTest, setActiveFullTest] = useState<FullIeltsTest | null>(null);
   const [loaded, setLoaded] = useState<{ id: number; mock?: IeltsMock; error?: string } | null>(null);
@@ -355,16 +358,21 @@ export default function App() {
             <button onClick={() => { setCurrentTab("verify"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-emerald-700 hover:underline cursor-pointer">Practice Record Check</button>
             <button onClick={() => { setCurrentTab("creator"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-amber-900 font-extrabold hover:underline cursor-pointer">About Creator: Hamid Ali</button>
             <button onClick={() => { setCurrentTab("guide"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-slate-900 cursor-pointer">Exam Format Guide</button>
-            <a href="/ielts-academic-practice.html" className="hover:text-slate-900">IELTS Practice Guide</a>
-            <a href="/about.html" className="hover:text-slate-900">About</a>
-            <a href="/privacy-policy.html" className="hover:text-slate-900">Privacy</a>
-            <a href="/terms.html" className="hover:text-slate-900">Terms</a>
-            <a href="/editorial-policy.html" className="hover:text-slate-900">Editorial Policy</a>
-            <a href="/contact.html" className="hover:text-slate-900">Contact</a>
-            <a href="/ielts-academic-reading-guide.html" className="hover:text-slate-900">Reading Guide</a>
-            <a href="/ielts-academic-listening-guide.html" className="hover:text-slate-900">Listening Guide</a>
-            <a href="/ielts-academic-writing-guide.html" className="hover:text-slate-900">Writing Guide</a>
-            <a href="/ielts-speaking-guide.html" className="hover:text-slate-900">Speaking Guide</a>
+            <a href="/ielts-mock-test" className="hover:text-slate-900">IELTS mock tests</a>
+            <a href="/ielts-reading-practice-test" className="hover:text-slate-900">IELTS Reading practice tests</a>
+            <a href="/ielts-listening-practice-test" className="hover:text-slate-900">IELTS Listening practice tests</a>
+            <a href="/ielts-writing-practice" className="hover:text-slate-900">IELTS Writing Task 1 and Task 2 practice</a>
+            <a href="/ielts-speaking-practice" className="hover:text-slate-900">IELTS Speaking practice questions</a>
+            <a href="/ielts-academic-practice" className="hover:text-slate-900">IELTS Practice Guide</a>
+            <a href="/about" className="hover:text-slate-900">About</a>
+            <a href="/privacy-policy" className="hover:text-slate-900">Privacy</a>
+            <a href="/terms" className="hover:text-slate-900">Terms</a>
+            <a href="/editorial-policy" className="hover:text-slate-900">Editorial Policy</a>
+            <a href="/contact" className="hover:text-slate-900">Contact</a>
+            <a href="/ielts-academic-reading-guide" className="hover:text-slate-900">Reading Guide</a>
+            <a href="/ielts-academic-listening-guide" className="hover:text-slate-900">Listening Guide</a>
+            <a href="/ielts-academic-writing-guide" className="hover:text-slate-900">Writing Guide</a>
+            <a href="/ielts-speaking-guide" className="hover:text-slate-900">Speaking Guide</a>
           </div>
 
           <div className="flex flex-col sm:flex-row items-center justify-between gap-3 pt-3 border-t border-slate-100">
