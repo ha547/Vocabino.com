@@ -6,7 +6,7 @@ import { ReadingRunner } from "./ReadingRunner";
 import { ListeningRunner } from "./ListeningRunner";
 import { WritingRunner } from "./WritingRunner";
 import { SpeakingRunner } from "./SpeakingRunner";
-import { CertificateTRF } from "./CertificateTRF";
+import { PracticeReports } from "./PracticeReports";
 import { AnswerReview } from "./AnswerReview";
 import { 
   ArrowLeft, 
@@ -16,9 +16,6 @@ import {
   PenTool, 
   Mic, 
   Award, 
-  ShieldCheck, 
-  Sparkles,
-  ArrowRight,
   ChevronRight
 } from "lucide-react";
 
@@ -41,15 +38,8 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
   onBack,
   onComplete,
   onOpenCertificate,
-  onOpenVerificationPortal,
 }) => {
   const [currentStep, setCurrentStep] = useState<StepType>("listening");
-
-  // Candidate Details for final certification
-  const [candidateName, setCandidateName] = useState("");
-  const [candidateId, setCandidateId] = useState("");
-  const [isCertificateReady, setIsCertificateReady] = useState(false);
-
 
   // Retrieve underlying tests from database
   const listeningTest = database.listening.find(t => t.id === test.listeningId);
@@ -86,7 +76,7 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
     { id: "writing" as StepType, label: "3. Writing", icon: PenTool, done: isWritingDone },
     { id: "speaking" as StepType, label: "4. Speaking", icon: Mic, done: isSpeakingDone },
     { id: "answer-review" as StepType, label: "5. Answer Review", icon: CheckCircle2, done: false },
-    { id: "certification" as StepType, label: "6. Practice Report", icon: Award, done: isCertificateReady },
+    { id: "certification" as StepType, label: "6. Practice Report", icon: Award, done: currentStep === "certification" },
   ];
 
   if (!listeningTest || !readingTest || !writingTest || !speakingTest) {
@@ -102,7 +92,7 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
   return (
     <div className="flex flex-col gap-6">
       {/* Top Breadcrumb & Step Navigation Bar */}
-      <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-xs">
+      <div className="vb-report-no-print rounded-2xl border border-slate-200 bg-white p-4 shadow-xs">
         <div className="flex flex-wrap items-center justify-between gap-4 pb-3 border-b border-slate-100">
           <div className="flex items-center gap-3">
             <button
@@ -232,7 +222,7 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
                 onClick={() => handleStepTransition("certification")}
                 className="rounded-xl bg-[#002d62] px-5 py-3 text-sm font-bold text-white hover:bg-blue-900"
               >
-                Continue with certificate <ChevronRight className="ml-1 inline h-4 w-4" />
+                View practice report <ChevronRight className="ml-1 inline h-4 w-4" />
               </button>
             </div>
           </div>
@@ -240,43 +230,9 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
 
         {/* Step 6: Vocabino Practice Report */}
         {currentStep === "certification" && (
-          <div className="flex flex-col gap-6">
-            {!isCertificateReady ? (
-              <div className="mx-auto w-full max-w-2xl rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
-                <div className="mb-5 flex items-center gap-3">
-                  <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-100 text-blue-900"><Award className="h-6 w-6" /></div>
-                  <div>
-                    <span className="text-[10px] font-black uppercase tracking-wide text-blue-800">Practice completed</span>
-                    <h2 className="text-xl font-black text-slate-900">Personalise your practice report</h2>
-                  </div>
-                </div>
-                <p className="mb-5 text-sm leading-6 text-slate-600">A name and a non-sensitive learner reference are optional. Do not enter passport numbers, government IDs or other sensitive information. The report is a Vocabino learning record, not an official IELTS result.</p>
-                <div className="grid gap-4 sm:grid-cols-2">
-                  <label className="text-xs font-bold text-slate-700">Optional learner name
-                    <input type="text" value={candidateName} onChange={e => setCandidateName(e.target.value)} placeholder="Your display name" className="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-sm font-medium text-slate-900 focus:border-blue-600 focus:outline-none" />
-                  </label>
-                  <label className="text-xs font-bold text-slate-700">Optional learner reference
-                    <input type="text" value={candidateId} onChange={e => setCandidateId(e.target.value)} placeholder="A reference you choose" className="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-sm font-medium text-slate-900 focus:border-blue-600 focus:outline-none" />
-                  </label>
-                </div>
-                <div className="mt-6 flex flex-col gap-3 border-t border-slate-100 pt-5 sm:flex-row sm:items-center sm:justify-between">
-                  <p className="text-xs leading-5 text-slate-500">A local reference is available only after all four skill attempts are recorded.</p>
-                  <button onClick={() => setIsCertificateReady(true)} className="inline-flex items-center justify-center gap-2 rounded-xl bg-blue-900 px-6 py-3 text-sm font-bold text-white hover:bg-blue-800">
-                    <Sparkles className="h-4 w-4" /> View practice report
-                  </button>
-                </div>
-              </div>
-            ) : (
-              <CertificateTRF
-                progress={progress}
-                onOpenVerificationPortal={onOpenVerificationPortal}
-                initialCandidateDetails={{
-                  candidateName,
-                  candidateId,
-                }}
-              />
-            )}
-          </div>
+          <PracticeReports database={database} fullTests={[test]} progress={progress}
+            initialScope={{ kind: "full", id: test.id }} compact
+            onSelectTest={() => {}} onSelectFullTest={() => {}} />
         )}
       </div>
     </div>

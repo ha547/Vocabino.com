@@ -21,12 +21,14 @@ interface FullTestListViewProps {
   progress: ProgressState;
   onSelectFullTest: (test: FullIeltsTest) => void;
   onOpenCertificate: () => void;
+  onOpenReport: (id: number) => void;
 }
 
 export const FullTestListView: React.FC<FullTestListViewProps> = ({
   progress,
   onSelectFullTest,
   onOpenCertificate,
+  onOpenReport,
 }) => {
   const [search, setSearch] = useState("");
   const filtered = fullIeltsTests.filter(test => `${test.id} ${test.title}`.toLowerCase().includes(search.trim().toLowerCase()));
@@ -60,7 +62,7 @@ export const FullTestListView: React.FC<FullTestListViewProps> = ({
             className="flex items-center gap-2 rounded-xl bg-emerald-900 px-5 py-3 text-xs font-black text-white hover:bg-emerald-800 transition shadow-md shrink-0 cursor-pointer"
           >
             <Award className="h-4 w-4" />
-            View Vocabino practice report
+            Browse practice reports
           </button>
         </div>
 
@@ -146,7 +148,7 @@ export const FullTestListView: React.FC<FullTestListViewProps> = ({
                     <span>{test.estimatedTime}</span>
                   </div>
                   <span className="font-bold text-slate-700">
-                    {completedCount} / 4 Sections Complete
+                    {completedCount} / 4 Skills with saved activity
                   </span>
                 </div>
               </div>
@@ -173,6 +175,7 @@ export const FullTestListView: React.FC<FullTestListViewProps> = ({
                 )}
                 <ArrowRight className="h-3.5 w-3.5" />
               </button>
+              <button className="vb-secondary mt-2 w-full" onClick={() => onOpenReport(test.id)}><Award size={17}/> View test report</button>
             </div>
           );
         })}

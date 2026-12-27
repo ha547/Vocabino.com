@@ -118,6 +118,7 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
       section: "listening",
       testId: test.id,
       completedAt: new Date().toISOString(),
+      reportStatus: "in-progress",
       score: currentScore,
       band: currentBand,
     });
@@ -146,6 +147,7 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
       completedAt: new Date().toISOString(),
       score,
       band,
+      reportStatus: "submitted",
       answers: userAnswers,
     });
     if (isFullMock) onComplete();
@@ -267,7 +269,7 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
             </div>
             <div className="flex flex-wrap gap-2 shrink-0">
               <button onClick={() => document.getElementById("listening-answer-sheet")?.scrollIntoView({ behavior: "smooth", block: "start" })} className="rounded-lg bg-blue-900 px-4 py-2 text-xs font-bold text-white hover:bg-blue-800">See your answers</button>
-              <button onClick={onComplete} className="rounded-lg bg-slate-900 px-4 py-2 text-xs font-bold text-white hover:bg-slate-800">Continue with certificate</button>
+              <button onClick={onComplete} className="rounded-lg bg-slate-900 px-4 py-2 text-xs font-bold text-white hover:bg-slate-800">View test report</button>
             </div>
           </div>
         </div>

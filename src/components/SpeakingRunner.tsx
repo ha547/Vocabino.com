@@ -336,13 +336,12 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
         section: "speaking",
         testId: test.id,
         completedAt: new Date().toISOString(),
+        reportStatus: "in-progress",
         speakingTranscript: data.transcript || transcript,
         ...(data.analysis?.estimatedBand ? { band: String(data.analysis.estimatedBand) } : {}),
       });
       setIsSaved(true);
-      setTimeout(() => {
-        onComplete();
-      }, 0);
+
     } catch (err: any) {
       setAiError(err.message || "Failed to transcribe and analyze audio.");
     } finally {
@@ -383,13 +382,12 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
         section: "speaking",
         testId: test.id,
         completedAt: new Date().toISOString(),
+        reportStatus: "in-progress",
         speakingTranscript: transcript,
         ...(data.analysis?.estimatedBand ? { band: String(data.analysis.estimatedBand) } : {}),
       });
       setIsSaved(true);
-      setTimeout(() => {
-        onComplete();
-      }, 0);
+
     } catch (err: any) {
       setAiError(err.message || "Failed to analyze speech.");
     } finally {
@@ -401,7 +399,8 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
   // Aggregated speaking band score updater (saves attempt without interrupting active session)
   const saveSpeakingProgress = (
     p1: Record<number, QuestionEvaluationResult>,
-    p3: Record<number, QuestionEvaluationResult>
+    p3: Record<number, QuestionEvaluationResult>,
+    finalized = false
   ) => {
     const validBands: number[] = [];
     Object.values(p1).forEach(r => {
@@ -421,6 +420,8 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
       }
     });
 
+    const allPartsScored = test.part1.every((_, i) => !!p1[i]?.estimatedBand) &&
+      !!aiAnalysis?.estimatedBand && test.part3.every((_, i) => !!p3[i]?.estimatedBand);
     if (validBands.length > 0) {
       const avg = validBands.reduce((a, b) => a + b, 0) / validBands.length;
       // IELTS rounding rule: e.g. 6.25 -> 6.5, 6.75 -> 7.0
@@ -434,6 +435,7 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
         section: "speaking",
         testId: test.id,
         completedAt: new Date().toISOString(),
+        reportStatus: finalized && allPartsScored ? "submitted" : "in-progress",
         speakingTranscript: transcript || Object.values(p1).map(r => r.transcript).join("\n"),
         band: rounded,
       });
@@ -444,6 +446,7 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
         section: "speaking",
         testId: test.id,
         completedAt: new Date().toISOString(),
+        reportStatus: "in-progress",
         speakingTranscript: "Speaking response was not scored. Retry the recording or evaluation to receive feedback.",
       });
       setIsSaved(true);
@@ -473,7 +476,7 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
 
   // Candidate explicitly completes speaking test
   const handleFinalizeSpeakingTest = () => {
-    saveSpeakingProgress(part1Results, part3Results);
+    saveSpeakingProgress(part1Results, part3Results, true);
     setIsSaved(true);
     setTimeout(() => {
       onComplete();

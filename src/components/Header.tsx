@@ -80,7 +80,7 @@ export const Header: React.FC<HeaderProps> = ({ currentTab, onSelectTab, complet
         {examMode ? <button type="button" onClick={back} className="vb-secondary vb-leave"><ArrowLeft size={17} aria-hidden="true" /> Exit practice</button> :
           <div className="vb-header-actions">
             <span className="vb-header-independent">Independent practice platform</span>
-            <button type="button" className="vb-secondary vb-report-link" onClick={() => navigate("certificate")}><Award size={18} aria-hidden="true" /> My progress</button>
+            <button type="button" className="vb-secondary vb-report-link" aria-label="My progress" aria-current={currentTab === "certificate" ? "page" : undefined} onClick={() => navigate("certificate")}><Award size={18} aria-hidden="true" /><span>My progress</span></button>
             <div ref={dropdown} className="vb-resources">
               <button ref={trigger} type="button" onClick={() => setOpen(value => !value)} className="vb-secondary" aria-expanded={open} aria-controls="vb-resource-links">Resources <ChevronDown size={16} aria-hidden="true" /></button>
               {open && <div id="vb-resource-links" className="vb-dropdown">
