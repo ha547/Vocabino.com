@@ -74,7 +74,7 @@ export const Header: React.FC<HeaderProps> = ({ currentTab, onSelectTab, complet
   useEffect(() => setOpen(false), [currentTab, examMode]);
 
   return (
-    <header className={`vb-header ${examMode ? "vb-header-exam" : ""}`}>
+    <header className={`vb-header ${examMode ? "vb-header-exam" : ""}`} data-brand-motion={mascotsPaused ? "paused" : "playing"}>
       <a href="#practice-main" className="vb-skip">Skip to practice content</a>
       <div className="vb-header-top">
         {examMode ? <div className="vb-brand"><VocabinoLogo size="sm" variant="icon" /><span>Vocabino<small>IELTS Academic practice</small></span></div> :

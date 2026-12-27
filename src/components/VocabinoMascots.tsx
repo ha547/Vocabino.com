@@ -129,8 +129,8 @@ export function VocabinoMascotsControl({ paused, onToggle }: { paused: boolean; 
     <button
       type="button"
       className="vb-mascots-control"
-      aria-label={paused ? "Play mascot animation" : "Pause mascot animation"}
-      title={paused ? "Play mascots" : "Pause mascots"}
+      aria-label={paused ? "Play header animations" : "Pause header animations"}
+      title={paused ? "Play logo and mascots" : "Pause logo and mascots"}
       onClick={onToggle}
     >
       {paused ? <Play size={12} aria-hidden="true" /> : <Pause size={12} aria-hidden="true" />}

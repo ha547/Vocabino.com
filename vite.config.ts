@@ -46,7 +46,7 @@ export default defineConfig(() => ({
             if (statSync(absolutePath).isDirectory()) return collectPublicFiles(absolutePath);
             return [`/${path.relative(publicDir, absolutePath).split(path.sep).join('/')}`];
           });
-        assets.push(...collectPublicFiles(publicDir));
+        assets.push(...collectPublicFiles(publicDir).filter(file => file !== '/404.html'));
         this.emitFile({
           type: 'asset',
           fileName: 'offline-assets.json',

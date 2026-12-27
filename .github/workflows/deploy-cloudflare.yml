@@ -50,6 +50,7 @@ jobs:
           grep -Eq 'assets/index-[^\" ]+[.]js' dist/index.html
           grep -Eq 'assets/index-[^\" ]+[.]css' dist/index.html
           node scripts/test-seo.mjs --build
+          node scripts/test-offline-navigation.mjs
 
   deploy:
     name: Deploy Vocabino to Cloudflare Workers
@@ -149,7 +150,9 @@ jobs:
           NODE
 
       - name: Verify live SEO pages and favicon
-        run: node scripts/test-seo.mjs
+        run: |
+          node scripts/test-seo.mjs
+          node scripts/test-study-resources-live.mjs
 
       - name: Verify full-width transparent mascot chase on mobile, tablet and desktop
         run: node scripts/test-mascot-header.mjs

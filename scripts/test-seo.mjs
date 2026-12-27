@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 const origin = "https://vocabino.com";
 const build = process.argv.includes("--build");
+const resourceTargets = ["/ielts-band-score-calculator","/ielts-study-plan","/ielts-vocabulary-practice","/ielts-writing-task-1-sample"];
 const targets = ["/ielts-mock-test","/ielts-reading-practice-test","/ielts-listening-practice-test","/ielts-writing-practice","/ielts-speaking-practice"];
 
 async function get(path, type) {
@@ -18,7 +19,7 @@ async function get(path, type) {
 const sitemap = (await get("/sitemap.xml", /xml/i)).toString();
 const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
 assert.equal(urls.length, new Set(urls).size);
-for (const target of targets) assert.ok(urls.includes(origin + target));
+for (const target of [...targets, ...resourceTargets]) assert.ok(urls.includes(origin + target));
 const robots = (await get("/robots.txt", /text\/plain/i)).toString();
 assert.match(robots, /Sitemap:\s*https:\/\/vocabino\.com\/sitemap\.xml/i);
 const titles = new Set();
@@ -34,7 +35,7 @@ await Promise.all(urls.map(async url => {
   assert.match(html, /<h1[ >]/i);
   assert.doesNotMatch(html, /name="robots"[^>]*content="[^"]*noindex/i);
   for (const schema of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) JSON.parse(schema[1]);
-  if (path === "/") for (const target of targets) assert.ok(html.includes('href="' + target + '"'), "Missing crawler-visible link: " + target);
+  if (path === "/") for (const target of [...targets, ...resourceTargets]) assert.ok(html.includes('href="' + target + '"'), "Missing crawler-visible link: " + target);
   if (targets.includes(path)) assert.ok(html.includes('href="/?practice='), "Missing practice entry link: " + path);
   console.log("SEO page verified:", url);
 }));
@@ -48,3 +49,16 @@ const ico = await get("/favicon.ico", /image\//i);
 assert.equal(ico.subarray(0,4).toString("hex"), "00000100");
 assert.ok(ico.readUInt16LE(4) >= 3);
 console.log("SEO checks passed for", urls.length, "pages, robots, sitemap and logo assets.");
+
+if (!build) {
+  const missing = await fetch(origin + "/vocabino-page-that-does-not-exist-seo-check", { signal: AbortSignal.timeout(20000), headers: { Accept: "text/html" } });
+  assert.equal(missing.status, 404, "Unknown URL must return a real 404 status");
+  const api = await fetch(origin + "/api/health", { signal: AbortSignal.timeout(20000) });
+  assert.equal(api.status, 200, "API routing must continue working");
+}
+const { calculateOverallBand } = await import(build ? "../dist/ielts-band-calculator.mjs" : "../public/ielts-band-calculator.mjs");
+for (const [scores, average, overall] of [[[7,6.5,6,7.5],6.75,7],[[6,6,6.5,6.5],6.25,6.5],[[7,7,6,6.5],6.625,6.5],[[0,0,0,0],0,0],[[9,9,9,9],9,9]]) {
+  assert.deepEqual(calculateOverallBand(scores), { average, overall });
+}
+for (const invalid of [[7,6,5], [7,6,5,9.5], [7,6,5,6.2], [7,6,5,NaN], [7,6,5,"6"]]) assert.throws(() => calculateOverallBand(invalid), RangeError);
+console.log("IELTS band score calculator rounding and validation passed.");

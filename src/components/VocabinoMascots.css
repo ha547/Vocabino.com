@@ -122,3 +122,16 @@
   .vb-mascots * { animation: none !important; will-change: auto; }
   .vb-mascots, .vb-mascots-control { display: none; }
 }
+
+/* One gentle blink per cycle: no strobe, no layout shifts, no hidden logo. */
+.vb-header:not(.vb-header-exam)[data-brand-motion="playing"] .vb-brand .vb-logo-mark {
+  animation: vb-logo-blink 6s ease-in-out infinite;
+}
+@keyframes vb-logo-blink {
+  0%, 77%, 100% { opacity: 1; transform: scale(1); }
+  87% { opacity: .48; transform: scale(.97); }
+  94% { opacity: 1; transform: scale(1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .vb-header .vb-brand .vb-logo-mark { animation: none !important; opacity: 1; transform: none; }
+}

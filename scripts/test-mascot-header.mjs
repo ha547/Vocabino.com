@@ -8,6 +8,8 @@ try {
   assert(response?.ok(), "Production homepage must load successfully");
   await page.locator(".vb-mascots-frame--bini").waitFor({ state: "visible", timeout: 30000 });
 
+  const brandMark = page.locator(".vb-brand .vb-logo-mark");
+  assert.equal(await brandMark.evaluate(mark => getComputedStyle(mark).animationName), "vb-logo-blink");
   // Verify actual deployed image alpha channels, not a white rectangle hidden by CSS.
   const inspectAssets = () => page.evaluate(async () => {
     const results = [];
@@ -92,15 +94,18 @@ try {
   verifyAtlases(await inspectAssets(), 12);
   await page.waitForFunction(() => document.querySelector(".vb-mascots")?.dataset.pose === "run", null, { timeout: 7000 });
 
-  await page.getByRole("button", { name: "Pause mascot animation" }).click();
+  await page.getByRole("button", { name: "Pause header animations" }).click();
+  assert.equal(await brandMark.evaluate(mark => getComputedStyle(mark).animationName), "none", "Logo blink pauses with the other header animations");
   const paused = await page.locator(".vb-mascots-frame").evaluateAll(frames => frames.map(frame => getComputedStyle(frame).animationPlayState));
   assert(paused.every(state => state === "paused"), "Both character gaits pause");
   const frozen = await routePosition();
   await page.waitForTimeout(250);
   assert.equal(await routePosition(), frozen, "Manual pause also stops physical motion");
-  await page.getByRole("button", { name: "Play mascot animation" }).click();
+  await page.getByRole("button", { name: "Play header animations" }).click();
+  assert.equal(await brandMark.evaluate(mark => getComputedStyle(mark).animationName), "vb-logo-blink");
   await page.waitForFunction(before => document.querySelector(".vb-mascots-route")?.style.transform !== before, frozen, { timeout: 6000 });
   await page.emulateMedia({ reducedMotion: "reduce" });
+  assert.equal(await brandMark.evaluate(mark => getComputedStyle(mark).animationName), "none");
   assert.equal(await page.locator(".vb-mascots").isVisible(), false);
   assert.equal(await page.locator(".vb-mascots-control").isVisible(), false);
   await page.emulateMedia({ reducedMotion: "no-preference" });

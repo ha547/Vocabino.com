@@ -363,6 +363,10 @@ export default function App() {
             <a href="/ielts-listening-practice-test" className="hover:text-slate-900">IELTS Listening practice tests</a>
             <a href="/ielts-writing-practice" className="hover:text-slate-900">IELTS Writing Task 1 and Task 2 practice</a>
             <a href="/ielts-speaking-practice" className="hover:text-slate-900">IELTS Speaking practice questions</a>
+            <a href="/ielts-band-score-calculator" className="hover:text-slate-900">IELTS band score calculator</a>
+            <a href="/ielts-study-plan" className="hover:text-slate-900">30-day IELTS study plan</a>
+            <a href="/ielts-vocabulary-practice" className="hover:text-slate-900">IELTS vocabulary practice</a>
+            <a href="/ielts-writing-task-1-sample" className="hover:text-slate-900">IELTS Writing Task 1 sample answer</a>
             <a href="/ielts-academic-practice" className="hover:text-slate-900">IELTS Practice Guide</a>
             <a href="/about" className="hover:text-slate-900">About</a>
             <a href="/privacy-policy" className="hover:text-slate-900">Privacy</a>

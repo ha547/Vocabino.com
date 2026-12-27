@@ -1,4 +1,4 @@
-const RUNTIME_CACHE = "vocabino-runtime-v3";
+const RUNTIME_CACHE = "vocabino-runtime-v4";
 const OFFLINE_CACHE = "vocabino-offline-library";
 const OFFLINE_VERSION_KEY = "/__vocabino_offline_version__";
 const CORE_URLS = ["/", "/index.html", "/favicon.svg", "/favicon-192.png", "/favicon.ico", "/manifest.webmanifest"];
@@ -152,22 +152,31 @@ self.addEventListener("fetch", event => {
         const response = await fetch(request);
         if (response.ok) {
           const cache = await caches.open(RUNTIME_CACHE);
-          await cache.put("/", response.clone());
+          // A study guide must never overwrite the cached app shell.
+          await cache.put(url.pathname === "/" ? "/" : request, response.clone());
         }
         return response;
       } catch {
-        return (await caches.match(request, { cacheName: OFFLINE_CACHE })) ||
-          (await caches.match(request, { cacheName: RUNTIME_CACHE })) ||
-          (await caches.match("/index.html", { cacheName: OFFLINE_CACHE })) ||
-          (await caches.match("/index.html", { cacheName: RUNTIME_CACHE })) ||
-          new Response("Vocabino is offline and this page is not saved on this device.", { status: 503 });
+        const lookup = async key => (await caches.match(key, { cacheName: OFFLINE_CACHE })) ||
+          (await caches.match(key, { cacheName: RUNTIME_CACHE }));
+        const matched = await lookup(request);
+        if (matched) return matched;
+        if (url.pathname === "/" || url.pathname === "/index.html") {
+          const shell = await lookup("/") || await lookup("/index.html");
+          if (shell) return shell;
+        } else if (!url.pathname.split("/").pop().includes(".")) {
+          // Offline packs contain the .html file; Cloudflare uses its clean URL online.
+          const savedPage = await lookup(url.pathname.replace(/\/$/, "") + ".html");
+          if (savedPage) return savedPage;
+        }
+        return new Response("Vocabino is offline and this page is not saved on this device.", { status: 503 });
       }
     })());
     return;
   }
 
   const isAppAsset = url.pathname.startsWith("/assets/") ||
-    /\\.(?:mp3|m4a|aac|wav|ogg|oga|flac|mp4|webm|html|json|txt|xml|pdf|csv|woff2?|ttf|otf|svg|png|jpe?g|webp|ico)$/i.test(url.pathname) ||
+    /\.(?:m?js|css|mp3|m4a|aac|wav|ogg|oga|flac|mp4|webm|html|json|txt|xml|pdf|csv|woff2?|ttf|otf|svg|png|jpe?g|webp|ico)$/i.test(url.pathname) ||
     ["/favicon.svg", "/manifest.webmanifest", "/offline-assets.json", "/index.html"].includes(url.pathname);
 
   if (isAppAsset) {
