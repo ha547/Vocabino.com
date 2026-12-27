@@ -1,17 +1,22 @@
-/* Vocabino's original word-sprites. Scoped, transform-only movement, no external assets. */
+/* Original Vocabino illustrated run cycle. The twelve equal-size frames in
+   the WebP atlas are displayed at a steady cadence; no animated-image decoder,
+   scheduler or third-party requests are required. */
 .vb-brand-cluster {
   display: flex;
   flex: 0 0 auto;
   flex-direction: column;
   align-items: stretch;
   min-width: 0;
+  padding-block: 3px;
 }
 .vb-brand-cluster > .vb-brand { align-self: flex-start; }
 .vb-mascots {
-  --duo-width: 70px;
+  --mascot-height: 60px;
+  --duo-width: calc(var(--mascot-height) * 176 / 148);
+  --race-duration: 5.6s;
   position: relative;
-  height: 34px;
-  margin-top: -4px;
+  height: var(--mascot-height);
+  margin-top: -3px;
   isolation: isolate;
 }
 .vb-mascots-track {
@@ -23,24 +28,35 @@
 .vb-mascots-route {
   width: 100%;
   height: 100%;
-  animation: vb-mascots-race 7.6s ease-in-out infinite;
+  animation: vb-mascots-race var(--race-duration) ease-in-out infinite;
   will-change: transform;
 }
 .vb-mascots-duo {
+  position: relative;
   width: var(--duo-width);
-  height: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+  height: var(--mascot-height);
   transform-origin: center;
-  animation: vb-mascots-turn 7.6s linear infinite;
+  animation: vb-mascots-turn var(--race-duration) step-end infinite;
+}
+.vb-mascots-frame {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background-image: url("../assets/images/vocabino-run-cycle.webp");
+  background-repeat: no-repeat;
+  background-size: 1200% 100%;
+  background-position: 0 0;
+  /* The very light illustrated backdrop blends into the white brand header. */
+  filter: contrast(1.15);
+  mix-blend-mode: multiply;
+  animation: vb-mascots-stride 960ms steps(12, end) infinite;
 }
 .vb-mascots-control {
   display: grid;
   place-items: center;
   position: absolute;
   right: 0;
-  bottom: 3px;
+  bottom: 6px;
   width: 24px;
   height: 24px;
   border: 1px solid transparent;
@@ -51,232 +67,26 @@
 }
 .vb-mascots-control:hover { background: #e9f4f2; color: #173c3b; }
 .vb-mascots-control:focus-visible { outline: 2px solid #157b78; outline-offset: 1px; }
-.vb-sprite {
-  --outer: #087f88;
-  --inner: #4cdbcc;
-  --edge: #16575f;
-  --accent: #7555cc;
-  position: relative;
-  flex: 0 0 33px;
-  height: 32px;
+@keyframes vb-mascots-stride {
+  from { background-position: 0 0; }
+  to { background-position: calc(var(--duo-width) * -12) 0; }
 }
-.vb-sprite--bini {
-  --outer: #df7146;
-  --inner: #ffbd65;
-  --edge: #8f4a34;
-  --accent: #3875d3;
-}
-.vb-sprite-shadow {
-  position: absolute;
-  width: 25px;
-  height: 3px;
-  border-radius: 50%;
-  background: #173c3b22;
-  left: 4px;
-  bottom: 0;
-  animation: vb-sprite-shadow 420ms ease-in-out infinite;
-}
-.vb-sprite-body {
-  position: absolute;
-  inset: 0;
-  animation: vb-sprite-bob 420ms ease-in-out infinite;
-}
-.vb-sprite--bini .vb-sprite-body, .vb-sprite--bini .vb-sprite-shadow {
-  animation-delay: -210ms;
-}
-.vb-sprite-main {
-  position: absolute;
-  left: 5px;
-  top: 5px;
-  width: 24px;
-  height: 23px;
-  border: 1.2px solid var(--edge);
-  border-radius: 44% 45% 39% 39%;
-  background: linear-gradient(145deg, var(--inner), var(--outer));
-  transform: rotate(-7deg);
-  box-shadow: inset 1px 2px 0 #fff6, inset -2px -2px 0 #0000000b;
-}
-.vb-sprite--bini .vb-sprite-main {
-  left: 7px;
-  top: 7px;
-  width: 22px;
-  height: 21px;
-  border-radius: 54% 44% 45% 32%;
-  transform: rotate(9deg);
-}
-.vb-sprite-crest {
-  position: absolute;
-  left: 5px;
-  top: -5px;
-  width: 10px;
-  height: 7px;
-  border: 1px solid var(--edge);
-  border-radius: 2px 80% 2px 80%;
-  background: #a6e773;
-  transform: rotate(24deg);
-  transform-origin: bottom right;
-  animation: vb-sprite-crest 420ms ease-in-out infinite alternate;
-}
-.vb-sprite--bini .vb-sprite-crest {
-  left: 7px;
-  top: -6px;
-  width: 4px;
-  height: 7px;
-  border-radius: 4px;
-  border-color: #89523d;
-  background: #b7a5ff;
-  transform: rotate(-27deg);
-}
-.vb-sprite--bini .vb-sprite-crest::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 5px;
-  width: 4px;
-  height: 6px;
-  border-radius: 4px;
-  border: 1px solid #89523d;
-  background: #b7a5ff;
-  transform: rotate(48deg);
-}
-.vb-sprite-belly {
-  position: absolute;
-  width: 13px;
-  height: 9px;
-  left: 5px;
-  bottom: 1px;
-  border-radius: 50%;
-  background: #f8fff6a6;
-}
-.vb-sprite--bini .vb-sprite-belly { background: #fff3ce; width: 12px; left: 4px; }
-.vb-sprite-eye {
-  position: absolute;
-  top: 6px;
-  width: 4px;
-  height: 5px;
-  border-radius: 50%;
-  background: #143342;
-  box-shadow: inset .8px 1px 0 #ffffffcf;
-  animation: vb-sprite-blink 4.4s linear infinite;
-}
-.vb-sprite-eye--left { left: 8px; }
-.vb-sprite-eye--right { left: 15px; }
-.vb-sprite--bini .vb-sprite-eye--left { left: 6px; }
-.vb-sprite--bini .vb-sprite-eye--right { left: 13px; }
-.vb-sprite--bini .vb-sprite-eye { animation-delay: -1.15s; }
-.vb-sprite-cheek {
-  position: absolute;
-  top: 11px;
-  left: 5px;
-  width: 4px;
-  height: 2.5px;
-  background: #ff9c9a;
-  border-radius: 50%;
-}
-.vb-sprite-smile {
-  position: absolute;
-  top: 10px;
-  left: 12px;
-  width: 5px;
-  height: 4px;
-  border: 0 solid #173c3b;
-  border-bottom-width: 1.5px;
-  border-radius: 0 0 70% 70%;
-  transform: rotate(-6deg);
-}
-.vb-sprite--bini .vb-sprite-smile { left: 10px; border-color: #744137; }
-.vb-sprite-scarf {
-  position: absolute;
-  left: 0;
-  bottom: 4px;
-  width: 9px;
-  height: 4px;
-  border-radius: 3px;
-  background: var(--accent);
-  transform: rotate(17deg);
-  box-shadow: 0 1px 0 #17243a38;
-}
-.vb-sprite-scarf::before {
-  content: "";
-  position: absolute;
-  right: 6px;
-  top: 1px;
-  width: 7px;
-  height: 3px;
-  border-radius: 2px 0 0 2px;
-  background: var(--accent);
-  transform-origin: right center;
-  animation: vb-sprite-scarf 420ms ease-in-out infinite alternate;
-}
-.vb-sprite-arm {
-  position: absolute;
-  top: 18px;
-  width: 9px;
-  height: 4px;
-  background: var(--outer);
-  border: 1px solid var(--edge);
-  border-radius: 5px;
-  transform-origin: 2px center;
-  animation: vb-sprite-arm 420ms ease-in-out infinite alternate;
-}
-.vb-sprite-arm--back { left: 6px; animation-delay: -420ms; }
-.vb-sprite-arm--front { left: 22px; }
-.vb-sprite-leg {
-  position: absolute;
-  top: 24px;
-  width: 5px;
-  height: 7px;
-  background: var(--outer);
-  border: 1px solid var(--edge);
-  border-radius: 3px;
-  transform-origin: top center;
-  animation: vb-sprite-leg 420ms ease-in-out infinite alternate;
-}
-.vb-sprite-leg::after {
-  content: "";
-  position: absolute;
-  bottom: -1px;
-  left: 0;
-  width: 7px;
-  height: 4px;
-  background: #f9fbff;
-  border: 1px solid var(--edge);
-  border-radius: 4px 5px 3px 3px;
-}
-.vb-sprite-leg--back { left: 11px; animation-delay: -420ms; }
-.vb-sprite-leg--front { left: 21px; }
 @keyframes vb-mascots-race {
-  0%, 5%, 100% { transform: translate3d(0,0,0); }
-  44%, 55% { transform: translate3d(calc(100% - var(--duo-width)),0,0); }
-  94% { transform: translate3d(0,0,0); }
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(calc(100% - var(--duo-width)), 0, 0); }
 }
 @keyframes vb-mascots-turn {
-  0%, 46% { transform: scaleX(1); }
-  50%, 96% { transform: scaleX(-1); }
+  0% { transform: scaleX(1); }
+  50% { transform: scaleX(-1); }
   100% { transform: scaleX(1); }
 }
-@keyframes vb-sprite-bob {
-  0%, 100% { transform: translateY(-1px) rotate(-4deg); }
-  50% { transform: translateY(-3px) rotate(4deg); }
-}
-@keyframes vb-sprite-shadow {
-  0%, 100% { transform: scaleX(1); opacity: .8; }
-  50% { transform: scaleX(.78); opacity: .45; }
-}
-@keyframes vb-sprite-arm { from { transform: rotate(-45deg); } to { transform: rotate(35deg); } }
-@keyframes vb-sprite-leg { from { transform: rotate(-42deg); } to { transform: rotate(42deg); } }
-@keyframes vb-sprite-crest { from { rotate: -8deg; } to { rotate: 12deg; } }
-@keyframes vb-sprite-scarf { from { transform: rotate(-12deg); } to { transform: rotate(20deg); } }
-@keyframes vb-sprite-blink {
-  0%, 43%, 48%, 91%, 96%, 100% { transform: scaleY(1); }
-  45%, 94% { transform: scaleY(.12); }
-}
 .vb-mascots[data-paused="true"] * { animation-play-state: paused !important; }
+@media (min-width: 768px) {
+  .vb-brand-cluster { min-width: 244px; }
+}
 @media (max-width: 640px) {
-  .vb-mascots { height: 28px; --duo-width: 60px; margin-top: -3px; }
-  .vb-mascots-duo { align-items: flex-start; }
-  .vb-sprite { flex-basis: 29px; height: 32px; margin-left: -2px; transform: scale(.83); transform-origin: left top; }
-  .vb-mascots-control { bottom: 1px; }
+  .vb-mascots { --mascot-height: 46px; --race-duration: 4.4s; margin-top: -2px; }
+  .vb-mascots-control { bottom: 3px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .vb-mascots * { animation: none !important; will-change: auto; }

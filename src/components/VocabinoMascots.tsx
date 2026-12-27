@@ -2,32 +2,10 @@ import React, { useState } from "react";
 import { Pause, Play } from "lucide-react";
 import "./VocabinoMascots.css";
 
-/** Original Vocabino word-sprites: Voko (teal) and Bini (coral).
- * Drawn entirely from our own CSS shapes; no licensed character assets.
+/** Voko and Bini: original illustrated Vocabino word-sprites.
+ * A twelve-frame atlas keeps both runners model-consistent and enables
+ * pausing every moving part, including their natural running cycle.
  */
-function WordSprite({ kind }: { kind: "voko" | "bini" }) {
-  return (
-    <span className={`vb-sprite vb-sprite--${kind}`}>
-      <span className="vb-sprite-shadow" />
-      <span className="vb-sprite-body">
-        <span className="vb-sprite-arm vb-sprite-arm--back" />
-        <span className="vb-sprite-leg vb-sprite-leg--back" />
-        <span className="vb-sprite-leg vb-sprite-leg--front" />
-        <span className="vb-sprite-main">
-          <span className="vb-sprite-crest" />
-          <span className="vb-sprite-belly" />
-          <span className="vb-sprite-eye vb-sprite-eye--left" />
-          <span className="vb-sprite-eye vb-sprite-eye--right" />
-          <span className="vb-sprite-cheek" />
-          <span className="vb-sprite-smile" />
-          <span className="vb-sprite-scarf" />
-        </span>
-        <span className="vb-sprite-arm vb-sprite-arm--front" />
-      </span>
-    </span>
-  );
-}
-
 export function VocabinoMascots() {
   const [paused, setPaused] = useState(false);
 
@@ -36,8 +14,7 @@ export function VocabinoMascots() {
       <div className="vb-mascots-track" aria-hidden="true">
         <div className="vb-mascots-route">
           <div className="vb-mascots-duo">
-            <WordSprite kind="voko" />
-            <WordSprite kind="bini" />
+            <span className="vb-mascots-frame" />
           </div>
         </div>
       </div>
