@@ -5,13 +5,12 @@
 .vb-header:not(.vb-header-exam) { --vb-mascot-overlay-height: 62px; }
 .vb-header:not(.vb-header-exam) > .vb-header-top { min-height: var(--vb-mascot-overlay-height); }
 .vb-mascots {
-  --mascot-height: clamp(42px, 5.2vw, 54px);
+  --mascot-height: clamp(42px, 5.2vw, 50px);
   --voko-width: calc(var(--mascot-height) * 124 / 175);
   --bini-width: calc(var(--mascot-height) * 84 / 175);
   --chase-gap: clamp(14px, 3vw, 46px);
   --lunge: clamp(6px, 1.15vw, 17px);
   --duo-width: calc(var(--voko-width) + var(--bini-width) + var(--chase-gap) + var(--lunge) * 2);
-  --race-duration: 5s;
   position: absolute;
   inset: 0 0 auto;
   z-index: 3;
@@ -31,7 +30,6 @@
 .vb-mascots-route {
   width: 100%;
   height: 100%;
-  animation: vb-mascots-race var(--race-duration) cubic-bezier(.32,.07,.68,.93) infinite;
   will-change: transform;
 }
 .vb-mascots-duo {
@@ -45,7 +43,6 @@
   padding-bottom: 2px;
   box-sizing: border-box;
   transform-origin: center;
-  animation: vb-mascots-turn var(--race-duration) step-end infinite;
 }
 .vb-mascots-runner {
   flex-shrink: 0;
@@ -55,11 +52,9 @@
 }
 .vb-mascots-runner--voko {
   width: var(--voko-width);
-  animation: vb-voko-catch-up 2.8s ease-in-out infinite;
 }
 .vb-mascots-runner--bini {
   width: var(--bini-width);
-  animation: vb-bini-hop 2.35s ease-in-out infinite;
 }
 .vb-mascots-frame {
   display: block;
@@ -100,37 +95,28 @@
   from { background-position: 0 0; }
   to { background-position: calc(var(--frame-width) * -16) 0; }
 }
-@keyframes vb-mascots-race {
-  0%, 100% { transform: translate3d(0,0,0); }
-  50% { transform: translate3d(max(0px, calc(100% - var(--duo-width))),0,0); }
+/* Faces are turned independently instead of swapping the characters' positions. */
+.vb-mascots[data-direction="-1"] .vb-mascots-frame { transform: scaleX(-1); }
+.vb-mascots[data-action="brake"] .vb-mascots-frame { animation-duration: 1.62s; }
+.vb-mascots[data-pose="greet"] .vb-mascots-frame {
+  transform: none;
+  background-size: 1200% 100%;
+  animation: vb-mascots-greet 1.25s steps(12, end) infinite;
 }
-@keyframes vb-mascots-turn {
-  0% { transform: scaleX(1); }
-  50% { transform: scaleX(-1); }
-  100% { transform: scaleX(1); }
+.vb-mascots[data-pose="greet"] .vb-mascots-frame--voko {
+  background-image: url("../assets/images/vocabino-voko-greet.webp");
 }
-@keyframes vb-voko-catch-up {
-  0%, 100% { transform: translate3d(0,0,0) rotate(0); }
-  22% { transform: translate3d(calc(var(--lunge) * -.45),0,0) rotate(-2deg); }
-  64% { transform: translate3d(calc(var(--lunge) * .82),-1px,0) rotate(3deg); }
+.vb-mascots[data-pose="greet"] .vb-mascots-frame--bini {
+  background-image: url("../assets/images/vocabino-bini-greet.webp");
 }
-@keyframes vb-bini-hop {
-  0%, 100% { transform: translate3d(0,0,0) rotate(0); }
-  32% { transform: translate3d(calc(var(--lunge) * .55),-2px,0) rotate(3deg); }
-  48% { transform: translate3d(calc(var(--lunge) * .75),-5px,0) rotate(-3deg); }
-  70% { transform: translate3d(calc(var(--lunge) * -.12),0,0) rotate(0); }
+@keyframes vb-mascots-greet {
+  from { background-position: 0 0; }
+  to { background-position: calc(var(--frame-width) * -12) 0; }
 }
 .vb-mascots[data-paused="true"] * { animation-play-state: paused !important; }
-/* Longer lanes get longer travel times, preserving a comfortable pace. */
-@media (min-width: 480px) { .vb-mascots { --race-duration: 6.5s; } }
-@media (min-width: 768px) { .vb-mascots { --race-duration: 9s; } }
-@media (min-width: 1024px) { .vb-mascots { --race-duration: 12s; } }
-@media (min-width: 1440px) { .vb-mascots { --race-duration: 15s; } }
-@media (min-width: 1920px) { .vb-mascots { --race-duration: 19s; } }
-@media (min-width: 2560px) { .vb-mascots { --race-duration: 25s; } }
 @media (max-width: 640px) {
   .vb-header:not(.vb-header-exam) { --vb-mascot-overlay-height: 53px; }
-  .vb-mascots { --mascot-height: 45px; }
+  .vb-mascots { --mascot-height: 43px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .vb-mascots * { animation: none !important; will-change: auto; }

@@ -9,7 +9,7 @@ try {
   await page.locator(".vb-mascots-frame--bini").waitFor({ state: "visible", timeout: 30000 });
 
   // Verify actual deployed image alpha channels, not a white rectangle hidden by CSS.
-  const assets = await page.evaluate(async () => {
+  const inspectAssets = () => page.evaluate(async () => {
     const results = [];
     for (const frame of document.querySelectorAll(".vb-mascots-frame")) {
       const src = getComputedStyle(frame).backgroundImage.match(/url\(["']?(.*?)["']?\)/)?.[1];
@@ -32,11 +32,15 @@ try {
     }
     return results;
   });
-  assert.equal(assets.length, 2);
-  for (const asset of assets) {
-    assert(asset.width % 16 === 0 && asset.height === 175, "Expected sixteen equally sized atlas frames");
-    assert(asset.alpha === 0 && asset.transparent > 0 && asset.colored > 0, "Mascot must have genuine transparent and visible pixels");
-  }
+  const verifyAtlases = (assets, count) => {
+    assert.equal(assets.length, 2);
+    for (const asset of assets) {
+      assert(asset.width % count === 0 && asset.height === 175, "Expected equally sized atlas frames");
+      assert(asset.alpha === 0 && asset.transparent > 0 && asset.colored > 0, "Mascot must have genuine transparent and visible pixels");
+    }
+  };
+  await page.waitForFunction(() => document.querySelector(".vb-mascots")?.dataset.pose === "run");
+  verifyAtlases(await inspectAssets(), 16);
 
   for (const width of [320, 360, 390, 480, 768, 1024, 1280, 1440, 1920]) {
     await page.setViewportSize({ width, height: 900 });
@@ -47,17 +51,7 @@ try {
       const track = stage.querySelector(".vb-mascots-track");
       const duo = stage.querySelector(".vb-mascots-duo");
       const route = stage.querySelector(".vb-mascots-route");
-      const animation = route.getAnimations()[0];
-      const direction = duo.getAnimations()[0];
-      const duration = animation.effect.getTiming().duration;
-      // Read the two route endpoints deterministically; keep all assertions in the test browser.
-      const time = animation.currentTime;
-      const turnTime = direction.currentTime;
-      animation.pause(); direction.pause();
-      animation.currentTime = 0; direction.currentTime = 0;
-      const left = duo.getBoundingClientRect();
-      animation.currentTime = duration / 2; direction.currentTime = duration / 2;
-      const right = duo.getBoundingClientRect();
+      const actorBounds = duo.getBoundingClientRect();
       const lane = track.getBoundingClientRect();
       const stageRect = stage.getBoundingClientRect();
       const headerRect = header.getBoundingClientRect();
@@ -66,13 +60,11 @@ try {
       const brand = document.querySelector(".vb-brand");
       const brandRect = brand.getBoundingClientRect();
       const brandHit = document.elementFromPoint(brandRect.left + brandRect.width / 2, brandRect.top + brandRect.height / 2);
-      animation.currentTime = time; direction.currentTime = turnTime;
-      animation.play(); direction.play();
       return { viewport: document.documentElement.clientWidth, stageWidth: stageRect.width, headerWidth: headerRect.width, topScroll: top.scrollWidth,
         overlayPosition: getComputedStyle(stage).position, overlayPointerEvents: getComputedStyle(stage).pointerEvents,
         topGap: navRect.top - topRect.bottom, overlayTopOffset: stageRect.top - topRect.top, overlayBottomOverflow: stageRect.bottom - topRect.bottom,
         brandClickable: brand.contains(brandHit),
-        laneLeft: lane.left, laneRight: lane.right, laneWidth: lane.width, duoWidth: left.width, left: left.left, right: right.right,
+        laneLeft: lane.left, laneRight: lane.right, laneWidth: lane.width, duoWidth: actorBounds.width, left: actorBounds.left, right: actorBounds.right,
         pointerEvents: getComputedStyle(track).pointerEvents };
     });
     console.log("Mascot viewport", width, JSON.stringify(layout));
@@ -84,22 +76,35 @@ try {
     assert.equal(layout.overlayPointerEvents, "none");
     assert(layout.brandClickable, "Mascots must never intercept clicks on the brand");
     assert(layout.laneWidth > layout.duoWidth + 50, "Enough room to run on each device");
-    assert(Math.abs(layout.left - layout.laneLeft) <= 2, "Chase starts at left edge");
-    assert(Math.abs(layout.right - layout.laneRight) <= 2, "Chase reaches right edge");
+    assert(layout.left >= layout.laneLeft - 2 && layout.right <= layout.laneRight + 2, "Both actors stay inside the lane at every viewport");
     assert.equal(layout.pointerEvents, "none");
   }
+
+  // The actual running page must visibly jump, stop with a separate standing
+  // atlas, remain at rest during the greeting, and restart its chase.
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.waitForFunction(() => document.querySelector(".vb-mascots")?.dataset.action === "jump", null, { timeout: 16000 });
+  await page.waitForFunction(() => document.querySelector(".vb-mascots")?.dataset.pose === "greet", null, { timeout: 16000 });
+  const routePosition = () => page.locator(".vb-mascots-route").evaluate(route => route.style.transform);
+  const still = await routePosition();
+  await page.waitForTimeout(150);
+  assert.equal(await routePosition(), still, "Route must genuinely stop during the face-to-face greeting");
+  verifyAtlases(await inspectAssets(), 12);
+  await page.waitForFunction(() => document.querySelector(".vb-mascots")?.dataset.pose === "run", null, { timeout: 7000 });
 
   await page.getByRole("button", { name: "Pause mascot animation" }).click();
   const paused = await page.locator(".vb-mascots-frame").evaluateAll(frames => frames.map(frame => getComputedStyle(frame).animationPlayState));
   assert(paused.every(state => state === "paused"), "Both character gaits pause");
-  assert.equal(await page.locator(".vb-mascots-route").evaluate(route => getComputedStyle(route).animationPlayState), "paused");
+  const frozen = await routePosition();
+  await page.waitForTimeout(250);
+  assert.equal(await routePosition(), frozen, "Manual pause also stops physical motion");
   await page.getByRole("button", { name: "Play mascot animation" }).click();
-  assert.equal(await page.locator(".vb-mascots-route").evaluate(route => getComputedStyle(route).animationPlayState), "running");
+  await page.waitForFunction(before => document.querySelector(".vb-mascots-route")?.style.transform !== before, frozen, { timeout: 6000 });
   await page.emulateMedia({ reducedMotion: "reduce" });
-  assert.equal(await page.locator(".vb-mascots-route").evaluate(route => getComputedStyle(route).animationName), "none");
+  assert.equal(await page.locator(".vb-mascots").isVisible(), false);
   assert.equal(await page.locator(".vb-mascots-control").isVisible(), false);
   await page.emulateMedia({ reducedMotion: "no-preference" });
-  console.log("PASS: Compact overlaid chase, zero extra header space, transparent assets, clickable navigation, pause/resume and nine responsive viewport sizes.");
+  console.log("PASS: Randomized jumps, real face-to-face stops and restarts, transparent atlases, compact overlay, pause/resume and nine responsive viewport sizes.");
 } finally {
   await browser.close();
 }
