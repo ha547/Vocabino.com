@@ -38,7 +38,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
   practiceCounts,
   fullSimulationCount,
 }) => {
-  const totalPracticeActivities = Object.values(practiceCounts).reduce((sum, count) => sum + count, 0);
+  const totalPracticeActivities = practiceCounts.reading + practiceCounts.listening + practiceCounts.writing + practiceCounts.speaking;
   // Lightbox modal for full-size viewing of creator's authentic photos without any modifications
   const [activePhotoModal, setActivePhotoModal] = useState<{
     src: string;
