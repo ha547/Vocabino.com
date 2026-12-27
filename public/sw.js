@@ -3,6 +3,16 @@ const OFFLINE_CACHE = "vocabino-offline-library";
 const OFFLINE_VERSION_KEY = "/__vocabino_offline_version__";
 const CORE_URLS = ["/", "/index.html", "/favicon.svg", "/manifest.webmanifest"];
 
+// During a release an asset URL can briefly return the SPA's HTML fallback
+// with status 200. Never treat that response as an installed test module.
+function usableAsset(path, response) {
+  if (!response?.ok || response.type === "opaque") return false;
+  const type = (response.headers.get("Content-Type") || "").split(";")[0].trim().toLowerCase();
+  if (/\.m?js$/i.test(path)) return /^(application|text)\/(javascript|ecmascript)$/.test(type);
+  if (/\.css$/i.test(path)) return type === "text/css";
+  return true;
+}
+
 self.addEventListener("install", event => {
   event.waitUntil((async () => {
     const cache = await caches.open(RUNTIME_CACHE);
@@ -52,7 +62,7 @@ async function inspectOfflineLibrary() {
   let missing = 0;
   for (let start = 0; start < manifest.assets.length; start += 16) {
     const matches = await Promise.all(manifest.assets.slice(start, start + 16).map(url => cache.match(url)));
-    missing += matches.filter(value => !value).length;
+    missing += matches.filter((value, i) => !usableAsset(manifest.assets[start + i], value)).length;
   }
   return missing
     ? { status: "incomplete", version: manifest.version, total: manifest.assets.length, missing }
@@ -95,9 +105,9 @@ self.addEventListener("message", event => {
         await Promise.all(manifest.assets.slice(start, start + 6).map(async url => {
           try {
             const immutable = url.startsWith("/assets/") && /-[A-Za-z0-9_-]{8,}\.[A-Za-z0-9]+$/.test(url);
-            if (!immutable || !(await cache.match(url))) {
+            if (!immutable || !usableAsset(url, await cache.match(url))) {
               const assetResponse = await fetch(url, { cache: "reload" });
-              if (!assetResponse.ok || assetResponse.type === "opaque") throw new Error("HTTP " + assetResponse.status);
+              if (!usableAsset(url, assetResponse)) throw new Error("Invalid asset response " + assetResponse.status);
               await cache.put(url, assetResponse);
             }
           } catch (error) {
@@ -163,14 +173,19 @@ self.addEventListener("fetch", event => {
   if (isAppAsset) {
     event.respondWith((async () => {
       const saved = await caches.match(request, { cacheName: OFFLINE_CACHE });
-      if (saved) return saved;
+      if (usableAsset(url.pathname, saved)) return saved;
       const runtime = await caches.match(request, { cacheName: RUNTIME_CACHE });
-      if (runtime) return runtime;
+      if (usableAsset(url.pathname, runtime)) return runtime;
       try {
-        const response = await fetch(request);
-        if (response.ok) {
+        let response = await fetch(request);
+        if (response.ok && !usableAsset(url.pathname, response)) {
+          response = await fetch(request, { cache: "reload" });
+        }
+        if (usableAsset(url.pathname, response)) {
           const cache = await caches.open(RUNTIME_CACHE);
           await cache.put(request, response.clone());
+        } else if (response.ok) {
+          return new Response("The requested practice file is temporarily unavailable.", { status: 503 });
         }
         return response;
       } catch {
