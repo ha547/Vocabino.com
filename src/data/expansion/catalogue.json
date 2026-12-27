@@ -169,5 +169,24 @@
       "id": 29,
       "title": "IELTS Speaking Test 29 • Learning to Perform"
     }
+  },
+  {
+    "reading": {
+      "id": 30,
+      "title": "Academic Reading Practice Test 30 • Instrument Lending, Urban Shade and Conservation Records"
+    },
+    "listening": {
+      "id": 30,
+      "title": "IELTS Listening Practice Test 30 • Workshop Booking, Observatory Tour and Research Projects"
+    },
+    "writing": {
+      "id": 30,
+      "title": "IELTS Academic Writing Practice Test 30 • Public Transport and Community Learning",
+      "task1_type": "table"
+    },
+    "speaking": {
+      "id": 30,
+      "title": "IELTS Speaking Test 30 • Learning, Neighbourhoods and Public Services"
+    }
   }
 ]
