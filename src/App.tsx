@@ -278,6 +278,7 @@ export default function App() {
                   writing: ieltsDatabase.writing.length,
                   speaking: ieltsDatabase.speaking.length,
                 }}
+                totalPracticeActivities={totalPracticeActivities}
                 fullSimulationCount={fullIeltsTests.length}
                 onBack={() => {
                   setCurrentTab("dashboard");
