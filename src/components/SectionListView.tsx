@@ -82,9 +82,9 @@ export const SectionListView: React.FC<SectionListViewProps> = ({
   useEffect(() => pagination.setPage(1), [section, searchTerm, filter]);
 
   return (
-    <div className="space-y-8 pb-16">
+    <div className="vb-catalogue space-y-6 pb-6">
       {/* Section Hero Banner */}
-      <div className="relative overflow-hidden rounded-3xl border border-slate-200 bg-gradient-to-br from-white via-white to-blue-50/80 p-6 sm:p-8 shadow-[0_10px_32px_rgba(15,23,42,0.06)]">
+      <div className="vb-catalogue-hero relative overflow-hidden rounded-3xl border border-slate-200 bg-gradient-to-br from-white via-white to-blue-50/80 p-6 sm:p-8 shadow-[0_10px_32px_rgba(15,23,42,0.06)]">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div className="flex items-start gap-4">
             <div className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-xl text-white shadow-xs ${meta.color}`}>
@@ -99,7 +99,7 @@ export const SectionListView: React.FC<SectionListViewProps> = ({
                   {completedInSection} of {meta.count} completed
                 </span>
               </div>
-              <h1 className="mt-1 font-serif text-2xl font-bold text-slate-900 sm:text-3xl">
+              <h1 className="mt-1 font-sans text-2xl font-bold text-slate-900 sm:text-3xl">
                 {meta.title}
               </h1>
               <p className="mt-1 text-xs sm:text-sm text-slate-500 max-w-2xl leading-relaxed">
@@ -111,14 +111,14 @@ export const SectionListView: React.FC<SectionListViewProps> = ({
           <div className="flex sm:flex-col items-center sm:items-end gap-2 border-t sm:border-t-0 pt-3 sm:pt-0 border-slate-100">
             <div className="text-right">
               <div className="text-xl font-black text-slate-900 leading-tight">
-                {Math.round((completedInSection / meta.count) * 100)}%
+                {(meta.count ? Math.round((completedInSection / meta.count) * 100) : 0)}%
               </div>
               <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Completed</span>
             </div>
             <div className="h-2 w-32 overflow-hidden rounded-full bg-slate-100">
               <div
                 className={`h-full ${meta.color} transition-all duration-500`}
-                style={{ width: `${(completedInSection / meta.count) * 100}%` }}
+                style={{ width: `${meta.count ? (completedInSection / meta.count) * 100 : 0}%` }}
               />
             </div>
           </div>
@@ -138,7 +138,7 @@ export const SectionListView: React.FC<SectionListViewProps> = ({
             </label>
           <div className="flex max-w-full overflow-x-auto rounded-lg border border-slate-200 bg-slate-100 p-1">
             <button
-              onClick={() => setFilter("all")}
+              onClick={() => setFilter("all")} aria-pressed={filter === "all"}
               className={`rounded-md px-3 py-1 text-xs font-bold transition-colors ${
                 filter === "all" ? "bg-white text-slate-900 shadow-2xs" : "text-slate-600 hover:text-slate-900"
               }`}
@@ -146,7 +146,7 @@ export const SectionListView: React.FC<SectionListViewProps> = ({
               All ({meta.count})
             </button>
             <button
-              onClick={() => setFilter("uncompleted")}
+              onClick={() => setFilter("uncompleted")} aria-pressed={filter === "uncompleted"}
               className={`rounded-md px-3 py-1 text-xs font-bold transition-colors ${
                 filter === "uncompleted" ? "bg-white text-slate-900 shadow-2xs" : "text-slate-600 hover:text-slate-900"
               }`}
@@ -154,7 +154,7 @@ export const SectionListView: React.FC<SectionListViewProps> = ({
               Not Started ({meta.count - completedInSection})
             </button>
             <button
-              onClick={() => setFilter("completed")}
+              onClick={() => setFilter("completed")} aria-pressed={filter === "completed"}
               className={`rounded-md px-3 py-1 text-xs font-bold transition-colors ${
                 filter === "completed" ? "bg-white text-slate-900 shadow-2xs" : "text-slate-600 hover:text-slate-900"
               }`}
@@ -187,7 +187,7 @@ export const SectionListView: React.FC<SectionListViewProps> = ({
           return (
             <div
               key={t.id}
-              className={`group flex flex-col justify-between rounded-2xl border p-5 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lg bg-white ${
+              className={`vb-catalogue-card group flex flex-col justify-between rounded-2xl border p-5 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lg bg-white ${
                 isDone ? "border-slate-200" : "border-slate-200/90 hover:border-blue-300"
               }`}
             >

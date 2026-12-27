@@ -196,9 +196,9 @@ export const WritingRunner: React.FC<WritingRunnerProps> = ({ test, onBack, onCo
   const isAnalyzingCurrent = currentTask === 1 ? isLoadingAi1 : isLoadingAi2;
 
   return (
-    <div className="flex flex-col gap-6 pb-20">
+    <div className="vb-runner flex flex-col gap-6 pb-20">
       {/* Top Runner Bar */}
-      <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
+      <div className="vb-runner-toolbar flex flex-wrap items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
         <div className="flex items-center gap-3">
           <button
             onClick={onBack}
@@ -344,6 +344,7 @@ export const WritingRunner: React.FC<WritingRunnerProps> = ({ test, onBack, onCo
             </div>
 
             <textarea
+              aria-label={currentTask === 1 ? "Task 1 response" : "Task 2 essay"}
               rows={14}
               value={currentTask === 1 ? task1Text : task2Text}
               onChange={e => {

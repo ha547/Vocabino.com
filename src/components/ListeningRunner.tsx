@@ -166,9 +166,9 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
     : test.parts[activePart];
 
   return (
-    <div className="flex flex-col gap-5 pb-20">
+    <div className="vb-runner flex flex-col gap-5 pb-20">
       {/* Top Bar */}
-      <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
+      <div className="vb-runner-toolbar flex flex-wrap items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
         <div className="flex items-center gap-3">
           <button
             onClick={() => {
@@ -613,7 +613,7 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
         <span className="mb-2 block text-[11px] font-bold uppercase tracking-wider text-slate-400">
           Listening Question Navigator (1–40)
         </span>
-        <div className="grid grid-cols-10 sm:grid-cols-20 gap-1.5">
+        <div className="vb-question-grid grid grid-cols-10 sm:grid-cols-20 gap-1.5">
           {Array.from({ length: 40 }).map((_, i) => {
             const pIdx = Math.floor(i / 10);
             const qIdx = i % 10;
@@ -646,7 +646,7 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
                   }
                 }}
                 aria-label={`Go to question ${i + 1}${hasAnswer ? ", answered" : ", unanswered"}${isFlag ? ", flagged for review" : ""}`}
-                className={`h-7 rounded text-[11px] font-bold border transition-all ${btnStyle} ${
+                className={`min-h-9 rounded text-xs font-bold border transition-all ${btnStyle} ${
                   activePart === pIdx ? "ring-2 ring-cyan-300 ring-offset-1" : ""
                 }`}
               >

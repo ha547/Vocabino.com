@@ -156,9 +156,9 @@ export const ReadingRunner: React.FC<ReadingRunnerProps> = ({ test, onBack, onCo
   ];
 
   return (
-    <div className="flex flex-col gap-5 pb-20">
+    <div className="vb-runner flex flex-col gap-5 pb-20">
       {/* Runner Top Bar */}
-      <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
+      <div className="vb-runner-toolbar flex flex-wrap items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
         <div className="flex items-center gap-3">
           <button
             onClick={onBack}
@@ -175,18 +175,18 @@ export const ReadingRunner: React.FC<ReadingRunnerProps> = ({ test, onBack, onCo
 
         <div className="flex items-center gap-3">
           {/* Font Resizer */}
-          <div className="hidden sm:flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 p-1">
+          <div className="flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 p-1">
             <button
               onClick={() => setFontSize(prev => (prev === "lg" ? "base" : "sm"))}
               className="rounded p-1 text-slate-600 hover:bg-white hover:text-slate-900"
-              title="Decrease font size"
+              title="Decrease font size" aria-label="Decrease passage font size"
             >
               <ZoomOut className="h-3.5 w-3.5" />
             </button>
             <button
               onClick={() => setFontSize(prev => (prev === "sm" ? "base" : "lg"))}
               className="rounded p-1 text-slate-600 hover:bg-white hover:text-slate-900"
-              title="Increase font size"
+              title="Increase font size" aria-label="Increase passage font size"
             >
               <ZoomIn className="h-3.5 w-3.5" />
             </button>
@@ -281,7 +281,7 @@ export const ReadingRunner: React.FC<ReadingRunnerProps> = ({ test, onBack, onCo
       {/* Split Workstation: Left (Passage) / Right (Questions) */}
       <div id="reading-answer-sheet" className="scroll-mt-6 grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
         {/* Left: Passage Viewer */}
-        <div className="lg:col-span-6 rounded-xl border border-slate-200 bg-white p-5 shadow-xs flex flex-col gap-4">
+        <div className="vb-reading-pane lg:col-span-6 rounded-xl border border-slate-200 bg-white p-5 shadow-xs flex flex-col gap-4">
           <div className="flex items-center justify-between border-b border-slate-100 pb-3">
             <div className="flex gap-1.5">
               {[0, 1, 2].map(idx => (
@@ -305,14 +305,14 @@ export const ReadingRunner: React.FC<ReadingRunnerProps> = ({ test, onBack, onCo
           </div>
 
           <div
-            className={`max-h-[640px] overflow-y-auto pr-3 font-serif text-slate-800 whitespace-pre-line ${fontClasses[fontSize]}`}
+            className={`vb-reading-scroll vb-passage-text max-h-[640px] overflow-y-auto pr-3 font-serif text-slate-800 whitespace-pre-line ${fontClasses[fontSize]}`}
           >
             {test.passages[activePassage]}
           </div>
         </div>
 
         {/* Right: Questions Pane */}
-        <div className="lg:col-span-6 rounded-xl border border-slate-200 bg-white p-5 shadow-xs flex flex-col gap-4">
+        <div className="vb-reading-pane lg:col-span-6 rounded-xl border border-slate-200 bg-white p-5 shadow-xs flex flex-col gap-4">
           <div className="flex items-center justify-between border-b border-slate-100 pb-3">
             <h3 className="text-xs font-extrabold uppercase tracking-wider text-slate-500">
               Questions for Passage {activePassage + 1}
@@ -323,7 +323,7 @@ export const ReadingRunner: React.FC<ReadingRunnerProps> = ({ test, onBack, onCo
           </div>
 
           {/* Question List for the active passage */}
-          <div className="max-h-[640px] overflow-y-auto pr-3 space-y-6">
+          <div className="vb-reading-scroll max-h-[640px] overflow-y-auto pr-3 space-y-6">
             {test.questions.map((q, idx) => {
               const pRange = passageQuestionRanges[activePassage];
               if (!isSubmitted && (idx < pRange.start || idx > pRange.end)) return null;
@@ -518,7 +518,7 @@ export const ReadingRunner: React.FC<ReadingRunnerProps> = ({ test, onBack, onCo
             <span className="mb-2 block text-[11px] font-bold uppercase tracking-wider text-slate-400">
               Question Navigator (1–40)
             </span>
-            <div className="grid grid-cols-10 gap-1.5">
+            <div className="vb-question-grid grid grid-cols-10 gap-1.5">
               {test.questions.map((_, i) => {
                 const hasAnswer = (userAnswers[i] ?? "").trim() !== "";
                 const isFlag = !!flagged[i];
@@ -551,7 +551,7 @@ export const ReadingRunner: React.FC<ReadingRunnerProps> = ({ test, onBack, onCo
                       }
                     }}
                     aria-label={`Go to question ${i + 1}${hasAnswer ? ", answered" : ", unanswered"}${isFlag ? ", flagged for review" : ""}`}
-                    className={`h-7 rounded text-[11px] font-bold border transition-all ${btnStyle} ${
+                    className={`min-h-9 rounded text-xs font-bold border transition-all ${btnStyle} ${
                       isCurrentPassage ? "ring-2 ring-blue-300 ring-offset-1" : ""
                     }`}
                   >

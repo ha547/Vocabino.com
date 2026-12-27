@@ -124,18 +124,19 @@ export const FullTestRunner: React.FC<FullTestRunnerProps> = ({
 
           <div className="flex items-center gap-2 text-xs font-semibold text-slate-500">
             <span>Practice sequence:</span>
-            <span className="font-mono font-bold text-[#002d62]">Listening → Reading → Writing → Speaking → Complete Answer Review → Practice report</span>
+            <span className="font-bold text-slate-700">Listening → Reading → Writing → Speaking → Review → Report</span>
           </div>
         </div>
 
         {/* Stepper Buttons */}
-        <div className="mt-3 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2">
+        <div className="vb-full-stepper mt-3 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2">
           {steps.map(step => {
             const Icon = step.icon;
             const isActive = currentStep === step.id;
             return (
               <button
                 key={step.id}
+                aria-current={isActive ? "step" : undefined}
                 onClick={() => handleStepTransition(step.id)}
                 disabled={step.id === "answer-review" && !(isListeningDone && isReadingDone && isWritingDone && isSpeakingDone)}
                 className={`flex items-center justify-center gap-2 rounded-xl py-2 px-3 text-xs font-bold transition cursor-pointer disabled:cursor-not-allowed disabled:opacity-40 ${
