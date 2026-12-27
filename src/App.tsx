@@ -343,51 +343,51 @@ export default function App() {
       </main>
 
       {/* Footer */}
-      {!examMode && <footer className="vb-footer border-t border-slate-200 bg-white py-8 text-center text-xs text-slate-500">
+      {!examMode && <footer className="vb-footer border-t text-center text-xs">
         <div className="mx-auto max-w-7xl px-4 space-y-4">
-          <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs font-bold text-slate-700">
-            <button onClick={() => { setCurrentTab("dashboard"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Overview</button>
-            <button onClick={() => { setCurrentTab("fulltests"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Full Mock Practice</button>
-            <button onClick={() => { setCurrentTab("reading"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Reading Practice</button>
-            <button onClick={() => { setCurrentTab("listening"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Listening Practice</button>
-            <button onClick={() => { setCurrentTab("writing"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Writing Practice</button>
-            <button onClick={() => { setCurrentTab("speaking"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Speaking Practice</button>
-            <button onClick={() => { setCurrentTab("videos"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-red-600 hover:underline cursor-pointer">IELTS Video Search</button>
-            <button onClick={() => { setCurrentTab("promotions"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-amber-700 hover:underline cursor-pointer">Promotions</button>
-            <button onClick={handleOpenCertificate} className="hover:text-blue-900 cursor-pointer">Practice Report</button>
-            <button onClick={() => { setCurrentTab("verify"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-emerald-700 hover:underline cursor-pointer">Practice Record Check</button>
-            <button onClick={() => { setCurrentTab("creator"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-amber-900 font-extrabold hover:underline cursor-pointer">About Creator: Hamid Ali</button>
-            <button onClick={() => { setCurrentTab("guide"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-slate-900 cursor-pointer">Exam Format Guide</button>
-            <a href="/ielts-mock-test" className="hover:text-slate-900">IELTS mock tests</a>
-            <a href="/ielts-reading-practice-test" className="hover:text-slate-900">IELTS Reading practice tests</a>
-            <a href="/ielts-listening-practice-test" className="hover:text-slate-900">IELTS Listening practice tests</a>
-            <a href="/ielts-writing-practice" className="hover:text-slate-900">IELTS Writing Task 1 and Task 2 practice</a>
-            <a href="/ielts-speaking-practice" className="hover:text-slate-900">IELTS Speaking practice questions</a>
-            <a href="/ielts-band-score-calculator" className="hover:text-slate-900">IELTS band score calculator</a>
-            <a href="/ielts-study-plan" className="hover:text-slate-900">30-day IELTS study plan</a>
-            <a href="/ielts-vocabulary-practice" className="hover:text-slate-900">IELTS vocabulary practice</a>
-            <a href="/ielts-writing-task-1-sample" className="hover:text-slate-900">IELTS Writing Task 1 sample answer</a>
-            <a href="/ielts-academic-practice" className="hover:text-slate-900">IELTS Practice Guide</a>
-            <a href="/about" className="hover:text-slate-900">About</a>
-            <a href="/privacy-policy" className="hover:text-slate-900">Privacy</a>
-            <a href="/terms" className="hover:text-slate-900">Terms</a>
-            <a href="/editorial-policy" className="hover:text-slate-900">Editorial Policy</a>
-            <a href="/contact" className="hover:text-slate-900">Contact</a>
-            <a href="/ielts-academic-reading-guide" className="hover:text-slate-900">Reading Guide</a>
-            <a href="/ielts-academic-listening-guide" className="hover:text-slate-900">Listening Guide</a>
-            <a href="/ielts-academic-writing-guide" className="hover:text-slate-900">Writing Guide</a>
-            <a href="/ielts-speaking-guide" className="hover:text-slate-900">Speaking Guide</a>
+          <div className="vb-footer-links flex flex-wrap items-center justify-center gap-x-6 gap-y-2 font-bold">
+            <button onClick={() => { setCurrentTab("dashboard"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="cursor-pointer">Overview</button>
+            <button onClick={() => { setCurrentTab("fulltests"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="cursor-pointer">Full Mock Practice</button>
+            <button onClick={() => { setCurrentTab("reading"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="cursor-pointer">Reading Practice</button>
+            <button onClick={() => { setCurrentTab("listening"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="cursor-pointer">Listening Practice</button>
+            <button onClick={() => { setCurrentTab("writing"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="cursor-pointer">Writing Practice</button>
+            <button onClick={() => { setCurrentTab("speaking"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="cursor-pointer">Speaking Practice</button>
+            <button onClick={() => { setCurrentTab("videos"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-red-800 cursor-pointer">IELTS Video Search</button>
+            <button onClick={() => { setCurrentTab("promotions"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-amber-800 cursor-pointer">Promotions</button>
+            <button onClick={handleOpenCertificate} className="cursor-pointer">Practice Report</button>
+            <button onClick={() => { setCurrentTab("verify"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-emerald-900 cursor-pointer">Practice Record Check</button>
+            <button onClick={() => { setCurrentTab("creator"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-amber-900 font-extrabold cursor-pointer">About Creator: Hamid Ali</button>
+            <button onClick={() => { setCurrentTab("guide"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="cursor-pointer">Exam Format Guide</button>
+            <a href="/ielts-mock-test">IELTS mock tests</a>
+            <a href="/ielts-reading-practice-test">IELTS Reading practice tests</a>
+            <a href="/ielts-listening-practice-test">IELTS Listening practice tests</a>
+            <a href="/ielts-writing-practice">IELTS Writing Task 1 and Task 2 practice</a>
+            <a href="/ielts-speaking-practice">IELTS Speaking practice questions</a>
+            <a href="/ielts-band-score-calculator">IELTS band score calculator</a>
+            <a href="/ielts-study-plan">30-day IELTS study plan</a>
+            <a href="/ielts-vocabulary-practice">IELTS vocabulary practice</a>
+            <a href="/ielts-writing-task-1-sample">IELTS Writing Task 1 sample answer</a>
+            <a href="/ielts-academic-practice">IELTS Practice Guide</a>
+            <a href="/about">About</a>
+            <a href="/privacy-policy">Privacy</a>
+            <a href="/terms">Terms</a>
+            <a href="/editorial-policy">Editorial Policy</a>
+            <a href="/contact">Contact</a>
+            <a href="/ielts-academic-reading-guide">Reading Guide</a>
+            <a href="/ielts-academic-listening-guide">Listening Guide</a>
+            <a href="/ielts-academic-writing-guide">Writing Guide</a>
+            <a href="/ielts-speaking-guide">Speaking Guide</a>
           </div>
 
-          <div className="flex flex-col sm:flex-row items-center justify-between gap-3 pt-3 border-t border-slate-100">
-            <div className="flex flex-col sm:flex-row sm:items-center gap-2">
+          <div className="vb-footer-meta flex flex-col items-center gap-2 pt-4">
+            <div className="flex flex-col sm:flex-row items-center gap-2">
               <span className="font-bold text-slate-800">
                 Vocabino • Independent IELTS Academic Practice Platform
               </span>
               <span className="hidden sm:inline text-slate-300">•</span>
               <button
                 onClick={() => { setCurrentTab("creator"); window.scrollTo({ top: 0, behavior: "smooth" }); }}
-                className="font-bold text-amber-950 bg-amber-50 px-2 py-0.5 rounded border border-amber-200 hover:bg-amber-100 transition cursor-pointer"
+                className="font-bold transition cursor-pointer"
                 title="View full biography and works of Hamid Ali"
               >
                 Created & Owned by Hamid Ali (IIUI)

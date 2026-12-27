@@ -133,8 +133,45 @@
 .vb-exam .vb-runner .vb-reading-pane {min-width:0;box-shadow:none;border-color:#cdd8dc;}
 .vb-exam .vb-full-stepper button {min-height:43px;}
 .vb-exam .vb-full-stepper button[aria-current=step] {background:var(--vb-accent-dark);color:white;}
-.vb-app .vb-footer {color:var(--vb-muted);border-top-color:var(--vb-line);}
+.vb-app .vb-footer {
+  position: relative;
+  isolation: isolate;
+  color: #364f52;
+  border-top-color: #d5e6df;
+  background: linear-gradient(#fff, #f0f9f4);
+  padding: 1.75rem 0 clamp(3rem, 5vw, 5.5rem);
+}
+.vb-footer::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  inset: auto 0 0;
+  height: min(100%, max(10rem, 30vw));
+  background: url("./assets/footer-pines.webp") center bottom / 100% 100% no-repeat;
+  mask-image: linear-gradient(transparent, #000 28%);
+  opacity: .25;
+}
 .vb-footer a,.vb-footer button {min-height:36px;padding:6px 0;display:inline-flex;align-items:center;}
+.vb-footer-links {color:#233e42;}
+.vb-footer-links :is(a,button):is(:hover,:focus-visible) {
+  color: var(--vb-accent-dark);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.vb-footer-meta {
+  border-top: 1px solid #155b5826;
+  text-wrap: balance;
+  line-height: 1.65;
+}
+.vb-footer-meta button {
+  padding-inline: 12px;
+  border: 1px solid #155b5838;
+  border-radius: 999px;
+  background: #ffffffb3;
+  color: var(--vb-accent-dark);
+}
+.vb-footer-meta button:hover {background:#fff;}
 @media (min-width:1024px) {
  .vb-exam .vb-reading-scroll {max-height:clamp(380px,calc(100dvh - 260px),850px);overflow:auto;overscroll-behavior:contain;}
 }
