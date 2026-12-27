@@ -548,16 +548,16 @@
           },
           {
             "type": "completion",
-            "q": "Complete the notes: How many chairs should be requested?. Use NO MORE THAN THREE WORDS.",
-            "answer": "eight",
-            "evidence": "Ask for eight, not twelve.",
+            "q": "Complete the notes: When is the preview?. Use NO MORE THAN THREE WORDS.",
+            "answer": "Friday at five",
+            "evidence": "Friday at five",
             "explanation": "The answer is stated explicitly in the corresponding part of the recording and is supported by the quoted evidence."
           },
           {
             "type": "completion",
-            "q": "Complete the notes: When is the preview?. Use NO MORE THAN THREE WORDS.",
-            "answer": "Friday at five",
-            "evidence": "Friday at five",
+            "q": "Complete the notes: How many chairs should be requested?. Use NO MORE THAN THREE WORDS.",
+            "answer": "eight",
+            "evidence": "Ask for eight, not twelve.",
             "explanation": "The answer is stated explicitly in the corresponding part of the recording and is supported by the quoted evidence."
           },
           {
