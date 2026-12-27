@@ -50,7 +50,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ database, progress, onSele
         <p className="vb-hero-note">Independent IELTS-style practice. Scores are learning estimates, not official results.</p>
       </div>
       <div className="vb-hero-visual">
-        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=80" alt="Students working together in a library" width="900" height="600" referrerPolicy="no-referrer" />
+        <img src="/campus-community.webp" alt="Smiling students sharing a moment on a British-style university campus" width="1200" height="800" fetchPriority="high" />
         <div className="vb-hero-card"><span className="vb-hero-check"><Layers size={22} aria-hidden="true" /></span><div><strong>{fullIeltsTests.length} full mocks</strong><small>Listening · Reading · Writing · Speaking</small></div></div>
       </div>
     </section>

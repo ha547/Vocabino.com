@@ -77,6 +77,8 @@ export interface UserTestAttempt {
   section: TestSection;
   testId: number;
   completedAt: string;
+  /** Optional submission state; older records remain readable without it. */
+  reportStatus?: "in-progress" | "submitted";
   score?: number; // e.g. 34/40
   band?: string;
   answers?: Record<string, string>; // learner's objective answers, keyed by question index  // e.g. 7.5
@@ -125,3 +127,4 @@ export type IeltsCatalogue = {
 export type IeltsMock = {
   [K in keyof IeltsDatabase]: IeltsDatabase[K][number];
 };
+

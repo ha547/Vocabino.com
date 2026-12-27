@@ -12,7 +12,8 @@ const ListeningRunner = React.lazy(() => import("./components/ListeningRunner").
 const WritingRunner = React.lazy(() => import("./components/WritingRunner").then(m => ({ default: m.WritingRunner })));
 const SpeakingRunner = React.lazy(() => import("./components/SpeakingRunner").then(m => ({ default: m.SpeakingRunner })));
 const FormatGuide = React.lazy(() => import("./components/FormatGuide").then(m => ({ default: m.FormatGuide })));
-const CertificateTRF = React.lazy(() => import("./components/CertificateTRF").then(m => ({ default: m.CertificateTRF })));
+const PracticeReports = React.lazy(() => import("./components/PracticeReports").then(m => ({ default: m.PracticeReports })));
+import type { ReportScope } from "./components/practiceReportModel";
 const FullTestListView = React.lazy(() => import("./components/FullTestListView").then(m => ({ default: m.FullTestListView })));
 const FullTestRunner = React.lazy(() => import("./components/FullTestRunner").then(m => ({ default: m.FullTestRunner })));
 const CertificateVerificationPortal = React.lazy(() => import("./components/CertificateVerificationPortal").then(m => ({ default: m.CertificateVerificationPortal })));
@@ -24,6 +25,8 @@ const PromotionsView = React.lazy(() => import("./components/PromotionsView").th
 import { fullIeltsTests } from "./data/fullTestsData";
 
 export default function App() {
+  const [reportVersion, setReportVersion] = useState(0);
+  const [reportScope, setReportScope] = useState<ReportScope | null>(null);
   const [currentTab, setCurrentTab] = useState<NavTab>("dashboard");
   const [activeTest, setActiveTest] = useState<{ section: TestSection; id: number } | null>(null);
   const [activeFullTest, setActiveFullTest] = useState<FullIeltsTest | null>(null);
@@ -81,20 +84,19 @@ export default function App() {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
-  const handleOpenCertificate = () => {
+  const openReport = (scope: ReportScope | null = null) => {
     handleRefreshProgress();
+    setReportScope(scope);
+    setReportVersion(v => v + 1);
     setActiveTest(null);
     setActiveFullTest(null);
     setCurrentTab("certificate");
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
-
+  const handleOpenCertificate = () => openReport();
   const handleTestCompleteAndRedirectToTRF = () => {
-    handleRefreshProgress();
-    setActiveTest(null);
-    setActiveFullTest(null);
-    setCurrentTab("certificate");
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    openReport(activeFullTest ? { kind: "full", id: activeFullTest.id }
+      : activeTest ? { kind: "skill", section: activeTest.section, id: activeTest.id } : null);
   };
 
   const handleOpenVerificationPortal = (trfCode?: string | unknown) => {
@@ -162,6 +164,7 @@ export default function App() {
         onSelectTab={tab => {
           setActiveTest(null);
           setActiveFullTest(null);
+          if (tab === "certificate") { openReport(); return; }
           setCurrentTab(tab);
           window.scrollTo({ top: 0, behavior: "smooth" });
         }}
@@ -288,6 +291,7 @@ export default function App() {
                 progress={progress}
                 onSelectFullTest={handleSelectFullTest}
                 onOpenCertificate={handleOpenCertificate}
+                onOpenReport={id => openReport({kind: "full", id})}
               />
             )}
 
@@ -300,23 +304,22 @@ export default function App() {
                 database={ieltsDatabase}
                 progress={progress}
                 onSelectTest={handleSelectTest}
+                onOpenReport={(section, id) => openReport({kind: "skill", section, id})}
               />
             )}
 
             {currentTab === "guide" && <FormatGuide />}
 
             {currentTab === "certificate" && (
-              <CertificateTRF
+              <PracticeReports
+                key={reportVersion}
+                database={ieltsDatabase}
+                fullTests={fullIeltsTests}
                 progress={progress}
-                onClose={() => {
-                  setCurrentTab("dashboard");
-                  window.scrollTo({ top: 0, behavior: "smooth" });
-                }}
-                onOpenVerificationPortal={handleOpenVerificationPortal}
-                onNavigateToTest={sec => {
-                  setCurrentTab(sec);
-                  window.scrollTo({ top: 0, behavior: "smooth" });
-                }}
+                initialScope={reportScope}
+                onSelectTest={handleSelectTest}
+                onSelectFullTest={handleSelectFullTest}
+                onOpenVerificationPortal={() => handleOpenVerificationPortal()}
               />
             )}
 
@@ -327,10 +330,7 @@ export default function App() {
                   setCurrentTab("dashboard");
                   window.scrollTo({ top: 0, behavior: "smooth" });
                 }}
-                onViewCertificate={() => {
-                  setCurrentTab("certificate");
-                  window.scrollTo({ top: 0, behavior: "smooth" });
-                }}
+                onViewCertificate={handleOpenCertificate}
               />
             )}
           </div>
@@ -351,7 +351,7 @@ export default function App() {
             <button onClick={() => { setCurrentTab("speaking"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Speaking Practice</button>
             <button onClick={() => { setCurrentTab("videos"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-red-600 hover:underline cursor-pointer">IELTS Video Search</button>
             <button onClick={() => { setCurrentTab("promotions"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-amber-700 hover:underline cursor-pointer">Promotions</button>
-            <button onClick={() => { setCurrentTab("certificate"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Practice Report</button>
+            <button onClick={handleOpenCertificate} className="hover:text-blue-900 cursor-pointer">Practice Report</button>
             <button onClick={() => { setCurrentTab("verify"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-emerald-700 hover:underline cursor-pointer">Practice Record Check</button>
             <button onClick={() => { setCurrentTab("creator"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-amber-900 font-extrabold hover:underline cursor-pointer">About Creator: Hamid Ali</button>
             <button onClick={() => { setCurrentTab("guide"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-slate-900 cursor-pointer">Exam Format Guide</button>

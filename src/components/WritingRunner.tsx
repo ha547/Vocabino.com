@@ -96,6 +96,7 @@ export const WritingRunner: React.FC<WritingRunnerProps> = ({ test, onBack, onCo
       section: "writing",
       testId: test.id,
       completedAt: new Date().toISOString(),
+      reportStatus: "in-progress",
       task1Response: task1Text,
       task2Response: task2Text,
     });
@@ -156,6 +157,7 @@ export const WritingRunner: React.FC<WritingRunnerProps> = ({ test, onBack, onCo
         completedAt: new Date().toISOString(),
         task1Response: "",
         task2Response: "",
+        reportStatus: "submitted",
         band: "0.0",
       });
       setIsSaved(true);
@@ -185,6 +187,7 @@ export const WritingRunner: React.FC<WritingRunnerProps> = ({ test, onBack, onCo
       completedAt: new Date().toISOString(),
       task1Response: task1Text,
       task2Response: task2Text,
+      reportStatus: "submitted",
       ...(estimatedBand ? { band: estimatedBand } : {}),
     });
 

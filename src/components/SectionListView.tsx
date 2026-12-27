@@ -9,6 +9,7 @@ interface SectionListViewProps {
   database: IeltsCatalogue;
   progress: ProgressState;
   onSelectTest: (section: TestSection, testId: number) => void;
+  onOpenReport: (section: TestSection, testId: number) => void;
 }
 
 export const SectionListView: React.FC<SectionListViewProps> = ({
@@ -16,6 +17,7 @@ export const SectionListView: React.FC<SectionListViewProps> = ({
   database,
   progress,
   onSelectTest,
+  onOpenReport,
 }) => {
   const [filter, setFilter] = useState<"all" | "completed" | "uncompleted">("all");
   const [searchTerm, setSearchTerm] = useState("");
@@ -224,7 +226,8 @@ export const SectionListView: React.FC<SectionListViewProps> = ({
                 )}
               </div>
 
-              <div className="mt-5 border-t border-slate-100 pt-3 flex items-center justify-between">
+              <button className="vb-secondary mt-4 w-full" onClick={() => onOpenReport(section, t.id)}>View test report <ArrowRight size={16}/></button>
+              <div className="mt-3 border-t border-slate-100 pt-3 flex items-center justify-between">
                 <span className="text-xs font-semibold text-slate-400">
                   {isDone ? "Review answers" : "Full simulation"}
                 </span>
