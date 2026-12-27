@@ -487,9 +487,9 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
     Object.keys(part3Results).length;
 
   return (
-    <div className="flex flex-col gap-6 pb-20">
+    <div className="vb-runner flex flex-col gap-6 pb-20">
       {/* Top Runner Bar */}
-      <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
+      <div className="vb-runner-toolbar flex flex-wrap items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
         <div className="flex items-center gap-3">
           <button
             onClick={() => {

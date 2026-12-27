@@ -32,14 +32,14 @@ export const FullTestListView: React.FC<FullTestListViewProps> = ({
   const filtered = fullIeltsTests.filter(test => `${test.id} ${test.title}`.toLowerCase().includes(search.trim().toLowerCase()));
   const pagination = useCataloguePage(filtered);
   return (
-    <div className="flex flex-col gap-6 pb-16">
+    <div className="vb-catalogue flex flex-col gap-6 pb-6">
       {/* Hero Header */}
-      <div className="relative overflow-hidden rounded-2xl border border-slate-200 bg-gradient-to-r from-[#002d62] via-slate-900 to-blue-950 p-6 sm:p-8 text-white shadow-lg">
+      <div className="vb-catalogue-hero relative overflow-hidden rounded-2xl border border-slate-200 bg-gradient-to-r from-[#002d62] via-slate-900 to-blue-950 p-6 sm:p-8 text-white shadow-lg">
         <div className="relative z-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <div>
             <div className="flex items-center gap-2 mb-2">
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-red-600/90 px-3 py-0.5 text-xs font-black text-white uppercase tracking-wider">
-                Full 4-Skill Academic Battery
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-900 px-3 py-0.5 text-xs font-semibold text-white">
+                Four-skill practice
               </span>
               <span className="text-xs text-slate-300 font-medium">
                 {fullIeltsTests.length} Original IELTS-style Academic Practice Tests
@@ -57,7 +57,7 @@ export const FullTestListView: React.FC<FullTestListViewProps> = ({
 
           <button
             onClick={onOpenCertificate}
-            className="flex items-center gap-2 rounded-xl bg-red-600 px-5 py-3 text-xs font-black text-white hover:bg-red-700 transition shadow-md shrink-0 cursor-pointer"
+            className="flex items-center gap-2 rounded-xl bg-emerald-900 px-5 py-3 text-xs font-black text-white hover:bg-emerald-800 transition shadow-md shrink-0 cursor-pointer"
           >
             <Award className="h-4 w-4" />
             View Vocabino practice report
@@ -71,7 +71,7 @@ export const FullTestListView: React.FC<FullTestListViewProps> = ({
       <label className="flex max-w-md flex-col gap-1 text-sm font-semibold text-slate-700">
         Search full mocks
         <input type="search" value={search} onChange={event => { setSearch(event.target.value); pagination.setPage(1); }}
-          placeholder="Search by test number" className="rounded-lg border border-slate-300 bg-white px-3 py-2" />
+          placeholder="Search by test number or topic" className="rounded-lg border border-slate-300 bg-white px-3 py-2" />
       </label>
       {/* Published mock grid */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -88,7 +88,7 @@ export const FullTestListView: React.FC<FullTestListViewProps> = ({
           return (
             <div
               key={test.id}
-              className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-xs transition hover:border-blue-400 hover:shadow-md group"
+              className="vb-catalogue-card flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-xs transition hover:border-blue-400 hover:shadow-md group"
             >
               <div>
                 {/* Header row with Test Number and Badge */}
@@ -154,10 +154,10 @@ export const FullTestListView: React.FC<FullTestListViewProps> = ({
               {/* Action Button */}
               <button
                 onClick={() => onSelectFullTest(test)}
-                className={`mt-4 w-full flex items-center justify-center gap-2 rounded-xl py-2.5 text-xs font-bold transition cursor-pointer ${
+                className={`mt-4 w-full flex items-center justify-center gap-2 rounded-xl py-2.5 text-sm font-bold transition cursor-pointer ${
                   isFullyComplete
                     ? "bg-emerald-600 text-white hover:bg-emerald-700 shadow-xs"
-                    : "bg-[#002d62] text-white hover:bg-blue-900 shadow-xs"
+                    : "bg-emerald-900 text-white hover:bg-emerald-800 shadow-xs"
                 }`}
               >
                 {isFullyComplete ? (

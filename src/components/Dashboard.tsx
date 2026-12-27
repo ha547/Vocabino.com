@@ -1,39 +1,9 @@
 import React, { useEffect, useState } from "react";
+import { ArrowRight, Award, BookOpen, CheckCircle2, Clock, GraduationCap, Headphones, Layers, Mic, PenTool, Search, Youtube } from "lucide-react";
 import { TestSection, IeltsCatalogue } from "../types/ielts";
-import { CataloguePagination, useCataloguePage } from "./CataloguePagination";
 import { ProgressState } from "../utils/storage";
-import { CreatorProfileModal } from "./CreatorProfileModal";
-import { 
-  BookOpen, 
-  Headphones, 
-  PenTool, 
-  Mic, 
-  ArrowRight, 
-  CheckCircle2, 
-  Clock, 
-  Award, 
-  Sparkles, 
-  Search,
-  ShieldCheck,
-  FileCheck,
-  Download,
-  GraduationCap,
-  ExternalLink,
-  ChevronRight,
-  Users,
-  Star,
-  Target,
-  Check,
-  Play,
-  Layers,
-  Sparkle,
-  Youtube,
-  Newspaper,
-  UserCheck,
-  User
-} from "lucide-react";
-import { motion } from "motion/react";
 import { fullIeltsTests } from "../data/fullTestsData";
+import { CataloguePagination, useCataloguePage } from "./CataloguePagination";
 
 interface DashboardProps {
   database: IeltsCatalogue;
@@ -47,609 +17,89 @@ interface DashboardProps {
   onOpenVideos?: () => void;
   onOpenCreatorProfile?: () => void;
 }
+const skills = [
+  { key: "listening", title: "Listening", icon: Headphones, time: "30 min", detail: "4 parts · 40 questions", description: "Listen for detail, meaning and ideas." },
+  { key: "reading", title: "Academic Reading", icon: BookOpen, time: "60 min", detail: "3 passages · 40 questions", description: "Practise identifying information and arguments." },
+  { key: "writing", title: "Academic Writing", icon: PenTool, time: "60 min", detail: "Tasks 1 & 2", description: "Describe visual data and develop an essay." },
+  { key: "speaking", title: "Speaking", icon: Mic, time: "11–14 min", detail: "3 parts", description: "Build fluency with interview and discussion prompts." },
+] as const;
 
-export const Dashboard: React.FC<DashboardProps> = ({
-  database,
-  progress,
-  onSelectTest,
-  onSelectSection,
-  onOpenCertificate,
-  onSelectFullTests,
-  onOpenVerificationPortal,
-  onOpenBlog,
-  onOpenVideos,
-  onOpenCreatorProfile,
-}) => {
-  const [searchTerm, setSearchTerm] = useState("");
-  const [filterSection, setFilterSection] = useState<TestSection | "all">("all");
-  const [isCreatorModalOpen, setIsCreatorModalOpen] = useState(false);
+export const Dashboard: React.FC<DashboardProps> = ({ database, progress, onSelectTest, onSelectSection, onOpenCertificate, onSelectFullTests, onOpenVerificationPortal, onOpenBlog, onOpenVideos, onOpenCreatorProfile }) => {
+  const [search, setSearch] = useState("");
+  const [filter, setFilter] = useState<TestSection | "all">("all");
+  const isDone = (section: TestSection, id: number) => Boolean(progress.completed[`${section}-${id}`] || progress.completed[`${section}_${id}`]);
+  const items = skills.flatMap(skill => database[skill.key].map(test => ({ ...test, skill })));
+  const completed = items.filter(test => isDone(test.skill.key, test.id)).length;
+  const total = items.length;
+  const percent = total ? Math.round(completed / total * 100) : 0;
+  const filtered = items.filter(test => (filter === "all" || filter === test.skill.key) && `${test.id} ${test.title}`.toLowerCase().includes(search.trim().toLowerCase()));
+  const pagination = useCataloguePage(filtered);
+  useEffect(() => pagination.setPage(1), [filter, search]);
+  const browseSkills = () => document.getElementById("vb-skill-practice")?.scrollIntoView({ behavior: "smooth", block: "start" });
 
-  const handleOpenCreator = () => {
-    if (onOpenCreatorProfile) {
-      onOpenCreatorProfile();
-    } else {
-      setIsCreatorModalOpen(true);
-    }
-  };
-
-  const completedCount = Object.keys(progress.completed).length;
-  const totalCount = database.reading.length + database.listening.length + database.writing.length + database.speaking.length;
-  const fullMockCount = fullIeltsTests.length;
-  const visibleCompletedCount = Math.min(completedCount, totalCount);
-  const overallPercentage = totalCount ? Math.round((visibleCompletedCount / totalCount) * 100) : 0;
-
-  const sectionsInfo: {
-    key: TestSection;
-    title: string;
-    icon: React.ComponentType<{ className?: string }>;
-    color: string;
-    badgeColor: string;
-    time: string;
-    description: string;
-    count: number;
-    highlight: string;
-  }[] = [
-    {
-      key: "reading",
-      title: "Academic Reading",
-      icon: BookOpen,
-      color: "border-slate-200 bg-white hover:border-slate-400 hover:shadow-md",
-      badgeColor: "bg-slate-100 text-slate-800 border-slate-200",
-      time: "60 mins • 3 passages • 40 Qs",
-      description: "A growing library of original academic passages with multiple-choice, TRUE/FALSE/NOT GIVEN and completion questions.",
-      count: database.reading.length,
-      highlight: "Split-view passage & question layout",
-    },
-    {
-      key: "listening",
-      title: "IELTS Listening",
-      icon: Headphones,
-      color: "border-slate-200 bg-white hover:border-slate-400 hover:shadow-md",
-      badgeColor: "bg-slate-100 text-slate-800 border-slate-200",
-      time: "30 mins • 4 parts • 40 Qs",
-      description: "Structured listening activities covering social and academic scenarios, with browser-based audio playback.",
-      count: database.listening.length,
-      highlight: "Chronological audio playback engine",
-    },
-    {
-      key: "writing",
-      title: "Academic Writing",
-      icon: PenTool,
-      color: "border-slate-200 bg-white hover:border-slate-400 hover:shadow-md",
-      badgeColor: "bg-slate-100 text-slate-800 border-slate-200",
-      time: "60 mins • Tasks 1 & 2",
-      description: "Interactive visual chart descriptions plus Task 2 essays with instant automated practice feedback and grammar suggestions.",
-      count: database.writing.length,
-      highlight: "Automated practice feedback (estimate)",
-    },
-    {
-      key: "speaking",
-      title: "IELTS Speaking",
-      icon: Mic,
-      color: "border-slate-200 bg-white hover:border-slate-400 hover:shadow-md",
-      badgeColor: "bg-slate-100 text-slate-800 border-slate-200",
-      time: "11–14 mins • 3 parts",
-      description: "Speaking prompts, Part 2 60-second preparation countdown, voice recording, live transcript, and AI speech analysis.",
-      count: database.speaking.length,
-      highlight: "Live voice recording & speech AI",
-    },
-  ];
-
-  // Filtered test catalog
-  const filteredTests = (() => {
-    const list: { section: TestSection; id: number; title: string; subtitle: string }[] = [];
-    
-    if (filterSection === "all" || filterSection === "reading") {
-      database.reading.forEach(t => {
-        if (!searchTerm || `${t.title} ${t.id}`.toLowerCase().includes(searchTerm.toLowerCase())) {
-          list.push({ section: "reading", id: t.id, title: t.title, subtitle: "3 passages • 40 questions • 60 mins" });
-        }
-      });
-    }
-    if (filterSection === "all" || filterSection === "listening") {
-      database.listening.forEach(t => {
-        if (!searchTerm || `${t.title} ${t.id}`.toLowerCase().includes(searchTerm.toLowerCase())) {
-          list.push({ section: "listening", id: t.id, title: t.title, subtitle: "4 parts • 40 questions • ~30 mins" });
-        }
-      });
-    }
-    if (filterSection === "all" || filterSection === "writing") {
-      database.writing.forEach(t => {
-        if (!searchTerm || `${t.title} ${t.id}`.toLowerCase().includes(searchTerm.toLowerCase())) {
-          list.push({ section: "writing", id: t.id, title: t.title, subtitle: `Task 1 (${t.task1_type}) + Task 2 Essay • 60 mins` });
-        }
-      });
-    }
-    if (filterSection === "all" || filterSection === "speaking") {
-      database.speaking.forEach(t => {
-        if (!searchTerm || `${t.title} ${t.id}`.toLowerCase().includes(searchTerm.toLowerCase())) {
-          list.push({ section: "speaking", id: t.id, title: t.title, subtitle: "Interview • Cue card • Discussion • 14 mins" });
-        }
-      });
-    }
-    return list;
-  })();
-  const pagination = useCataloguePage(filteredTests);
-  useEffect(() => pagination.setPage(1), [searchTerm, filterSection]);
-
-  return (
-    <div className="space-y-10 pb-16">
-      {/* 1. HERO SECTION (Vocabino Aesthetic with Real Human Student Imagery & Elevated UI) */}
-      <motion.section 
-        initial={{ opacity: 0, y: 15 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.5 }}
-        className="vocabino-dashboard-hero relative overflow-hidden rounded-3xl border border-blue-100/80 bg-gradient-to-br from-white via-white to-blue-50/70 p-6 sm:p-10 shadow-[0_12px_40px_rgba(15,23,42,0.07)]"
-      >
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-          {/* Left Column: Value Proposition & CTAs */}
-          <div className="lg:col-span-7 space-y-5">
-            {/* Vocabino Badge */}
-            <div className="inline-flex flex-wrap items-center gap-2 rounded-full border border-slate-200 bg-slate-50 px-4 py-1.5 text-xs font-bold text-slate-800 shadow-2xs">
-              <span className="flex h-2.5 w-2.5 rounded-full bg-emerald-500 animate-pulse" />
-              <span className="font-extrabold text-blue-950">Vocabino IELTS Preparation</span>
-              <span className="text-slate-300">•</span>
-              <span className="text-slate-600">
-                Independent IELTS Academic Preparation Resource
-              </span>
-            </div>
-
-            <h1 className="font-serif text-3xl font-extrabold tracking-tight text-slate-950 sm:text-5xl lg:text-[48px] leading-[1.08]">
-              Master Academic IELTS with Guided IELTS Practice & Scored Mocks
-            </h1>
-
-            <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-2xl">
-              Build your IELTS Academic skills with <strong>{totalCount} published practice activities</strong> across four skills and <strong>{fullMockCount} four-skill practice simulations</strong>. Practice scores and automated feedback are learning estimates, not official IELTS results.
-            </p>
-
-            {/* CTAs - BEAUTIFUL, MODERN BUTTONS WITH REFINED SHADOWS & HOVER STATES */}
-            <div className="flex flex-wrap items-center gap-3 pt-1">
-              {onSelectFullTests && (
-                <motion.button
-                  whileHover={{ scale: 1.03, y: -2 }}
-                  whileTap={{ scale: 0.97 }}
-                  onClick={onSelectFullTests}
-                  className="group relative inline-flex items-center gap-2.5 rounded-2xl bg-slate-950 hover:bg-slate-900 px-6 py-4 text-xs sm:text-sm font-black text-white shadow-[0_4px_16px_rgba(15,23,42,0.25)] border border-slate-800 hover:border-amber-400/50 transition-all cursor-pointer"
-                >
-                  <span className="flex h-6 w-6 items-center justify-center rounded-lg bg-white/10 ring-1 ring-white/20 group-hover:rotate-6 transition-transform">
-                    <Layers className="h-4 w-4 text-amber-400" />
-                  </span>
-                  <span className="tracking-wide">Start {fullMockCount} Full Mock Tests</span>
-                  <ArrowRight className="h-4 w-4 text-amber-400 group-hover:translate-x-1 transition-transform" />
-                </motion.button>
-              )}
-
-              <motion.button
-                whileHover={{ scale: 1.03, y: -2 }}
-                whileTap={{ scale: 0.97 }}
-                onClick={() => onSelectSection("reading")}
-                className="group inline-flex items-center gap-2.5 rounded-2xl border border-slate-300 bg-slate-100/80 px-5 py-4 text-xs sm:text-sm font-black text-slate-900 transition-all hover:bg-slate-200/90 hover:border-slate-400 cursor-pointer shadow-2xs"
-              >
-                <BookOpen className="h-4 w-4 text-blue-700 group-hover:scale-110 transition-transform" />
-                <span>Practice by Section</span>
-              </motion.button>
-
-              {onOpenCertificate && (
-                <motion.button
-                  whileHover={{ scale: 1.03, y: -2 }}
-                  whileTap={{ scale: 0.97 }}
-                  onClick={onOpenCertificate}
-                  className="group inline-flex items-center gap-2.5 rounded-2xl bg-slate-900 px-5 py-4 text-xs sm:text-sm font-black text-amber-300 border border-slate-700 hover:bg-slate-850 hover:border-amber-400/40 shadow-2xs transition-all cursor-pointer"
-                >
-                  <Award className="h-4 w-4 text-amber-400 group-hover:rotate-12 transition-transform" />
-                  <span>Practice Report</span>
-                </motion.button>
-              )}
-
-              {/* About Creator & Owner CTA */}
-              <motion.button
-                whileHover={{ scale: 1.03, y: -2 }}
-                whileTap={{ scale: 0.97 }}
-                onClick={handleOpenCreator}
-                className="group inline-flex items-center gap-2 rounded-2xl border border-amber-300 bg-gradient-to-r from-amber-50 via-amber-100/70 to-amber-50 px-5 py-4 text-xs sm:text-sm font-black text-amber-950 transition-all hover:bg-amber-100 hover:border-amber-400 shadow-2xs cursor-pointer"
-                title="About Creator & Platform Owner: Hamid Ali"
-              >
-                <UserCheck className="h-4 w-4 text-amber-700 group-hover:scale-110 transition-transform" />
-                <span>About Creator: Hamid Ali</span>
-              </motion.button>
-            </div>
-
-            {/* Live Trust & Community Statistics Bar */}
-            <div className="pt-3 grid grid-cols-3 gap-3 border-t border-slate-200/80">
-              <div>
-                <div className="flex items-center gap-1.5 text-slate-950 font-black text-xl sm:text-2xl tracking-tight">
-                  <span>4 Skills</span>
-                </div>
-                <p className="text-[11px] sm:text-xs text-slate-600 font-extrabold tracking-tight">Reading, Listening, Writing and Speaking</p>
-              </div>
-
-              <div className="border-l border-slate-200 pl-3">
-                <div className="flex items-center gap-1 text-slate-900 font-black text-xl sm:text-2xl tracking-tight">
-                  <span>{totalCount} Activities</span>
-                </div>
-                <p className="text-[11px] sm:text-xs text-slate-500 font-medium">Reading {database.reading.length} · Listening {database.listening.length} · Writing {database.writing.length} · Speaking {database.speaking.length}</p>
-              </div>
-
-              <div className="border-l border-slate-200 pl-3">
-                <div className="flex items-center gap-1 text-emerald-700 font-black text-xl sm:text-2xl tracking-tight">
-                  <span>{visibleCompletedCount}/{totalCount}</span>
-                </div>
-                <p className="text-[11px] sm:text-xs text-slate-500 font-medium">Activities completed · {overallPercentage}%</p>
-              </div>
-            </div>
-          </div>
-
-          {/* Right Column: High-Craft Student Composition */}
-          <div className="lg:col-span-5 relative flex justify-center">
-            {/* Visual Photo Card */}
-            <div className="relative w-full max-w-md">
-              {/* Main Student Image */}
-              <div className="relative overflow-hidden rounded-3xl border-4 border-white shadow-xl bg-slate-100 aspect-[4/3] sm:aspect-[16/11]">
-                <img 
-                  src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=80" 
-                  alt="University Students preparing for IELTS Academic exam" 
-                  className="h-full w-full object-cover"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent" />
-                
-                {/* Photo Bottom Caption */}
-                <div className="absolute bottom-3 left-4 right-4 text-white">
-                  <div className="flex items-center gap-1.5 text-xs font-bold text-amber-300">
-                    <CheckCircle2 className="h-3.5 w-3.5 text-emerald-400" />
-                    <span>Computer-based practice interface</span>
-                  </div>
-                  <p className="text-[11px] text-slate-200 mt-0.5">
-                    Independent practice interface • Vocabino
-                  </p>
-                </div>
-              </div>
-
-              <div className="absolute -top-3 -right-3 sm:-right-4 rounded-2xl border border-slate-200 bg-white/95 p-3 shadow-lg backdrop-blur-md">
-                <div className="text-xs font-extrabold text-slate-900">Practice with purpose</div>
-                <span className="text-[10px] text-slate-500 font-medium">Review answers • Track progress • Build skills</span>
-              </div>
-
-              {/* Floating Badge 2: Bottom Left Independent Vocabino platform */}
-              <motion.div 
-                initial={{ scale: 0.9, opacity: 0 }}
-                animate={{ scale: 1, opacity: 1 }}
-                transition={{ delay: 0.3 }}
-                onClick={handleOpenCreator}
-                className="absolute -bottom-4 -left-3 sm:-left-4 rounded-2xl border border-amber-300/80 bg-slate-950 text-white p-3 shadow-lg flex items-center gap-2.5 max-w-[270px] cursor-pointer hover:border-amber-400 transition"
-              >
-                <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-amber-400 to-amber-500 text-slate-950 font-black text-xs">
-                  V
-                </div>
-                <div className="min-w-0">
-                  <span className="text-[11px] font-black text-amber-300 block truncate">
-                    Vocabino
-                  </span>
-                  <span className="text-[10px] text-slate-300 block truncate">
-                    Independent learning resource • Created by Hamid Ali ↗
-                  </span>
-                </div>
-              </motion.div>
-            </div>
-          </div>
+  return <div className="vb-dashboard">
+    <section className="vb-hero">
+      <div className="vb-hero-content">
+        <p className="vb-eyebrow">IELTS Academic preparation</p>
+        <h1>Practice today.<br /><span>Arrive confident.</span></h1>
+        <p className="vb-hero-copy">Prepare at your own pace with timed four-skill mock exams, detailed practice activities and your personal learning record.</p>
+        <div className="vb-hero-actions">
+          {onSelectFullTests && <button type="button" className="vb-primary" onClick={onSelectFullTests}>Explore {fullIeltsTests.length} full mock tests <ArrowRight size={20} aria-hidden="true" /></button>}
+          <button type="button" className="vb-secondary" onClick={browseSkills}>Practise by skill</button>
         </div>
-      </motion.section>
+        <p className="vb-hero-note">Independent IELTS-style practice. Scores are learning estimates, not official results.</p>
+      </div>
+      <div className="vb-hero-visual">
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=80" alt="Students working together in a library" width="900" height="600" referrerPolicy="no-referrer" />
+        <div className="vb-hero-card"><span className="vb-hero-check"><Layers size={22} aria-hidden="true" /></span><div><strong>{fullIeltsTests.length} full mocks</strong><small>Listening · Reading · Writing · Speaking</small></div></div>
+      </div>
+    </section>
 
-      {/* 2. APEUNI & ALFAPTE STYLE: QUICK PRACTICE HUB (4 Core Skills) */}
-      <section className="space-y-4">
-        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
-          <div>
-            <div className="flex items-center gap-2">
-              <h2 className="text-xl sm:text-2xl font-black text-slate-900">Core Skill Practice Hub</h2>
-              <span className="rounded-full bg-blue-100 px-2.5 py-0.5 text-xs font-bold text-blue-800">
-                {totalCount} Activities
-              </span>
-            </div>
-            <p className="text-xs text-slate-500 mt-0.5">
-              Choose a section to explore the published practice activities for that skill
-            </p>
-          </div>
+    <section className="vb-progress-strip" aria-label="Your learning progress">
+      <div><span className="vb-stat-label">Your practice progress</span><strong>{completed}<span> / {total} activities</span></strong></div>
+      <div className="vb-progress-track" role="progressbar" aria-label="Completed practice activities" aria-valuemin={0} aria-valuemax={100} aria-valuenow={percent}><div style={{ width: `${percent}%` }} /></div>
+      <strong className="vb-progress-percent">{percent}%</strong>
+      {onOpenCertificate && <button type="button" className="vb-text-button" onClick={onOpenCertificate}>View report <ArrowRight size={16} aria-hidden="true" /></button>}
+    </section>
 
-          <div className="flex items-center gap-2">
-            <span className="text-xs font-bold text-slate-600">Progress:</span>
-            <span className="rounded-md bg-slate-100 px-2 py-1 text-xs font-bold text-slate-800">
-              {visibleCompletedCount}/{totalCount} completed ({overallPercentage}%)
-            </span>
-          </div>
-        </div>
+    <section id="vb-skill-practice" className="vb-section">
+      <div className="vb-section-heading"><div><h2>Choose a skill</h2><p>Build confidence one section at a time.</p></div></div>
+      <div className="vb-skill-grid">
+        {skills.map(({ key, title, icon: Icon, time, detail, description }) => {
+          const count = database[key].length;
+          const done = database[key].filter(test => isDone(key, test.id)).length;
+          return <button type="button" className="vb-skill-card" data-skill={key} key={key} onClick={() => onSelectSection(key)} aria-label={`Open ${title}, ${count} practice activities`}>
+            <div className="vb-skill-top"><span className="vb-skill-icon"><Icon size={25} aria-hidden="true" /></span><span className="vb-skill-time"><Clock size={15} aria-hidden="true" /> {time}</span></div>
+            <h3>{title}</h3><p className="vb-skill-detail">{detail}</p><p>{description}</p>
+            <div className="vb-skill-progress"><span>{done} of {count} completed</span><span>{count ? Math.round(done / count * 100) : 0}%</span></div>
+            <div className="vb-skill-track"><div style={{ width: `${count ? done / count * 100 : 0}%` }} /></div>
+            <span className="vb-skill-action">View practice tests <ArrowRight size={17} aria-hidden="true" /></span>
+          </button>;
+        })}
+      </div>
+    </section>
 
-        {/* 4 Skill Cards */}
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {sectionsInfo.map(sec => {
-            const Icon = sec.icon;
-            let secDone = 0;
-            for (let i = 1; i <= sec.count; i++) {
-              if (progress.completed[`${sec.key}-${i}`]) secDone++;
-            }
-            const secPct = sec.count ? Math.round((secDone / sec.count) * 100) : 0;
+    <section className="vb-section">
+      <div className="vb-section-heading"><div><h2>Find a practice test</h2><p>Search all {total} published activities by topic or test number.</p></div></div>
+      <div className="vb-test-filters"><div className="vb-filter-buttons" aria-label="Filter by skill">{[["all", "All skills"], ...skills.map(s => [s.key, s.title])].map(([key,label]) => <button type="button" key={key} aria-pressed={filter === key} onClick={() => setFilter(key as TestSection | "all")}>{label}</button>)}</div>
+      <label className="vb-search"><Search size={19} aria-hidden="true" /><input type="search" aria-label="Search practice tests" placeholder="Topic or test number" value={search} onChange={e => setSearch(e.target.value)} /></label></div>
+      <div className="vb-test-list">
+        {pagination.visible.map(test => <article className="vb-test-row" key={`${test.skill.key}-${test.id}`}>
+          <span className="vb-test-icon vb-skill-icon" data-skill={test.skill.key}><test.skill.icon size={21} aria-hidden="true" /></span>
+          <div className="vb-test-info"><p>{test.skill.title} · Test {test.id}</p><h3>{test.title}</h3><span>{test.skill.detail} · {test.skill.time}</span></div>
+          {isDone(test.skill.key, test.id) && <span className="vb-completed"><CheckCircle2 size={16} aria-hidden="true" /> Completed</span>}
+          <button type="button" className="vb-secondary" aria-label={`Start ${test.title}`} onClick={() => onSelectTest(test.skill.key, test.id)}>Start <ArrowRight size={16} aria-hidden="true" /></button>
+        </article>)}
+        {!filtered.length && <div className="vb-empty">No tests match your search. Try a different topic or test number.</div>}
+      </div>
+      <CataloguePagination {...pagination} />
+    </section>
 
-            return (
-              <div
-                key={sec.key}
-                onClick={() => onSelectSection(sec.key)}
-                role="button" tabIndex={0} aria-label={`Open ${sec.title} with ${sec.count} practice activities`} onKeyDown={e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); onSelectSection(sec.key); } }} className={`group flex flex-col justify-between rounded-2xl border p-5 transition-all duration-200 cursor-pointer hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 ${sec.color}`}
-              >
-                <div>
-                  <div className="flex items-center justify-between mb-3">
-                    <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-slate-100 group-hover:bg-slate-900 group-hover:text-amber-400 transition-colors">
-                      <Icon className="h-5 w-5 text-slate-700 group-hover:text-amber-400 transition-colors" />
-                    </div>
-                    <span className={`rounded-md px-2 py-0.5 text-xs font-bold border ${sec.badgeColor}`}>
-                      {secDone}/{sec.count} done
-                    </span>
-                  </div>
-
-                  <h3 className="text-base font-extrabold text-slate-900 group-hover:text-slate-950 transition-colors">
-                    {sec.title}
-                  </h3>
-                  <p className="mt-1 text-xs font-medium text-slate-500 flex items-center gap-1">
-                    <Clock className="h-3 w-3" />
-                    {sec.time}
-                  </p>
-                  <p className="mt-2.5 text-xs text-slate-600 line-clamp-2">
-                    {sec.description}
-                  </p>
-
-                  <div className="mt-2.5 inline-flex items-center gap-1 rounded bg-slate-50 px-2 py-0.5 text-[10px] font-bold text-slate-700">
-                    <Sparkle className="h-2.5 w-2.5 text-amber-500" />
-                    <span>{sec.highlight}</span>
-                  </div>
-                </div>
-
-                <div className="mt-5 border-t border-slate-100 pt-3">
-                  <div className="flex items-center justify-between text-xs font-bold text-slate-900 group-hover:text-amber-600 transition-colors">
-                    <span>View {sec.count} practice sets</span>
-                    <ArrowRight className="h-3.5 w-3.5 group-hover:translate-x-1 transition-transform" />
-                  </div>
-                  {/* Progress bar */}
-                  <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-slate-100">
-                    <div
-                      className="h-full bg-slate-900 transition-all duration-300"
-                      style={{ width: `${secPct}%` }}
-                    />
-                  </div>
-                </div>
-              </div>
-            );
-          })}
-        </div>
-      </section>
-
-      {/* 3. Published full-skill practice simulations */}
-      <section className="overflow-hidden rounded-3xl border border-slate-800 bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 p-6 sm:p-8 text-white shadow-lg">
-        <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
-          <div className="space-y-3 max-w-2xl">
-            <div className="inline-flex items-center gap-1.5 rounded-full bg-amber-400 px-3 py-0.5 text-[11px] font-black uppercase tracking-wider text-slate-950">
-              <Sparkles className="h-3.5 w-3.5" />
-              Complete Computer-Delivered Exam Simulation
-            </div>
-            <h3 className="text-2xl sm:text-3xl font-black text-white leading-tight">
-              {fullMockCount} Four-Skill Practice Simulations
-            </h3>
-            <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-              Complete a timed four-skill practice sequence: <strong>Listening (40 Qs) → Reading (40 Qs) → Writing (Tasks 1 & 2) → Speaking (Parts 1-3)</strong>. 
-              Scores are automatically recorded from your highest achieved attempt and included in your Vocabino practice report.
-            </p>
-            <div className="flex flex-wrap items-center gap-4 text-xs text-amber-300 font-semibold pt-1">
-              <span className="flex items-center gap-1"><Check className="h-3.5 w-3.5 text-emerald-400" /> Timed practice sessions</span>
-              <span className="flex items-center gap-1"><Check className="h-3.5 w-3.5 text-emerald-400" /> Automated writing and speaking feedback (estimate)</span>
-              <span className="flex items-center gap-1"><Check className="h-3.5 w-3.5 text-emerald-400" /> Non-Editable Highest Scores</span>
-            </div>
-          </div>
-
-          <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0">
-            {onSelectFullTests && (
-              <motion.button
-                whileHover={{ scale: 1.04, y: -2 }}
-                whileTap={{ scale: 0.96 }}
-                onClick={onSelectFullTests}
-                className="group flex items-center justify-center gap-2 rounded-2xl bg-amber-400 hover:bg-amber-300 px-7 py-4 text-sm font-black text-slate-950 shadow-md transition-all cursor-pointer"
-              >
-                <Layers className="h-4 w-4 group-hover:rotate-6 transition-transform" />
-                <span>Browse {fullMockCount} Full Tests</span>
-                <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
-              </motion.button>
-            )}
-          </div>
-        </div>
-      </section>
-
-      {/* Vocabino practice reports: local learning records, not official IELTS documents */}
-      <section className="rounded-3xl border border-blue-200 bg-blue-50 p-6 sm:p-8">
-        <div className="grid grid-cols-1 gap-5 lg:grid-cols-12 lg:items-center">
-          <div className="space-y-3 lg:col-span-8">
-            <p className="text-xs font-black uppercase tracking-wider text-blue-800">Your learning record</p>
-            <h2 className="text-2xl font-black text-slate-950">Review your practice progress</h2>
-            <p className="text-sm leading-7 text-slate-700">
-              Vocabino can create a downloadable summary from practice activity saved in this browser. Band estimates and automated feedback are learning aids only. This is not an IELTS Test Report Form, an official score, or a result verified by IELTS, the British Council, IDP or Cambridge.
-            </p>
-          </div>
-          <div className="flex flex-col gap-3 lg:col-span-4">
-            {onOpenCertificate && <button onClick={onOpenCertificate} className="rounded-xl bg-blue-900 px-5 py-3 text-sm font-bold text-white hover:bg-blue-800">View my practice report</button>}
-            {onOpenVerificationPortal && <button onClick={() => onOpenVerificationPortal()} className="rounded-xl border border-blue-300 bg-white px-5 py-3 text-sm font-bold text-blue-900 hover:bg-blue-100">Check a Vocabino practice record</button>}
-          </div>
-        </div>
-      </section>
-
-      {/* 6. IELTS STORIES, BLOG MASTERCLASSES & YOUTUBE VIDEO HUB */}
-      <section className="grid grid-cols-1 md:grid-cols-2 gap-6">
-        {/* Stories & Blog Card */}
-        <div className="relative overflow-hidden rounded-3xl border border-indigo-200 bg-gradient-to-br from-indigo-900 via-slate-900 to-indigo-950 p-6 sm:p-7 text-white shadow-md flex flex-col justify-between space-y-4">
-          <div className="space-y-3">
-            <div className="inline-flex items-center gap-1.5 rounded-full bg-indigo-500/30 border border-indigo-400/40 px-3 py-1 text-[11px] font-black uppercase tracking-wider text-indigo-200">
-              <Newspaper className="h-3.5 w-3.5 text-indigo-300" />
-              <span>Original IELTS Learning Guides</span>
-            </div>
-
-            <h3 className="text-xl sm:text-2xl font-black text-white leading-snug">
-              Practical IELTS Skills, Examples & Exercises
-            </h3>
-
-            <p className="text-xs sm:text-sm text-indigo-200/90 leading-relaxed">
-              Explore original study guides with worked examples, vocabulary in context and short knowledge checks.
-            </p>
-          </div>
-
-          <div className="pt-2 flex items-center justify-between">
-            <span className="text-xs text-indigo-300 font-semibold">
-              SEO Optimized • Rich Visual Guides
-            </span>
-
-            {onOpenBlog && (
-              <motion.button
-                whileHover={{ scale: 1.05, y: -1 }}
-                whileTap={{ scale: 0.96 }}
-                onClick={onOpenBlog}
-                className="group inline-flex items-center gap-2 rounded-2xl bg-white px-5 py-3 text-xs font-black text-slate-950 shadow-md hover:bg-slate-100 active:scale-95 transition cursor-pointer"
-              >
-                <span>Read Masterclasses</span>
-                <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
-              </motion.button>
-            )}
-          </div>
-        </div>
-
-        {/* YouTube Video Hub Card */}
-        <div className="relative overflow-hidden rounded-3xl border border-slate-800 bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 p-6 sm:p-7 text-white shadow-md flex flex-col justify-between space-y-4">
-          <div className="space-y-3">
-            <div className="inline-flex items-center gap-1.5 rounded-full bg-red-500/20 border border-red-500/40 px-3 py-1 text-[11px] font-black uppercase tracking-wider text-red-300">
-              <Youtube className="h-3.5 w-3.5 text-red-400" />
-              <span>Embedded YouTube Streaming & Search</span>
-            </div>
-
-            <h3 className="text-xl sm:text-2xl font-black text-white leading-snug">
-              Explore IELTS Video Lessons
-            </h3>
-
-            <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-              Browse public IELTS learning videos and use the video hub to explore topics across the four skills. Videos are third-party content unless otherwise identified.
-            </p>
-          </div>
-
-          <div className="pt-2 flex items-center justify-between">
-            <span className="text-xs text-slate-400 font-semibold">
-              HD Player • Key Timestamps • Practice Linkage
-            </span>
-
-            {onOpenVideos && (
-              <motion.button
-                whileHover={{ scale: 1.05, y: -1 }}
-                whileTap={{ scale: 0.96 }}
-                onClick={onOpenVideos}
-                className="group inline-flex items-center gap-2 rounded-2xl bg-amber-400 hover:bg-amber-300 px-5 py-3 text-xs font-black text-slate-950 shadow-md active:scale-95 transition cursor-pointer"
-              >
-                <span>Open Video Hub</span>
-                <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
-              </motion.button>
-            )}
-          </div>
-        </div>
-      </section>
-
-      {/* 7. COMPREHENSIVE TEST CATALOG & SEARCH (Published practice catalogue) */}
-      <section className="space-y-4">
-        <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-          <div>
-            <h2 className="text-xl font-bold text-slate-900">All {totalCount} Published Practice Activities</h2>
-            <p className="text-xs text-slate-500">Filter by skill section or search by academic topic</p>
-          </div>
-
-          <div className="flex flex-wrap items-center gap-2">
-            {/* Search Input */}
-            <div className="relative w-full sm:w-64">
-              <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400" />
-              <input
-                type="text"
-                placeholder="Search test topic..."
-                value={searchTerm}
-                onChange={e => setSearchTerm(e.target.value)}
-                className="w-full rounded-xl border border-slate-300 bg-white py-2 pl-9 pr-3 text-xs font-medium text-slate-900 placeholder:text-slate-400 focus:border-slate-800 focus:outline-hidden"
-              />
-            </div>
-
-            {/* Filter Pills */}
-            <div className="flex rounded-xl border border-slate-200 bg-slate-100 p-1">
-              {(["all", "reading", "listening", "writing", "speaking"] as const).map(sec => (
-                <button
-                  key={sec}
-                  onClick={() => setFilterSection(sec)}
-                  className={`rounded-lg px-2.5 py-1 text-xs font-bold capitalize transition-colors ${
-                    filterSection === sec
-                      ? "bg-slate-900 text-white shadow-2xs"
-                      : "text-slate-600 hover:text-slate-900"
-                  }`}
-                >
-                  {sec === "all" ? `All (${totalCount})` : sec}
-                </button>
-              ))}
-            </div>
-          </div>
-        </div>
-
-        {/* Test List Grid */}
-        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {pagination.visible.map(t => {
-            const isDone = !!progress.completed[`${t.section}-${t.id}`];
-            const attempt = progress.attempts[`${t.section}-${t.id}`];
-
-            return (
-              <div
-                key={`${t.section}-${t.id}`}
-                className="flex items-center justify-between rounded-2xl border border-slate-200 bg-white p-4 transition-all hover:border-slate-400 hover:shadow-xs"
-              >
-                <div className="min-w-0 pr-3">
-                  <div className="flex items-center gap-2 mb-1">
-                    <span
-                      className={`inline-block rounded-md px-2 py-0.5 text-[10px] font-extrabold uppercase tracking-wide ${
-                        t.section === "reading"
-                          ? "bg-blue-50 text-blue-800 border border-blue-200"
-                          : t.section === "listening"
-                          ? "bg-cyan-50 text-cyan-800 border border-cyan-200"
-                          : t.section === "writing"
-                          ? "bg-amber-50 text-amber-900 border border-amber-200"
-                          : "bg-emerald-50 text-emerald-800 border border-emerald-200"
-                      }`}
-                    >
-                      {t.section} Test {t.id}
-                    </span>
-                    {isDone && (
-                      <span className="flex items-center gap-1 text-[11px] font-bold text-emerald-600">
-                        <CheckCircle2 className="h-3 w-3" />
-                        {attempt?.band ? `Band ${attempt.band}` : "Done"}
-                      </span>
-                    )}
-                  </div>
-                  <h4 className="truncate text-sm font-bold text-slate-900">{t.title}</h4>
-                  <p className="truncate text-xs text-slate-500">{t.subtitle}</p>
-                </div>
-
-                <button
-                  onClick={() => onSelectTest(t.section, t.id)}
-                  className={`shrink-0 rounded-xl px-4 py-2 text-xs font-black transition-all cursor-pointer ${
-                    isDone
-                      ? "border border-slate-300 bg-slate-100 text-slate-800 hover:bg-slate-200"
-                      : "bg-slate-900 text-white hover:bg-slate-800 hover:text-amber-300 active:scale-95"
-                  }`}
-                >
-                  {isDone ? "Review" : "Start"}
-                </button>
-              </div>
-            );
-          })}
-        </div>
-        {filteredTests.length === 0 && <p className="text-sm text-slate-500">No matching practice activities.</p>}
-        <CataloguePagination {...pagination} />
-      </section>
-
-      {/* Creator & Owner Profile Modal (Hamid Ali) */}
-      <CreatorProfileModal
-        isOpen={isCreatorModalOpen}
-        onClose={() => setIsCreatorModalOpen(false)}
-      />
-    </div>
-  );
+    <section className="vb-help-grid">
+      <article><GraduationCap size={25} aria-hidden="true" /><h2>Understand the exam</h2><p>Explore preparation guidance and the four IELTS Academic skills.</p><a className="vb-text-button" href="/ielts-academic-practice.html">Read the guide <ArrowRight size={16} aria-hidden="true" /></a>{onOpenBlog && <button className="vb-text-button" onClick={onOpenBlog}>Learning guides</button>}</article>
+      {onOpenVideos && <article><Youtube size={25} aria-hidden="true" /><h2>Video lessons</h2><p>Browse public IELTS learning videos.</p><button type="button" className="vb-text-button" onClick={onOpenVideos}>Find videos <ArrowRight size={16} aria-hidden="true" /></button></article>}
+      {onOpenCertificate && <article><Award size={25} aria-hidden="true" /><h2>My practice report</h2><p>Review your progress and estimated scores saved on this device.</p><button type="button" className="vb-text-button" onClick={onOpenCertificate}>View report <ArrowRight size={16} aria-hidden="true" /></button>{onOpenVerificationPortal && <button type="button" className="vb-text-button" onClick={onOpenVerificationPortal}>Check a practice record</button>}</article>}
+    </section>
+    {onOpenCreatorProfile && <button type="button" className="vb-text-button" onClick={onOpenCreatorProfile}>About Vocabino's creator, Hamid Ali <ArrowRight size={16} aria-hidden="true" /></button>}
+  </div>;
 };
