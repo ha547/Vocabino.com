@@ -18,6 +18,7 @@ const formatDate = (value?: string) => {
   return new Date(value).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" });
 };
 const words = (text?: string) => text?.trim() ? text.trim().split(/\s+/).length : 0;
+type ReportRow = { id: number; title: string; scope: ReportScope; entries: ReturnType<typeof fullReport> };
 type Props = {
   database: IeltsCatalogue;
   fullTests: readonly FullIeltsTest[];
@@ -43,13 +44,13 @@ export function PracticeReports({ database, fullTests, progress, initialScope, c
   const activities = useMemo(() => REPORT_SKILLS.flatMap(section => database[section].map(t => reportEntry(progress, section, t.id))), [database, progress]);
   const saved = activities.filter(e => e.status !== "not-started").length;
   const submitted = activities.filter(e => e.status === "submitted").length;
-  const catalogue = useMemo(() => category === "full"
+  const catalogue = useMemo<ReportRow[]>(() => category === "full"
     ? fullTests.map(test => ({ id: test.id, title: test.title, scope: { kind: "full", id: test.id } as ReportScope, entries: fullReport(progress, test) }))
     : database[category].map(test => ({ id: test.id, title: test.title, scope: { kind: "skill", id: test.id, section: category } as ReportScope, entries: [reportEntry(progress, category, test.id)] })),
     [category, database, fullTests, progress]);
   const filtered = catalogue.filter(row => (!savedOnly || row.entries.some(e => e.status !== "not-started")) &&
     (search.trim().match(/^#?\d+$/) ? Number(search.replace("#", "")) === row.id : `${row.id} ${row.title}`.toLowerCase().includes(search.trim().toLowerCase())));
-  const page = useCataloguePage(filtered);
+  const page = useCataloguePage<ReportRow>(filtered);
   const open = (next: ReportScope | null) => { setScope(next); window.scrollTo({ top: 0, behavior: "smooth" }); };
   const title = full?.title ?? skillTest?.title;
   return <div className="vb-reports">
