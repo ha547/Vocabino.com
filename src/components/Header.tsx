@@ -4,6 +4,7 @@ import { TestSection } from "../types/ielts";
 import { fullIeltsTests } from "../data/fullTestsData";
 import { stopAllActiveMedia } from "../utils/audioControl";
 import { VocabinoLogo } from "./LingofiLogo";
+import { VocabinoMascots } from "./VocabinoMascots";
 
 export type NavTab = "dashboard" | TestSection | "guide" | "certificate" | "fulltests" | "verify" | "videos" | "creator" | "promotions";
 
@@ -76,7 +77,7 @@ export const Header: React.FC<HeaderProps> = ({ currentTab, onSelectTab, complet
       <a href="#practice-main" className="vb-skip">Skip to practice content</a>
       <div className="vb-header-top">
         {examMode ? <div className="vb-brand"><VocabinoLogo size="sm" variant="icon" /><span>Vocabino<small>IELTS Academic practice</small></span></div> :
-          <button type="button" className="vb-brand" onClick={() => navigate("dashboard")} aria-label="Vocabino home"><VocabinoLogo size="sm" variant="icon" /><span>Vocabino<small>IELTS Academic practice</small></span></button>}
+          <div className="vb-brand-cluster"><button type="button" className="vb-brand" onClick={() => navigate("dashboard")} aria-label="Vocabino home"><VocabinoLogo size="sm" variant="icon" /><span>Vocabino<small>IELTS Academic practice</small></span></button><VocabinoMascots /></div>}
         {examMode ? <button type="button" onClick={back} className="vb-secondary vb-leave"><ArrowLeft size={17} aria-hidden="true" /> Exit practice</button> :
           <div className="vb-header-actions">
             <span className="vb-header-independent">Independent practice platform</span>
