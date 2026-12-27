@@ -28,12 +28,17 @@ import defaultCreatorPortrait from "../assets/images/hamid_ali_portrait_17893653
 interface CreatorProfileViewProps {
   onBack: () => void;
   onNavigateToTest?: (tab: string) => void;
+  practiceCounts: { reading: number; listening: number; writing: number; speaking: number };
+  fullSimulationCount: number;
 }
 
 export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
   onBack,
   onNavigateToTest,
+  practiceCounts,
+  fullSimulationCount,
 }) => {
+  const totalPracticeActivities = Object.values(practiceCounts).reduce((sum, count) => sum + count, 0);
   // Lightbox modal for full-size viewing of creator's authentic photos without any modifications
   const [activePhotoModal, setActivePhotoModal] = useState<{
     src: string;
@@ -98,7 +103,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
               className="flex items-center gap-1.5 rounded-xl bg-slate-900 px-3 py-1.5 text-xs font-black text-white hover:bg-slate-800 transition shadow-2xs cursor-pointer"
             >
               <Layers className="h-3.5 w-3.5 text-amber-400" />
-              <span>2 Full Mock Simulations</span>
+              <span>{fullSimulationCount} Four-Skill Practice Simulations</span>
             </motion.button>
           )}
 
@@ -253,7 +258,7 @@ export const CreatorProfileView: React.FC<CreatorProfileViewProps> = ({
             </p>
 
             <p>
-              Recognizing that existing commercial preparation materials frequently lock full-length simulations behind steep subscriptions, Hamid engineered a comprehensive testing portal comprising <strong className="text-slate-900">80 modular practice activities</strong> (20 Reading, 20 Listening, 20 Writing, 20 Speaking) and <strong className="text-slate-900">20 four-skill practice simulations</strong> complete with automated timing, instant scoring, AI feedback, and Vocabino practice-report generation.
+              Recognizing that existing commercial preparation materials frequently lock full-length simulations behind steep subscriptions, Hamid engineered a comprehensive testing portal that now contains <strong className="text-slate-900">{totalPracticeActivities} modular practice activities</strong> ({practiceCounts.reading} Reading, {practiceCounts.listening} Listening, {practiceCounts.writing} Writing, and {practiceCounts.speaking} Speaking) and <strong className="text-slate-900">{fullSimulationCount} four-skill practice simulations</strong>, complete with automated timing, instant scoring, AI feedback, and Vocabino practice-report generation. These figures are calculated directly from the published practice catalogue and update as new tests are added.
             </p>
 
             <p>
