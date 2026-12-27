@@ -370,7 +370,7 @@
             "type": "completion",
             "q": "Complete the notes: Where is practical work held?. Use NO MORE THAN THREE WORDS.",
             "answer": "workshop",
-            "evidence": "The practical work takes place in the workshop behind the old swimming pool.",
+            "evidence": "the workshop behind the old swimming pool",
             "explanation": "The answer is stated explicitly in the corresponding part of the recording and is supported by the quoted evidence."
           },
           {
