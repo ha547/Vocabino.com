@@ -272,7 +272,14 @@ export default function App() {
 
             {currentTab === "creator" && (
               <CreatorProfileView
-                onBack={() => {
+                practiceCounts={{
+                  reading: ieltsDatabase.reading.length,
+                  listening: ieltsDatabase.listening.length,
+                  writing: ieltsDatabase.writing.length,
+                  speaking: ieltsDatabase.speaking.length,
+                }}
+                fullSimulationCount={fullIeltsTests.length}
+                onBack={() => {}
                   setCurrentTab("dashboard");
                   window.scrollTo({ top: 0, behavior: "smooth" });
                 }}
