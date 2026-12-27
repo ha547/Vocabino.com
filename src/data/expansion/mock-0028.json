@@ -386,7 +386,7 @@
             "type": "completion",
             "q": "Location of the vacant plot — behind the ______. Use ONE WORD.",
             "answer": "bakery",
-            "evidence": "Daniel: There is a vacancy, though it's on our other site, behind the bakery.",
+            "evidence": "There is a vacancy, though it's on our other site, behind the bakery.",
             "explanation": "The railway site is where the neighbour grows flowers."
           },
           {
@@ -400,14 +400,14 @@
             "type": "completion",
             "q": "Agreed afternoon for the visit — ______. Use ONE WORD.",
             "answer": "Thursday",
-            "evidence": "Nina: Thursday would suit me.",
+            "evidence": "Thursday would suit me.",
             "explanation": "Only a morning tour was possible on Friday."
           },
           {
             "type": "completion",
             "q": "The visitor needs a document showing her current ______. Use ONE WORD.",
             "answer": "address",
-            "evidence": "Daniel: Just something with your current address on it.",
+            "evidence": "Just something with your current address on it.",
             "explanation": "A name alone would provide insufficient proof."
           },
           {
@@ -428,7 +428,7 @@
             "type": "completion",
             "q": "Each plot has a designated ______ inside a communal building. Use ONE WORD.",
             "answer": "locker",
-            "evidence": "Daniel: We have a shared building with a locker for each plot.",
+            "evidence": "We have a shared building with a locker for each plot.",
             "explanation": "The shared store provides individual space for tools."
           },
           {
@@ -442,7 +442,7 @@
             "type": "completion",
             "q": "The previous gardener left some ______ for Nina to harvest. Use ONE WORD.",
             "answer": "onions",
-            "evidence": "Daniel: Some onions, which the previous tenant has left for you.",
+            "evidence": "Some onions, which the previous tenant has left for you.",
             "explanation": "The strawberries went with the former tenant and the mint is outside the plot."
           },
           {
@@ -562,7 +562,7 @@
             "type": "mcq",
             "q": "What did the tutor find unclear about the proposed research?",
             "answer": 0,
-            "evidence": "Leo: So did I, but what bothered her was our definition of comfort.",
+            "evidence": "So did I, but what bothered her was our definition of comfort.",
             "explanation": "She distinguished visual ease from feeling relaxed in the seat.",
             "options": [
               "The meaning of a key term",
@@ -575,7 +575,7 @@
             "type": "mcq",
             "q": "Why does Leo object to using a passage containing errors?",
             "answer": 2,
-            "evidence": "Leo: Some students will be much better at spelling than others.",
+            "evidence": "Some students will be much better at spelling than others.",
             "explanation": "Spelling skill could influence the scores independently of the lighting.",
             "options": [
               "The passage might be too long.",
@@ -608,7 +608,7 @@
             "type": "completion",
             "q": "The sheets will rest on ______ to avoid reflections. Use ONE WORD.",
             "answer": "cardboard",
-            "evidence": "Maya: We can put the sheets on cardboard.",
+            "evidence": "We can put the sheets on cardboard.",
             "explanation": "Maya suggests a substitute for the shiny folder."
           },
           {
@@ -635,14 +635,14 @@
             "type": "completion",
             "q": "Number of points on the revised comfort scale — ______. Use ONE NUMBER.",
             "answer": "five|5",
-            "evidence": "Maya: I'd prefer five points.",
+            "evidence": "I'd prefer five points.",
             "explanation": "The original ten levels will be reduced and described individually."
           },
           {
             "type": "mcq",
             "q": "What will a line on the proposed chart represent?",
             "answer": 1,
-            "evidence": "Maya: Why don't we connect each person's two scores with a line?",
+            "evidence": "Why don't we connect each person's two scores with a line?",
             "explanation": "Paired results preserve individual preferences.",
             "options": [
               "The mean time taken at one desk",
