@@ -131,5 +131,24 @@
       "id": 27,
       "title": "IELTS Speaking Test 27 • Objects Made by Hand"
     }
+  },
+  {
+    "reading": {
+      "id": 28,
+      "title": "Academic Reading Practice Test 28 • Sea Baths, Fabric Colour and Community Maps"
+    },
+    "listening": {
+      "id": 28,
+      "title": "IELTS Listening Practice Test 28 • Growing Plots, an Observatory Walk, Lighting and Addresses"
+    },
+    "writing": {
+      "id": 28,
+      "title": "IELTS Academic Writing Practice Test 28 • Ferry Use and Local Businesses",
+      "task1_type": "table"
+    },
+    "speaking": {
+      "id": 28,
+      "title": "IELTS Speaking Test 28 • Places to Meet"
+    }
   }
 ]
