@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from "react";
+import "./practice-workspace.css";
 import { TestSection, IeltsMock, FullIeltsTest } from "./types/ielts";
 import { ieltsDatabase, loadIeltsMock, singleMockDatabase } from "./data/ieltsData";
 import { loadProgress, resetSectionProgress, ProgressState } from "./utils/storage";
@@ -57,72 +58,6 @@ export default function App() {
   useEffect(() => {
     setProgress(loadProgress());
   }, []);
-  useEffect(() => {
-    if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
-
-    let hasStarted = false;
-    let fallbackTimer: number | undefined;
-
-    const speakWelcome = (fromUserGesture = false) => {
-      if (hasStarted) return;
-      const synth = window.speechSynthesis;
-      if (!fromUserGesture && synth.speaking) return;
-
-      const utterance = new SpeechSynthesisUtterance("Welcome to Vocabino dot com.");
-      utterance.lang = "en-US";
-      utterance.rate = 0.92;
-      utterance.pitch = 1.12;
-      utterance.volume = 1;
-
-      const voices = synth.getVoices();
-      const englishVoices = voices.filter(voice => /^en(-|_)/i.test(voice.lang));
-      const preferredFemale = englishVoices.find(voice =>
-        /female|samantha|victoria|zira|aria|jenny|susan|karen|ava|google us english/i.test(voice.name)
-      );
-      const preferredEnglish = englishVoices.find(voice => /natural|neural|premium/i.test(voice.name));
-      const selectedVoice = preferredFemale || preferredEnglish || englishVoices[0];
-      if (selectedVoice) {
-        utterance.voice = selectedVoice;
-        utterance.lang = selectedVoice.lang;
-      }
-
-      utterance.onstart = () => { hasStarted = true; };
-      utterance.onend = () => { hasStarted = true; cleanup(); };
-      utterance.onerror = event => {
-        if (event.error !== "not-allowed" && event.error !== "interrupted") {
-          console.warn("Vocabino welcome voice could not play:", event.error);
-        }
-      };
-
-      try {
-        synth.cancel();
-        synth.speak(utterance);
-      } catch (error) {
-        console.info("Welcome voice will wait for the first user interaction.", error);
-      }
-    };
-
-    const onFirstInteraction = () => {
-      if (!hasStarted) speakWelcome(true);
-      cleanup();
-    };
-
-    function cleanup() {
-      window.removeEventListener("pointerdown", onFirstInteraction);
-      window.removeEventListener("keydown", onFirstInteraction);
-      window.removeEventListener("touchstart", onFirstInteraction);
-      if (fallbackTimer !== undefined) window.clearTimeout(fallbackTimer);
-    }
-
-    // Try immediately; browsers that block autoplay will play it after the first tap/click.
-    fallbackTimer = window.setTimeout(() => speakWelcome(false), 650);
-    window.addEventListener("pointerdown", onFirstInteraction, { once: true });
-    window.addEventListener("keydown", onFirstInteraction, { once: true });
-    window.addEventListener("touchstart", onFirstInteraction, { once: true, passive: true });
-
-    return cleanup;
-  }, []);
-
   const handleRefreshProgress = () => {
     setProgress(loadProgress());
   };
@@ -191,7 +126,10 @@ export default function App() {
   };
 
   const totalPracticeActivities = ieltsDatabase.reading.length + ieltsDatabase.listening.length + ieltsDatabase.writing.length + ieltsDatabase.speaking.length;
-  const completedCount = Object.keys(progress.completed).length;
+  const completedCount = (["listening", "reading", "writing", "speaking"] as const).reduce(
+    (total, skill) => total + ieltsDatabase[skill].filter(test => progress.completed[`${skill}-${test.id}`] || progress.completed[`${skill}_${test.id}`]).length, 0
+  );
+  const examMode = Boolean(activeTest || activeFullTest);
 
   const canGoBack = Boolean(activeTest || activeFullTest || currentTab !== "dashboard");
   const handleUniversalBack = () => {
@@ -217,7 +155,7 @@ export default function App() {
   }, [canGoBack, activeTest, activeFullTest, currentTab]);
 
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-900 flex flex-col font-sans">
+    <div className={`vb-app min-h-screen flex flex-col ${examMode ? "vb-exam" : ""}`}>
       {/* Top Navigation */}
       <Header
         currentTab={activeFullTest ? "fulltests" : activeTest ? activeTest.section : currentTab}
@@ -230,35 +168,18 @@ export default function App() {
         completedCount={completedCount}
         totalTests={totalPracticeActivities}
         onResetProgress={handleResetAllProgress}
+        examMode={examMode}
         canGoBack={canGoBack}
         onBack={handleUniversalBack}
       />
 
       {/* Main Content Area */}
-      <main className="mx-auto w-full max-w-7xl flex-1 px-3 py-4 sm:px-6 sm:py-6">
-        <OfflineDownloadButton />
+      <main id="practice-main" tabIndex={-1} className="vb-main flex-1">
         <React.Suspense fallback={
           <div role="status" aria-live="polite" className="flex min-h-[30vh] items-center justify-center text-sm font-medium text-slate-500">
             Loading practice module…
           </div>
         }>
-        {/* Dedicated Mobile Back Button Bar when in Test Mode */}
-        {(activeTest || activeFullTest) && (
-          <div className="sm:hidden mb-3 flex items-center justify-between rounded-xl border border-blue-200 bg-gradient-to-r from-blue-50 to-indigo-50 p-2.5 shadow-xs">
-            <button
-              onClick={handleBackToCatalog}
-              className="flex items-center gap-2 text-xs font-black text-blue-900 active:scale-95 transition cursor-pointer"
-            >
-              <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-blue-600 text-white font-black shadow-xs">
-                ←
-              </span>
-              <span>Back to Practice Hub</span>
-            </button>
-            <span className="rounded-md bg-white border border-blue-200/80 px-2 py-0.5 text-[10px] font-black text-blue-800">
-              {activeFullTest ? "Full Mock" : `${activeTest?.section.toUpperCase()} Test ${activeTest?.id}`}
-            </span>
-          </div>
-        )}
         {selectedMockId !== null && !selectedMock ? (
           <div role={loadError ? "alert" : "status"} className="mx-auto max-w-2xl rounded-2xl border border-slate-200 bg-white p-6 text-center text-slate-700">
             <p className="font-bold">{loadError || `Loading practice test ${selectedMockId}…`}</p>
@@ -415,10 +336,11 @@ export default function App() {
           </div>
         )}
         </React.Suspense>
+        {!examMode && <div className="vb-offline"><OfflineDownloadButton /></div>}
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-slate-200 bg-white py-8 text-center text-xs text-slate-500">
+      {!examMode && <footer className="vb-footer border-t border-slate-200 bg-white py-8 text-center text-xs text-slate-500">
         <div className="mx-auto max-w-7xl px-4 space-y-4">
           <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs font-bold text-slate-700">
             <button onClick={() => { setCurrentTab("dashboard"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="hover:text-blue-900 cursor-pointer">Overview</button>
@@ -462,7 +384,7 @@ export default function App() {
             <span>{totalPracticeActivities} Published Practice Activities • {fullIeltsTests.length} Four-Skill Simulations • 8 Original Learning Guides • Video Search</span>
           </div>
         </div>
-      </footer>
+      </footer>}
     </div>
   );
 }
