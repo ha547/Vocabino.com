@@ -279,7 +279,7 @@ export default function App() {
                   speaking: ieltsDatabase.speaking.length,
                 }}
                 fullSimulationCount={fullIeltsTests.length}
-                onBack={() => {}
+                onBack={() => {
                   setCurrentTab("dashboard");
                   window.scrollTo({ top: 0, behavior: "smooth" });
                 }}
