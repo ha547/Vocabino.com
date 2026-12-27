@@ -58,8 +58,8 @@
       },
       {
         "type": "completion",
-        "q": "A parent could attend the maintenance meeting on a child's ______. Use ONE WORD.",
-        "answer": "behalf",
+        "q": "A parent could attend the maintenance meeting ______. Use ONE WORD.",
+        "answer": "instead",
         "evidence": "A parent could attend the meeting instead, an arrangement that proved useful for families whose children travelled to lessons without an adult.",
         "explanation": "The parent was permitted to take the child's place."
       },
@@ -142,7 +142,7 @@
         "type": "completion",
         "q": "The central area had pale stone ______. Use ONE WORD.",
         "answer": "paving",
-        "evidence": "The central area contained pale stone paving installed during a renovation.",
+        "evidence": "central area contained pale stone paving installed during a renovation.",
         "explanation": "The material in the central zone is stated directly."
       },
       {
@@ -256,9 +256,9 @@
       },
       {
         "type": "completion",
-        "q": "The first recording section describes directly observable ______. Use ONE WORD.",
-        "answer": "features",
-        "evidence": "The first section describes what can be observed directly, such as the material, dimensions and visible joins.",
+        "q": "The first section describes directly observable material, dimensions and visible ______. Use ONE WORD.",
+        "answer": "joins",
+        "evidence": "such as the material, dimensions and visible joins.",
         "explanation": "The method begins with observable characteristics."
       },
       {
@@ -278,7 +278,7 @@
         "type": "completion",
         "q": "The desk had two mismatched ______. Use ONE WORD.",
         "answer": "drawers",
-        "evidence": "A family letter suggested that the desk had been used in a railway office. The joinery, however, was consistent with domestic furniture produced several decades later.",
+        "evidence": "a small writing desk with a polished top and two mismatched drawers.",
         "explanation": "The opening description identifies the mismatched components."
       },
       {
@@ -534,8 +534,8 @@
           },
           {
             "type": "completion",
-            "q": "Complete the notes: Who will write the captions?. Use NO MORE THAN THREE WORDS.",
-            "answer": "Maya",
+            "q": "What will Maya write?",
+            "answer": "captions",
             "evidence": "I'll write the captions and check the spelling of street names.",
             "explanation": "The answer is stated explicitly in the corresponding part of the recording and is supported by the quoted evidence."
           },
@@ -631,9 +631,9 @@
           },
           {
             "type": "completion",
-            "q": "Complete the notes: What can removing a dead branch achieve?. Use NO MORE THAN THREE WORDS.",
+            "q": "What can pruning improve? Use NO MORE THAN THREE WORDS.",
             "answer": "safety",
-            "evidence": "Removing a dead branch may be sufficient; replacing the entire tree is not always necessary.",
+            "evidence": "Pruning can improve safety",
             "explanation": "The answer is stated explicitly in the corresponding part of the recording and is supported by the quoted evidence."
           },
           {
