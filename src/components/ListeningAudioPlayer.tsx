@@ -58,6 +58,9 @@ export const ListeningAudioPlayer: React.FC<ListeningAudioPlayerProps> = ({
   // References for handling async speech session ID to prevent race condition fast-skipping
   const playSessionIdRef = useRef<number>(0);
   const isPlayingRef = useRef<boolean>(false);
+  // Recursively scheduled speaker turns must read the latest speed, not a stale render.
+  const playbackRateRef = useRef(playbackRate);
+  useEffect(() => { playbackRateRef.current = playbackRate; }, [playbackRate]);
   const pauseIntervalRef = useRef<NodeJS.Timeout | null>(null);
   const playDelayTimeoutRef = useRef<NodeJS.Timeout | null>(null);
   const currentUtteranceRef = useRef<SpeechSynthesisUtterance | null>(null);
@@ -216,7 +219,7 @@ export const ListeningAudioPlayer: React.FC<ListeningAudioPlayerProps> = ({
       if (!isPlayingRef.current) return;
 
       const utterance = new SpeechSynthesisUtterance(turn.text);
-      applyVoiceToUtterance(utterance, turn.gender, playbackRate, voices);
+      applyVoiceToUtterance(utterance, turn.gender, playbackRateRef.current, voices);
 
       utterance.onend = () => {
         // Disregard if a new turn or stopPlayback was initiated
@@ -438,23 +441,23 @@ export const ListeningAudioPlayer: React.FC<ListeningAudioPlayerProps> = ({
         </div>
 
         {/* Speed Controls & Jump to Questions link */}
-        <div className="flex items-center gap-2">
-          <div className="flex items-center rounded-lg border border-slate-200 bg-slate-50 p-0.5 text-xs font-bold text-slate-600">
-            <span className="px-1.5 text-[10px] uppercase tracking-wider text-slate-400">Speed</span>
-            {[0.8, 1.0, 1.2].map((speed) => (
-              <button
-                key={speed}
-                onClick={() => onRateChange(speed)}
-                className={`rounded px-2 py-0.5 transition cursor-pointer ${
-                  playbackRate === speed
-                    ? "bg-white text-cyan-800 shadow-xs font-black"
-                    : "hover:text-slate-900"
-                }`}
-              >
-                {speed}x
-              </button>
-            ))}
-          </div>
+        <div className="flex flex-wrap items-center gap-2">
+          <label className="flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-2 py-1.5 text-xs font-bold text-slate-700"
+            title="Changes apply from the next spoken turn; scheduled reading pauses keep their original duration.">
+            <span>Speed</span>
+            <select aria-label="Listening playback speed" value={playbackRate}
+              onChange={event => {
+                const speed = Number(event.target.value);
+                if (speed < 0.5 || speed > 1.5 || !Number.isFinite(speed)) return;
+                playbackRateRef.current = speed;
+                onRateChange(speed);
+              }}
+              className="rounded border border-slate-300 bg-white px-2 py-1 text-sm text-slate-900">
+              {Array.from({ length: 11 }, (_, index) => (5 + index) / 10).map(speed =>
+                <option key={speed} value={speed}>{speed.toFixed(1)}×</option>
+              )}
+            </select>
+          </label>
 
           {onScrollToQuestions && (
             <button
