@@ -3,19 +3,7 @@ import { CataloguePagination, useCataloguePage } from "./CataloguePagination";
 import { fullIeltsTests } from "../data/fullTestsData";
 import { FullIeltsTest } from "../types/ielts";
 import { ProgressState } from "../utils/storage";
-import { 
-  Play, 
-  CheckCircle2, 
-  Clock, 
-  BookOpen, 
-  Headphones, 
-  PenTool, 
-  Mic, 
-  Award, 
-  ShieldCheck, 
-  Sparkles,
-  ArrowRight
-} from "lucide-react";
+import { ArrowRight, ChartNoAxesColumn, CheckCircle2, Clock, BookOpen, Headphones, PenLine, Mic, Search, Layers } from "lucide-react";
 
 interface FullTestListViewProps {
   progress: ProgressState;
@@ -31,157 +19,57 @@ export const FullTestListView: React.FC<FullTestListViewProps> = ({
   onOpenReport,
 }) => {
   const [search, setSearch] = useState("");
-  const filtered = fullIeltsTests.filter(test => `${test.id} ${test.title}`.toLowerCase().includes(search.trim().toLowerCase()));
+  const query = search.trim().toLowerCase();
+  const filtered = fullIeltsTests.filter(test => /^\d+$/.test(query) ? test.id === Number(query) : test.title.toLowerCase().includes(query));
   const pagination = useCataloguePage(filtered);
   return (
-    <div className="vb-catalogue flex flex-col gap-6 pb-6">
-      {/* Hero Header */}
-      <div className="vb-catalogue-hero relative overflow-hidden rounded-2xl border border-slate-200 bg-gradient-to-r from-[#002d62] via-slate-900 to-blue-950 p-6 sm:p-8 text-white shadow-lg">
-        <div className="relative z-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-          <div>
-            <div className="flex items-center gap-2 mb-2">
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-900 px-3 py-0.5 text-xs font-semibold text-white">
-                Four-skill practice
-              </span>
-              <span className="text-xs text-slate-300 font-medium">
-                {fullIeltsTests.length} Original IELTS-style Academic Practice Tests
-              </span>
-            </div>
-            <h1 className="text-2xl sm:text-3xl font-black tracking-tight text-white">
-              {fullIeltsTests.length} Complete IELTS Academic Practice Tests
-            </h1>
-            <p className="mt-2 text-sm text-slate-300 max-w-2xl leading-relaxed">
-              Use a timed practice environment. Each complete examination integrates all 4 skills in sequence: 
-              <strong> 40 Listening questions, 40 Reading questions, Writing Tasks 1 & 2, and 3-part Speaking interview</strong>. 
-              At the conclusion, you can download a Vocabino practice report. It is not an official IELTS Test Report Form (TRF).
-            </p>
-          </div>
-
-          <button
-            onClick={onOpenCertificate}
-            className="flex items-center gap-2 rounded-xl bg-emerald-900 px-5 py-3 text-xs font-black text-white hover:bg-emerald-800 transition shadow-md shrink-0 cursor-pointer"
-          >
-            <Award className="h-4 w-4" />
-            Browse practice reports
-          </button>
+    <div className="vb-catalogue vb-mocks">
+      <section className="vb-catalogue-hero">
+        <div>
+          <div className="vb-catalogue-meta"><Layers size={16} />IELTS Academic · {fullIeltsTests.length} mock tests</div>
+          <h1>Full mock tests</h1>
+          <p>Practise all four skills in order, then review your answers and download a practice report. Scores are estimates for study purposes.</p>
         </div>
-
-        {/* Ambient background decoration */}
-        <div className="absolute -right-10 -bottom-10 h-56 w-56 rounded-full bg-blue-500/10 blur-3xl pointer-events-none" />
+      </section>
+      <div className="vb-test-filters">
+        <button className="vb-text-button" onClick={onOpenCertificate}><ChartNoAxesColumn size={18} /> Browse practice reports</button>
+        <label className="vb-search">
+          <Search size={18} />
+          <input type="search" value={search} aria-label="Search full mocks" onChange={event => { setSearch(event.target.value); pagination.setPage(1); }} placeholder="Search by test number" />
+        </label>
       </div>
-
-      <label className="flex max-w-md flex-col gap-1 text-sm font-semibold text-slate-700">
-        Search full mocks
-        <input type="search" value={search} onChange={event => { setSearch(event.target.value); pagination.setPage(1); }}
-          placeholder="Search by test number or topic" className="rounded-lg border border-slate-300 bg-white px-3 py-2" />
-      </label>
-      {/* Published mock grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-        {pagination.visible.map((test) => {
-          // Check completed sections for this test ID
-          const isReadingDone = !!(progress.attempts[`reading-${test.readingId}`] || progress.attempts[`reading_${test.readingId}`]);
-          const isListeningDone = !!(progress.attempts[`listening-${test.listeningId}`] || progress.attempts[`listening_${test.listeningId}`]);
-          const isWritingDone = !!(progress.attempts[`writing-${test.writingId}`] || progress.attempts[`writing_${test.writingId}`]);
-          const isSpeakingDone = !!(progress.attempts[`speaking-${test.speakingId}`] || progress.attempts[`speaking_${test.speakingId}`]);
-
-          const completedCount = [isReadingDone, isListeningDone, isWritingDone, isSpeakingDone].filter(Boolean).length;
-          const isFullyComplete = completedCount === 4;
-
+      <div className="vb-catalogue-grid">
+        {pagination.visible.map(test => {
+          const skills = [
+            {name:"Listening", section:"listening", icon:Headphones, detail:"40 questions", id:test.listeningId},
+            {name:"Reading", section:"reading", icon:BookOpen, detail:"40 questions", id:test.readingId},
+            {name:"Writing", section:"writing", icon:PenLine, detail:"2 tasks", id:test.writingId},
+            {name:"Speaking", section:"speaking", icon:Mic, detail:"3 parts", id:test.speakingId},
+          ].map(skill => ({...skill, saved: Boolean(progress.attempts[`${skill.section}-${skill.id}`] || progress.attempts[`${skill.section}_${skill.id}`])}));
+          const saved = skills.filter(skill => skill.saved).length;
           return (
-            <div
-              key={test.id}
-              className="vb-catalogue-card flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-xs transition hover:border-blue-400 hover:shadow-md group"
-            >
-              <div>
-                {/* Header row with Test Number and Badge */}
-                <div className="flex items-center justify-between gap-2 mb-2">
-                  <span className="rounded-md bg-blue-50 px-2.5 py-1 text-xs font-black text-[#002d62]">
-                    TEST {test.id.toString().padStart(2, "0")}
-                  </span>
-                  <span className="rounded-full bg-slate-100 px-2.5 py-0.5 text-[10px] font-bold text-slate-600">
-                    {test.difficulty}
-                  </span>
-                </div>
-
-                <h3 className="text-base font-extrabold text-slate-900 group-hover:text-blue-700 transition">
-                  {test.title}
-                </h3>
-                <p className="text-xs text-slate-500 mt-1 line-clamp-2">
-                  {test.subTitle}
-                </p>
-
-                {/* 4 Skill Badges */}
-                <div className="mt-4 grid grid-cols-2 gap-2 text-[11px] font-semibold text-slate-700">
-                  <div className={`flex items-center gap-1.5 rounded-lg p-1.5 border ${
-                    isListeningDone ? "bg-emerald-50 border-emerald-200 text-emerald-800" : "bg-slate-50 border-slate-200"
-                  }`}>
-                    <Headphones className="h-3.5 w-3.5 text-cyan-600" />
-                    <span>Listening (40 Qs)</span>
-                  </div>
-
-                  <div className={`flex items-center gap-1.5 rounded-lg p-1.5 border ${
-                    isReadingDone ? "bg-emerald-50 border-emerald-200 text-emerald-800" : "bg-slate-50 border-slate-200"
-                  }`}>
-                    <BookOpen className="h-3.5 w-3.5 text-blue-600" />
-                    <span>Reading (40 Qs)</span>
-                  </div>
-
-                  <div className={`flex items-center gap-1.5 rounded-lg p-1.5 border ${
-                    isWritingDone ? "bg-emerald-50 border-emerald-200 text-emerald-800" : "bg-slate-50 border-slate-200"
-                  }`}>
-                    <PenTool className="h-3.5 w-3.5 text-amber-700" />
-                    <span>Writing (Tasks 1 & 2)</span>
-                  </div>
-
-                  <div className={`flex items-center gap-1.5 rounded-lg p-1.5 border ${
-                    isSpeakingDone ? "bg-emerald-50 border-emerald-200 text-emerald-800" : "bg-slate-50 border-slate-200"
-                  }`}>
-                    <Mic className="h-3.5 w-3.5 text-emerald-700" />
-                    <span>Speaking (Parts 1-3)</span>
-                  </div>
-                </div>
-
-                {/* Progress bar */}
-                <div className="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
-                  <div className="flex items-center gap-1.5">
-                    <Clock className="h-3.5 w-3.5 text-slate-400" />
-                    <span>{test.estimatedTime}</span>
-                  </div>
-                  <span className="font-bold text-slate-700">
-                    {completedCount} / 4 Skills with saved activity
-                  </span>
-                </div>
+            <article key={test.id} className="vb-catalogue-card">
+              <div className="vb-card-label"><span>{test.difficulty}</span><span><Clock size={14} />{test.estimatedTime}</span></div>
+              <h3>{test.title}</h3>
+              <div className="vb-mock-parts">
+                {skills.map(({section,icon:Icon,name,detail,saved}) => <div key={section} data-skill={section}>
+                  <Icon size={18} /><span>{name}<small>{detail}</small></span>
+                  {saved && <CheckCircle2 size={15} aria-label="Saved" />}
+                </div>)}
               </div>
-
-              {/* Action Button */}
-              <button
-                onClick={() => onSelectFullTest(test)}
-                className={`mt-4 w-full flex items-center justify-center gap-2 rounded-xl py-2.5 text-sm font-bold transition cursor-pointer ${
-                  isFullyComplete
-                    ? "bg-emerald-600 text-white hover:bg-emerald-700 shadow-xs"
-                    : "bg-emerald-900 text-white hover:bg-emerald-800 shadow-xs"
-                }`}
-              >
-                {isFullyComplete ? (
-                  <>
-                    <CheckCircle2 className="h-4 w-4" />
-                    Retake Full Examination
-                  </>
-                ) : (
-                  <>
-                    <Play className="h-4 w-4 fill-white" />
-                    Start Full Examination
-                  </>
-                )}
-                <ArrowRight className="h-3.5 w-3.5" />
-              </button>
-              <button className="vb-secondary mt-2 w-full" onClick={() => onOpenReport(test.id)}><Award size={17}/> View test report</button>
-            </div>
+              <p>{saved} of 4 skills with saved activity</p>
+              <div className="vb-card-actions">
+                <button className="vb-text-button" onClick={() => onOpenReport(test.id)}><ChartNoAxesColumn size={16} />View test report</button>
+                <button className="vb-primary" onClick={() => onSelectFullTest(test)}>
+                  {saved === 4 ? "Retake Full Examination" : "Start Full Examination"} <ArrowRight size={16} />
+                </button>
+              </div>
+            </article>
           );
         })}
       </div>
-      {filtered.length === 0 && <p className="text-sm text-slate-500">No matching full mock tests.</p>}
-      <CataloguePagination {...pagination} />
+      {!filtered.length && <p className="vb-empty">No matching full mock tests. <button className="vb-text-button" onClick={() => setSearch("")}>Clear search</button></p>}
+      <CataloguePagination {...pagination} setPage={page => { pagination.setPage(page); window.scrollTo({top:0}); }} />
     </div>
   );
 };

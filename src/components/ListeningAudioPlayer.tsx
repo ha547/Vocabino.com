@@ -418,11 +418,11 @@ export const ListeningAudioPlayer: React.FC<ListeningAudioPlayerProps> = ({
         </div>
 
         {/* Turn Progress Counter & Navigation Scrubber */}
-        <div className="flex items-center gap-2">
+        <div className="vb-audio-turns flex flex-wrap items-center gap-2">
           <span className="text-[11px] font-extrabold uppercase tracking-wider text-slate-500">
             Turn {currentTurnIndex + 1} of {parsedData.turns.length}
           </span>
-          <div className="flex items-center gap-1">
+          <div className="flex flex-wrap items-center gap-1">
             {parsedData.turns.map((t, idx) => (
               <button
                 key={idx}

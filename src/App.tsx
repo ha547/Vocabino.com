@@ -3,6 +3,7 @@ import "./practice-workspace.css";
 import { TestSection, IeltsMock, FullIeltsTest } from "./types/ielts";
 import { ieltsDatabase, loadIeltsMock, singleMockDatabase } from "./data/ieltsData";
 import { loadProgress, resetSectionProgress, ProgressState } from "./utils/storage";
+import { VocabinoLogo } from "./components/LingofiLogo";
 import { Header, NavTab } from "./components/Header";
 import { Dashboard } from "./components/Dashboard";
 import { OfflineDownloadButton } from "./components/OfflineDownloadButton";
@@ -159,18 +160,20 @@ export default function App() {
     return () => window.removeEventListener("keydown", handleKeyDown);
   }, [canGoBack, activeTest, activeFullTest, currentTab]);
 
+  const navigate = (tab: NavTab) => {
+    setActiveTest(null);
+    setActiveFullTest(null);
+    if (tab === "certificate") { openReport(); return; }
+    setCurrentTab(tab);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
   return (
     <div className={`vb-app min-h-screen flex flex-col ${examMode ? "vb-exam" : ""}`}>
       {/* Top Navigation */}
       <Header
         currentTab={activeFullTest ? "fulltests" : activeTest ? activeTest.section : currentTab}
-        onSelectTab={tab => {
-          setActiveTest(null);
-          setActiveFullTest(null);
-          if (tab === "certificate") { openReport(); return; }
-          setCurrentTab(tab);
-          window.scrollTo({ top: 0, behavior: "smooth" });
-        }}
+        onSelectTab={navigate}
         completedCount={completedCount}
         totalTests={totalPracticeActivities}
         onResetProgress={handleResetAllProgress}
@@ -180,7 +183,7 @@ export default function App() {
       />
 
       {/* Main Content Area */}
-      <main id="practice-main" tabIndex={-1} className="vb-main flex-1">
+      <main data-tab={currentTab} id="practice-main" tabIndex={-1} className="vb-main flex-1">
         <React.Suspense fallback={
           <div role="status" aria-live="polite" className="flex min-h-[30vh] items-center justify-center text-sm font-medium text-slate-500">
             Loading practice module…
@@ -311,6 +314,7 @@ export default function App() {
               currentTab === "writing" ||
               currentTab === "speaking") && (
               <SectionListView
+                key={currentTab}
                 section={currentTab}
                 database={ieltsDatabase}
                 progress={progress}
@@ -350,58 +354,56 @@ export default function App() {
         {!examMode && <div className="vb-offline"><OfflineDownloadButton /></div>}
       </main>
 
-      {/* Footer */}
-      {!examMode && <footer className="vb-footer border-t text-center text-xs">
-        <div className="mx-auto max-w-7xl px-4 space-y-4">
-          <div className="vb-footer-links flex flex-wrap items-center justify-center gap-x-6 gap-y-2 font-bold">
-            <button onClick={() => { setCurrentTab("dashboard"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="cursor-pointer">Overview</button>
-            <button onClick={() => { setCurrentTab("fulltests"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="cursor-pointer">Full Mock Practice</button>
-            <button onClick={() => { setCurrentTab("reading"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="cursor-pointer">Reading Practice</button>
-            <button onClick={() => { setCurrentTab("listening"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="cursor-pointer">Listening Practice</button>
-            <button onClick={() => { setCurrentTab("writing"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="cursor-pointer">Writing Practice</button>
-            <button onClick={() => { setCurrentTab("speaking"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="cursor-pointer">Speaking Practice</button>
-            <button onClick={() => { setCurrentTab("videos"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-red-800 cursor-pointer">IELTS Video Search</button>
-            <button onClick={() => { setCurrentTab("promotions"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-amber-800 cursor-pointer">Promotions</button>
-            <button onClick={handleOpenCertificate} className="cursor-pointer">Practice Report</button>
-            <button onClick={() => { setCurrentTab("verify"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-emerald-900 cursor-pointer">Practice Record Check</button>
-            <button onClick={() => { setCurrentTab("creator"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="text-amber-900 font-extrabold cursor-pointer">About Creator: Hamid Ali</button>
-            <button onClick={() => { setCurrentTab("guide"); window.scrollTo({ top: 0, behavior: "smooth" }); }} className="cursor-pointer">Exam Format Guide</button>
-            <a href="/ielts-mock-test">IELTS mock tests</a>
-            <a href="/ielts-reading-practice-test">IELTS Reading practice tests</a>
-            <a href="/ielts-listening-practice-test">IELTS Listening practice tests</a>
-            <a href="/ielts-writing-practice">IELTS Writing Task 1 and Task 2 practice</a>
-            <a href="/ielts-speaking-practice">IELTS Speaking practice questions</a>
-            <a href="/ielts-band-score-calculator">IELTS band score calculator</a>
-            <a href="/ielts-study-plan">30-day IELTS study plan</a>
-            <a href="/ielts-vocabulary-practice">IELTS vocabulary practice</a>
-            <a href="/ielts-writing-task-1-sample">IELTS Writing Task 1 sample answer</a>
-            <a href="/ielts-academic-practice">IELTS Practice Guide</a>
-            <a href="/about">About</a>
-            <a href="/privacy-policy">Privacy</a>
-            <a href="/terms">Terms</a>
-            <a href="/editorial-policy">Editorial Policy</a>
-            <a href="/contact">Contact</a>
-            <a href="/ielts-academic-reading-guide">Reading Guide</a>
-            <a href="/ielts-academic-listening-guide">Listening Guide</a>
-            <a href="/ielts-academic-writing-guide">Writing Guide</a>
-            <a href="/ielts-speaking-guide">Speaking Guide</a>
-          </div>
-
-          <div className="vb-footer-meta flex flex-col items-center gap-2 pt-4">
-            <div className="flex flex-col sm:flex-row items-center gap-2">
-              <span className="font-bold text-slate-800">
-                Vocabino • Independent IELTS Academic Practice Platform
-              </span>
-              <span className="hidden sm:inline text-slate-300">•</span>
-              <button
-                onClick={() => { setCurrentTab("creator"); window.scrollTo({ top: 0, behavior: "smooth" }); }}
-                className="font-bold transition cursor-pointer"
-                title="View full biography and works of Hamid Ali"
-              >
-                Created & Owned by Hamid Ali (IIUI)
-              </button>
+      {!examMode && <footer className="vb-footer">
+        <div className="vb-footer-inner">
+          <div className="vb-footer-groups">
+            <div>
+              <button onClick={() => navigate("dashboard")} aria-label="Vocabino overview"><VocabinoLogo size="sm" /></button>
+              <p>Independent IELTS Academic practice. Scores are estimates for learning purposes.</p>
+              <button onClick={() => navigate("creator")}>Created and owned by Hamid Ali (IIUI)</button>
             </div>
-            <span>{totalPracticeActivities} Published Practice Activities • {fullIeltsTests.length} Four-Skill Simulations • 8 Original Learning Guides • Video Search</span>
+            <div>
+              <h2>Practice</h2>
+              <button onClick={() => navigate("fulltests")}>Full mock tests</button>
+              <button onClick={() => navigate("listening")}>Listening practice</button>
+              <button onClick={() => navigate("reading")}>Reading practice</button>
+              <button onClick={() => navigate("writing")}>Writing practice</button>
+              <button onClick={() => navigate("speaking")}>Speaking practice</button>
+              <button onClick={() => navigate("certificate")}>Practice report</button>
+              <button onClick={() => navigate("verify")}>Check a practice record</button>
+            </div>
+            <div>
+              <h2>Study guides</h2>
+              <button onClick={() => navigate("guide")}>Exam format guide</button>
+              <a href="/ielts-academic-practice">IELTS practice guide</a>
+              <a href="/ielts-academic-listening-guide">Listening guide</a>
+              <a href="/ielts-academic-reading-guide">Reading guide</a>
+              <a href="/ielts-academic-writing-guide">Writing guide</a>
+              <a href="/ielts-speaking-guide">Speaking guide</a>
+              <button onClick={() => navigate("videos")}>IELTS video search</button>
+            </div>
+            <div>
+              <h2>Sample questions</h2>
+              <a href="/ielts-mock-test">IELTS mock tests</a>
+              <a href="/ielts-listening-practice-test">Listening questions</a>
+              <a href="/ielts-reading-practice-test">Reading questions</a>
+              <a href="/ielts-writing-practice">Writing Tasks 1 and 2</a>
+              <a href="/ielts-speaking-practice">Speaking questions</a>
+              <a href="/ielts-writing-task-1-sample">Task 1 sample answer</a>
+            </div>
+            <div>
+              <h2>Resources</h2>
+              <a href="/ielts-band-score-calculator">Band score calculator</a>
+              <a href="/ielts-study-plan">30-day study plan</a>
+              <a href="/ielts-vocabulary-practice">Vocabulary practice</a>
+              <button onClick={() => navigate("creator")}>About Hamid Ali</button>
+              <button onClick={() => navigate("promotions")}>Promotions</button>
+            </div>
+          </div>
+          <div className="vb-footer-meta">
+            <span>{totalPracticeActivities} activities · {fullIeltsTests.length} full mocks · 8 original learning guides</span>
+            <a href="/about">About</a><a href="/privacy-policy">Privacy</a><a href="/terms">Terms</a>
+            <a href="/editorial-policy">Editorial policy</a><a href="/contact">Contact</a>
           </div>
         </div>
       </footer>}

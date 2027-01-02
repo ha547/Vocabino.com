@@ -135,3 +135,28 @@
 @media (prefers-reduced-motion: reduce) {
   .vb-header .vb-brand .vb-logo-mark { animation: none !important; opacity: 1; transform: none; }
 }
+
+/* Leave the wordmark and actions clear, even while the sprites jump. */
+.vb-header:not(.vb-header-exam) {--vb-mascot-overlay-height:72px;}
+.vb-mascots {--mascot-height:43px;--edge:max(0px, (100% - var(--vb-width)) / 2);}
+.vb-mascots-track {left:calc(var(--edge) + var(--vb-pad) + 185px);right:calc(var(--edge) + var(--vb-pad) + 374px);}
+.vb-mascots-control {width:38px;height:38px;flex-basis:38px;color:#636985;border-color:var(--vb-line);}
+.vb-mascots-control svg {width:15px;height:15px;}
+.vb-mascots-control:hover {color:var(--vb-accent-dark);background:var(--vb-soft);}
+@media(max-width:800px) {
+  .vb-mascots {--mascot-height:37px;--chase-gap:12px;--lunge:5px;}
+  .vb-mascots-track {left:175px;right:345px;}
+}
+@media(max-width:680px) {
+  .vb-header:not(.vb-header-exam) {--vb-mascot-overlay-height:60px;}
+  .vb-mascots {--mascot-height:clamp(26px,7.5vw,38px);--chase-gap:8px;--lunge:3px;}
+  .vb-mascots-track {left:148px;right:140px;}
+  .vb-mascots-control {border:none;}
+}
+@media(max-width:399px) {
+  .vb-mascots-track {left:132px;right:127px;}
+}
+@media(max-width:355px) {
+  .vb-mascots {--mascot-height:22px;--chase-gap:5px;--lunge:2px;}
+  .vb-mascots-track {left:118px;right:116px;}
+}

@@ -168,7 +168,7 @@ export const ListeningRunner: React.FC<ListeningRunnerProps> = ({ test, onBack, 
     : test.parts[activePart];
 
   return (
-    <div className="vb-runner flex flex-col gap-5 pb-20">
+    <div data-skill="listening" className="vb-runner flex flex-col gap-5 pb-20">
       {/* Top Bar */}
       <div className="vb-runner-toolbar flex flex-wrap items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
         <div className="flex items-center gap-3">

@@ -36,15 +36,15 @@ export const IeltsVideoHub: React.FC<IeltsVideoHubProps> = ({ onNavigateToTest }
   };
 
   return (
-    <main className="space-y-7 pb-16">
+    <div className="space-y-7 pb-16">
       <section className="rounded-3xl bg-gradient-to-br from-slate-950 via-red-950 to-slate-900 p-7 sm:p-10 text-white">
         <div className="flex items-center gap-2 text-sm font-semibold text-red-200"><Youtube className="h-5 w-5" /> IELTS video search</div>
-        <h1 className="mt-3 max-w-3xl text-3xl sm:text-4xl font-black tracking-tight">Find third-party IELTS learning videos</h1>
+        <h1 className="mt-3 max-w-3xl text-3xl sm:text-4xl font-black tracking-tight">IELTS video lessons</h1>
         <p className="mt-3 max-w-2xl text-sm sm:text-base leading-7 text-slate-300">Browse suggested search topics or enter your own query. Each link opens YouTube search results; videos, creators, credentials and popularity are controlled by third parties and are not verified or endorsed by Vocabino.</p>
         <label className="relative mt-6 block max-w-3xl">
           <span className="sr-only">Search suggested video topics</span>
           <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
-          <input value={searchQuery} onChange={event => setSearchQuery(event.target.value)} onKeyDown={event => { if (event.key === "Enter" && searchQuery.trim()) openSearch(searchQuery.trim()); }} placeholder="Search a topic or enter a YouTube query" className="w-full rounded-xl border border-slate-700 bg-slate-800 py-3 pl-10 pr-28 text-sm text-white placeholder-slate-400 outline-none focus:border-red-400" />
+          <input value={searchQuery} onChange={event => setSearchQuery(event.target.value)} onKeyDown={event => { if (event.key === "Enter" && searchQuery.trim()) openSearch(searchQuery.trim()); }} placeholder="Search topics" className="w-full rounded-xl border border-slate-700 bg-slate-800 py-3 pl-10 pr-28 text-sm text-white placeholder-slate-400 outline-none focus:border-red-400" />
           <button type="button" onClick={() => searchQuery.trim() && openSearch(searchQuery.trim())} disabled={!searchQuery.trim()} className="absolute right-2 top-1/2 -translate-y-1/2 rounded-lg bg-red-600 px-3 py-2 text-xs font-bold text-white disabled:opacity-40">Search YouTube</button>
         </label>
       </section>
@@ -82,6 +82,6 @@ export const IeltsVideoHub: React.FC<IeltsVideoHubProps> = ({ onNavigateToTest }
         </ul>
         <button onClick={() => onNavigateToTest("reading", 1)} className="mt-5 rounded-lg bg-slate-900 px-4 py-3 text-sm font-bold text-white hover:bg-slate-800">Continue with Vocabino reading practice</button>
       </section>
-    </main>
+    </div>
   );
 };

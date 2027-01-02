@@ -2,23 +2,23 @@ import React, { useState } from "react";
 
 export const CATALOGUE_PAGE_SIZE = 24;
 
-export function useCataloguePage<T>(items: readonly T[]) {
+export function useCataloguePage<T>(items: readonly T[], pageSize = CATALOGUE_PAGE_SIZE) {
   const [requestedPage, setPage] = useState(1);
-  const pageCount = Math.max(1, Math.ceil(items.length / CATALOGUE_PAGE_SIZE));
+  const pageCount = Math.max(1, Math.ceil(items.length / pageSize));
   const page = Math.min(Math.max(1, requestedPage), pageCount);
-  const start = (page - 1) * CATALOGUE_PAGE_SIZE;
+  const start = (page - 1) * pageSize;
   return {
-    page, pageCount, count: items.length, setPage,
-    visible: items.slice(start, start + CATALOGUE_PAGE_SIZE),
+    page, pageCount, pageSize, count: items.length, setPage,
+    visible: items.slice(start, start + pageSize),
   };
 }
 
-export function CataloguePagination({ page, pageCount, count, setPage }: {
-  page: number; pageCount: number; count: number; setPage: (page: number) => void;
+export function CataloguePagination({ page, pageCount, count, pageSize = CATALOGUE_PAGE_SIZE, setPage }: {
+  page: number; pageCount: number; count: number; pageSize?: number; setPage: (page: number) => void;
 }) {
   if (pageCount <= 1) return null;
-  const start = (page - 1) * CATALOGUE_PAGE_SIZE + 1;
-  const end = Math.min(page * CATALOGUE_PAGE_SIZE, count);
+  const start = (page - 1) * pageSize + 1;
+  const end = Math.min(page * pageSize, count);
   return (
     <nav aria-label="Catalogue pagination" className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white p-3 text-sm text-slate-700">
       <span>Showing {start}–{end} of {count}</span>

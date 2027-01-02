@@ -199,7 +199,7 @@ export const WritingRunner: React.FC<WritingRunnerProps> = ({ test, onBack, onCo
   const isAnalyzingCurrent = currentTask === 1 ? isLoadingAi1 : isLoadingAi2;
 
   return (
-    <div className="vb-runner flex flex-col gap-6 pb-20">
+    <div data-skill="writing" className="vb-runner flex flex-col gap-6 pb-20">
       {/* Top Runner Bar */}
       <div className="vb-runner-toolbar flex flex-wrap items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
         <div className="flex items-center gap-3">

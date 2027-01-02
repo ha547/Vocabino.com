@@ -490,7 +490,7 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
     Object.keys(part3Results).length;
 
   return (
-    <div className="vb-runner flex flex-col gap-6 pb-20">
+    <div data-skill="speaking" className="vb-runner flex flex-col gap-6 pb-20">
       {/* Top Runner Bar */}
       <div className="vb-runner-toolbar flex flex-wrap items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
         <div className="flex items-center gap-3">
@@ -534,10 +534,10 @@ export const SpeakingRunner: React.FC<SpeakingRunnerProps> = ({
           {onOpenCertificate && (
             <button
               onClick={onOpenCertificate}
-              className="flex items-center gap-1 rounded-lg border border-red-200 bg-red-50 px-3 py-1.5 text-xs font-extrabold text-red-700 hover:bg-red-100 transition cursor-pointer"
+              className="flex items-center gap-1 rounded-lg border border-violet-200 bg-white px-3 py-1.5 text-xs font-bold text-violet-800 hover:bg-violet-50 transition cursor-pointer"
             >
-              <ShieldCheck className="h-3.5 w-3.5 text-red-600" />
-              View Vocabino practice report
+              <ShieldCheck className="h-3.5 w-3.5 text-violet-700" />
+              View practice report
             </button>
           )}
         </div>

@@ -3,7 +3,7 @@ import { ReadingTest } from "../types/ielts";
 import { getReadingBand, isAnswerCorrect, normalizeAnswer } from "../utils/ieltsScoring";
 import { saveAttempt } from "../utils/storage";
 import { stopAllActiveMedia } from "../utils/audioControl";
-import { Clock, CheckCircle, ArrowLeft, ArrowRight, RotateCcw, Award, CheckCircle2, XCircle, Flag, ZoomIn, ZoomOut, Sparkles } from "lucide-react";
+import { BookOpen, ListChecks, Clock, CheckCircle, ArrowLeft, ArrowRight, RotateCcw, Award, CheckCircle2, XCircle, Flag, ZoomIn, ZoomOut, Sparkles } from "lucide-react";
 
 interface ReadingRunnerProps {
   test: ReadingTest;
@@ -158,7 +158,7 @@ export const ReadingRunner: React.FC<ReadingRunnerProps> = ({ test, onBack, onCo
   ];
 
   return (
-    <div className="vb-runner flex flex-col gap-5 pb-20">
+    <div data-skill="reading" className="vb-runner flex flex-col gap-5 pb-20">
       {/* Runner Top Bar */}
       <div className="vb-runner-toolbar flex flex-wrap items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
         <div className="flex items-center gap-3">
@@ -282,8 +282,12 @@ export const ReadingRunner: React.FC<ReadingRunnerProps> = ({ test, onBack, onCo
 
       {/* Split Workstation: Left (Passage) / Right (Questions) */}
       <div id="reading-answer-sheet" className="scroll-mt-6 grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+        <nav className="vb-reading-jump" aria-label="Reading workspace">
+          <button type="button" onClick={() => document.getElementById("vb-passage")?.scrollIntoView()}><BookOpen size={16}/>Passage {activePassage + 1}</button>
+          <button type="button" onClick={() => document.getElementById("vb-questions")?.scrollIntoView()}><ListChecks size={16}/>Questions</button>
+        </nav>
         {/* Left: Passage Viewer */}
-        <div className="vb-reading-pane lg:col-span-6 rounded-xl border border-slate-200 bg-white p-5 shadow-xs flex flex-col gap-4">
+        <div id="vb-passage" className="vb-reading-pane lg:col-span-6 rounded-xl border border-slate-200 bg-white p-5 shadow-xs flex flex-col gap-4">
           <div className="flex items-center justify-between border-b border-slate-100 pb-3">
             <div className="flex gap-1.5">
               {[0, 1, 2].map(idx => (
@@ -314,7 +318,7 @@ export const ReadingRunner: React.FC<ReadingRunnerProps> = ({ test, onBack, onCo
         </div>
 
         {/* Right: Questions Pane */}
-        <div className="vb-reading-pane lg:col-span-6 rounded-xl border border-slate-200 bg-white p-5 shadow-xs flex flex-col gap-4">
+        <div id="vb-questions" className="vb-reading-pane lg:col-span-6 rounded-xl border border-slate-200 bg-white p-5 shadow-xs flex flex-col gap-4">
           <div className="flex items-center justify-between border-b border-slate-100 pb-3">
             <h3 className="text-xs font-extrabold uppercase tracking-wider text-slate-500">
               Questions for Passage {activePassage + 1}
